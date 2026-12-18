@@ -1,5 +1,5 @@
 {
- "surum": "v3 · üçüncü dalga (soğutma, yağlama, aksesuar, elektrik, şanzıman)",
+ "surum": "v3.1 · araç videosuyla düzeltmeler",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -296,14 +296,15 @@
    ],
    "olcu": "—",
    "guven": "T",
-   "not": "Bu motorda emme manifoldu üst kapağın içine entegre.",
+   "not": "Bu motorda emme manifoldu üst kapağın içine entegre. Yağ doldurma kapağı bunun üstünde.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
    "patlat": [
     0,
     0.33,
     0
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videodan düzeltildi: yağ doldurma kapağı önde, şanzıman tarafında, yağ çubuğunun yanında."
   },
   {
    "id": "motorkapagi",
@@ -341,7 +342,9 @@
     0.42,
     0
    ],
-   "adet": ""
+   "adet": "",
+   "gizli": true,
+   "arac": "Videodaki araçta bu plastik kapak takılı değil."
   },
   {
    "id": "krank",
@@ -1259,7 +1262,7 @@
     }
    ],
    "olcu": "—",
-   "guven": "T",
+   "guven": "Y",
    "not": "Plastik koruma kapakları. Şekil kayış güzergâhından üretildi.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003C72A",
    "patlat": [
@@ -1267,7 +1270,8 @@
     0,
     0
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda görüldü: triger tarafında üstte siyah plastik kapak."
   },
   {
    "id": "supompasi",
@@ -1367,7 +1371,8 @@
     -0.05,
     -0.3
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda turbo torpido tarafında, ortanın biraz şanzıman tarafında (hortumun gittiği yer)."
   },
   {
    "id": "turboyag",
@@ -1510,7 +1515,8 @@
     0.25,
     0
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda görüldü: şanzıman tarafında, üstte, torpidodan öne uzanan büyük kutu."
   },
   {
    "id": "debimetre",
@@ -1548,7 +1554,8 @@
     0.3,
     0
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda görüldü: hava kutusunun çıkışında, kablolu."
   },
   {
    "id": "turbogiris",
@@ -1596,7 +1603,7 @@
     }
    ],
    "olcu": "—",
-   "guven": "T",
+   "guven": "Y",
    "not": "Debimetreden turbo kompresör girişine.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114G75A",
    "patlat": [
@@ -1604,7 +1611,8 @@
     0.15,
     -0.15
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda görüldü: debimetreden arkaya, torpido tarafındaki turboya giden körüklü hortum."
   },
   {
    "id": "intercooler",
@@ -1641,7 +1649,8 @@
     -0.05,
     0.25
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda intercooler hortumu sol öne gidiyor; intercooler büyük olasılıkla sol önde."
   },
   {
    "id": "ichortum",
@@ -2117,7 +2126,8 @@
     0.12,
     0.06
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda EGR borusu motorun üstünden arkadan öne geçiyor; valf önde, şanzıman tarafında."
   },
   {
    "id": "egrsogutucu",
@@ -2443,7 +2453,8 @@
     0.28,
     0
    ],
-   "adet": "4"
+   "adet": "4",
+   "arac": "Videoda görüldü: 4 enjektör ve üstlerindeki dönüş hattı, motorun torpido tarafına yakın."
   },
   {
    "id": "ybborular",
@@ -2574,7 +2585,7 @@
     }
    ],
    "olcu": "—",
-   "guven": "T",
+   "guven": "Y",
    "not": "Kartuş tipi; altında su sensörü var. Yeri temsili.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F119A60A",
    "patlat": [
@@ -2582,7 +2593,8 @@
     0,
     0.12
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videodan düzeltildi: önde, triger tarafında; siyah el pompası ve bej hızlı bağlantı görünüyor."
   },
   {
    "id": "yakithatti",
@@ -2920,7 +2932,8 @@
     0.1,
     0.05
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu."
   },
   {
    "id": "sucikis",
@@ -3209,7 +3222,7 @@
     }
    ],
    "olcu": "—",
-   "guven": "T",
+   "guven": "Y",
    "not": "Yağ seviyesi buradan bakılır. Yeri temsili.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F111A32A",
    "patlat": [
@@ -3217,7 +3230,8 @@
     0.2,
     0.06
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videodan düzeltildi: önde, şanzıman tarafında; sap sarı."
   },
   {
    "id": "fiskiyeler",
@@ -3697,7 +3711,7 @@
     }
    ],
    "olcu": "L3 ≈ 278 × 175 × 190 mm (temsili)",
-   "guven": "T",
+   "guven": "Y",
    "not": "Donanıma göre L1–L3 sürümleri var. Sol önde, hava filtresinin önünde varsayıldı.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F556A01A",
    "patlat": [
@@ -3705,7 +3719,8 @@
     0.1,
     0.08
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Videoda görüldü: sol önde, hava kutusunun önünde."
   },
   {
    "id": "kizdirma",
@@ -9801,6 +9816,7 @@
    ]
   }
  },
+ "video": "Aracın motor bölmesi videosu (18.12.2026) ile karşılaştırıldı; doğrulanan ve düzeltilen parçalarda \"Araçta\" satırı var.",
  "guvenler": {
   "D": [
    "Doğrulanmış",

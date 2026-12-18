@@ -1,6 +1,6 @@
 # Yapılanlar ve yapılacaklar
 
-Son güncelleme: 18 Aralık 2026 · Sürüm: **v3** (82 parça)
+Son güncelleme: 18 Aralık 2026 · Sürüm: **v3.1** (82 parça, araç videosuyla düzeltildi)
 Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
@@ -58,7 +58,15 @@ Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri oto
   - 4 ileri otomatik en geç OPR 10555'e kadar üretilmiş; bu, aracın üretim tarihini daralttı.
 - [x] Motorun araçtaki yeri: krank ekseni ön aksın ~16 cm önüne alındı (sağ aks mili karterin arkasından geçebilsin diye).
 
-### 6. Yayın
+### 6. Araç videosuyla karşılaştırma (v3.1)
+Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere bölünüp modelle karşılaştırıldı.
+- [x] **Doğrulanan:** triger sağda / şanzıman solda; büyük hava kutusu şanzıman tarafında üstte; debimetre kutunun çıkışında; körüklü hortum arkadaki turboya gidiyor; akü sol önde; triger tarafında üstte siyah plastik kapak; enjektörler ve dönüş hattı torpido tarafına yakın; EGR borusu motorun üstünden arkadan öne geçiyor; intercooler hortumu sol öne gidiyor.
+- [x] **Düzeltilen:** yağ doldurma kapağı ve sarı saplı yağ çubuğu önde, şanzıman tarafına alındı; yakıt filtresi (siyah el pompası ve bej hızlı bağlantıyla) önde, triger tarafına alındı; üst kapak rengi siyah plastik yapıldı; kaput önü kamerası videodaki bakış açısına yaklaştırıldı.
+- [x] **Senin araca özel:** plastik motor üst kapağı videoda takılı değil → varsayılan olarak gizli, listeden seçilince görünüyor.
+- [x] Doğrulanan parçaların bilgi panelinde "Araçta" satırı var.
+- Video kişisel olduğu için repoya eklenmedi.
+
+### 7. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.
@@ -70,11 +78,12 @@ Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri oto
 ### Öncelik 1 — Doğrulama (senin arabanla)
 Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey kaput açıkken tabletle fotoğraf.
 
-- [ ] **Motor bölmesi fotoğrafları:** önden, üstten, sağdan (triger tarafı), soldan (şanzıman tarafı); mümkünse arkadan turbo tarafı. Bunlarla şunlar düzeltilecek:
-  - [ ] Hava filtresi kutusunun, motor beyninin ve yakıt filtresinin yeri
-  - [ ] Turbonun yeri ve yönü, intercooler'ın hangi tarafta olduğu
-  - [ ] EGR valfi ve soğutucusunun yeri
-  - [ ] Triger kapağının şekli
+- [x] **Önden video** (v3.1): hava kutusu, debimetre, akü, yakıt filtresi, yağ çubuğu ve doldurma kapağı doğrulandı/düzeltildi.
+- [ ] **Gündüz fotoğrafları:** üstten, sağdan (triger tarafı), soldan (şanzıman tarafı) ve torpido tarafından. Bunlarla şunlar düzeltilecek:
+  - [ ] Motor beyninin yeri (videoda seçilemedi)
+  - [ ] Turbonun tam yeri ve yönü, EGR soğutucusunun yeri
+  - [ ] Sağ öndeki silindirik kabın genleşme kabı mı, başka bir şey mi olduğu
+  - [ ] Triger kapağının şekli, sağ motor takozunun yeri
 - [ ] **Üretim tarihi (OPR):** motor beyni 13.10.2004, şanzıman beyni 27.07.2004 tarihli. Bagajdaki ya da kapı direğindeki etiketten ya da servisten OPR öğrenilirse tarihe göre değişen parçalar kesinleşir.
 - [ ] **Şanzıman:** ZF 4HP20 olduğunu etiketten doğrula.
 - [ ] **Triger:** kayış güzergâhını ve hangi eksantrikin kayışla döndüğünü doğrula (servis kılavuzu ya da fotoğraf).

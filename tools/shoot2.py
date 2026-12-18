@@ -72,6 +72,12 @@ try:
                 pg.click(f'#chips button[data-s="{sid}"]')
                 pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set({cam}); a.controls.target.set({tgt}); a.controls.update();}})()''')
                 snap(name)
+        if 'video' in steps:
+            pg.evaluate('document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s=""]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.byId.motorkapagi._e.obj.visible=false;
+              a.camera.position.set(0.25,1.55,1.45); a.controls.target.set(0.0,0.62,0.12); a.camera.fov=55; a.camera.updateProjectionMatrix(); a.controls.update();}})()''')
+            snap('30_video_karsilastirma')
         if 'tap' in steps:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
             pg.click('#chips button[data-s=""]')

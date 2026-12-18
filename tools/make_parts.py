@@ -74,7 +74,7 @@ part('kamyatagi', 'Eksantrik yatak gövdesi', 'govde', 'D2F002A72A', [],
      'Eksantrik millerini üstten tutan gövde', 'T',
      'Çizimde "B". Silindir kapağıyla birlikte gelir (A + B = 01).', '', (0, 0.26, 0))
 part('kapak', 'Üst kapak (emme odası dahil)', 'govde', 'D2F002A72A', ['02'],
-     '—', 'T', 'Bu motorda emme manifoldu üst kapağın içine entegre.', '', (0, 0.33, 0))
+     '—', 'T', 'Bu motorda emme manifoldu üst kapağın içine entegre. Yağ doldurma kapağı bunun üstünde.', '', (0, 0.33, 0))
 part('motorkapagi', 'Motor üst koruma kapağı', 'govde', 'D2F001B71A', ['01', '02'],
      '—', 'T', 'Kaputu açınca gördüğün "HDi" yazılı plastik kapak; 4 lastik takozla oturur.', '', (0, 0.42, 0))
 
@@ -285,6 +285,32 @@ part('kepcivata', 'Ana yatak cıvataları (10)', 'civata', 'D2F001C73A', ['08'],
 part('biyelcivata', 'Biyel cıvataları (8)', 'civata', 'D2F006A72A', ['05'],
      'M9×1,0', 'D', '', '', (0, 0.06, 0), '8')
 
+# Aracın kendi videosundan (IMG_3608, 18.12.2026) görülenler
+ARAC = {
+    'havakutusu': 'Videoda görüldü: şanzıman tarafında, üstte, torpidodan öne uzanan büyük kutu.',
+    'debimetre': 'Videoda görüldü: hava kutusunun çıkışında, kablolu.',
+    'turbogiris': 'Videoda görüldü: debimetreden arkaya, torpido tarafındaki turboya giden körüklü hortum.',
+    'turbo': 'Videoda turbo torpido tarafında, ortanın biraz şanzıman tarafında (hortumun gittiği yer).',
+    'aku': 'Videoda görüldü: sol önde, hava kutusunun önünde.',
+    'kapaklar': 'Videoda görüldü: triger tarafında üstte siyah plastik kapak.',
+    'yakitfiltre': 'Videodan düzeltildi: önde, triger tarafında; siyah el pompası ve bej hızlı bağlantı görünüyor.',
+    'yagcubugu': 'Videodan düzeltildi: önde, şanzıman tarafında; sap sarı.',
+    'kapak': 'Videodan düzeltildi: yağ doldurma kapağı önde, şanzıman tarafında, yağ çubuğunun yanında.',
+    'egrvalf': 'Videoda EGR borusu motorun üstünden arkadan öne geçiyor; valf önde, şanzıman tarafında.',
+    'enjektorler': 'Videoda görüldü: 4 enjektör ve üstlerindeki dönüş hattı, motorun torpido tarafına yakın.',
+    'motorkapagi': 'Videodaki araçta bu plastik kapak takılı değil.',
+    'intercooler': 'Videoda intercooler hortumu sol öne gidiyor; intercooler büyük olasılıkla sol önde.',
+    'genlesme': 'Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu.',
+}
+GIZLI = {'motorkapagi'}   # senin araçta takılı değil: varsayılan olarak gizli, listeden seçilince görünür
+for p in P:
+    if p['id'] in GIZLI:
+        p['gizli'] = True
+    if p['id'] in ARAC:
+        p['arac'] = ARAC[p['id']]
+        if p['id'] in ('havakutusu', 'debimetre', 'turbogiris', 'aku', 'yakitfiltre', 'yagcubugu', 'kapaklar') and p['guven'] == 'T':
+            p['guven'] = 'Y'
+
 refs = sorted({p['ref'] for p in P if p['ref']})
 diagrams = {}
 for r in refs:
@@ -300,10 +326,11 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3 · üçüncü dalga (soğutma, yağlama, aksesuar, elektrik, şanzıman)',
+    'surum': 'v3.1 · araç videosuyla düzeltmeler',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,
+    'video': 'Aracın motor bölmesi videosu (18.12.2026) ile karşılaştırıldı; doğrulanan ve düzeltilen parçalarda "Araçta" satırı var.',
     'guvenler': {'D': ['Doğrulanmış', 'Ölçü ya da numara katalog/dokümandan'],
                  'Y': ['Yaklaşık', 'Ölçü bilinen sabitlerden türetildi'],
                  'T': ['Temsili', 'Şekil çizimden yorumlandı, ölçü yok']},

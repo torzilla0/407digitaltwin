@@ -316,7 +316,7 @@ BUILD.kamyatagi = ({ mat }) => {
 };
 
 BUILD.kapak = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#7f868e', { roughness: 0.5, metalness: 0.5 });
+  const g = new THREE.Group(), m = mat('#33373c', { roughness: 0.7, metalness: 0.15 });   // videoda siyah plastik
   const b = C.carTop, t = C.covTop;
   const prof = [[-0.092, b], [0.092, b], [0.092, b + 0.025], [0.08, t - 0.01], [0.05, t], [-0.05, t], [-0.08, t - 0.01], [-0.092, b + 0.025]];
   mesh(extX(shapeZY(prof), -0.205, 0.41, 0.004), m, g);
@@ -327,8 +327,8 @@ BUILD.kapak = ({ mat }) => {
     new THREE.Vector3(0.23, b + 0.045, 0.17), new THREE.Vector3(0.235, b + 0.05, 0.215)]);
   mesh(new THREE.TubeGeometry(curve, 24, 0.028, 20), m, g);
   for (const x of C.cylX) mesh(box(0.03, 0.03, 0.03, x, b + 0.012, 0.085), m, g);           // emme ağızları
-  mesh(cylY(0.02, t - 0.004, t + 0.022, 24).translate(-0.12, 0, -0.04), m, g);               // yağ doldurma
-  mesh(cylY(0.026, t + 0.022, t + 0.032, 24).translate(-0.12, 0, -0.04), mat('#25282c'), g);
+  mesh(cylY(0.02, t - 0.012, t + 0.022, 24).translate(0.19, 0, 0.045), m, g);               // yağ doldurma (videodan: ön, şanzıman tarafı)
+  mesh(cylY(0.026, t + 0.022, t + 0.034, 24).translate(0.19, 0, 0.045), mat('#25282c'), g);
   return g;
 };
 
@@ -863,18 +863,20 @@ BUILD.donus = ({ mat }) => {
   const pts = [...C.cylX].sort((a, b) => b - a).map(x => [x, 0.481, -0.006]);
   return mesh(tube([...pts, [-0.2, 0.47, -0.02], [-0.25, 0.4, -0.02], [-0.27, 0.2, 0.0]], 0.003, 6), m);
 };
-const FF = [0.30, 0.12, 0.25];
+const FF = [-0.17, 0.28, 0.21];                  // videodan: ön, triger tarafı (el pompalı)
 BUILD.yakitfiltre = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#8c9298', { roughness: 0.55, metalness: 0.5 });
   mesh(latheY([[0, 0], [0.04, 0], [0.042, 0.01], [0.042, 0.1], [0, 0.1]], 32).translate(FF[0], FF[1] - 0.06, FF[2]), m, g);
   mesh(latheY([[0, 0], [0.046, 0], [0.046, 0.02], [0.03, 0.034], [0, 0.034]], 32).translate(FF[0], FF[1] + 0.04, FF[2]), mat('#2b2e33'), g);
   mesh(cylY(0.007, FF[1] - 0.085, FF[1] - 0.06).translate(FF[0], 0, FF[2]), mat('#2b2e33'), g);          // su sensörü
+  mesh(new THREE.SphereGeometry(0.02, 18, 12).scale(1, 1.4, 1).translate(FF[0] + 0.01, FF[1] + 0.02, FF[2] + 0.06), mat('#1c1e21', { roughness: 0.9 }), g); // el pompası
+  mesh(box(0.02, 0.012, 0.03, FF[0] + 0.035, FF[1] + 0.05, FF[2] + 0.02), mat('#d8c48c', { roughness: 0.7 }), g);   // hızlı bağlantı
   return g;
 };
 const TANK = { x: 0.08, z: -2.28 };
 BUILD.yakithatti = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#3b3f44', { roughness: 0.6, metalness: 0.3 });
-  for (const dx of [0, 0.02]) mesh(tube([[FF[0] + dx, FF[1] - 0.085, FF[2]], [0.3 + dx, -0.15, 0.22], [0.2 + dx, FLOOR - 0.06, 0.05], [0.16 + dx, FLOOR - 0.06, -0.3],
+  for (const dx of [0, 0.02]) mesh(tube([[FF[0] + dx, FF[1] - 0.085, FF[2]], [-0.1 + dx, 0.05, 0.24], [-0.06 + dx, -0.1, 0.2], [0.0 + dx, FLOOR - 0.06, 0.1], [0.05 + dx, FLOOR - 0.06, -0.3],
     [0.13 + dx, FLOOR - 0.07, -1.2], [0.13 + dx, FLOOR - 0.07, -1.9], [TANK.x + 0.05 + dx, FLOOR, TANK.z + 0.23]], 0.004, 6), m, g);
   mesh(box(0.06, 0.014, 0.2, 0.14, FLOOR - 0.085, -1.0), mat('#9aa0a6', { metalness: 0.7, roughness: 0.4 }), g); // yakıt soğutucu
   return g;
@@ -975,8 +977,8 @@ BUILD.yagfiltresi = ({ mat }) => {
 };
 BUILD.yagcubugu = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#c9b16a', { roughness: 0.5, metalness: 0.4 });
-  mesh(tube([[0.07, -0.04, 0.138], [0.072, 0.15, 0.148], [0.07, 0.4, 0.152]], 0.005, 8), m, g);
-  mesh(new THREE.TorusGeometry(0.014, 0.004, 8, 20).translate(0.07, 0.418, 0.152), mat('#e8a33a', { roughness: 0.6 }), g);
+  mesh(tube([[0.155, -0.03, 0.14], [0.156, 0.15, 0.149], [0.155, 0.44, 0.15]], 0.005, 8), m, g);
+  mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.008, 20).rotateX(PI / 2).translate(0.155, 0.458, 0.15), mat('#f2d21b', { roughness: 0.55 }), g);   // sarı sap (videodan)
   return g;
 };
 BUILD.fiskiyeler = ({ mat }) => {

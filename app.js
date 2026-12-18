@@ -63,7 +63,8 @@ const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
 const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false };
 
 function applyLook() {
-  for (const { p, mats } of entries) {
+  for (const { p, mats, obj } of entries) {
+    obj.visible = !p.gizli || S.sel === p;
     let ghost = false;
     if (S.xray) ghost = S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false);
     const isSel = S.sel === p;
@@ -116,7 +117,7 @@ function showInfo(p, fly = false) {
     <h2>${esc(p.ad)}</h2>
     <div class="meta"><i style="background:${esc(SYS[p.sistem].renk)}"></i>${esc(SYS[p.sistem].ad)}
       <span class="badge b-${esc(p.guven)}" title="${esc(gAc)}">${esc(gAd)}</span>${p.adet ? `<span>${esc(p.adet)} adet</span>` : ''}</div>
-    <dl><dt>Ölçü</dt><dd>${esc(p.olcu)}</dd>${p.not ? `<dt>Not</dt><dd>${esc(p.not)}</dd>` : ''}</dl>
+    <dl><dt>Ölçü</dt><dd>${esc(p.olcu)}</dd>${p.arac ? `<dt>Araçta</dt><dd>${esc(p.arac)}</dd>` : ''}${p.not ? `<dt>Not</dt><dd>${esc(p.not)}</dd>` : ''}</dl>
     ${p.satirlar.length ? `<div class="src">PSA parça numaraları (katalogdaki adıyla)</div>${rowsHtml(p.satirlar)}` : ''}
     <div class="acts"><button id="bFocus">Odakla</button><button id="bIso">${S.xray ? 'Hepsini göster' : 'Yalnız bunu göster'}</button></div>
     ${d ? `<figure><img src="${esc(d.img)}" alt="PSA çizimi ${esc(d.baslik)}" loading="lazy">
@@ -141,7 +142,7 @@ function renderList() {
       p.satirlar.some(r => r.pn.toLowerCase().replace(/\s/g, '').includes(q.replace(/\s/g, '')))));
     if (!ps.length) return '';
     return `<h3><i style="background:${esc(s.renk)}"></i>${esc(s.ad)}</h3>` + ps.map(p =>
-      `<button class="it${S.sel === p ? ' on' : ''}" data-p="${esc(p.id)}">${esc(p.ad)}<small>${esc(p.satirlar[0]?.pn || '')}</small></button>`).join('');
+      `<button class="it${S.sel === p ? ' on' : ''}" data-p="${esc(p.id)}">${esc(p.ad)}<small>${p.gizli ? 'araçta takılı değil' : esc(p.satirlar[0]?.pn || '')}</small></button>`).join('');
   }).join('') || '<p class="src">Eşleşen parça yok.</p>';
 }
 function markList() { if ($('list').classList.contains('show')) renderList(); }
@@ -155,6 +156,7 @@ $('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
   <p>Parça adları, numaraları ve çizimler PSA'nın orijinal parça kataloğundan (catcar.info). Şekiller bu çizimlere bakılarak kodla üretildi; ölçek bilinen sabitlerden: çap 85, strok 88, silindir aralığı 93, biyel 145, kafa yüksekliği 134 mm.</p>
   <dl>${Object.entries(GUVEN).map(([k, [a, b]]) => `<dt><span class="badge b-${esc(k)}">${esc(a)}</span></dt><dd>${esc(b)}</dd>`).join('')}</dl>
   <p class="src">${esc(DATA.varsayim)}</p>
+  ${DATA.video ? `<p class="src">${esc(DATA.video)}</p>` : ''}
   <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~16 cm önünde (sağ aks milinin karterin arkasından geçebilmesi için). Çizgiyle gösterilen halkalar tekerlekler (aks mesafesi 2,725 m). Turbo, egzoz, EGR, yakıt, soğutma, aksesuar, elektrik ve şanzıman parçalarının yerleri temsili.</p>
   <p class="src">${esc(DATA.surum)}</p>`;
 $('bHelp').onclick = () => { const h = $('help'); const show = !h.classList.contains('show'); h.classList.toggle('show', show);
@@ -169,17 +171,19 @@ canvas.addEventListener('pointerup', e => {
   const moved = Math.hypot(e.clientX - down[0], e.clientY - down[1]), quick = performance.now() - down[2] < 450;
   down = null; if (moved < 9 && quick) pick(e.clientX, e.clientY);
 });
+function isShown(o) { while (o) { if (!o.visible) return false; o = o.parent; } return true; }
 function isGhost(p) { return S.xray && (S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false)); }
 function pick(x, y) {
   const r = canvas.getBoundingClientRect();
   ray.setFromCamera(new THREE.Vector2((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1), camera);
   const hits = ray.intersectObjects(pickables, false);
-  const hit = hits.find(h => !isGhost(h.object.userData.part)) || hits[0];
+  const hits2 = hits.filter(h => h.object.parent && isShown(h.object));
+  const hit = hits2.find(h => !isGhost(h.object.userData.part)) || hits2[0];
   if (hit) showInfo(hit.object.userData.part); else closeInfo();
 }
 
 // ---- kamera ----
-const FRONT = { pos: new THREE.Vector3(0.05, 1.42, 1.5), tgt: new THREE.Vector3(-0.04, 0.58, 0.16) };
+const FRONT = { pos: new THREE.Vector3(0.15, 1.38, 1.3), tgt: new THREE.Vector3(0.0, 0.6, 0.14) };   // videodaki gibi: tamponun önünde, ayakta
 let fly = null;
 function flyTo(p) {
   const box = new THREE.Box3().setFromObject(p._e.obj), c = box.getCenter(new THREE.Vector3());
