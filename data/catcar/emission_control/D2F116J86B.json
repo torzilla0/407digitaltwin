@@ -1,0 +1,280 @@
+{
+ "info": {
+  "Code": "D2F116J86B",
+  "Name": "GAS RECYCLING CIRCUIT",
+  "Date": "23.07.2011",
+  "Application": "MOUNTING DELPHI And Since OPR 10766 Until OPR 10779"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/50/00058350.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1618 GZ",
+   "qty": "01",
+   "name": "VALVE EGR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1618 32",
+   "qty": "01",
+   "name": "POLLUTION CONTROL CIRCUIT SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1618 S6",
+   "qty": "01",
+   "name": "ELECTRO-VALVE BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1618 34",
+   "qty": "01",
+   "name": "GAS RECYCLING TUBE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1618 35",
+   "qty": "01",
+   "name": "EXHAUST GAS WATER EXCHANGER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1618 36",
+   "qty": "01",
+   "name": "GAS RECYCLING TUBE, DIAM INT 26",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1628 3J",
+   "qty": "02",
+   "name": "TUBE COLLAR, DIAM 35 A 38 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1011 16",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 6X100-60",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "0250 57",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "0341 22",
+   "qty": "04",
+   "name": "NUT WITH BASE, 8X125-11-17,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1618 FS",
+   "qty": "01",
+   "name": "POLLUTION CONTROL CIRCUIT SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1618 S9",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING COLUMN SCREW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "1618 37",
+   "qty": "01",
+   "name": "VACUUM RESERVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "1618 FG",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1618 38",
+   "qty": "01",
+   "name": "HEAT SHIELD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "1618 H2",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, 6T 8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "0806 39",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 8X125-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "1618 S5",
+   "qty": "01",
+   "name": "ELECTRO VALVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "1622 AP",
+   "qty": "01",
+   "name": "EGR CONTROL VACUUM PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "1622 EE",
+   "qty": "01",
+   "name": "EGR CONTROL VACUUM PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1622 HZ",
+   "qty": "01",
+   "name": "EGR CONTROL VACUUM PIPE, DIAM 3X5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "1618 X2",
+   "qty": "01",
+   "name": "ELECTRO VALVE, 3V",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "1618 Q6",
+   "qty": "01",
+   "name": "POLLUTION CONTROL CIRCUIT SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "1618 41",
+   "qty": "01",
+   "name": "ELECTRO-VALVE BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "1622 Z3",
+   "qty": "01",
+   "name": "EGR CONTROL VACUUM PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 97",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6936 A0",
+   "qty": "06",
+   "name": "BASE NUT, 6X100-6-10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6947 79",
+   "qty": "01",
+   "name": "PLAIN WASHER, 8X22-2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6922 H3",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6925 G5",
+   "qty": "08",
+   "name": "SCREW WITH BASE, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6925 71",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 8X125-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6992 E8",
+   "qty": "02",
+   "name": "PIPE FASTENER CLIP, DIAM 4,8-6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6992 G6",
+   "qty": "01",
+   "name": "HOG RING, 1 T 13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "emission control",
+ "title": "GAS RECYCLING CIRCUIT",
+ "refdoc": "D2F116J86B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJlbWlzc2lvbiBjb250cm9sIiwiODAiOiJHQVMgUkVDWUNMSU5HIENJUkNVSVQifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDEyfHxyZWZkb2NzPT1EMkYxMTZKODZCfHxyZWZkb2M9PUQyRjExNko4NkJ8fHN1YkdycE5hbWU9PUdBUyBSRUNZQ0xJTkcgQ0lSQ1VJVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F116J86B_00058350.jpg"
+}

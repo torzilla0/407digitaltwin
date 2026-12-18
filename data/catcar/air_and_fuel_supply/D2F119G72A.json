@@ -1,0 +1,296 @@
+{
+ "info": {
+  "Code": "D2F119G72A",
+  "Name": "INJ CALCULATOR SENSOR",
+  "Date": "23.07.2011",
+  "Application": "Except MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/09/00017409.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1940 ZR",
+   "qty": "01",
+   "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 0345 F0",
+   "applicable": "PART TO BE CONFIGURED And Until OPR 10048",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1940 ZR",
+   "qty": "01",
+   "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 0345 F0",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 10049 Until OPR 10688 Except REDUCED POWER",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1942 YL",
+   "qty": "01",
+   "name": "INJECTION ELECTRONIC CALCULATO",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 10689 Until OPR 10845 Except REDUCED POWER",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1940 PE",
+   "qty": "01",
+   "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 1942 YL",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 10846 Except REDUCED POWER",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1940 ZL",
+   "qty": "01",
+   "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 0345 E9",
+   "applicable": "REDUCED POWER And PART TO BE CONFIGURED And Since OPR 10157",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6160 70",
+   "qty": "01",
+   "name": "SPEED SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6555 JY",
+   "qty": "01",
+   "name": "PROTECTION SHEATH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1920 GJ",
+   "qty": "01",
+   "name": "SPEED SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5946 33",
+   "qty": "01",
+   "name": "ENGINE PINKING SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1920 CZ",
+   "qty": "01",
+   "name": "INTAKE AIR PRESSURE SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1920 PJ",
+   "qty": "01",
+   "name": "AIR INTAKE REMPERATURE SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1338 C1",
+   "qty": "01",
+   "name": "WATER TEMPERATURE SENSOR, DIAM 25,4-LONG 53, GREEN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1920 HH",
+   "qty": "01",
+   "name": "FLOWMETER, DIAM 72,7X80-96",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1920 FY",
+   "qty": "01",
+   "name": "SENSOR, Replaced by 1920 QN",
+   "applicable": "Until OPR 11563",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1920 QN",
+   "qty": "01",
+   "name": "SENSOR",
+   "applicable": "Since OPR 11564",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1922 P1",
+   "qty": "01",
+   "name": "ELECTRONIC BOX BRACKET, 254X170",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "1920 JJ",
+   "qty": "01",
+   "name": "ENGINE EXTRA WIRE-ASSEMBLY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "1424 3P",
+   "qty": "01",
+   "name": "FLOWMETER SEAL, DIAM 75,57 EP 5,33",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1628 YL",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "1922 P3",
+   "qty": "01",
+   "name": "COMPUTER HOUSING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "1922 P4",
+   "qty": "01",
+   "name": "COMPUTER COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "1922 P5",
+   "qty": "01",
+   "name": "LOCKING CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "1922 P6",
+   "qty": "01",
+   "name": "BSM VENTILATION PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "8221 28",
+   "qty": "01",
+   "name": "GLOVE-BOX LID STOP, DIAM 10X16-2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6921 42",
+   "qty": "01",
+   "name": "HEX HEAD CAPSCREW, DIAM 8X125-55, Replaced by 6921 20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6968 A4",
+   "qty": "01",
+   "name": "PIN, 6,5 X 8 -12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6910 A8",
+   "qty": "01",
+   "name": "SCREW CBLX RDL, DIAM 4X70-12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6924 C3",
+   "qty": "02",
+   "name": "SCREW RLX, DIAM 6X100-12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6925 Q4",
+   "qty": "02",
+   "name": "SCREW RLX, 4,5-18, Replaced by 6924 10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6935 A6",
+   "qty": "02",
+   "name": "NUT WITH BASE, M6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6928 01",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 7X100-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6925 P5",
+   "qty": "02",
+   "name": "HEX HEAD TAPPING SCREW, DIAM 6-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6991 A6",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, 7-9--2,5-7,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6923 G7",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "INJ CALCULATOR SENSOR",
+ "refdoc": "D2F119G72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJJTkogQ0FMQ1VMQVRPUiBTRU5TT1IifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDEwfHxyZWZkb2NzPT1EMkYxMTlHNzJBfHxyZWZkb2M9PUQyRjExOUc3MkF8fHN1YkdycE5hbWU9PUlOSiBDQUxDVUxBVE9SIFNFTlNPUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F119G72A_00017409.jpg"
+}

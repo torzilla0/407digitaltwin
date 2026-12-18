@@ -1,0 +1,63 @@
+{
+ "info": {
+  "Code": "D2F113G72A",
+  "Name": "EXPANSN CHAMBER WATER PIPING",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/38/00089738.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1323 S7",
+   "qty": "01",
+   "name": "ENGINE WATER DEGASSING TANK",
+   "applicable": "Until OPR 11648",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1323 V1",
+   "qty": "01",
+   "name": "ENGINE WATER DEGASSING TANK",
+   "applicable": "Since OPR 11649",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1306 E4",
+   "qty": "01",
+   "name": "RADIATOR CAP, 1,4 BAR, Replaced by 1306 J5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1306 F2",
+   "qty": "01",
+   "name": "LIQUID LEVEL DETECTOR, DIAM 9",
+   "applicable": "Until OPR 10527",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 54",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6983 91",
+   "qty": "02",
+   "name": "WIRING SHEATH, DIAM 12X18 EP 1",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "cooling system",
+ "title": "EXPANSN CHAMBER WATER PIPING",
+ "refdoc": "D2F113G72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjb29saW5nIHN5c3RlbSIsIjgwIjoiRVhQQU5TTiBDSEFNQkVSIFdBVEVSIFBJUElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDl8fHJlZmRvY3M9PUQyRjExM0c3MkF8fHJlZmRvYz09RDJGMTEzRzcyQXx8c3ViR3JwTmFtZT09RVhQQU5TTiBDSEFNQkVSIFdBVEVSIFBJUElOR3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F113G72A_00089738.jpg"
+}

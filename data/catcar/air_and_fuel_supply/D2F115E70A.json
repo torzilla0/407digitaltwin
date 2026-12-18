@@ -1,0 +1,160 @@
+{
+ "info": {
+  "Code": "D2F115E70A",
+  "Name": "SECURING PIPING FUEL FILTER",
+  "Date": "23.07.2011",
+  "Application": "SIEMENS ASSEMBLY"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/69/00013069.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1579 HW",
+   "qty": "01",
+   "name": "DUAL FUEL LINE, DIAM 6X8 - 8X10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1579 JS",
+   "qty": "01",
+   "name": "FUEL FEED PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1579 HF",
+   "qty": "01",
+   "name": "TEMPERATURE SENSOR, DIAM 6X8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1573 1E",
+   "qty": "01",
+   "name": "FUEL RETURN PIPE, DIAM 6X8-582",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1574 C3",
+   "qty": "01",
+   "name": "FUEL FILTER BLEED VALVE, DIAM 5 LG 5M",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1565 X2",
+   "qty": "01",
+   "name": "FUEL PIPE BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1565 X3",
+   "qty": "01",
+   "name": "SUPPORT CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1639 14",
+   "qty": "02",
+   "name": "DEGASING BOX BRACKET WIR SHEAT, 5,5X12,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "1565 V0",
+   "qty": "01",
+   "name": "HOG RING, 3 T 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1579 Y2",
+   "qty": "01",
+   "name": "FUEL COOLER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1565 C5",
+   "qty": "06",
+   "name": "PIPE FASTENER CLIP, 2T 4,8 A 10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5979 50",
+   "qty": "02",
+   "name": "SWIVEL CLIP, DIAM 9-8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "4020 3F",
+   "qty": "01",
+   "name": "SUPPORT CLIP, DIAM 20-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1543 04",
+   "qty": "01",
+   "name": "HOG RING, 1T 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "6439 45",
+   "qty": "01",
+   "name": "HOG RING, 1T DIAM 10",
+   "applicable": "Until OPR 10086",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "1568 90",
+   "qty": "01",
+   "name": "SUPPORT CLIP",
+   "applicable": "Since OPR 10087",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6991 H8",
+   "qty": "02",
+   "name": "SUPPORT CLIP, 2T 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6939 97",
+   "qty": "01",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "SECURING PIPING FUEL FILTER",
+ "refdoc": "D2F115E70A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJTRUNVUklORyBQSVBJTkcgRlVFTCBGSUxURVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDEwfHxyZWZkb2NzPT1EMkYxMTVFNzBBfHxyZWZkb2M9PUQyRjExNUU3MEF8fHN1YkdycE5hbWU9PVNFQ1VSSU5HIFBJUElORyBGVUVMIEZJTFRFUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F115E70A_00013069.jpg"
+}

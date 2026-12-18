@@ -1,0 +1,192 @@
+{
+ "info": {
+  "Code": "D2F114N87F",
+  "Name": "PIPE SET INJECTOR",
+  "Date": "28.02.2012",
+  "Application": "MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/39/00052139.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1570 N2",
+   "qty": "01",
+   "name": "INJECTION PUMP OUTLET PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1570 L9",
+   "qty": "01",
+   "name": "INJECTORS SUPPLY RAIL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1570 N0",
+   "qty": "02",
+   "name": "INJECTION PUMP OUTLET PIPE, CUT 1 AND 2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1570 N1",
+   "qty": "02",
+   "name": "INJECTION PUMP OUTLET PIPE, CUT 3 AND 4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 K3",
+   "qty": "04",
+   "name": "NE HDI COMPLETE INJECT HOLDER, CL 5, Replaced by 1980 S3",
+   "applicable": "Until OPR 11691",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 W9",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER, CL 5",
+   "applicable": "Until OPR 11691 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 W6",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER",
+   "applicable": "Since OPR 11692 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 S3",
+   "qty": "04",
+   "name": "NE HDI COMPLETE INJECT HOLDER",
+   "applicable": "Since OPR 11692",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1568 71",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1568 72",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1574 L9",
+   "qty": "01",
+   "name": "INJECTOR GAS-OIL RETURN PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1981 77",
+   "qty": "04",
+   "name": "ENGINE INJECTOR SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "1982 F1",
+   "qty": "04",
+   "name": "ENGINE INJECTOR PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1982 62",
+   "qty": "08",
+   "name": "INJECTOR HOLDER PILLAR BOLT, 6X100-7X100 LONG 58",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1982 63",
+   "qty": "08",
+   "name": "INJECTOR HOLDER FIXING NUT, 7X100 EP 21",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "1568 73",
+   "qty": "02",
+   "name": "INJECTOR SUPPLY MANIF SPACER, 8 D 17 E 30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "1568 74",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1568 76",
+   "qty": "01",
+   "name": "RETAINING LUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "0341 G9",
+   "qty": "02",
+   "name": "STUD, 8X125-57-36, Replaced by 0341 P8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "1574 N1",
+   "qty": "01",
+   "name": "PIPE SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 70",
+   "qty": "02",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6922 73",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-12",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "PIPE SET INJECTOR",
+ "refdoc": "D2F114N87F",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJQSVBFIFNFVCBJTkpFQ1RPUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTB8fHJlZmRvY3M9PUQyRjExNE44N0Z8fHJlZmRvYz09RDJGMTE0Tjg3Rnx8c3ViR3JwTmFtZT09UElQRSBTRVQgSU5KRUNUT1J8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F114N87F_00052139.jpg"
+}

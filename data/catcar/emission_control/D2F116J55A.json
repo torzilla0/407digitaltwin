@@ -1,0 +1,144 @@
+{
+ "info": {
+  "Code": "D2F116J55A",
+  "Name": "REGULATOR BOX EXH TEMP PROBE",
+  "Date": "23.07.2011",
+  "Application": "Until OPR 10191"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/54/00059854.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1618 09",
+   "qty": "01",
+   "name": "DIFFERENTIAL PRESSURE SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1618 30",
+   "qty": "01",
+   "name": "GAS TEMPERATURE SENSOR, LONG 1250, Replaced by 1618 PG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1628 RX",
+   "qty": "01",
+   "name": "GAS TEMPERATURE SENSOR, LONG 450, Replaced by 1618 LW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1618 81",
+   "qty": "01",
+   "name": "SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1618 86",
+   "qty": "01",
+   "name": "SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1618 82",
+   "qty": "01",
+   "name": "PARTICLE FILTER PRESSURE PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1628 SJ",
+   "qty": "02",
+   "name": "HOG RING, DIAM 15-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1618 C6",
+   "qty": "01",
+   "name": "SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1618 C5",
+   "qty": "01",
+   "name": "SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6555 N7",
+   "qty": "02",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6935 A6",
+   "qty": "04",
+   "name": "NUT WITH BASE, M6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6925 80",
+   "qty": "03",
+   "name": "SCREW WITH BASE, DIAM 6X100-16, Replaced by 6925 W6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6982 97",
+   "qty": "02",
+   "name": "HOSE CLIP, 6-13,5 L 6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6992 62",
+   "qty": "01",
+   "name": "HOG RING, 4-7X0,5-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6992 S7",
+   "qty": "01",
+   "name": "SWIVEL CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6556 70",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "emission control",
+ "title": "REGULATOR BOX EXH TEMP PROBE",
+ "refdoc": "D2F116J55A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJlbWlzc2lvbiBjb250cm9sIiwiODAiOiJSRUdVTEFUT1IgQk9YIEVYSCBURU1QIFBST0JFIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxMnx8cmVmZG9jcz09RDJGMTE2SjU1QXx8cmVmZG9jPT1EMkYxMTZKNTVBfHxzdWJHcnBOYW1lPT1SRUdVTEFUT1IgQk9YIEVYSCBURU1QIFBST0JFfHxzdXBwbGllcj09",
+ "img_file": "D2F116J55A_00059854.jpg"
+}

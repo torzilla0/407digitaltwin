@@ -1,0 +1,120 @@
+{
+ "info": {
+  "Code": "D2F111A85B",
+  "Name": "OIL FILLER DECANTING UNIT UNIONS",
+  "Date": "23.07.2011",
+  "Application": "Since OPR 10724"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/39/00088139.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1180 P7",
+   "qty": "01",
+   "name": "OIL FILLING BREATHER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1180 P2",
+   "qty": "01",
+   "name": "ENGINE OIL FILLER PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1180 N3",
+   "qty": "01",
+   "name": "HOUSING GAS RE-SUCTION PIPE, DIA INT 22 LG 404",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1192 Z8",
+   "qty": "01",
+   "name": "OIL VAPOR HOSE",
+   "applicable": "COLD COUNTRIES",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1192 Z8",
+   "qty": "01",
+   "name": "OIL VAPOR HOSE",
+   "applicable": "VERY COLD COUNTRIES And Until OPR 11892",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1192 AY",
+   "qty": "01",
+   "name": "HOUSING GAS RE-SUCTION PIPE, LG 340",
+   "applicable": "VERY COLD COUNTRIES And Since OPR 11893",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1192 Z7",
+   "qty": "01",
+   "name": "OIL VAPOR HOSE",
+   "applicable": "Except COLD COUNTRIES",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1192 Z7",
+   "qty": "01",
+   "name": "OIL VAPOR HOSE",
+   "applicable": "Except VERY COLD COUNTRIES",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1180 Q1",
+   "qty": "01",
+   "name": "OIL SEPARATOR SEAL, DIAM 24X3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1618 LK",
+   "qty": "01",
+   "name": "SUPPORT",
+   "applicable": "Since OPR 11893",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6925 45",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6981 J5",
+   "qty": "01",
+   "name": "HOSE CLIP, DIAM 32-50 LARG 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6981 J0",
+   "qty": "02",
+   "name": "HOSE CLIP, DIAM 25-40 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "lubrication",
+ "title": "OIL FILLER DECANTING UNIT UNIONS",
+ "refdoc": "D2F111A85B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJsdWJyaWNhdGlvbiIsIjgwIjoiT0lMIEZJTExFUiBERUNBTlRJTkcgVU5JVCBVTklPTlMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDA4fHxyZWZkb2NzPT1EMkYxMTFBODVCfHxyZWZkb2M9PUQyRjExMUE4NUJ8fHN1YkdycE5hbWU9PU9JTCBGSUxMRVIgREVDQU5USU5HIFVOSVQgVU5JT05TfHxzdXBwbGllcj09",
+ "img_file": "D2F111A85B_00088139.jpg"
+}

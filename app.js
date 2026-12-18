@@ -1,0 +1,243 @@
+// 407 2.0 HDi motor atlası — sahne, seçim, X-ray, patlatma, çalıştırma
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { BUILD, slider, C } from './builders.js';
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+const DATA = await (await fetch('parts.json')).json();
+const SYS = Object.fromEntries(DATA.sistemler.map(s => [s.id, s]));
+const GUVEN = DATA.guvenler;
+
+// ---- sahne ----
+const canvas = $('scene');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x111317);
+const pm = new THREE.PMREMGenerator(renderer);
+scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.32;
+const camera = new THREE.PerspectiveCamera(40, 1, 0.01, 40);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.minDistance = 0.15; controls.maxDistance = 8;
+const sun = new THREE.DirectionalLight(0xffffff, 1.5); sun.position.set(1.5, 3, 2.5); scene.add(sun);
+const rim = new THREE.DirectionalLight(0x9fb4cc, 0.6); rim.position.set(-2, 1.2, -2.5); scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xdfe6ee, 0x1a1c20, 0.5));
+const grid = new THREE.GridHelper(8, 80, 0x2c323a, 0x1f242a); grid.position.z = -1.4; scene.add(grid);
+
+// araç çerçevesi: zemin, ön aks ortası. Motor krank ekseni zeminden ~42 cm, aksın ~8 cm önünde (tahmini)
+const arac = new THREE.Group(); scene.add(arac);
+const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.08); arac.add(motor);
+{ // tekerlek izleri (215/55 R16 ≈ Ø642), iz ≈ 1,56 m, aks mesafesi 2,725 m
+  const m = new THREE.LineBasicMaterial({ color: 0x3a414b });
+  for (const s of [-1, 1]) for (const az of [0, -2.725]) {
+    const c = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(
+      Array.from({ length: 64 }, (_, i) => new THREE.Vector3(0, 0.321 * Math.sin(i / 64 * Math.PI * 2), 0.321 * Math.cos(i / 64 * Math.PI * 2)))), m);
+    c.position.set(s * 0.78, 0.321, az); arac.add(c);
+  }
+}
+
+// ---- parçalar ----
+const pickables = [], entries = [];
+for (const p of DATA.parcalar) {
+  const mats = [];
+  const ctx = { mat: (color, o = {}) => {
+    const m = new THREE.MeshStandardMaterial({ color, roughness: o.roughness ?? 0.6, metalness: o.metalness ?? 0.3, side: THREE.DoubleSide });
+    m.userData = { base: new THREE.Color(color), shell: o.kabuk || 0 }; mats.push(m); return m;
+  } };
+  const build = BUILD[p.id];
+  if (!build) { console.warn('üretici yok', p.id); continue; }
+  const obj = build(ctx);
+  motor.add(obj);
+  obj.traverse(o => { if (o.isMesh) { o.userData.part = p; pickables.push(o); } });
+  const e = { p, obj, mats, base: obj.position.clone(), off: new THREE.Vector3(...p.patlat) };
+  entries.push(e); p._e = e;
+}
+const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
+
+// ---- durum ----
+const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false };
+
+function applyLook() {
+  for (const { p, mats } of entries) {
+    let ghost = false;
+    if (S.xray) ghost = S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false);
+    const isSel = S.sel === p;
+    for (const m of mats) {
+      const shell = m.userData.shell;
+      m.color.copy(S.sysColor ? new THREE.Color(SYS[p.sistem].renk) : m.userData.base);
+      m.transparent = ghost || (shell > 0 && !isSel);
+      m.opacity = ghost ? 0.045 : (shell > 0 && !isSel ? shell : 1);
+      m.depthWrite = !m.transparent;
+      m.emissive.set(isSel ? 0xff6b4a : 0x000000);
+      m.emissiveIntensity = isSel ? 0.2 : 0;
+    }
+  }
+}
+function pose() {
+  for (const e of entries) {
+    e.obj.userData.anim?.(S.th);
+    e.obj.traverse(o => { if (o !== e.obj && o.userData.anim) o.userData.anim(S.th); });
+    e.obj.position.copy(e.base).addScaledVector(e.off, S.exp);
+  }
+  const deg = ((S.th * 180 / Math.PI) % 720 + 720) % 720;
+  const phase = ['Güç', 'Egzoz', 'Emme', 'Sıkıştırma'][Math.floor(deg / 180)];
+  $('stat').textContent = `Krank ${Math.round(deg % 360)}° · 1. silindir: ${phase}`;
+}
+
+// ---- çipler ----
+const chips = $('chips');
+function renderChips() {
+  const list = [{ id: null, ad: 'Tümü' }, ...DATA.sistemler];
+  chips.innerHTML = list.map(s => `<button data-s="${esc(s.id ?? '')}" class="${(S.focus ?? '') === (s.id ?? '') ? 'on' : ''}">${s.renk ? `<i style="background:${esc(s.renk)}"></i>` : ''}${esc(s.ad)}</button>`).join('');
+}
+chips.addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  S.focus = b.dataset.s || null;
+  if (S.sel && S.focus && S.sel.sistem !== S.focus) closeInfo();
+  renderChips(); applyLook(); save();
+});
+
+// ---- bilgi paneli ----
+const info = $('info');
+function rowsHtml(rows) {
+  if (!rows.length) return '';
+  return `<table class="pn">${rows.map(r => `<tr><td>${esc(r.pn)}</td><td>${esc(r.name)}${r.qty && r.qty !== '01' ? ` <small>× ${esc(+r.qty)}</small>` : ''}${r.applicable ? `<br><small>${esc(r.applicable)}</small>` : ''}</td></tr>`).join('')}</table>`;
+}
+function showInfo(p, fly = false) {
+  S.sel = p;
+  const d = p.ref ? DATA.cizimler[p.ref] : null;
+  const [gAd, gAc] = GUVEN[p.guven];
+  info.innerHTML = `<button class="x" data-close="info" aria-label="Kapat">×</button>
+    <h2>${esc(p.ad)}</h2>
+    <div class="meta"><i style="background:${esc(SYS[p.sistem].renk)}"></i>${esc(SYS[p.sistem].ad)}
+      <span class="badge b-${esc(p.guven)}" title="${esc(gAc)}">${esc(gAd)}</span>${p.adet ? `<span>${esc(p.adet)} adet</span>` : ''}</div>
+    <dl><dt>Ölçü</dt><dd>${esc(p.olcu)}</dd>${p.not ? `<dt>Not</dt><dd>${esc(p.not)}</dd>` : ''}</dl>
+    ${p.satirlar.length ? `<div class="src">PSA parça numaraları (katalogdaki adıyla)</div>${rowsHtml(p.satirlar)}` : ''}
+    <div class="acts"><button id="bFocus">Odakla</button><button id="bIso">${S.xray ? 'Hepsini göster' : 'Yalnız bunu göster'}</button></div>
+    ${d ? `<figure><img src="${esc(d.img)}" alt="PSA çizimi ${esc(d.baslik)}" loading="lazy">
+      <figcaption>Çizim ${esc(p.ref)} · ${esc(d.baslik)}${p.cagri.length ? ` · çizimdeki no: ${esc(p.cagri.join(', '))}` : ''}${d.uygulama ? ` · ${esc(d.uygulama)}` : ''}</figcaption></figure>
+      <details><summary>Bu çizimdeki tüm parçalar (${d.satirlar.length})</summary>${rowsHtml(d.satirlar.map(r => ({ ...r, name: `${r.code} · ${r.name}` })))}</details>` : ''}
+    <div class="src">Kaynak: ${esc(p.kaynak)}</div>`;
+  info.classList.add('show'); $('list').classList.remove('show'); $('help').classList.remove('show'); frame();
+  $('bFocus').onclick = () => flyTo(p);
+  $('bIso').onclick = () => { S.xray = !S.xray; $('bXray').classList.toggle('on', S.xray); showInfo(p); };
+  markList(); applyLook(); save();
+  if (fly) flyTo(p);
+}
+function closeInfo() { S.sel = null; info.classList.remove('show'); frame(); markList(); applyLook(); save(); }
+document.addEventListener('click', ev => { const c = ev.target.closest('[data-close]'); if (!c) return;
+  if (c.dataset.close === 'info') closeInfo(); else { $(c.dataset.close).classList.remove('show'); frame(); } });
+
+// ---- parça listesi ----
+function renderList() {
+  const q = $('q').value.trim().toLocaleLowerCase('tr');
+  $('items').innerHTML = DATA.sistemler.map(s => {
+    const ps = DATA.parcalar.filter(p => p.sistem === s.id && (!q || p.ad.toLocaleLowerCase('tr').includes(q) ||
+      p.satirlar.some(r => r.pn.toLowerCase().replace(/\s/g, '').includes(q.replace(/\s/g, '')))));
+    if (!ps.length) return '';
+    return `<h3><i style="background:${esc(s.renk)}"></i>${esc(s.ad)}</h3>` + ps.map(p =>
+      `<button class="it${S.sel === p ? ' on' : ''}" data-p="${esc(p.id)}">${esc(p.ad)}<small>${esc(p.satirlar[0]?.pn || '')}</small></button>`).join('');
+  }).join('') || '<p class="src">Eşleşen parça yok.</p>';
+}
+function markList() { if ($('list').classList.contains('show')) renderList(); }
+$('q').addEventListener('input', renderList);
+$('items').addEventListener('click', ev => { const b = ev.target.closest('[data-p]'); if (b) showInfo(byId[b.dataset.p], true); });
+$('bList').onclick = () => { const l = $('list'); const show = !l.classList.contains('show');
+  l.classList.toggle('show', show); $('help').classList.remove('show'); if (show) { info.classList.remove('show'); renderList(); } frame(); };
+
+// ---- yardım ----
+$('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
+  <p>Parça adları, numaraları ve çizimler PSA'nın orijinal parça kataloğundan (catcar.info). Şekiller bu çizimlere bakılarak kodla üretildi; ölçek bilinen sabitlerden: çap 85, strok 88, silindir aralığı 93, biyel 145, kafa yüksekliği 134 mm.</p>
+  <dl>${Object.entries(GUVEN).map(([k, [a, b]]) => `<dt><span class="badge b-${esc(k)}">${esc(a)}</span></dt><dd>${esc(b)}</dd>`).join('')}</dl>
+  <p class="src">${esc(DATA.varsayim)}</p>
+  <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~8 cm önünde. Çizgiyle gösterilen halkalar tekerlekler (aks mesafesi 2,725 m). Turbo, egzoz, EGR ve yakıt parçalarının yerleri temsili.</p>
+  <p class="src">${esc(DATA.surum)}</p>`;
+$('bHelp').onclick = () => { const h = $('help'); const show = !h.classList.contains('show'); h.classList.toggle('show', show);
+  if (show) { info.classList.remove('show'); $('list').classList.remove('show'); } frame(); };
+
+// ---- dokunarak seçme ----
+const ray = new THREE.Raycaster();
+let down = null;
+canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY, performance.now()]; });
+canvas.addEventListener('pointerup', e => {
+  if (!down) return;
+  const moved = Math.hypot(e.clientX - down[0], e.clientY - down[1]), quick = performance.now() - down[2] < 450;
+  down = null; if (moved < 9 && quick) pick(e.clientX, e.clientY);
+});
+function isGhost(p) { return S.xray && (S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false)); }
+function pick(x, y) {
+  const r = canvas.getBoundingClientRect();
+  ray.setFromCamera(new THREE.Vector2((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1), camera);
+  const hits = ray.intersectObjects(pickables, false);
+  const hit = hits.find(h => !isGhost(h.object.userData.part)) || hits[0];
+  if (hit) showInfo(hit.object.userData.part); else closeInfo();
+}
+
+// ---- kamera ----
+const FRONT = { pos: new THREE.Vector3(0.05, 1.42, 1.38), tgt: new THREE.Vector3(-0.06, 0.6, 0.06) };
+let fly = null;
+function flyTo(p) {
+  const box = new THREE.Box3().setFromObject(p._e.obj), c = box.getCenter(new THREE.Vector3());
+  const size = box.getSize(new THREE.Vector3()).length();
+  const dir = camera.position.clone().sub(controls.target).normalize();
+  startFly(c.clone().addScaledVector(dir, Math.max(0.3, size * 1.9)), c);
+}
+function startFly(pos, tgt) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: tgt, s: performance.now() }; }
+$('bFront').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());
+
+// ---- düğmeler ----
+$('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('on', S.xray); if (S.sel) showInfo(S.sel); else applyLook(); save(); };
+$('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList.toggle('on', S.sysColor); applyLook(); save(); };
+$('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
+$('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); save(); });
+
+// ---- yeniden yüklemede durumu koru ----
+function save() {
+  window.claude?.hot?.snapshot?.(() => ({ sel: S.sel?.id ?? null, focus: S.focus, xray: S.xray, sysColor: S.sysColor, exp: S.exp, th: S.th,
+    cam: camera.position.toArray(), tgt: controls.target.toArray() }));
+}
+function start(d = {}) {
+  if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
+  else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35 });
+  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp;
+  renderChips(); pose(); applyLook();
+  if (d.sel && byId[d.sel]) showInfo(byId[d.sel]);
+  save();
+}
+const hot = window.claude?.hot;
+if (hot?.ready) hot.ready(start); else start(hot?.data ?? {});
+controls.addEventListener('end', save);
+
+// ---- döngü ----
+// açık panel sahnenin bir kısmını örter: görüntüyü boş tarafa kaydır
+function frame() {
+  const w = innerWidth, h = innerHeight, open = ['info', 'list', 'help'].map($).find(el => el.classList.contains('show'));
+  if (!open) { camera.clearViewOffset(); return; }
+  const r = open.getBoundingClientRect();
+  if (w > 720) camera.setViewOffset(w, h, (open.id === 'info' ? 1 : -1) * r.width / 2, 0, w, h);
+  else camera.setViewOffset(w, h, 0, (h - r.top) / 2 - 40, w, h);
+}
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; frame(); camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+$('load').remove();
+setTimeout(() => { $('hint').style.opacity = 0; }, 6000);
+let last = performance.now();
+renderer.setAnimationLoop(now => {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  if (S.run) { S.th += dt * Math.PI * 2 * 0.5; pose(); }       // 30 dev/dk
+  if (fly) {
+    const k = Math.min(1, (now - fly.s) / 450), e = k * k * (3 - 2 * k);
+    camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
+    if (k === 1) { fly = null; save(); }
+  }
+  controls.update(); renderer.render(scene, camera);
+});
+
+// test için
+window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook, pose, byId, THREE, scene, renderer, slider, C };

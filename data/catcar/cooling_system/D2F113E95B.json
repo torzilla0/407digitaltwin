@@ -1,0 +1,88 @@
+{
+ "info": {
+  "Code": "D2F113E95B",
+  "Name": "OUTLET TANK SWITCH PROBE",
+  "Date": "23.07.2011",
+  "Application": "Since OPR 10311"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/37/00090537.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1336 Y9",
+   "qty": "01",
+   "name": "ENGINE WATER OUTLET TANK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1338 C1",
+   "qty": "01",
+   "name": "WATER TEMPERATURE SENSOR, DIAM 25,4-LONG 53, GREEN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1338 G5",
+   "qty": "01",
+   "name": "ENGINE WATER THERMOSTAT GASKET, DIAM19,6X26,9 EP3,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1338 C3",
+   "qty": "01",
+   "name": "WATER TEMP SENSOR RETAINING CL, LONG 36",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1338 G2",
+   "qty": "01",
+   "name": "SEALED CONNECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1340 75",
+   "qty": "01",
+   "name": "ENGINE WATER HOUSING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1336 X7",
+   "qty": "03",
+   "name": "STUD, M8X1,25 MI15 L98 E70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2210 31",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING COLUMN SCREW, 8X125-55/15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 70",
+   "qty": "03",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "cooling system",
+ "title": "OUTLET TANK SWITCH PROBE",
+ "refdoc": "D2F113E95B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjb29saW5nIHN5c3RlbSIsIjgwIjoiT1VUTEVUIFRBTksgU1dJVENIIFBST0JFIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAwOXx8cmVmZG9jcz09RDJGMTEzRTk1Qnx8cmVmZG9jPT1EMkYxMTNFOTVCfHxzdWJHcnBOYW1lPT1PVVRMRVQgVEFOSyBTV0lUQ0ggUFJPQkV8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F113E95B_00090537.jpg"
+}

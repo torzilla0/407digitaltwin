@@ -1,0 +1,135 @@
+{
+ "info": {
+  "Code": "D2F009A72A",
+  "Name": "VALVES GUIDE ROCKER GEAR",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/06/00071506.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0942 49",
+   "qty": "16",
+   "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 32,85",
+   "applicable": "Until OPR 11108",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0942 G1",
+   "qty": "16",
+   "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 33,85",
+   "applicable": "Since OPR 11109 Until OPR 12074",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0942 88",
+   "qty": "16",
+   "name": "VALVE CLEARANCE TAKEUP BALLJNT",
+   "applicable": "Since OPR 12075",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0903 69",
+   "qty": "16",
+   "name": "LEVER, LG 17,5X58,7",
+   "applicable": "Until OPR 11108",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0903 J4",
+   "qty": "16",
+   "name": "LEVER, LG 17,5X58,7",
+   "applicable": "Since OPR 11109 Until OPR 12074",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0903 H4",
+   "qty": "16",
+   "name": "LEVER",
+   "applicable": "Since OPR 12075",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0910 37",
+   "qty": "16",
+   "name": "LEVER FIXING YOKE, 15,5X10,5",
+   "applicable": "Until OPR 11108",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0910 39",
+   "qty": "16",
+   "name": "LEVER FIXING YOKE, LARG 10,5",
+   "applicable": "Since OPR 11109",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "0948 A3",
+   "qty": "08",
+   "name": "INTAKE VALVE, DIAM 5,97X30-LG 105",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "0949 A3",
+   "qty": "08",
+   "name": "EXHAUST VALVE, 5,92X25 - LONG 105, Replaced by 0949 F1",
+   "applicable": "Until OPR 11865",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "0949 F1",
+   "qty": "08",
+   "name": "EXHAUST VALVE, DIAM 5,92-25 LONG105",
+   "applicable": "Since OPR 11866",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "0952 93",
+   "qty": "16",
+   "name": "VALVE SPRING, DIAM 20,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "0951 44",
+   "qty": "16",
+   "name": "VALVE SPRING RETAINER, DIAM 21,1X13,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "0950 18",
+   "qty": "32",
+   "name": "VALVE HALF-CONE, DIAM 6X8,5 HT 5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "0956 48",
+   "qty": "16",
+   "name": "ENGINE VALVE STEM SEAL, DIAM 10X20 - H 21,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "cylinder head",
+ "title": "VALVES GUIDE ROCKER GEAR",
+ "refdoc": "D2F009A72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjeWxpbmRlciBoZWFkIiwiODAiOiJWQUxWRVMgR1VJREUgUk9DS0VSIEdFQVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDA2fHxyZWZkb2NzPT1EMkYwMDlBNzJBfHxyZWZkb2M9PUQyRjAwOUE3MkF8fHN1YkdycE5hbWU9PVZBTFZFUyBHVUlERSBST0NLRVIgR0VBUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F009A72A_00071506.jpg"
+}

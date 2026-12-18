@@ -1,0 +1,160 @@
+{
+ "info": {
+  "Code": "D2F003L64A",
+  "Name": "TURBO AIR PIPING",
+  "Date": "06.01.2012",
+  "Application": "Except MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/97/00063697.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0382 AW",
+   "qty": "01",
+   "name": "SLEEVE",
+   "applicable": "Until OPR 10100",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0382 GH",
+   "qty": "01",
+   "name": "SLEEVE",
+   "applicable": "Since OPR 10101",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0382 AR",
+   "qty": "01",
+   "name": "TURBO SIDE AIR UNION, DIAM 42",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0382 AS",
+   "qty": "01",
+   "name": "AIR HOSE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "0382 GS",
+   "qty": "01",
+   "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "0382 LA",
+   "qty": "01",
+   "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "0345 F0",
+   "qty": "01",
+   "name": "AIR DOSER",
+   "applicable": "Until OPR 10688",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "0345 E9",
+   "qty": "01",
+   "name": "AIR DOSER",
+   "applicable": "Since OPR 10689",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "0382 H6",
+   "qty": "01",
+   "name": "ELASTIC COLLAR, DIAM 60",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "0382 H7",
+   "qty": "01",
+   "name": "ELASTIC COLLAR, DIAM 70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "0382 H8",
+   "qty": "03",
+   "name": "ELASTIC COLLAR, DIAM 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1319 C7",
+   "qty": "02",
+   "name": "WORMDRIVE CLAMP, DIAM 32-50-LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "0382 CP",
+   "qty": "01",
+   "name": "AIR HOSE",
+   "applicable": "Until OPR 11129",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "0382 KZ",
+   "qty": "01",
+   "name": "AIR HOSE",
+   "applicable": "Since OPR 11130",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "0382 CQ",
+   "qty": "01",
+   "name": "AIR HOSE SEAL, Replaced by 0382 HS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6925 69",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 6X100-30",
+   "applicable": "Until OPR 11129",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6925 45",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 6X100-25",
+   "applicable": "Since OPR 11130",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6922 54",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "turbocharging",
+ "title": "TURBO AIR PIPING",
+ "refdoc": "D2F003L64A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJ0dXJib2NoYXJnaW5nIiwiODAiOiJUVVJCTyBBSVIgUElQSU5HIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxNHx8cmVmZG9jcz09RDJGMDAzTDY0QXx8cmVmZG9jPT1EMkYwMDNMNjRBfHxzdWJHcnBOYW1lPT1UVVJCTyBBSVIgUElQSU5HfHxzdXBwbGllcj09",
+ "img_file": "D2F003L64A_00063697.jpg"
+}

@@ -1,0 +1,48 @@
+{
+ "info": {
+  "Code": "D2F114N32N",
+  "Name": "INJECTION PUMP BRACKET",
+  "Date": "23.07.2011",
+  "Application": "Except MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/68/00013068.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1920 QH",
+   "qty": "01",
+   "name": "NE DIESEL HIGH PRESSURE PUMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1921 N8",
+   "qty": "01",
+   "name": "ES DIESEL HIGH PRESSURE PUMP, + 193340 (1)",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1927 24",
+   "qty": "01",
+   "name": "INJECTION PUMP GASKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6923 G7",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "INJECTION PUMP BRACKET",
+ "refdoc": "D2F114N32N",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJJTkpFQ1RJT04gUFVNUCBCUkFDS0VUIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxMHx8cmVmZG9jcz09RDJGMTE0TjMyTnx8cmVmZG9jPT1EMkYxMTROMzJOfHxzdWJHcnBOYW1lPT1JTkpFQ1RJT04gUFVNUCBCUkFDS0VUfHxzdXBwbGllcj09",
+ "img_file": "D2F114N32N_00013068.jpg"
+}

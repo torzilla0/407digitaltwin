@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Atlas testi: yerel sunucu + three.js yerelden (THREE_DIR); ekran görüntüleri shots/ altına.
+Kullanım: python3 tools/shoot2.py front krank piston explode portrait"""
+import os, sys, subprocess, time, json
+from playwright.sync_api import sync_playwright
+
+SITE = str(__import__('pathlib').Path(__file__).resolve().parents[1])
+OUT = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'shots'); os.makedirs(OUT, exist_ok=True)
+THREE = os.environ.get('THREE_DIR', 'node_modules/three')  # npm install three@0.170.0
+srv = subprocess.Popen([sys.executable, '-m', 'http.server', '8765', '--bind', '127.0.0.1'], cwd=SITE,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(1)
+steps = sys.argv[1:] or ['front', 'krank', 'piston', 'explode', 'portrait']
+try:
+    with sync_playwright() as p:
+        b = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+        def route(r):
+            u = r.request.url
+            if 'cdn.jsdelivr.net/npm/three@0.170.0/' in u:
+                path = THREE + '/' + u.split('three@0.170.0/')[1]
+                return r.fulfill(path=path, headers={'content-type': 'text/javascript'})
+            if 'fonts.g' in u:
+                return r.abort()
+            return r.continue_()
+        def page(w, h):
+            ctx = b.new_context(viewport={'width': w, 'height': h}, device_scale_factor=1)
+            ctx.route('**/*', route)
+            pg = ctx.new_page()
+            logs = []
+            pg.on('console', lambda m: logs.append(f'{m.type}: {m.text}'))
+            pg.on('pageerror', lambda e: logs.append(f'PAGEERROR: {e}'))
+            pg.goto('http://127.0.0.1:8765/index.html')
+            pg.wait_for_function('window.__atlas', timeout=60000)
+            pg.wait_for_timeout(1200)
+            return pg, logs
+        pg, logs = page(1280, 820)
+        A = 'window.__atlas'
+        def snap(name):
+            pg.wait_for_timeout(700); pg.screenshot(path=f'{OUT}/{name}.png'); print('shot', name)
+        if 'front' in steps:
+            snap('1_front')
+        if 'krank' in steps:
+            pg.click('#chips button[data-s="krank"]'); snap('2_krank')
+        if 'piston' in steps:
+            pg.evaluate(f'{A}.showInfo({A}.byId.pistonlar, true)'); pg.wait_for_timeout(700); snap('3_piston')
+        if 'supap' in steps:
+            pg.evaluate(f'{A}.S.sel=null; document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s="supap"]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(-0.45,1.05,0.55); a.controls.target.set(-0.08,0.78,0.08); a.controls.update();}})()''')
+            snap('4_supap')
+        if 'triger' in steps:
+            pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s="triger"]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(-1.15,0.95,0.55); a.controls.target.set(-0.3,0.62,0.06); a.controls.update();}})()''')
+            snap('5_triger')
+        if 'explode' in steps:
+            pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s=""]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.S.exp=1; document.getElementById("rExp").value=1; a.pose();
+              a.camera.position.set(0.9,1.3,1.5); a.controls.target.set(-0.08,0.55,0.08); a.controls.update();}})()''')
+            snap('6_explode')
+        if 'run' in steps:
+            pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s="krank"]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.S.exp=0; a.pose(); a.camera.position.set(0.55,0.75,0.75); a.controls.target.set(-0.08,0.55,0.08); a.controls.update();}})()''')
+            for i, th in enumerate([0.0, 1.2, 2.4]):
+                pg.evaluate(f'{A}.S.th={th}; {A}.pose()'); snap(f'7_run{i}')
+        for st in steps:
+            if st.startswith('sys:'):
+                _, sid, cam, tgt, name = st.split(':')
+                pg.evaluate('document.querySelector("[data-close=info]")?.click()')
+                pg.click(f'#chips button[data-s="{sid}"]')
+                pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set({cam}); a.controls.target.set({tgt}); a.controls.update();}})()''')
+                snap(name)
+        if 'tap' in steps:
+            pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
+            pg.click('#chips button[data-s=""]')
+            pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(0.05,1.42,1.38); a.controls.target.set(-0.06,0.6,0.06); a.controls.update();}})()''')
+            pg.wait_for_timeout(300)
+            pg.mouse.click(640, 430); snap('8_tap')
+            print('selected', pg.evaluate(f'{A}.S.sel && {A}.S.sel.id'))
+        print('\n'.join(logs[:30]))
+        if 'portrait' in steps:
+            pg2, logs2 = page(820, 1180)
+            pg2.evaluate(f'{A}.showInfo({A}.byId.kayis)'); pg2.wait_for_timeout(900)
+            pg2.screenshot(path=f'{OUT}/9_portrait.png'); print('shot portrait')
+            print('\n'.join(logs2[:20]))
+        b.close()
+finally:
+    srv.terminate()

@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F114N36A",
+  "Name": "INJECTION PUMP DETAIL ELECTRO VALVE",
+  "Date": "23.07.2011",
+  "Application": "MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/29/00064329.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1933 39",
+   "qty": "01",
+   "name": "REGULATOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1933 40",
+   "qty": "01",
+   "name": "INJECTION PUMP GASKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1920 NH",
+   "qty": "01",
+   "name": "TEMP SENSOR, GO + SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "INJECTION PUMP DETAIL ELECTRO VALVE",
+ "refdoc": "D2F114N36A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJJTkpFQ1RJT04gUFVNUCBERVRBSUwgRUxFQ1RSTyBWQUxWRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTB8fHJlZmRvY3M9PUQyRjExNE4zNkF8fHJlZmRvYz09RDJGMTE0TjM2QXx8c3ViR3JwTmFtZT09SU5KRUNUSU9OIFBVTVAgREVUQUlMIEVMRUNUUk8gVkFMVkV8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F114N36A_00064329.jpg"
+}

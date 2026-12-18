@@ -1,0 +1,208 @@
+{
+ "info": {
+  "Code": "D2F111A32A",
+  "Name": "ENGINE OIL SUMP FILTER PROBE",
+  "Date": "14.12.2012",
+  "Application": "Except MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/49/00067249.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0301 Q3",
+   "qty": "01",
+   "name": "ENGINE OIL SUMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0311 38",
+   "qty": "01",
+   "name": "ENGINE OIL DRAIN PLUG, M14X125",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0313 27",
+   "qty": "01",
+   "name": "CYLINDER HOUSING PLUG SEAL, 14X21-2, WITHOUT ASBESTOS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1174 89",
+   "qty": "01",
+   "name": "ENGINE OIL GAUGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1171 H7",
+   "qty": "01",
+   "name": "ENGINE OIL GAUGE GUIDE, INF",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1171 H8",
+   "qty": "01",
+   "name": "ENGINE OIL GAUGE GUIDE, SUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1131 C5",
+   "qty": "01",
+   "name": "ENGINE OIL PRESSURE SWITCH, DIAM 16X150, GREY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1131 G9",
+   "qty": "01",
+   "name": "OIL GAUGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1103 T3",
+   "qty": "01",
+   "name": "FILTER CARTRIDGE BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "1103 L4",
+   "qty": "01",
+   "name": "OIL FILTER SEAL POCKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "0355 64",
+   "qty": "03",
+   "name": "STUD, M8X125-12-10-28",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "1109 CK",
+   "qty": "01",
+   "name": "OIL FILTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "E149234",
+   "qty": "01",
+   "name": "EM:OIL FILTER PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1103 L7",
+   "qty": "01",
+   "name": "OIL FILTER COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "0307 15",
+   "qty": "01",
+   "name": "PIN, DIAM 4,1X15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "1171 H4",
+   "qty": "01",
+   "name": "THREADED FLANGE BOLT, M6X100 LG16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "0162 15",
+   "qty": "04",
+   "name": "PISTON OIL JET, DIAM 6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "0610 03",
+   "qty": "04",
+   "name": "PISTON OIL JET SCREW, 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6928 02",
+   "qty": "20",
+   "name": "SCREW WITH BASE, DIAM 7X100-21",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6928 05",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 7X100-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6923 78",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6936 80",
+   "qty": "03",
+   "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6925 P2",
+   "qty": "02",
+   "name": "SCREW WITH BASE, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6988 70",
+   "qty": "02",
+   "name": "COPPER GASKET, DIAM 16-24 EP2 CU",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "lubrication",
+ "title": "ENGINE OIL SUMP FILTER PROBE",
+ "refdoc": "D2F111A32A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJsdWJyaWNhdGlvbiIsIjgwIjoiRU5HSU5FIE9JTCBTVU1QIEZJTFRFUiBQUk9CRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDh8fHJlZmRvY3M9PUQyRjExMUEzMkF8fHJlZmRvYz09RDJGMTExQTMyQXx8c3ViR3JwTmFtZT09RU5HSU5FIE9JTCBTVU1QIEZJTFRFUiBQUk9CRXx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F111A32A_00067249.jpg"
+}

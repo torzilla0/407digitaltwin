@@ -1,0 +1,152 @@
+{
+ "info": {
+  "Code": "D2F114G76A",
+  "Name": "AIR FILTER AIR HOSE AIR RESONATOR",
+  "Date": "07.12.2011",
+  "Application": "MOUNTING DELPHI"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/05/00093205.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1427 K4",
+   "qty": "01",
+   "name": "DRY TYPE AIR FILTER",
+   "applicable": "NORMAL ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "1427 K5",
+   "qty": "01",
+   "name": "DRY TYPE AIR FILTER, Replaced by 1427 K4",
+   "applicable": "DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1444 EH",
+   "qty": "01",
+   "name": "AIR FILTER, Replaced by 1444 XF",
+   "applicable": "NORMAL ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1444 EJ",
+   "qty": "01",
+   "name": "AIR FILTER, Replaced by 1444 XF",
+   "applicable": "DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "E147223",
+   "qty": "01",
+   "name": "EM:AIR FILTER ELEMENT PSA",
+   "applicable": "NORMAL ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "VFA 105 2",
+   "qty": "01",
+   "name": "M:AIR FILTER PSA",
+   "applicable": "NORMAL ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "E147224",
+   "qty": "01",
+   "name": "EM:AIR FILTER ELEMENT PSA",
+   "applicable": "DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1440 58",
+   "qty": "01",
+   "name": "AIR INTAKE PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1436 E6",
+   "qty": "01",
+   "name": "INLET AIR DEFLECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1436 J3",
+   "qty": "01",
+   "name": "REMOVABLE RIVET, 7 D15 E4,0 E6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1434 84",
+   "qty": "02",
+   "name": "TURBO SIDE AIR UNION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1434 48",
+   "qty": "01",
+   "name": "AIR HOSE SEAL, DIAM 43 T 3,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "0382 L2",
+   "qty": "01",
+   "name": "SHAFT SCREW, M6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1424 3P",
+   "qty": "01",
+   "name": "FLOWMETER SEAL, DIAM 75,57 EP 5,33",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6981 J9",
+   "qty": "01",
+   "name": "HOSE CLIP, DIAM 60-80 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6981 J7",
+   "qty": "01",
+   "name": "HOSE CLIP, DIAM 80-100 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6935 A6",
+   "qty": "01",
+   "name": "NUT WITH BASE, M6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "AIR FILTER AIR HOSE AIR RESONATOR",
+ "refdoc": "D2F114G76A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJBSVIgRklMVEVSIEFJUiBIT1NFIEFJUiBSRVNPTkFUT1IifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDEwfHxyZWZkb2NzPT1EMkYxMTRHNzZBfHxyZWZkb2M9PUQyRjExNEc3NkF8fHN1YkdycE5hbWU9PUFJUiBGSUxURVIgQUlSIEhPU0UgQUlSIFJFU09OQVRPUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F114G76A_00093205.jpg"
+}

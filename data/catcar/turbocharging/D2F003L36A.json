@@ -1,0 +1,56 @@
+{
+ "info": {
+  "Code": "D2F003L36A",
+  "Name": "AIR AIR DISTRIBUTION CHAMBER",
+  "Date": "23.07.2011",
+  "Application": "Until OPR 11283"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/48/00017248.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0384 G6",
+   "qty": "01",
+   "name": "AIR-AIR DISTRIBUTION CHAMBER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E256093",
+   "qty": "01",
+   "name": "M:AIR AIR EXCHANGER PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "8221 28",
+   "qty": "02",
+   "name": "GLOVE-BOX LID STOP, DIAM 10X16-2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1312 A3",
+   "qty": "03",
+   "name": "ELASTIC DOWEL, INF DIAM 10X12X18-23",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1312 A4",
+   "qty": "01",
+   "name": "FLANGE, LG 41-EP 21",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "turbocharging",
+ "title": "AIR AIR DISTRIBUTION CHAMBER",
+ "refdoc": "D2F003L36A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJ0dXJib2NoYXJnaW5nIiwiODAiOiJBSVIgQUlSIERJU1RSSUJVVElPTiBDSEFNQkVSIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxNHx8cmVmZG9jcz09RDJGMDAzTDM2QXx8cmVmZG9jPT1EMkYwMDNMMzZBfHxzdWJHcnBOYW1lPT1BSVIgQUlSIERJU1RSSUJVVElPTiBDSEFNQkVSfHxzdXBwbGllcj09",
+ "img_file": "D2F003L36A_00017248.jpg"
+}

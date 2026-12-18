@@ -1,0 +1,64 @@
+{
+ "info": {
+  "Code": "D2F006A72A",
+  "Name": "ROD JACKET PISTON RINGS",
+  "Date": "11.01.2012",
+  "Application": "Until OPR 12025"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/35/00088135.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0603 90",
+   "qty": "01",
+   "name": "SET OF 4 ENGINE CONNECTING ROD, DIAM 60X50",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0606 Q5",
+   "qty": "01",
+   "name": "SET 8 1/2 CONNECTG BEARING, CN DIAM 54 EP 1,833",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0628 R1",
+   "qty": "01",
+   "name": "SET OF 4 ASSEMBLY PISTON, CN, Replaced by 0628 S9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "0640 Q8",
+   "qty": "01",
+   "name": "SET OF 3 PISTON RING, CN DIAM 85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "0607 37",
+   "qty": "08",
+   "name": "ENGINE CONNECTING ROD BOLT, DIAM 9X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "0630 19",
+   "qty": "08",
+   "name": "ENGINE PISTON-PIN SNAP-RING",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "crankshaft",
+ "title": "ROD JACKET PISTON RINGS",
+ "refdoc": "D2F006A72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjcmFua3NoYWZ0IiwiODAiOiJST0QgSkFDS0VUIFBJU1RPTiBSSU5HUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDV8fHJlZmRvY3M9PUQyRjAwNkE3MkF8fHJlZmRvYz09RDJGMDA2QTcyQXx8c3ViR3JwTmFtZT09Uk9EIEpBQ0tFVCBQSVNUT04gUklOR1N8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F006A72A_00088135.jpg"
+}

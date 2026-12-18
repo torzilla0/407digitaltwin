@@ -1,0 +1,56 @@
+{
+ "info": {
+  "Code": "D2F112C76B",
+  "Name": "ENGINE MOTOR DRIVEN FAN TUBE",
+  "Date": "23.07.2011",
+  "Application": "1 ELECTRONIC FAN INTEGRAL CTRL 160W And Since OPR 11055"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/85/00089685.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1253 R9",
+   "qty": "01",
+   "name": "ENGINE MOTOR-DRIVEN FAN",
+   "applicable": "Since OPR 11985",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1313 20",
+   "qty": "04",
+   "name": "RUBBER GROMMET, DIAM 16X25 EP 14,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1308 V4",
+   "qty": "02",
+   "name": "AIR ANTIRECYCLING GRILLE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 H3",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6992 A6",
+   "qty": "02",
+   "name": "HOG RING, DIAM 6-12-30",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "cooling system",
+ "title": "ENGINE MOTOR DRIVEN FAN TUBE",
+ "refdoc": "D2F112C76B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjb29saW5nIHN5c3RlbSIsIjgwIjoiRU5HSU5FIE1PVE9SIERSSVZFTiBGQU4gVFVCRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDl8fHJlZmRvY3M9PUQyRjExMkM3NkJ8fHJlZmRvYz09RDJGMTEyQzc2Qnx8c3ViR3JwTmFtZT09RU5HSU5FIE1PVE9SIERSSVZFTiBGQU4gVFVCRXx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F112C76B_00089685.jpg"
+}

@@ -1,0 +1,272 @@
+{
+ "info": {
+  "Code": "D2F114N87L",
+  "Name": "PIPE SET INJECTOR",
+  "Date": "23.07.2011",
+  "Application": "BVA AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/71/00027271.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1570 J4",
+   "qty": "01",
+   "name": "INJECTION PUMP OUTLET PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1570 N5",
+   "qty": "01",
+   "name": "INJECTORS SUPPLY RAIL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1570 J6",
+   "qty": "02",
+   "name": "INJECTION PUMP OUTLET PIPE, CUT 1 AND 2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1570 J3",
+   "qty": "02",
+   "name": "INJECTION PUMP OUTLET PIPE, CUT 3 AND 4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 J9",
+   "qty": "04",
+   "name": "NE HDI COMPLETE INJECT HOLDER, CL 7",
+   "applicable": "Until OPR 10765",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 Z5",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER, CL7",
+   "applicable": "Until OPR 10765 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 K0",
+   "qty": "04",
+   "name": "NE HDI COMPLETE INJECT HOLDER, CL 8",
+   "applicable": "Until OPR 10765",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 Z6",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER, CL 8",
+   "applicable": "Until OPR 10765 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 K1",
+   "qty": "04",
+   "name": "ENGINE INJECTOR-HOLDER, CL 9",
+   "applicable": "Until OPR 10765",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 Z7",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER, CL 9",
+   "applicable": "Until OPR 10765 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 K8",
+   "qty": "04",
+   "name": "NE HDI COMPLETE INJECT HOLDER, CL M",
+   "applicable": "Since OPR 10766",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1980 Z4",
+   "qty": "04",
+   "name": "ES HDI COMPLETE INJECT HOLDER, CL M",
+   "applicable": "Since OPR 10766 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1568 71",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1568 72",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1574 68",
+   "qty": "01",
+   "name": "INJECTOR GAS-OIL RETURN PIPE, Replaced by 1574 HL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1981 43",
+   "qty": "04",
+   "name": "ENGINE INJECTOR SEAL, CN DIA 7,3X16 EP 1,5, Replaced by 1981 96",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "1982 F1",
+   "qty": "04",
+   "name": "ENGINE INJECTOR PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "1982 62",
+   "qty": "08",
+   "name": "INJECTOR HOLDER PILLAR BOLT, 6X100-7X100 LONG 58",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1982 63",
+   "qty": "08",
+   "name": "INJECTOR HOLDER FIXING NUT, 7X100 EP 21",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "1568 73",
+   "qty": "02",
+   "name": "INJECTOR SUPPLY MANIF SPACER, 8 D 17 E 30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "1568 74",
+   "qty": "01",
+   "name": "INJ PIPE ANTI-VIBRATION RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1568 76",
+   "qty": "01",
+   "name": "RETAINING LUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "1568 77",
+   "qty": "01",
+   "name": "SUPPORT CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1568 78",
+   "qty": "01",
+   "name": "RETAINING LUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "5979 50",
+   "qty": "01",
+   "name": "SWIVEL CLIP, DIAM 9-8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "4814 71",
+   "qty": "01",
+   "name": "HOG RING, DIAM 4,8-8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "0341 G9",
+   "qty": "01",
+   "name": "STUD, 8X125-57-36, Replaced by 0341 P8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1982 A2",
+   "qty": "01",
+   "name": "ENGINE INJECTOR CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "1570 N6",
+   "qty": "04",
+   "name": "DIESEL FUEL DAMPER",
+   "applicable": "Since OPR 11480 Until OPR 11767",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 70",
+   "qty": "02",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6936 A0",
+   "qty": "01",
+   "name": "BASE NUT, 6X100-6-10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6922 73",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-12",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "PIPE SET INJECTOR",
+ "refdoc": "D2F114N87L",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJQSVBFIFNFVCBJTkpFQ1RPUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTB8fHJlZmRvY3M9PUQyRjExNE44N0x8fHJlZmRvYz09RDJGMTE0Tjg3THx8c3ViR3JwTmFtZT09UElQRSBTRVQgSU5KRUNUT1J8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F114N87L_00027271.jpg"
+}

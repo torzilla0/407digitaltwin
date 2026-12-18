@@ -1,0 +1,208 @@
+{
+ "info": {
+  "Code": "D2F003L16A",
+  "Name": "TURBO CHARGER OIL RETURN HOSE",
+  "Date": "21.08.2013",
+  "Notes": "A) IF PART NUMBER = 783248 OR 806 497 - 0001 IT IS ESSENTIAL TO ADD THE\nTURBO OUTLET DUCT 0382 NC."
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/13/00006213.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0375 K8",
+   "qty": "01",
+   "name": "TURBO CHARGER NEW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0375 K9",
+   "qty": "01",
+   "name": "TURBO CHARGER EXCHANGE",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0375 K9",
+   "qty": "01",
+   "name": "TURBO CHARGER EXCHANGE",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "0377 63",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "0379 44",
+   "qty": "01",
+   "name": "TURBO LUBRICATION PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "0379 45",
+   "qty": "01",
+   "name": "TURBO OIL RETURN PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "0381 25",
+   "qty": "01",
+   "name": "OIL RETURN HOSE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "0376 47",
+   "qty": "01",
+   "name": "HEX HEAD CAPSCREW, HR EMB M8X125-63",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "0375 P0",
+   "qty": "01",
+   "name": "CONTROL CAPSULE TURBO KIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "0376 46",
+   "qty": "01",
+   "name": "UNION SCREW, 12X18 M10X100-27",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "0380 21",
+   "qty": "02",
+   "name": "COPPER GASKET, 12-18 EP 2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "0380 33",
+   "qty": "01",
+   "name": "OIL RETURN TUBE SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1164 46",
+   "qty": "01",
+   "name": "UNION SCREW, M16X150 LG 44,3-57,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "0376 41",
+   "qty": "02",
+   "name": "TURBO SUPPORT STUD, 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "0164 88",
+   "qty": "02",
+   "name": "CYLINDER HOUSING PLUG SEAL, 16X24-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "1803 F4",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-50",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 H6",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, M8X125-45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6981 H7",
+   "qty": "02",
+   "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6935 A5",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, 8X125-11-11",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6923 G6",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 8X125-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6921 C5",
+   "qty": "01",
+   "name": "TAPER HEADED HEX SCREW, M10X150-30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6913 06",
+   "qty": "02",
+   "name": "SOCKET CHEESEHEAD SCREW, DIAM 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6936 C6",
+   "qty": "01",
+   "name": "NUT WITH WASHER, 8X125-9,7-22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6947 79",
+   "qty": "01",
+   "name": "PLAIN WASHER, 8X22-2,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "turbocharging",
+ "title": "TURBO CHARGER OIL RETURN HOSE",
+ "refdoc": "D2F003L16A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJ0dXJib2NoYXJnaW5nIiwiODAiOiJUVVJCTyBDSEFSR0VSIE9JTCBSRVRVUk4gSE9TRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTR8fHJlZmRvY3M9PUQyRjAwM0wxNkF8fHJlZmRvYz09RDJGMDAzTDE2QXx8c3ViR3JwTmFtZT09VFVSQk8gQ0hBUkdFUiBPSUwgUkVUVVJOIEhPU0V8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F003L16A_00006213.jpg"
+}

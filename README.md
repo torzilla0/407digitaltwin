@@ -1,0 +1,84 @@
+# 407digitaltwin
+
+Peugeot 407 2.0 HDi (2005, sedan, 4 ileri otomatik) için tarayıcıda çalışan 3D motor atlası.
+Motor: **DW10BTED4 · RHR** · 1997 cm³ · 16 supap · common rail · değişken geometrili turbo · FAP.
+
+Açınca kaputun önünde duruyormuş gibi motora bakarsın. Parmağınla etrafında dönersin, bir parçaya
+dokunursun: o parça öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orijinal PSA parça numarası,
+ölçüsü, güven etiketi ve parçanın katalog çizimi görünür.
+
+**Canlı sayfa:** https://torzilla0.github.io/407digitaltwin/ (GitHub Pages açıldıktan sonra)
+
+## Neler var (v2)
+
+| Sistem | Parçalar |
+|---|---|
+| Motor gövdesi | blok, ana yatak kepleri, karter, silindir kapağı, conta, eksantrik yatağı, üst kapak, HDi plastik kapak |
+| Krank mekanizması | krank mili, pistonlar, segmanlar, biyeller, krank dişlisi, sensör hedefi, kasnak, tahrik plakası |
+| Supap mekanizması | eksantrik milleri, 16 supap, yaylar, parmak külbütörler, hidrolik iticiler, eksantrikler arası zincir |
+| Triger | kayış, eksantrik dişlisi, gergi, avara, yakıt pompası dişlisi, triger kapakları |
+| Hava ve turbo | GT1749V turbo, yağ boruları, hava filtresi kutusu, debimetre, intercooler, hortumlar, hava kelebeği |
+| Egzoz ve FAP | manifold, ısı kalkanı, ön katalizör, katalizör + FAP, fark basınç sensörü, arka susturucu |
+| EGR | EGR valfi, EGR soğutucusu, vakum elektrovalfleri |
+| Yakıt sistemi | yüksek basınç pompası, common rail, enjektörler, borular, filtre, depo + katkı deposu, motor beyni |
+| Soğutma | su pompası |
+| Cıvatalar | silindir kapağı, ana yatak ve biyel cıvataları |
+
+Düğmeler: **X-ray** (odak dışını saydamlaştır), **Patlat** (sök), **Çalıştır** (pistonlar, biyeller,
+supaplar ve kamlar 30 dev/dk'da döner), **Parçalar** (ad ya da PSA no ile ara), **Renkler** (sisteme göre boya).
+
+## Yerelde çalıştırma
+
+```bash
+python3 -m http.server 8000
+# tarayıcıda http://localhost:8000
+```
+
+Derleme yok: `index.html` + `app.js` + `builders.js` + `parts.json` + `img/`. three.js 0.170.0 jsDelivr'dan yüklenir.
+
+## Nasıl yapıldı (pipeline)
+
+1. **Katalog** — `tools/ccb.py` ve `tools/crawl.py`, catcar.info'daki PSA parça kataloğundan
+   "407 · 4 kapı sedan · 2.0 HDi 138 FAP" motor gruplarının çizimlerini ve parça listelerini indirir
+   → `data/catcar/<grup>/<çizim>.json` (89 çizim, 1658 satır).
+2. **Parça ağacı** — `tools/make_parts.py` hangi parçanın hangi çizimde, hangi numarayla geçtiğini,
+   ölçüsünü, notunu ve güven etiketini yazar → `parts.json`, kullanılan çizimleri `img/` altına koyar.
+3. **Şekiller** — `builders.js` her parçayı kodla üretir (Roadster Atlas yaklaşımı): profil çizip
+   uzatma, döndürme (lathe), boru güzergâhı, salyangoz (volute), dişli. Ölçek bilinen sabitlerden gelir.
+4. **Görüntüleyici** — `app.js`: sahne, dokunarak seçme, X-ray, patlatma, krank/supap kinematiği.
+5. **Test** — `tools/shoot2.py` headless Chromium'da açıp ekran görüntüsü alır.
+
+### Ölçek sabitleri
+
+Çap 85 · strok 88 · silindir aralığı 93 · biyel 145 · silindir kapağı 134 mm. Katalog satırlarındaki
+ölçüler (ör. "M12×1,5 – 126 mm", "Ø62 × 70, 21 diş") olduğu gibi kullanıldı.
+
+### Koordinatlar
+
+Birim metre. Motor çerçevesi: orijin krank ekseni ortası, **+X** krank boyunca şanzıman tarafına
+(1. silindir bu uçta, PSA numaralandırması), **+Y** yukarı, **+Z** aracın önüne (emme önde, egzoz arkada).
+Araç çerçevesi: orijin zeminde ön aks ortası; motor krank ekseni zeminden ~42 cm, aksın ~8 cm önünde (tahmini).
+
+### Güven etiketleri
+
+- **Doğrulanmış** — ölçü ya da numara katalogdan / dokümandan
+- **Yaklaşık** — ölçü bilinen sabitlerden türetildi
+- **Temsili** — şekil ya da konum çizimden yorumlandı, ölçü yok
+
+Üretim tarihi (OPR) bilinmiyor; 2004 sonu varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.
+4 ileri otomatik araçların enjeksiyon parçaları katalogda Siemens sürümüyle aynı çıktığı için Siemens seçildi.
+
+## Sırada
+
+- Soğutma: radyatör, termostat, hortumlar, fan
+- Yağlama: yağ pompası, filtre gövdesi, eşanjör
+- Şanzıman (ZF 4HP20) ve aktarma
+- Aksesuar kayışı: alternatör, klima kompresörü, direksiyon pompası
+- 407 gövdesi (tek GLB) ve kaput önü görünümü
+
+## Kaynaklar
+
+- Parça adları, numaraları ve çizimler: PSA (Stellantis) parça kataloğu, catcar.info üzerinden.
+  Çizimler PSA'ya aittir; bu proje kişisel ve eğitim amaçlıdır.
+- Çap/strok: mymotorlist.com · biyel boyu ve silindir aralığı: PSA DW10 eğitim dokümanı ·
+  silindir kapağı yüksekliği: Revue Technique DW10BTED4 · turbo numarası: winparts.co.uk, opisto.fr

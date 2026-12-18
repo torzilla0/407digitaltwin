@@ -1,0 +1,224 @@
+{
+ "info": {
+  "Code": "D2F115A25A",
+  "Name": "FUEL TANK FUEL GAUGE",
+  "Date": "23.07.2011",
+  "Application": "PARTICLE FILTER"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/86/00081686.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1500 KT",
+   "qty": "01",
+   "name": "FUEL TANK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1525 CW",
+   "qty": "01",
+   "name": "GAUGE WITHOUT PUMP",
+   "applicable": "WITHOUT ADDITIONNAL HEATING",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1525 CX",
+   "qty": "01",
+   "name": "GAUGE WITHOUT PUMP",
+   "applicable": "Except WITHOUT ADDITIONNAL HEATING",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1531 30",
+   "qty": "01",
+   "name": "FUEL TANK RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1531 29",
+   "qty": "01",
+   "name": "FUEL TANK SEAL, Replaced by 1531 41",
+   "applicable": "Until OPR 10949",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1531 41",
+   "qty": "01",
+   "name": "FUEL TANK SEAL",
+   "applicable": "Since OPR 10950",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1537 85",
+   "qty": "01",
+   "name": "FUEL TANK HEAT SHIELD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1507 46",
+   "qty": "01",
+   "name": "FUEL PIPE GASKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1500 Z9",
+   "qty": "01",
+   "name": "PEF ADDITIVE RESERVOIR",
+   "applicable": "Until OPR 11191",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "1500 NK",
+   "qty": "01",
+   "name": "PEF ADDITIVE RESERVOIR",
+   "applicable": "Since OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "1507 69",
+   "qty": "01",
+   "name": "FUEL FEED PIPE, PEF SUPPLY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1507 70",
+   "qty": "01",
+   "name": "PLUG PRESENCE DETECT HARNESS, 150 OHMS",
+   "applicable": "Until OPR 10984",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1507 C1",
+   "qty": "01",
+   "name": "PLUG PRESENCE DETECT HARNESS, 680 OHMS, WHITE",
+   "applicable": "Since OPR 10985",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "1537 87",
+   "qty": "01",
+   "name": "FUEL TANK HEAT SHIELD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "1537 A7",
+   "qty": "01",
+   "name": "TANK PROTECTOR SHIELD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "1525 CY",
+   "qty": "01",
+   "name": "PARTICLE FILTER EL CTRL BOX",
+   "applicable": "PART TO BE CONFIGURED",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "1539 16",
+   "qty": "08",
+   "name": "RIVET, 6,2-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "1539 45",
+   "qty": "01",
+   "name": "PARTIC FILT HARNESS CONN SUPP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "30",
+   "pn": "1525 ET",
+   "qty": "01",
+   "name": "FUEL FEED PIPE, HEATER SUPPLY",
+   "applicable": "AUTOMATIC ADDITIONAL HEATING",
+   "supplier": ""
+  },
+  {
+   "code": "41",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "60",
+   "pn": "1537 89",
+   "qty": "02",
+   "name": "SPACER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6925 P8",
+   "qty": "01",
+   "name": "SCREW RLX, M6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6925 S8",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 10X150-35, Replaced by 3522 68",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6922 54",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "1537 A4",
+   "qty": "02",
+   "name": "SCREW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6923 95",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "air and fuel supply",
+ "title": "FUEL TANK FUEL GAUGE",
+ "refdoc": "D2F115A25A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJhaXIgYW5kIGZ1ZWwgc3VwcGx5IiwiODAiOiJGVUVMIFRBTksgRlVFTCBHQVVHRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTB8fHJlZmRvY3M9PUQyRjExNUEyNUF8fHJlZmRvYz09RDJGMTE1QTI1QXx8c3ViR3JwTmFtZT09RlVFTCBUQU5LIEZVRUwgR0FVR0V8fHN1cHBsaWVyPT0%3D",
+ "img_file": "D2F115A25A_00081686.jpg"
+}

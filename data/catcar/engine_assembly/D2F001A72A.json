@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F001A72A",
+  "Name": "ENGINE",
+  "Date": "23.07.2011",
+  "Application": "REDUCED POWER"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/98/00071498.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "0135 KE",
+   "qty": "01",
+   "name": "DIESEL ENGINE NEW, Position RHL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "0139 SG",
+   "qty": "01",
+   "name": "SERVICE EXCH DIESEL ENGINE, Position RHL",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  }
+ ],
+ "group": "engine assembly",
+ "title": "ENGINE",
+ "refdoc": "D2F001A72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJlbmdpbmUgYXNzZW1ibHkiLCI4MCI6IkVOR0lORSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwNDl8fHJlZmRvY3M9PUQyRjAwMUE3MkF8fHJlZmRvYz09RDJGMDAxQTcyQXx8c3ViR3JwTmFtZT09RU5HSU5FfHxzdXBwbGllcj09",
+ "img_file": "D2F001A72A_00071498.jpg"
+}

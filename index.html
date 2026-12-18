@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>407 2.0 HDi motor atlası</title>
+<meta name="claude:search" content="Peugeot 407 2.0 HDi (DW10BTED4) motorunun dokunarak gezilen 3D atlası. Parmağınla motorun etrafında dönersin, bir parçaya dokununca orijinal PSA parça numarası, ölçüsü ve katalog çizimi açılır; seçtiğin parça dışındakiler X-ray gibi saydamlaşır. Patlatma kaydırıcısı ve motoru yavaşça çalıştıran animasyon var. Koyu atölye görünümlü, Roadster Atlas benzeri etkileşimli motor anatomisi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111317;--panel:rgba(20,23,28,.94);--line:#2b3038;--ink:#eef1f4;--mut:#9aa3ad;--acc:#ff6b4a;--ok:#3ccf8e;--mid:#f2b84b;--rep:#9aa3ad}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button.on{border-color:var(--acc);background:#3a1d17}
+.badge{display:inline-block;padding:1px 9px;border-radius:999px;font-size:13px;font-weight:600;color:#111}
+.b-D{background:var(--ok)}.b-Y{background:var(--mid)}.b-T{background:var(--rep)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#scene{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:18px;pointer-events:none}
+.top{position:fixed;top:10px;left:10px;right:10px;display:flex;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+.top>*{pointer-events:auto}
+.title{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 14px}
+.title b{display:block;font-size:20px;font-weight:700;line-height:1.15}
+.title span{color:var(--mut);font-size:13px}
+.tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+</style>
+<canvas id="scene"></canvas>
+<div id="load">Motor yükleniyor…</div>
+<div class="top">
+  <div class="title"><b>407 2.0 HDi · motor atlası</b><span id="sub">DW10BTED4 (RHR) · v2: motor + turbo, egzoz, EGR, yakıt</span></div>
+  <div class="tools">
+    <button id="bList">Parçalar</button>
+    <button id="bFront">Kaput önü</button>
+    <button id="bXray" class="on">X-ray</button>
+    <button id="bColor">Renkler</button>
+    <button id="bHelp" aria-label="Kaynaklar ve açıklama">?</button>
+  </div>
+</div>
+
+<style>
+.dock{position:fixed;left:10px;right:10px;bottom:10px;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.dock>*{pointer-events:auto}
+.ctrl{align-self:flex-start;display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 10px 6px 6px;max-width:100%}
+.ctrl label{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:14px}
+.ctrl input[type=range]{width:min(240px,40vw);accent-color:var(--acc);height:32px}
+#stat{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums;min-width:12em}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;display:flex;gap:8px;align-items:center;padding:8px 12px}
+.chips i{width:11px;height:11px;border-radius:50%;display:inline-block}
+</style>
+<div class="dock">
+  <div class="ctrl">
+    <button id="bRun">▶ Çalıştır</button>
+    <label>Patlat <input id="rExp" type="range" min="0" max="1" step="0.01" value="0"></label>
+    <span id="stat"></span>
+  </div>
+  <div class="chips" id="chips"></div>
+</div>
+
+<style>
+.sheet{position:fixed;top:78px;bottom:132px;width:min(400px,calc(100% - 20px));background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow-y:auto;padding:14px 16px;display:none;overscroll-behavior:contain}
+.sheet.show{display:block}
+#info{right:10px}#list,#help{left:10px}
+.sheet h2{margin:0 36px 4px 0;font-size:22px;line-height:1.15}
+.sheet .x{position:sticky;float:right;top:0;margin:-6px -8px 0 0;background:none;border:0;font-size:24px;padding:4px 12px}
+.meta{color:var(--mut);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.meta i{width:10px;height:10px;border-radius:50%;display:inline-block}
+dl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:6px 10px;margin:0 0 10px;font-size:15px}
+dt{color:var(--mut)}dd{margin:0}
+.pn{width:100%;border-collapse:collapse;font-size:14px;margin:2px 0 10px}
+.pn td{border-top:1px solid var(--line);padding:5px 6px 5px 0;vertical-align:top}
+.pn td:first-child{white-space:nowrap;font-weight:600}
+.pn small{color:var(--mut)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+figure{margin:0 0 10px;background:#fff;border-radius:12px;overflow:hidden}
+figure img{width:100%;display:block}
+figcaption{background:#1b1f25;color:var(--mut);font-size:13px;padding:6px 10px}
+details{font-size:14px;margin-bottom:8px}summary{cursor:pointer;color:var(--mut);padding:6px 0}
+.src{color:var(--mut);font-size:13px}
+#list input{width:100%;font-size:16px;background:#0c0e11;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:4px 0 8px}
+#list h3{font-size:14px;color:var(--mut);margin:12px 0 4px;display:flex;gap:8px;align-items:center;font-weight:600}
+#list h3 i{width:10px;height:10px;border-radius:50%}
+#list button.it{display:block;width:100%;text-align:left;border:0;border-radius:10px;background:none;padding:9px 10px;min-height:40px}
+#list button.it:hover,#list button.it.on{background:#262b33}
+#list button.it small{color:var(--mut);margin-left:6px}
+.hint{position:fixed;left:50%;top:84px;transform:translateX(-50%);color:var(--mut);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;pointer-events:none;transition:opacity .8s;white-space:nowrap}
+@media (max-width:720px){
+  .sheet{top:auto;left:10px;right:10px;width:auto;bottom:128px;max-height:52%}
+  .title b{font-size:17px}.title span{display:none}
+  .tools button{padding:8px 10px}
+  .hint{white-space:normal;width:86%;text-align:center}
+}
+</style>
+<aside class="sheet" id="info" aria-live="polite"></aside>
+<aside class="sheet" id="list">
+  <button class="x" data-close="list" aria-label="Kapat">×</button>
+  <h2>Parçalar</h2>
+  <input id="q" type="search" placeholder="Ara: ad ya da PSA no (ör. 0816)">
+  <div id="items"></div>
+</aside>
+<aside class="sheet" id="help">
+  <button class="x" data-close="help" aria-label="Kapat">×</button>
+  <h2>Bu model ne kadar gerçek?</h2>
+  <div id="helpBody"></div>
+</aside>
+<div class="hint" id="hint">Tek parmak: döndür · iki parmak: yakınlaş / kaydır · dokun: parça</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

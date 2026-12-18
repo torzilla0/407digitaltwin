@@ -1,0 +1,647 @@
+{
+ "engine_assembly": [
+  {
+   "ref": "D2F001A72A",
+   "title": "ENGINE",
+   "app": "REDUCED POWER",
+   "date": "23.07.2011",
+   "n": 2
+  },
+  {
+   "ref": "D2F001A70A",
+   "title": "ENGINE",
+   "app": "Except REDUCED POWER",
+   "date": "21.02.2012",
+   "n": 2
+  },
+  {
+   "ref": "D2F001B71A",
+   "title": "ENGINE COVER",
+   "app": "Until OPR 10737",
+   "date": "23.07.2011",
+   "n": 2
+  },
+  {
+   "ref": "D2F001B71B",
+   "title": "ENGINE COVER",
+   "app": "Since OPR 10738",
+   "date": "23.07.2011",
+   "n": 2
+  },
+  {
+   "ref": "D2F118A66L",
+   "title": "FIXING POWER UNIT",
+   "app": "BVA4",
+   "date": "23.07.2011",
+   "n": 40
+  },
+  {
+   "ref": "D2F118A66A",
+   "title": "FIXING POWER UNIT",
+   "app": "BVA AM6",
+   "date": "23.07.2011",
+   "n": 42
+  }
+ ],
+ "engine_block": [
+  {
+   "ref": "D2F001C76A",
+   "title": "CYLINDER BLOCK PISTON",
+   "app": "BVA AM6",
+   "date": "23.07.2011",
+   "n": 15
+  },
+  {
+   "ref": "D2F001C73A",
+   "title": "CYLINDER BLOCK PISTON",
+   "app": "Except BVA AM6",
+   "date": "23.07.2011",
+   "n": 16
+  }
+ ],
+ "crankshaft": [
+  {
+   "ref": "D2F005A72L",
+   "title": "CRANKSHAFT PULLEY",
+   "app": "Until OPR 11109",
+   "date": "14.12.2011",
+   "n": 27
+  },
+  {
+   "ref": "D2F005A72M",
+   "title": "CRANKSHAFT PULLEY",
+   "app": "Since OPR 11110",
+   "date": "14.12.2011",
+   "n": 26
+  },
+  {
+   "ref": "D2F005A72A",
+   "title": "CRANKSHAFT PULLEY",
+   "app": "Until OPR 11109",
+   "date": "10.04.2013",
+   "n": 27
+  },
+  {
+   "ref": "D2F005A72B",
+   "title": "CRANKSHAFT PULLEY",
+   "app": "Since OPR 11110",
+   "date": "10.04.2013",
+   "n": 25
+  },
+  {
+   "ref": "D2F006A72A",
+   "title": "ROD JACKET PISTON RINGS",
+   "app": "Until OPR 12025",
+   "date": "11.01.2012",
+   "n": 6
+  },
+  {
+   "ref": "D2F006A72B",
+   "title": "ROD JACKET PISTON RINGS",
+   "app": "Since OPR 12026",
+   "date": "10.01.2012",
+   "n": 6
+  }
+ ],
+ "cylinder_head": [
+  {
+   "ref": "D2F002A72A",
+   "title": "CYLINDER HEAD - COVER",
+   "app": "",
+   "date": "04.06.2013",
+   "n": 20
+  },
+  {
+   "ref": "D2F009A72A",
+   "title": "VALVES GUIDE ROCKER GEAR",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 15
+  }
+ ],
+ "timing_gear": [
+  {
+   "ref": "D2F008A72A",
+   "title": "CAMSHAFT BELT CAMSHAFT GEAR",
+   "app": "",
+   "date": "10.10.2012",
+   "n": 22
+  },
+  {
+   "ref": "D2F003C72A",
+   "title": "GEAR HOUSING - PLUGS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 6
+  }
+ ],
+ "lubrication": [
+  {
+   "ref": "D2F110A72A",
+   "title": "ENGINE OIL PUMP CHAIN BELT SUCTION",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 13
+  },
+  {
+   "ref": "D2F111A33A",
+   "title": "ENGINE OIL SUMP FILTER PROBE",
+   "app": "MOUNTING DELPHI",
+   "date": "14.12.2012",
+   "n": 24
+  },
+  {
+   "ref": "D2F111A32A",
+   "title": "ENGINE OIL SUMP FILTER PROBE",
+   "app": "Except MOUNTING DELPHI",
+   "date": "14.12.2012",
+   "n": 24
+  },
+  {
+   "ref": "D2F111A85A",
+   "title": "OIL FILLER DECANTING UNIT UNIONS",
+   "app": "MOUNTING DELPHI And Until OPR 10723",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F111A84A",
+   "title": "OIL FILLER DECANTING UNIT UNIONS",
+   "app": "Until OPR 10723 Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 10
+  },
+  {
+   "ref": "D2F111A85B",
+   "title": "OIL FILLER DECANTING UNIT UNIONS",
+   "app": "Since OPR 10724",
+   "date": "23.07.2011",
+   "n": 13
+  }
+ ],
+ "cooling_system": [
+  {
+   "ref": "D2F113A73A",
+   "title": "COOLING RADIATOR",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F113A71A",
+   "title": "COOLING RADIATOR",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 4
+  },
+  {
+   "ref": "D2F113E65A",
+   "title": "DURITE HOSE COOLING",
+   "app": "Until OPR 10310",
+   "date": "23.07.2011",
+   "n": 30
+  },
+  {
+   "ref": "D2F113E65B",
+   "title": "DURITE HOSE COOLING",
+   "app": "Since OPR 10311",
+   "date": "23.07.2011",
+   "n": 26
+  },
+  {
+   "ref": "D2F113E67A",
+   "title": "DURITE HOSE COOLING",
+   "app": "BVA4 And Until OPR 10310",
+   "date": "23.07.2011",
+   "n": 40
+  },
+  {
+   "ref": "D2F113E67B",
+   "title": "DURITE HOSE COOLING",
+   "app": "BVA4 And Since OPR 10311 Until OPR 10555",
+   "date": "23.07.2011",
+   "n": 33
+  },
+  {
+   "ref": "D2F113E67C",
+   "title": "DURITE HOSE COOLING",
+   "app": "BVA AM6 And Since OPR 10556",
+   "date": "23.07.2011",
+   "n": 35
+  },
+  {
+   "ref": "D2F112C76A",
+   "title": "ENGINE MOTOR DRIVEN FAN TUBE",
+   "app": "1 ELECTRONIC FAN INTEGRAL CTRL 160W And Until OPR 11054",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F112C76B",
+   "title": "ENGINE MOTOR DRIVEN FAN TUBE",
+   "app": "1 ELECTRONIC FAN INTEGRAL CTRL 160W And Since OPR 11055",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F112C75A",
+   "title": "ENGINE MOTOR DRIVEN FAN TUBE",
+   "app": "1 ELECTRONIC FAN INTEGRAL CTRL 150W And Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F112C75B",
+   "title": "ENGINE MOTOR DRIVEN FAN TUBE",
+   "app": "1 ELECTRONIC FAN INTEGRAL CTRL 150W And Since OPR 10920",
+   "date": "23.07.2011",
+   "n": 7
+  },
+  {
+   "ref": "D2F113G72A",
+   "title": "EXPANSN CHAMBER WATER PIPING",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F113E95A",
+   "title": "OUTLET TANK SWITCH PROBE",
+   "app": "Until OPR 10310",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F113E95B",
+   "title": "OUTLET TANK SWITCH PROBE",
+   "app": "Since OPR 10311",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F112A72A",
+   "title": "WATER PUMP GASKET WATER OUTL TANK",
+   "app": "",
+   "date": "07.12.2011",
+   "n": 10
+  },
+  {
+   "ref": "D2F667T01A",
+   "title": "WATER REHEATER",
+   "app": "AUTOMATIC ADDITIONAL HEATING",
+   "date": "10.10.2011",
+   "n": 26
+  },
+  {
+   "ref": "D2F667T05B",
+   "title": "WATER REHEATER",
+   "app": "DIESEL FUEL And PASS COMP PROGRAMMABLE ADDITIONAL HEATING And Since OPR 12047",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F667T05A",
+   "title": "WATER REHEATER",
+   "app": "DIESEL FUEL And PROGRAMMABLE AUTOMATIC ADDITIONAL Or DIESEL FUEL And PASS COMP PROGRAMMABLE ADDITIONAL HEATING",
+   "date": "23.07.2011",
+   "n": 27
+  }
+ ],
+ "air_and_fuel_supply": [
+  {
+   "ref": "D2F116A01A",
+   "title": "ACCELERATOR PEDAL",
+   "app": "LEFT HAND DRIVE",
+   "date": "21.02.2012",
+   "n": 11
+  },
+  {
+   "ref": "D2F116A05A",
+   "title": "ACCELERATOR PEDAL",
+   "app": "RIGHT HAND DRIVE And Until OPR 11556",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F116A05B",
+   "title": "ACCELERATOR PEDAL",
+   "app": "RIGHT HAND DRIVE And Since OPR 11557",
+   "date": "21.02.2012",
+   "n": 10
+  },
+  {
+   "ref": "D2F114G76A",
+   "title": "AIR FILTER AIR HOSE AIR RESONATOR",
+   "app": "MOUNTING DELPHI",
+   "date": "07.12.2011",
+   "n": 17
+  },
+  {
+   "ref": "D2F114G75A",
+   "title": "AIR FILTER AIR HOSE AIR RESONATOR",
+   "app": "Except MOUNTING DELPHI",
+   "date": "07.12.2011",
+   "n": 16
+  },
+  {
+   "ref": "D2F115D01A",
+   "title": "FUEL FLAP TANK FILLER CAP",
+   "app": "",
+   "date": "21.02.2012",
+   "n": 4
+  },
+  {
+   "ref": "D2F115A15A",
+   "title": "FUEL TANK FUEL GAUGE",
+   "app": "WITHOUT PARTICLE FILTER",
+   "date": "21.02.2012",
+   "n": 15
+  },
+  {
+   "ref": "D2F115A25A",
+   "title": "FUEL TANK FUEL GAUGE",
+   "app": "PARTICLE FILTER",
+   "date": "23.07.2011",
+   "n": 26
+  },
+  {
+   "ref": "D2F119G72F",
+   "title": "INJ CALCULATOR SENSOR",
+   "app": "MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 39
+  },
+  {
+   "ref": "D2F119G72A",
+   "title": "INJ CALCULATOR SENSOR",
+   "app": "Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 35
+  },
+  {
+   "ref": "D2F119G73A",
+   "title": "INJ CALCULATOR SENSOR",
+   "app": "BVA4",
+   "date": "23.07.2011",
+   "n": 32
+  },
+  {
+   "ref": "D2F119G73C",
+   "title": "INJ CALCULATOR SENSOR",
+   "app": "BVA AM6",
+   "date": "23.07.2011",
+   "n": 37
+  },
+  {
+   "ref": "D2F114N32T",
+   "title": "INJECTION PUMP BRACKET",
+   "app": "MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F114N32N",
+   "title": "INJECTION PUMP BRACKET",
+   "app": "Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 4
+  },
+  {
+   "ref": "D2F114N36A",
+   "title": "INJECTION PUMP DETAIL ELECTRO VALVE",
+   "app": "MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 3
+  },
+  {
+   "ref": "D2F114N35H",
+   "title": "INJECTION PUMP DETAIL ELECTRO VALVE",
+   "app": "Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 1
+  },
+  {
+   "ref": "D2F114N87F",
+   "title": "PIPE SET INJECTOR",
+   "app": "MOUNTING DELPHI",
+   "date": "28.02.2012",
+   "n": 22
+  },
+  {
+   "ref": "D2F114N87C",
+   "title": "PIPE SET INJECTOR",
+   "app": "Since OPR 10253 Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 30
+  },
+  {
+   "ref": "D2F114N87K",
+   "title": "PIPE SET INJECTOR",
+   "app": "BVA4",
+   "date": "23.07.2011",
+   "n": 32
+  },
+  {
+   "ref": "D2F114N87L",
+   "title": "PIPE SET INJECTOR",
+   "app": "BVA AM6",
+   "date": "23.07.2011",
+   "n": 32
+  },
+  {
+   "ref": "D2F114N87A",
+   "title": "PIPE SET INJECTOR",
+   "app": "Until OPR 10252",
+   "date": "23.07.2011",
+   "n": 28
+  },
+  {
+   "ref": "D2F115E70A",
+   "title": "SECURING PIPING FUEL FILTER",
+   "app": "SIEMENS ASSEMBLY",
+   "date": "23.07.2011",
+   "n": 18
+  },
+  {
+   "ref": "D2F119A60A",
+   "title": "STRAINER FILTER PRIMING PUMP",
+   "app": "",
+   "date": "01.06.2012",
+   "n": 13
+  }
+ ],
+ "exhaust": [
+  {
+   "ref": "D2F117H60A",
+   "title": "EXHAUST SYSTEM HEAT SHIELD",
+   "app": "Until OPR 11311",
+   "date": "23.07.2011",
+   "n": 19
+  },
+  {
+   "ref": "D2F117H60B",
+   "title": "EXHAUST SYSTEM HEAT SHIELD",
+   "app": "Since OPR 11312 Until OPR 11682",
+   "date": "23.07.2011",
+   "n": 11
+  },
+  {
+   "ref": "D2F117H60E",
+   "title": "EXHAUST SYSTEM HEAT SHIELD",
+   "app": "Since OPR 11704",
+   "date": "23.07.2011",
+   "n": 11
+  },
+  {
+   "ref": "D2F117A70A",
+   "title": "FRONT CATALYTIC EXHAUST MANIFOLD",
+   "app": "Until OPR 10310",
+   "date": "15.02.2013",
+   "n": 30
+  },
+  {
+   "ref": "D2F117A70B",
+   "title": "FRONT CATALYTIC EXHAUST MANIFOLD",
+   "app": "Since OPR 10311 Until OPR 10919",
+   "date": "15.02.2013",
+   "n": 28
+  },
+  {
+   "ref": "D2F117A70C",
+   "title": "FRONT CATALYTIC EXHAUST MANIFOLD",
+   "app": "Since OPR 10920 Until OPR 11311",
+   "date": "15.02.2013",
+   "n": 31
+  },
+  {
+   "ref": "D2F117A70D",
+   "title": "FRONT CATALYTIC EXHAUST MANIFOLD",
+   "app": "Since OPR 11312 Until OPR 11711",
+   "date": "30.09.2011",
+   "n": 31
+  },
+  {
+   "ref": "D2F117E70A",
+   "title": "INTERMEDIATE AND REAR EXHAUST",
+   "app": "Until OPR 10247",
+   "date": "03.08.2011",
+   "n": 11
+  }
+ ],
+ "emission_control": [
+  {
+   "ref": "D2F116J86A",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "MOUNTING DELPHI And Until OPR 10765",
+   "date": "23.07.2011",
+   "n": 33
+  },
+  {
+   "ref": "D2F116J86B",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "MOUNTING DELPHI And Since OPR 10766 Until OPR 10779",
+   "date": "23.07.2011",
+   "n": 33
+  },
+  {
+   "ref": "D2F116J86C",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "MOUNTING DELPHI And Since OPR 10780",
+   "date": "21.02.2012",
+   "n": 36
+  },
+  {
+   "ref": "D2F116J85A",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "Except MOUNTING DELPHI",
+   "date": "23.07.2011",
+   "n": 36
+  },
+  {
+   "ref": "D2F116J87A",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "BVA4",
+   "date": "23.07.2011",
+   "n": 32
+  },
+  {
+   "ref": "D2F116J87D",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "BVA AM6 And Until OPR 10702",
+   "date": "07.03.2013",
+   "n": 32
+  },
+  {
+   "ref": "D2F116J87E",
+   "title": "GAS RECYCLING CIRCUIT",
+   "app": "BVA AM6 And Since OPR 10703",
+   "date": "08.08.2012",
+   "n": 34
+  },
+  {
+   "ref": "D2F116J55A",
+   "title": "REGULATOR BOX EXH TEMP PROBE",
+   "app": "Until OPR 10191",
+   "date": "23.07.2011",
+   "n": 16
+  },
+  {
+   "ref": "D2F116J55B",
+   "title": "REGULATOR BOX EXH TEMP PROBE",
+   "app": "Since OPR 10192 Until OPR 10947",
+   "date": "23.07.2011",
+   "n": 12
+  },
+  {
+   "ref": "D2F116J55C",
+   "title": "REGULATOR BOX EXH TEMP PROBE",
+   "app": "Since OPR 10948",
+   "date": "23.07.2011",
+   "n": 18
+  }
+ ],
+ "turbocharging": [
+  {
+   "ref": "D2F003L36A",
+   "title": "AIR AIR DISTRIBUTION CHAMBER",
+   "app": "Until OPR 11283",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F003L36B",
+   "title": "AIR AIR DISTRIBUTION CHAMBER",
+   "app": "Since OPR 11284",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F003L66A",
+   "title": "TURBO AIR PIPING",
+   "app": "",
+   "date": "06.01.2012",
+   "n": 15
+  },
+  {
+   "ref": "D2F003L65A",
+   "title": "TURBO AIR PIPING",
+   "app": "MOUNTING DELPHI",
+   "date": "06.01.2012",
+   "n": 14
+  },
+  {
+   "ref": "D2F003L64A",
+   "title": "TURBO AIR PIPING",
+   "app": "Except MOUNTING DELPHI",
+   "date": "06.01.2012",
+   "n": 18
+  },
+  {
+   "ref": "D2F003L16A",
+   "title": "TURBO CHARGER OIL RETURN HOSE",
+   "app": "",
+   "date": "21.08.2013",
+   "n": 24
+  }
+ ]
+}

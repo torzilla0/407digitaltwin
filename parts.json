@@ -1,0 +1,6119 @@
+{
+ "surum": "v2 · ikinci dalga (turbo, egzoz, EGR, yakıt)",
+ "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
+ "varsayim": "Üretim tarihi (OPR) bilinmiyor; 2004 sonu varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
+ "sistemler": [
+  {
+   "id": "govde",
+   "ad": "Motor gövdesi",
+   "renk": "#9aa6b2"
+  },
+  {
+   "id": "krank",
+   "ad": "Krank mekanizması",
+   "renk": "#d98c3f"
+  },
+  {
+   "id": "supap",
+   "ad": "Supap mekanizması",
+   "renk": "#e0b23c"
+  },
+  {
+   "id": "triger",
+   "ad": "Triger",
+   "renk": "#a58be0"
+  },
+  {
+   "id": "sogutma",
+   "ad": "Soğutma",
+   "renk": "#3fc1c9"
+  },
+  {
+   "id": "hava",
+   "ad": "Hava ve turbo",
+   "renk": "#4da3ff"
+  },
+  {
+   "id": "egzoz",
+   "ad": "Egzoz ve FAP",
+   "renk": "#e0605a"
+  },
+  {
+   "id": "egr",
+   "ad": "EGR",
+   "renk": "#d77fd0"
+  },
+  {
+   "id": "yakit",
+   "ad": "Yakıt sistemi",
+   "renk": "#9bd35a"
+  },
+  {
+   "id": "civata",
+   "ad": "Cıvatalar",
+   "renk": "#c8ced6"
+  }
+ ],
+ "parcalar": [
+  {
+   "id": "blok",
+   "ad": "Silindir bloğu",
+   "sistem": "govde",
+   "ref": "D2F001C73A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0130 Z1",
+     "qty": "01",
+     "name": "CYLINDER BLOCK NEW+PISTONS",
+     "applicable": "Until OPR 10534",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0130 CE",
+     "qty": "01",
+     "name": "CYLINDER BLOCK NEW+PISTONS",
+     "applicable": "Since OPR 10535",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Çap 85 · strok 88 · silindir aralığı 93 mm · krank ekseninden tablaya ≈ 235 mm",
+   "guven": "Y",
+   "not": "Dökme demir. Pistonlarla birlikte yenisi gelir. Dış hatlar çizimden, yükseklik biyel boyu + strok + piston yüksekliğinden türetildi.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F001C73A; çap/strok: mymotorlist.com; aralık: PSA DW10 eğitim dokümanı",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kepler",
+   "ad": "Ana yatak kepleri (5)",
+   "sistem": "govde",
+   "ref": "D2F001C73A",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Krank ana muylusunu alttan saran 5 kep",
+   "guven": "T",
+   "not": "Çizimde \"C\" harfiyle gösteriliyor; bloktan ayrı satılmıyor (A + B + C = 01).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F001C73A",
+   "patlat": [
+    0,
+    -0.09,
+    0
+   ],
+   "adet": "5"
+  },
+  {
+   "id": "karter",
+   "ad": "Yağ karteri",
+   "sistem": "govde",
+   "ref": "D2F111A32A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0301 Q3",
+     "qty": "01",
+     "name": "ENGINE OIL SUMP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0311 38",
+     "qty": "01",
+     "name": "ENGINE OIL DRAIN PLUG, M14X125",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Yağ kapasitesi 5,25 L (filtre dahil)",
+   "guven": "T",
+   "not": "Derin haznesi şanzıman tarafına yakın. Boşaltma tapası M14×1,25.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F111A32A",
+   "patlat": [
+    0,
+    -0.3,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kafa",
+   "ad": "Silindir kapağı",
+   "sistem": "govde",
+   "ref": "D2F002A72A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0200 EF",
+     "qty": "01",
+     "name": "CYLINDER-HEAD, (CYLINDER HEAD SUPPLIED WITH VALVES)",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Yükseklik 134 mm (blok yüzeyinden eksantrik yatak gövdesine)",
+   "guven": "D",
+   "not": "Alüminyum, 16 supaplı. Supaplarla birlikte gelir. Egzoz kanalları arkada (torpido tarafı).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A; yükseklik: Revue Technique DW10BTED4",
+   "patlat": [
+    0,
+    0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "conta",
+   "ad": "Silindir kapağı contası",
+   "sistem": "govde",
+   "ref": "D2F002A72A",
+   "cagri": [
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "0209 AV",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,25",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AW",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,30",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AX",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,35",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AY",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,40",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kalınlık 1,25 / 1,30 / 1,35 / 1,40 mm",
+   "guven": "D",
+   "not": "Kalınlık, pistonların bloktan ne kadar taştığına göre seçilir (contadaki çentik sayısı).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
+   "patlat": [
+    0,
+    0.05,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kamyatagi",
+   "ad": "Eksantrik yatak gövdesi",
+   "sistem": "govde",
+   "ref": "D2F002A72A",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Eksantrik millerini üstten tutan gövde",
+   "guven": "T",
+   "not": "Çizimde \"B\". Silindir kapağıyla birlikte gelir (A + B = 01).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
+   "patlat": [
+    0,
+    0.26,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kapak",
+   "ad": "Üst kapak (emme odası dahil)",
+   "sistem": "govde",
+   "ref": "D2F002A72A",
+   "cagri": [
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "0248 Q6",
+     "qty": "01",
+     "name": "CYLINDER-HEAD COVER, + 0137 69 (01)",
+     "applicable": "Until MOTEUR 4000218",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0248 Q6",
+     "qty": "01",
+     "name": "CYLINDER-HEAD COVER",
+     "applicable": "Since MOTEUR 4000219",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Bu motorda emme manifoldu üst kapağın içine entegre.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
+   "patlat": [
+    0,
+    0.33,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "motorkapagi",
+   "ad": "Motor üst koruma kapağı",
+   "sistem": "govde",
+   "ref": "D2F001B71A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0137 69",
+     "qty": "01",
+     "name": "ENGINE COVER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0137 93",
+     "qty": "04",
+     "name": "DAMPER",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Kaputu açınca gördüğün \"HDi\" yazılı plastik kapak; 4 lastik takozla oturur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F001B71A",
+   "patlat": [
+    0,
+    0.42,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "krank",
+   "ad": "Krank mili",
+   "sistem": "krank",
+   "ref": "D2F005A72L",
+   "cagri": [
+    "01",
+    "03",
+    "04",
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0501 K7",
+     "qty": "01",
+     "name": "ENGINE CRANKSHAFT, + 0117 79 (2) + 0606 Q5 (1) + 6976 06 (1) + 6976 14 (1)",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0113 Q6",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-SUP- EP 1,853, BLACK, GROOVE -FM-, Replaced by 0113 Z1",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "04",
+     "pn": "0113 Q8",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,837, BLUE, SMOOTH -FM-",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "04",
+     "pn": "0113 R0",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,845, BLACK, SMOOTH -FM-",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "04",
+     "pn": "0113 R2",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,853, GREEN, SMOOTH -FM-",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "04",
+     "pn": "0113 R4",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,861, RED, SMOOTH -FM-",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "04",
+     "pn": "0113 R6",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,869, YELLOW, SMOOTH -FM-",
+     "applicable": "",
+     "supplier": "- -"
+    },
+    {
+     "code": "05",
+     "pn": "0118 G2",
+     "qty": "02",
+     "name": "CRANKSHAFT THRUST BEARING, CN EP 2,28",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Strok 88 mm (muylu kaçıklığı 44) · 5 ana muylu · ana muylu ≈ Ø60, biyel muylusu ≈ Ø50",
+   "guven": "Y",
+   "not": "Muylu çapları biyel/yatak takımı ölçülerinden çıkarıldı. Yatak zarfları renk sınıflı (mavi/siyah/yeşil/kırmızı/sarı).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F005A72L",
+   "patlat": [
+    0,
+    -0.16,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "pistonlar",
+   "ad": "Pistonlar (4)",
+   "sistem": "krank",
+   "ref": "D2F006A72A",
+   "cagri": [
+    "03",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "0628 R1",
+     "qty": "01",
+     "name": "SET OF 4 ASSEMBLY PISTON, CN, Replaced by 0628 S9",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "0630 19",
+     "qty": "08",
+     "name": "ENGINE PISTON-PIN SNAP-RING",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø85 · yanma çanağı pistonun içinde",
+   "guven": "Y",
+   "not": "Takım halinde (4 piston + pim + segman). Piston yüksekliği ve çanak derinliği temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F006A72A",
+   "patlat": [
+    0,
+    0.16,
+    0
+   ],
+   "adet": "4"
+  },
+  {
+   "id": "segmanlar",
+   "ad": "Segmanlar (3 × 4)",
+   "sistem": "krank",
+   "ref": "D2F006A72A",
+   "cagri": [
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "04",
+     "pn": "0640 Q8",
+     "qty": "01",
+     "name": "SET OF 3 PISTON RING, CN DIAM 85",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø85 · her pistonda 3 segman",
+   "guven": "D",
+   "not": "",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F006A72A",
+   "patlat": [
+    0,
+    0.2,
+    0
+   ],
+   "adet": "12"
+  },
+  {
+   "id": "biyeller",
+   "ad": "Biyeller (4)",
+   "sistem": "krank",
+   "ref": "D2F006A72A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0603 90",
+     "qty": "01",
+     "name": "SET OF 4 ENGINE CONNECTING ROD, DIAM 60X50",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0606 Q5",
+     "qty": "01",
+     "name": "SET 8 1/2 CONNECTG BEARING, CN DIAM 54 EP 1,833",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Merkezler arası 145 mm · büyük uç yatak yuvası Ø54",
+   "guven": "D",
+   "not": "Kep ayrılma çizgisi büyük ucun ortasından geçer.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F006A72A; boy: PSA DW10 eğitim dokümanı",
+   "patlat": [
+    0,
+    0.06,
+    0
+   ],
+   "adet": "4"
+  },
+  {
+   "id": "krankdisli",
+   "ad": "Krank triger dişlisi (21 diş)",
+   "sistem": "krank",
+   "ref": "D2F005A72L",
+   "cagri": [
+    "19"
+   ],
+   "satirlar": [
+    {
+     "code": "19",
+     "pn": "0513 A9",
+     "qty": "01",
+     "name": "ENGINE TIMING PINION, DIA62X70 EP28,5 21DT",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø62 × 70 · 21 diş · 28,5 mm genişlik",
+   "guven": "D",
+   "not": "Triger kayışını süren dişli.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F005A72L",
+   "patlat": [
+    -0.1,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "hedef",
+   "ad": "Krank göbeği / devir sensörü hedefi",
+   "sistem": "krank",
+   "ref": "D2F005A72L",
+   "cagri": [
+    "23"
+   ],
+   "satirlar": [
+    {
+     "code": "23",
+     "pn": "0515 Q9",
+     "qty": "01",
+     "name": "CRANK DAMPER PULLEY HUB, DIAM 100X30 EP 16,13",
+     "applicable": "Until OPR 10912",
+     "supplier": ""
+    },
+    {
+     "code": "23",
+     "pn": "0515 T7",
+     "qty": "01",
+     "name": "IGNITION DETECTOR TARGET, DIAM 100X30-EP 9,80",
+     "applicable": "Since OPR 10913",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø100 × 30",
+   "guven": "D",
+   "not": "Krank konum sensörü bu dişli halkayı okur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F005A72L",
+   "patlat": [
+    -0.14,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kasnak",
+   "ad": "Krank kasnağı (titreşim sönümleyici)",
+   "sistem": "krank",
+   "ref": "D2F005A72L",
+   "cagri": [
+    "15",
+    "16",
+    "17"
+   ],
+   "satirlar": [
+    {
+     "code": "15",
+     "pn": "0515 V9",
+     "qty": "01",
+     "name": "SINGLE DAMPING PULLEY, + UP TO O 10912 0515 T7 (1)",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "0516 A6",
+     "qty": "01",
+     "name": "PULLEY WASHER, DIAM 14X40 EP 8",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "17",
+     "pn": "0516 60",
+     "qty": "01",
+     "name": "CRANKSHAFT PULLEY SCREW, M14X150-70",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kayış: 6PK 1217 mm (V kayışı, aksesuar)",
+   "guven": "T",
+   "not": "Alternatör, klima ve direksiyon pompasını süren V kayışının kasnağı. Cıvata M14×1,5 – 70 mm.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F005A72L",
+   "patlat": [
+    -0.2,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "flexplate",
+   "ad": "Tahrik plakası (otomatik şanzıman)",
+   "sistem": "krank",
+   "ref": "D2F005A72L",
+   "cagri": [
+    "11",
+    "13"
+   ],
+   "satirlar": [
+    {
+     "code": "11",
+     "pn": "0532 R1",
+     "qty": "01",
+     "name": "FLYWHEEL NEW, SEE A",
+     "applicable": "HP AUTOMATIC GEARBOX",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "0532 R2",
+     "qty": "01",
+     "name": "FLYWHEEL NEW, SEE A",
+     "applicable": "Auto gearbox AM6",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "0537 40",
+     "qty": "08",
+     "name": "FLYWHEEL SCREW, M9X100-22",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø ≈ 290 mm (tahmini) · 8 cıvata M9×1,0",
+   "guven": "Y",
+   "not": "Otomatik şanzımanlı araçta volan yerine bu ince plaka var; marş dişlisi üzerinde.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F005A72L",
+   "patlat": [
+    0.14,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kamlar",
+   "ad": "Eksantrik milleri (emme + egzoz)",
+   "sistem": "supap",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "08",
+    "09",
+    "10"
+   ],
+   "satirlar": [
+    {
+     "code": "08",
+     "pn": "0801 AC",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "0801 AE",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "0807 28",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT SEAL, 27X47X7",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Her milde 8 kam · keçe 27×47×7",
+   "guven": "T",
+   "not": "Kayış egzoz milini çevirir, emme mili zincirle egzozdan döner (hangi milin kayışlı olduğu temsili).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    0,
+    0.21,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "emmesupap",
+   "ad": "Emme supapları (8)",
+   "sistem": "supap",
+   "ref": "D2F009A72A",
+   "cagri": [
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "05",
+     "pn": "0948 A3",
+     "qty": "08",
+     "name": "INTAKE VALVE, DIAM 5,97X30-LG 105",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Tabla Ø30 · sap Ø5,97 · boy 105 mm",
+   "guven": "D",
+   "not": "Ön tarafta (araç önü).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F009A72A",
+   "patlat": [
+    0,
+    0.13,
+    0.03
+   ],
+   "adet": "8"
+  },
+  {
+   "id": "egzozsupap",
+   "ad": "Egzoz supapları (8)",
+   "sistem": "supap",
+   "ref": "D2F009A72A",
+   "cagri": [
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "06",
+     "pn": "0949 A3",
+     "qty": "08",
+     "name": "EXHAUST VALVE, 5,92X25 - LONG 105, Replaced by 0949 F1",
+     "applicable": "Until OPR 11865",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "0949 F1",
+     "qty": "08",
+     "name": "EXHAUST VALVE, DIAM 5,92-25 LONG105",
+     "applicable": "Since OPR 11866",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Tabla Ø25 · sap Ø5,92 · boy 105 mm",
+   "guven": "D",
+   "not": "Arka tarafta (torpido tarafı).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F009A72A",
+   "patlat": [
+    0,
+    0.13,
+    -0.03
+   ],
+   "adet": "8"
+  },
+  {
+   "id": "yaylar",
+   "ad": "Supap yayları ve tablaları (16)",
+   "sistem": "supap",
+   "ref": "D2F009A72A",
+   "cagri": [
+    "08",
+    "09",
+    "10",
+    "11"
+   ],
+   "satirlar": [
+    {
+     "code": "08",
+     "pn": "0952 93",
+     "qty": "16",
+     "name": "VALVE SPRING, DIAM 20,6",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "0951 44",
+     "qty": "16",
+     "name": "VALVE SPRING RETAINER, DIAM 21,1X13,6",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "0950 18",
+     "qty": "32",
+     "name": "VALVE HALF-CONE, DIAM 6X8,5 HT 5",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "0956 48",
+     "qty": "16",
+     "name": "ENGINE VALVE STEM SEAL, DIAM 10X20 - H 21,5",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Yay Ø20,6 · tabla Ø21,1",
+   "guven": "D",
+   "not": "Konik tırnak, tabla ve sap keçesiyle birlikte.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F009A72A",
+   "patlat": [
+    0,
+    0.16,
+    0
+   ],
+   "adet": "16"
+  },
+  {
+   "id": "kulbutor",
+   "ad": "Makaralı parmak külbütörler (16)",
+   "sistem": "supap",
+   "ref": "D2F009A72A",
+   "cagri": [
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "0903 69",
+     "qty": "16",
+     "name": "LEVER, LG 17,5X58,7",
+     "applicable": "Until OPR 11108",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0903 J4",
+     "qty": "16",
+     "name": "LEVER, LG 17,5X58,7",
+     "applicable": "Since OPR 11109 Until OPR 12074",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0903 H4",
+     "qty": "16",
+     "name": "LEVER",
+     "applicable": "Since OPR 12075",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0910 37",
+     "qty": "16",
+     "name": "LEVER FIXING YOKE, 15,5X10,5",
+     "applicable": "Until OPR 11108",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0910 39",
+     "qty": "16",
+     "name": "LEVER FIXING YOKE, LARG 10,5",
+     "applicable": "Since OPR 11109",
+     "supplier": ""
+    }
+   ],
+   "olcu": "17,5 × 58,7 mm",
+   "guven": "D",
+   "not": "Kam, külbütörün ortasındaki makaraya basar; külbütör supabı iter.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F009A72A",
+   "patlat": [
+    0,
+    0.18,
+    0
+   ],
+   "adet": "16"
+  },
+  {
+   "id": "itici",
+   "ad": "Hidrolik boşluk ayarlayıcılar (16)",
+   "sistem": "supap",
+   "ref": "D2F009A72A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0942 49",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 32,85",
+     "applicable": "Until OPR 11108",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0942 G1",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 33,85",
+     "applicable": "Since OPR 11109 Until OPR 12074",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0942 88",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT",
+     "applicable": "Since OPR 12075",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø12 × 32,85 mm",
+   "guven": "D",
+   "not": "Supap boşluğunu yağ basıncıyla sıfırlar; ayar gerektirmez.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F009A72A",
+   "patlat": [
+    0,
+    0.18,
+    0
+   ],
+   "adet": "16"
+  },
+  {
+   "id": "kamzincir",
+   "ad": "Eksantrikler arası zincir",
+   "sistem": "supap",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "03",
+    "06",
+    "07"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "0816 F6",
+     "qty": "01",
+     "name": "TIMING CHAIN",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "0849 22",
+     "qty": "01",
+     "name": "TIMING TENSIONER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "0829 94",
+     "qty": "01",
+     "name": "ENGINE TIMING PAD, 17X60",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Kapağın içinde, triger tarafında; egzoz milinden emme milini çevirir.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    -0.05,
+    0.21,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kayis",
+   "ad": "Triger kayışı (116 diş)",
+   "sistem": "triger",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "02",
+    "13"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "0816 G3",
+     "qty": "01",
+     "name": "TIMING BELT, 116 DENTS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "E117128",
+     "qty": "01",
+     "name": "EM:TIMING BELT PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "0831 T5",
+     "qty": "01",
+     "name": "DISTRIBUTION MOTOR KIT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "E118376",
+     "qty": "01",
+     "name": "EM:TIMING KIT PSA, Replaced by E118430",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "116 diş · 25,4 mm genişlik · hatve 9,525 mm (türetilmiş)",
+   "guven": "D",
+   "not": "Değişim seti: 0831 T5 (Dayco KTB455). Kayışın güzergâhı temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    -0.12,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kamdisli",
+   "ad": "Eksantrik dişlisi (42 diş)",
+   "sistem": "triger",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "01",
+    "11",
+    "12"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0805 E7",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT GEAR, 42 DTS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "0205 14",
+     "qty": "01",
+     "name": "PLAIN WASHER, 11,5X24-3",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "0806 50",
+     "qty": "01",
+     "name": "CAMSHAFT PULLEY SCREW, H EMB M10X150-40",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "42 diş · hatve çapı ≈ 127 mm (türetilmiş)",
+   "guven": "D",
+   "not": "Krank dişlisinin tam 2 katı diş: eksantrik yarı devirde döner.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    -0.1,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "gergi",
+   "ad": "Gergi makarası",
+   "sistem": "triger",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "04",
+    "15",
+    "16"
+   ],
+   "satirlar": [
+    {
+     "code": "04",
+     "pn": "0829 A4",
+     "qty": "01",
+     "name": "TIMING TENSION ROLLER, DIAM 60",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "1803 E8",
+     "qty": "01",
+     "name": "SHAFT SCREW, LEFT, H EMB M10X125-67AC10",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "2104 10",
+     "qty": "01",
+     "name": "PIN, 9,2 X 11,027 - 14",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø60",
+   "guven": "D",
+   "not": "Kayış gerginliğini otomatik ayarlar. Konumu temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    -0.1,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "avara",
+   "ad": "Avara makarası",
+   "sistem": "triger",
+   "ref": "D2F008A72A",
+   "cagri": [
+    "05",
+    "70"
+   ],
+   "satirlar": [
+    {
+     "code": "05",
+     "pn": "0830 51",
+     "qty": "01",
+     "name": "RETRACTOR ROLLER, DIAM 60",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 84",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 8X125-55, Replaced by 6925 W5",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø60",
+   "guven": "D",
+   "not": "Kayışı yönlendirir. Konumu temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F008A72A",
+   "patlat": [
+    -0.1,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "pompadisli",
+   "ad": "Yakıt pompası dişlisi",
+   "sistem": "triger",
+   "ref": "",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yüksek basınç pompasını triger kayışı çevirir (pompa: Yakıt sistemi).",
+   "kaynak": "Temsili; diş sayısı ve konum çizimden yorumlandı.",
+   "patlat": [
+    -0.1,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kapaklar",
+   "ad": "Triger kapakları (üst, alt, arka)",
+   "sistem": "triger",
+   "ref": "D2F003C72A",
+   "cagri": [
+    "01",
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0320 V8",
+     "qty": "01",
+     "name": "BELT PROTECTOR, SUP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0320 V9",
+     "qty": "01",
+     "name": "BELT PROTECTOR, AR",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0320 Z8",
+     "qty": "01",
+     "name": "BELT PROTECTOR, INF",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Plastik koruma kapakları. Şekil kayış güzergâhından üretildi.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003C72A",
+   "patlat": [
+    -0.18,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "supompasi",
+   "ad": "Su pompası",
+   "sistem": "sogutma",
+   "ref": "D2F112A72A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1201 E8",
+     "qty": "01",
+     "name": "WATER PUMP, DIAM 75, WITHOUT ASBESTOS, Replaced by 16094021 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E111673",
+     "qty": "01",
+     "name": "EM:COOLANT PUMP PSA, Replaced by 16093144 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "VWP783",
+     "qty": "01",
+     "name": "M:COOLANT PUMP PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1206 F0",
+     "qty": "01",
+     "name": "WATER PUMP GASKET",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Pervane Ø75",
+   "guven": "D",
+   "not": "Triger kayışıyla döner; kayış değişiminde birlikte değiştirilmesi önerilir (set 16095254 80).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F112A72A",
+   "patlat": [
+    -0.08,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "turbo",
+   "ad": "Turbo (Garrett GT1749V, değişken geometrili)",
+   "sistem": "hava",
+   "ref": "D2F003L16A",
+   "cagri": [
+    "01",
+    "08"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0375 K8",
+     "qty": "01",
+     "name": "TURBO CHARGER NEW",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0375 K9",
+     "qty": "01",
+     "name": "TURBO CHARGER EXCHANGE",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0375 K9",
+     "qty": "01",
+     "name": "TURBO CHARGER EXCHANGE",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "0375 P0",
+     "qty": "01",
+     "name": "CONTROL CAPSULE TURBO KIT",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kompresör ve türbin gövdesi ölçüsü yayımlanmamış (temsili)",
+   "guven": "T",
+   "not": "Değişken kanatçıklarını vakum kapsülü (08) ayarlar. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L16A; Garrett numarası: winparts.co.uk, opisto.fr",
+   "patlat": [
+    0,
+    -0.05,
+    -0.3
+   ],
+   "adet": ""
+  },
+  {
+   "id": "turboyag",
+   "ad": "Turbo yağ besleme ve dönüş boruları",
+   "sistem": "hava",
+   "ref": "D2F003L16A",
+   "cagri": [
+    "03",
+    "04",
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "0379 44",
+     "qty": "01",
+     "name": "TURBO LUBRICATION PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "0379 45",
+     "qty": "01",
+     "name": "TURBO OIL RETURN PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "0381 25",
+     "qty": "01",
+     "name": "OIL RETURN HOSE",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Turbo milini bloktan gelen motor yağı yağlar ve soğutur; yağ karterine geri döner.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L16A",
+   "patlat": [
+    0,
+    -0.05,
+    -0.3
+   ],
+   "adet": ""
+  },
+  {
+   "id": "havakutusu",
+   "ad": "Hava filtresi kutusu",
+   "sistem": "hava",
+   "ref": "D2F114G75A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1427 K4",
+     "qty": "01",
+     "name": "DRY TYPE AIR FILTER",
+     "applicable": "NORMAL ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1427 K5",
+     "qty": "01",
+     "name": "DRY TYPE AIR FILTER, Replaced by 1427 K4",
+     "applicable": "DUSTY ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1444 EH",
+     "qty": "01",
+     "name": "AIR FILTER, Replaced by 1444 XF",
+     "applicable": "NORMAL ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1444 EJ",
+     "qty": "01",
+     "name": "AIR FILTER, Replaced by 1444 XF",
+     "applicable": "DUSTY ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "E147223",
+     "qty": "01",
+     "name": "EM:AIR FILTER ELEMENT PSA",
+     "applicable": "NORMAL ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "VFA 105 2",
+     "qty": "01",
+     "name": "M:AIR FILTER PSA",
+     "applicable": "NORMAL ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "E147224",
+     "qty": "01",
+     "name": "EM:AIR FILTER ELEMENT PSA",
+     "applicable": "DUSTY ATMOSPHERE",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1440 58",
+     "qty": "01",
+     "name": "AIR INTAKE PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "1436 E6",
+     "qty": "01",
+     "name": "INLET AIR DEFLECTOR",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Filtre elemanı 325 × 153 × 74 mm",
+   "guven": "Y",
+   "not": "Eleman ölçüsü doğrulanmış (Blue Print ADP152221); kutunun yeri şanzıman üstü varsayıldı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114G75A; eleman ölçüsü: winparts.co.uk",
+   "patlat": [
+    0.1,
+    0.25,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "debimetre",
+   "ad": "Hava debimetresi (MAF)",
+   "sistem": "hava",
+   "ref": "D2F119G73A",
+   "cagri": [
+    "11",
+    "19"
+   ],
+   "satirlar": [
+    {
+     "code": "11",
+     "pn": "1920 HH",
+     "qty": "01",
+     "name": "FLOWMETER, DIAM 72,7X80-96",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "1424 3P",
+     "qty": "01",
+     "name": "FLOWMETER SEAL, DIAM 75,57 EP 5,33",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø72,7 × 80 – 96 mm",
+   "guven": "D",
+   "not": "Motora giren hava miktarını ölçer; beyin yakıtı buna göre ayarlar.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F119G73A",
+   "patlat": [
+    0.1,
+    0.3,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "turbogiris",
+   "ad": "Turbo emiş hortumu",
+   "sistem": "hava",
+   "ref": "D2F114G75A",
+   "cagri": [
+    "06",
+    "07",
+    "70",
+    "71"
+   ],
+   "satirlar": [
+    {
+     "code": "06",
+     "pn": "1434 84",
+     "qty": "02",
+     "name": "TURBO SIDE AIR UNION",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "1434 48",
+     "qty": "01",
+     "name": "AIR HOSE SEAL, DIAM 43 T 3,6",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6981 J9",
+     "qty": "01",
+     "name": "HOSE CLIP, DIAM 60-80 LARG 9",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "71",
+     "pn": "6981 J7",
+     "qty": "01",
+     "name": "HOSE CLIP, DIAM 80-100 LARG 9",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Debimetreden turbo kompresör girişine.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114G75A",
+   "patlat": [
+    0.06,
+    0.15,
+    -0.15
+   ],
+   "adet": ""
+  },
+  {
+   "id": "intercooler",
+   "ad": "Intercooler (hava-hava soğutucu)",
+   "sistem": "hava",
+   "ref": "D2F003L36A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0384 G6",
+     "qty": "01",
+     "name": "AIR-AIR DISTRIBUTION CHAMBER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E256093",
+     "qty": "01",
+     "name": "M:AIR AIR EXCHANGER PSA",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Yaklaşık 147 × 300 × 76 mm (dikey)",
+   "guven": "Y",
+   "not": "Turbodan çıkan sıcak havayı soğutur. Ön tamponun arkasında, radyatörün yanında dikey durur; tarafı temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L36A; ölçü: 0384K8 kataloğundan (yakın model)",
+   "patlat": [
+    0.15,
+    -0.05,
+    0.25
+   ],
+   "adet": ""
+  },
+  {
+   "id": "ichortum",
+   "ad": "Turbo basınç hortumları",
+   "sistem": "hava",
+   "ref": "D2F003L64A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "14"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0382 AW",
+     "qty": "01",
+     "name": "SLEEVE",
+     "applicable": "Until OPR 10100",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "0382 GH",
+     "qty": "01",
+     "name": "SLEEVE",
+     "applicable": "Since OPR 10101",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0382 AR",
+     "qty": "01",
+     "name": "TURBO SIDE AIR UNION, DIAM 42",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "0382 AS",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "0382 GS",
+     "qty": "01",
+     "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "0382 LA",
+     "qty": "01",
+     "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "0382 CP",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": "Until OPR 11129",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "0382 KZ",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": "Since OPR 11130",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Turbo çıkış rakoru Ø42",
+   "guven": "T",
+   "not": "Turbo → intercooler → hava kelebeği. Güzergâh temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L64A",
+   "patlat": [
+    0.1,
+    -0.05,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "dozaj",
+   "ad": "Hava kelebeği (dozaj valfi)",
+   "sistem": "hava",
+   "ref": "D2F003L64A",
+   "cagri": [
+    "07"
+   ],
+   "satirlar": [
+    {
+     "code": "07",
+     "pn": "0345 F0",
+     "qty": "01",
+     "name": "AIR DOSER",
+     "applicable": "Until OPR 10688",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "0345 E9",
+     "qty": "01",
+     "name": "AIR DOSER",
+     "applicable": "Since OPR 10689",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Motoru stop ederken havayı keser; EGR oranını ayarlamaya da yardım eder. 0345 F0 (OPR 10688 öncesi) / 0345 E9.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L64A",
+   "patlat": [
+    0.1,
+    0.12,
+    0.08
+   ],
+   "adet": ""
+  },
+  {
+   "id": "egzozman",
+   "ad": "Egzoz manifoldu",
+   "sistem": "egzoz",
+   "ref": "D2F117A70B",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0341 H8",
+     "qty": "01",
+     "name": "EXHAUST MANIFOLD",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "0349 J2",
+     "qty": "01",
+     "name": "EXHAUST MANIFOLD GASKET, DIAM 26,5 LG394X79,3",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Conta 394 × 79,3 mm · kanal Ø26,5",
+   "guven": "D",
+   "not": "Dökme demir; 4 kanalı turbo girişinde birleştirir. Üretim tarihine göre A70A/B/C sürümleri var; 2004 sonu varsayımıyla B.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F117A70B",
+   "patlat": [
+    0,
+    0.02,
+    -0.16
+   ],
+   "adet": ""
+  },
+  {
+   "id": "isikalkani",
+   "ad": "Manifold ısı kalkanı",
+   "sistem": "egzoz",
+   "ref": "D2F117H60A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1723 T6",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Until OPR 10373",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1723 V7",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10374",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1723 T7",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Until OPR 09932",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1723 X9",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD",
+     "applicable": "Since OPR 09933 Until OPR 10373",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1723 V6",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10374 Until OPR 10559",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1723 AV",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10560",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Manifoldun ısısını motor bölmesinden ayırır.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F117H60A",
+   "patlat": [
+    0,
+    0.1,
+    -0.24
+   ],
+   "adet": ""
+  },
+  {
+   "id": "oncat",
+   "ad": "Ön katalizör (turbo çıkışı)",
+   "sistem": "egzoz",
+   "ref": "D2F117A70B",
+   "cagri": [
+    "10",
+    "11"
+   ],
+   "satirlar": [
+    {
+     "code": "10",
+     "pn": "1706 94",
+     "qty": "01",
+     "name": "PRECATALYSEUR PIPING, TR PSA K255, Replaced by 1714 L2",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "16091614 80",
+     "qty": "01",
+     "name": "EM:CATALYTIC CONVERTER PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "1713 52",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM FIXING CLAMP, DIAM 66, Replaced by 1713 66",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Turbonun hemen altındaki ilk katalizör; motor ısınınca hızlı devreye girer.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F117A70B",
+   "patlat": [
+    0,
+    -0.12,
+    -0.2
+   ],
+   "adet": ""
+  },
+  {
+   "id": "fap",
+   "ad": "Katalizör + partikül filtresi (FAP)",
+   "sistem": "egzoz",
+   "ref": "D2F117A70B",
+   "cagri": [
+    "15",
+    "16",
+    "17",
+    "21"
+   ],
+   "satirlar": [
+    {
+     "code": "15",
+     "pn": "1731 KA",
+     "qty": "01",
+     "name": "CATALYST MUFFLER, TR PSA K340 322, Replaced by 1714 L3",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "16091607 80",
+     "qty": "01",
+     "name": "EM:CATALYTIC CONVERTER PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "1731 KE",
+     "qty": "01",
+     "name": "OCTO SQUARE PARTICULATE FILTER, TR PSA F014",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "1740 34",
+     "qty": "01",
+     "name": "OCTO SQUARE EST PARTICLE FILTE, TR PSA F014",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "17",
+     "pn": "1713 74",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM FIXING CLAMP, DIAM 61",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "21",
+     "pn": "1755 H7",
+     "qty": "01",
+     "name": "EXHAUST FLEXIBLE MOUNTING",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "FAP boyu ≈ 550 mm · SiC \"octo-square\" gövde",
+   "guven": "Y",
+   "not": "İs parçacıklarını tutar, belirli aralıklarla yakarak temizlenir (rejenerasyon). Katkı sıvısı depodan gelir.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F117A70B; boy: autodoc.co.uk (Walker 93001)",
+   "patlat": [
+    0,
+    -0.15,
+    -0.25
+   ],
+   "adet": ""
+  },
+  {
+   "id": "fapsensor",
+   "ad": "FAP fark basınç sensörü ve boruları",
+   "sistem": "egzoz",
+   "ref": "D2F116J55B",
+   "cagri": [
+    "01",
+    "02",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1618 09",
+     "qty": "01",
+     "name": "DIFFERENTIAL PRESSURE SENSOR",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1618 30",
+     "qty": "01",
+     "name": "GAS TEMPERATURE SENSOR, LONG 1250, Replaced by 1618 PG",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1618 82",
+     "qty": "01",
+     "name": "PARTICLE FILTER PRESSURE PIPE",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Sıcaklık sondası 1250 mm",
+   "guven": "T",
+   "not": "FAP öncesi ve sonrası basınç farkından filtrenin doluluğunu ölçer.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F116J55B",
+   "patlat": [
+    0,
+    0.15,
+    -0.2
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkaegzoz",
+   "ad": "Ara boru ve arka susturucu",
+   "sistem": "egzoz",
+   "ref": "D2F117E70A",
+   "cagri": [
+    "01",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1730 A6",
+     "qty": "01",
+     "name": "REAR SILENCER, PSA 4209, Replaced by 98005250 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1717 Z6",
+     "qty": "01",
+     "name": "EXHAUST INTERMEDIATE PIPE",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Araç altından arkaya uzanır. Katalogda yalnız erken üretim (OPR 10247 öncesi) sürümü listeli.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F117E70A",
+   "patlat": [
+    0,
+    -0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "egrvalf",
+   "ad": "EGR valfi",
+   "sistem": "egr",
+   "ref": "D2F116J87A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1618 GZ",
+     "qty": "01",
+     "name": "VALVE EGR",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1618 32",
+     "qty": "01",
+     "name": "POLLUTION CONTROL CIRCUIT SEAL",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Egzoz gazının bir kısmını emme tarafına geri verir; yanma sıcaklığını ve NOx'u düşürür. Vakumla açılır. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F116J87A",
+   "patlat": [
+    0.12,
+    0.12,
+    0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "egrsogutucu",
+   "ad": "EGR soğutucusu ve boruları",
+   "sistem": "egr",
+   "ref": "D2F116J87A",
+   "cagri": [
+    "04",
+    "05",
+    "06",
+    "07",
+    "15"
+   ],
+   "satirlar": [
+    {
+     "code": "04",
+     "pn": "1618 34",
+     "qty": "01",
+     "name": "GAS RECYCLING TUBE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1618 35",
+     "qty": "01",
+     "name": "EXHAUST GAS WATER EXCHANGER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1618 36",
+     "qty": "01",
+     "name": "GAS RECYCLING TUBE, DIAM INT 26",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "1618 T8",
+     "qty": "02",
+     "name": "TUBE COLLAR, DIAM 38 EP 9",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "1618 38",
+     "qty": "01",
+     "name": "HEAT SHIELD",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Boru iç çapı 26 mm",
+   "guven": "T",
+   "not": "Geri dönen egzoz gazını motor suyu ile soğutur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F116J87A",
+   "patlat": [
+    0.14,
+    0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "egrvakum",
+   "ad": "Vakum elektrovalfleri ve vakum deposu",
+   "sistem": "egr",
+   "ref": "D2F116J87A",
+   "cagri": [
+    "13",
+    "18",
+    "19",
+    "20",
+    "21",
+    "23"
+   ],
+   "satirlar": [
+    {
+     "code": "13",
+     "pn": "1618 37",
+     "qty": "01",
+     "name": "VACUUM RESERVE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "18",
+     "pn": "1618 42",
+     "qty": "02",
+     "name": "ELECTRO VALVE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "1622 Z5",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "20",
+     "pn": "1622 CK",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE, Replaced by 1622 JA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "21",
+     "pn": "1622 EE",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "23",
+     "pn": "1618 S5",
+     "qty": "01",
+     "name": "ELECTRO VALVE",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Beyin bu valflerle EGR'yi ve turbo kanatçıklarını vakumla kumanda eder.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F116J87A",
+   "patlat": [
+    0.16,
+    0,
+    0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "ybpompa",
+   "ad": "Yüksek basınç pompası (Siemens)",
+   "sistem": "yakit",
+   "ref": "D2F114N32N",
+   "cagri": [
+    "01",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1920 QH",
+     "qty": "01",
+     "name": "NE DIESEL HIGH PRESSURE PUMP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1921 N8",
+     "qty": "01",
+     "name": "ES DIESEL HIGH PRESSURE PUMP, + 193340 (1)",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1927 24",
+     "qty": "01",
+     "name": "INJECTION PUMP GASKET",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yakıtı yaklaşık 1600 bara kadar basar. Triger kayışıyla döner. Basınç regülatörü üstünde (1933 41).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N32N",
+   "patlat": [
+    -0.12,
+    0.04,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "rail",
+   "ad": "Common rail (yakıt rampası)",
+   "sistem": "yakit",
+   "ref": "D2F114N87K",
+   "cagri": [
+    "02",
+    "20"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "1570 N5",
+     "qty": "01",
+     "name": "INJECTORS SUPPLY RAIL",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "20",
+     "pn": "0341 G9",
+     "qty": "01",
+     "name": "STUD, 8X125-57-36, Replaced by 0341 P8",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Basınçlı yakıtı 4 enjektöre dağıtan boru; ucunda basınç sensörü var.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N87K",
+   "patlat": [
+    0,
+    0.08,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "enjektorler",
+   "ad": "Enjektörler (4)",
+   "sistem": "yakit",
+   "ref": "D2F114N87K",
+   "cagri": [
+    "05",
+    "09",
+    "10"
+   ],
+   "satirlar": [
+    {
+     "code": "05",
+     "pn": "1980 J4",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Until OPR 10765",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y5",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Until OPR 10256 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y9",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Since OPR 12257 Until OPR 10765 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 J5",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Until OPR 10765",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y3",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Until OPR 10256 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Z0",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Since OPR 10257 Until OPR 10765 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 J6",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 6",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Z1",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 6",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "1981 43",
+     "qty": "04",
+     "name": "ENGINE INJECTOR SEAL, CN DIA 7,3X16 EP 1,5, Replaced by 1981 96",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "1982 F1",
+     "qty": "04",
+     "name": "ENGINE INJECTOR PROTECTOR",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Sınıf 4 / 5 / 6",
+   "guven": "T",
+   "not": "Her silindirin tam ortasında dik durur. Sınıf numarası enjektörün akış sınıfıdır, değişimde aynısı takılır.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N87K",
+   "patlat": [
+    0,
+    0.28,
+    0
+   ],
+   "adet": "4"
+  },
+  {
+   "id": "ybborular",
+   "ad": "Yüksek basınç boruları",
+   "sistem": "yakit",
+   "ref": "D2F114N87K",
+   "cagri": [
+    "01",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1570 J4",
+     "qty": "01",
+     "name": "INJECTION PUMP OUTLET PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1570 J6",
+     "qty": "02",
+     "name": "INJECTION PUMP OUTLET PIPE, CUT 1 AND 2",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "1570 J3",
+     "qty": "02",
+     "name": "INJECTION PUMP OUTLET PIPE, CUT 3 AND 4",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Pompa → rail → enjektörler. Söküldüğünde yenisi takılması önerilir.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N87K",
+   "patlat": [
+    0,
+    0.2,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "donus",
+   "ad": "Enjektör dönüş hattı",
+   "sistem": "yakit",
+   "ref": "D2F114N87K",
+   "cagri": [
+    "08"
+   ],
+   "satirlar": [
+    {
+     "code": "08",
+     "pn": "1574 68",
+     "qty": "01",
+     "name": "INJECTOR GAS-OIL RETURN PIPE, Replaced by 1574 HL",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Enjektörlerden artan yakıtı depoya geri götürür.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N87K",
+   "patlat": [
+    0,
+    0.34,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "yakitfiltre",
+   "ad": "Yakıt filtresi (su sensörlü)",
+   "sistem": "yakit",
+   "ref": "D2F119A60A",
+   "cagri": [
+    "01",
+    "05",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1901 77",
+     "qty": "01",
+     "name": "STRAINER FILTER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1913 11",
+     "qty": "01",
+     "name": "WATER SENSOR IN GASOIL FILTER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1906 89",
+     "qty": "01",
+     "name": "FILTER CARTRIDGE, Replaced by 1906 C0",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "E148050",
+     "qty": "01",
+     "name": "EM: PSA DIESEL FUEL FILTER, Replaced by E148139",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "VFF477",
+     "qty": "01",
+     "name": "M: PSA DIESEL FUEL FILTER",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Kartuş tipi; altında su sensörü var. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F119A60A",
+   "patlat": [
+    0.1,
+    0,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "yakithatti",
+   "ad": "Yakıt gidiş-dönüş hatları ve yakıt soğutucu",
+   "sistem": "yakit",
+   "ref": "D2F115E70A",
+   "cagri": [
+    "01",
+    "04",
+    "11"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1579 HW",
+     "qty": "01",
+     "name": "DUAL FUEL LINE, DIAM 6X8 - 8X10",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "1573 1E",
+     "qty": "01",
+     "name": "FUEL RETURN PIPE, DIAM 6X8-582",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "1579 Y2",
+     "qty": "01",
+     "name": "FUEL COOLER",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø6×8 – 8×10 mm",
+   "guven": "T",
+   "not": "Depodan filtreye; dönüş yakıtı araç altındaki soğutucudan geçer.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F115E70A",
+   "patlat": [
+    0,
+    -0.08,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "depo",
+   "ad": "Yakıt deposu ve FAP katkı deposu",
+   "sistem": "yakit",
+   "ref": "D2F115A25A",
+   "cagri": [
+    "01",
+    "02",
+    "15",
+    "16"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1500 KT",
+     "qty": "01",
+     "name": "FUEL TANK",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1525 CW",
+     "qty": "01",
+     "name": "GAUGE WITHOUT PUMP",
+     "applicable": "WITHOUT ADDITIONNAL HEATING",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1525 CX",
+     "qty": "01",
+     "name": "GAUGE WITHOUT PUMP",
+     "applicable": "Except WITHOUT ADDITIONNAL HEATING",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "1500 Z9",
+     "qty": "01",
+     "name": "PEF ADDITIVE RESERVOIR",
+     "applicable": "Until OPR 11191",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "1500 NK",
+     "qty": "01",
+     "name": "PEF ADDITIVE RESERVOIR",
+     "applicable": "Since OPR 11192",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "1507 69",
+     "qty": "01",
+     "name": "FUEL FEED PIPE, PEF SUPPLY",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Depo ≈ 66 L (genel bilgi, katalogda yok)",
+   "guven": "T",
+   "not": "FAP'lı araçta yanında katkı sıvısı (Eolys) deposu var; her dolumda yakıta az miktar katkı ekler. Konum arka koltuk altı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F115A25A",
+   "patlat": [
+    0,
+    -0.12,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "beyin",
+   "ad": "Motor beyni (enjeksiyon kontrol ünitesi)",
+   "sistem": "yakit",
+   "ref": "D2F119G73A",
+   "cagri": [
+    "01",
+    "22",
+    "23"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1940 ZJ",
+     "qty": "01",
+     "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 0345 F0",
+     "applicable": "PART TO BE CONFIGURED And Until OPR 10451",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1943 33",
+     "qty": "01",
+     "name": "INJECTION ELECTRONIC CALCULATO, + 0345 F0 (1) + 1618 GZ (1)",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 10452",
+     "supplier": ""
+    },
+    {
+     "code": "22",
+     "pn": "1922 P3",
+     "qty": "01",
+     "name": "COMPUTER HOUSING",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "23",
+     "pn": "1922 P4",
+     "qty": "01",
+     "name": "COMPUTER COVER",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Sensörleri okuyup enjeksiyonu, turboyu, EGR'yi yönetir. OBD cihazının konuştuğu ünite. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F119G73A",
+   "patlat": [
+    0.1,
+    0.15,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kafacivata",
+   "ad": "Silindir kapağı cıvataları (10)",
+   "sistem": "civata",
+   "ref": "D2F002A72A",
+   "cagri": [
+    "10"
+   ],
+   "satirlar": [
+    {
+     "code": "10",
+     "pn": "0204 A6",
+     "qty": "10",
+     "name": "CYLINDER HEAD BOLT, M12X150 LONG 126, Replaced by 98020332 80",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "M12×1,5 · boy 126 mm",
+   "guven": "D",
+   "not": "Tek kullanımlık; sökülünce yenisi takılır.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
+   "patlat": [
+    0,
+    0.46,
+    0
+   ],
+   "adet": "10"
+  },
+  {
+   "id": "kepcivata",
+   "ad": "Ana yatak cıvataları (10)",
+   "sistem": "civata",
+   "ref": "D2F001C73A",
+   "cagri": [
+    "08"
+   ],
+   "satirlar": [
+    {
+     "code": "08",
+     "pn": "0132 35",
+     "qty": "10",
+     "name": "HEX HEAD CAPSCREW, DIAM 12X150-81, Replaced by 0132 75",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "M12×1,5 · boy 81 mm",
+   "guven": "D",
+   "not": "",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F001C73A",
+   "patlat": [
+    0,
+    -0.22,
+    0
+   ],
+   "adet": "10"
+  },
+  {
+   "id": "biyelcivata",
+   "ad": "Biyel cıvataları (8)",
+   "sistem": "civata",
+   "ref": "D2F006A72A",
+   "cagri": [
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "05",
+     "pn": "0607 37",
+     "qty": "08",
+     "name": "ENGINE CONNECTING ROD BOLT, DIAM 9X100",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "M9×1,0",
+   "guven": "D",
+   "not": "",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F006A72A",
+   "patlat": [
+    0,
+    0.06,
+    0
+   ],
+   "adet": "8"
+  }
+ ],
+ "cizimler": {
+  "D2F001B71A": {
+   "baslik": "ENGINE COVER",
+   "uygulama": "Until OPR 10737",
+   "tarih": "23.07.2011",
+   "img": "img/D2F001B71A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0137 69",
+     "qty": "01",
+     "name": "ENGINE COVER",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0137 93",
+     "qty": "04",
+     "name": "DAMPER",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F001C73A": {
+   "baslik": "CYLINDER BLOCK PISTON",
+   "uygulama": "Except BVA AM6",
+   "tarih": "23.07.2011",
+   "img": "img/D2F001C73A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0130 Z1",
+     "qty": "01",
+     "name": "CYLINDER BLOCK NEW+PISTONS",
+     "applicable": "Until OPR 10534"
+    },
+    {
+     "code": "01",
+     "pn": "0130 CE",
+     "qty": "01",
+     "name": "CYLINDER BLOCK NEW+PISTONS",
+     "applicable": "Since OPR 10535"
+    },
+    {
+     "code": "04",
+     "pn": "0131 16",
+     "qty": "01",
+     "name": "PIN, DIAM 16X16",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0129 21",
+     "qty": "01",
+     "name": "SOCKET TOOL",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0234 03",
+     "qty": "12",
+     "name": "CYLINDER-BLOCK CORE-PLUG, DIAM 27",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0163 76",
+     "qty": "03",
+     "name": "CYLINDER-BLOCK CORE-PLUG, DIAM14,15 EP 7",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0132 35",
+     "qty": "10",
+     "name": "HEX HEAD CAPSCREW, DIAM 12X150-81, Replaced by 0132 75",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0234 48",
+     "qty": "01",
+     "name": "HOLLOW HEX HEAD PLUG, DIAM 12X150-16",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "1933 14",
+     "qty": "02",
+     "name": "METAL SEAL, 12,1X18-2",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0163 84",
+     "qty": "02",
+     "name": "THREADED CAP, DIAM 15X150, Replaced by 0167 35",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "0167 02",
+     "qty": "01",
+     "name": "THREADED CAP, DIAM 15X150",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "0127 40",
+     "qty": "02",
+     "name": "CRANKSHAFT BEARING SEAL, LONG 70",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "0127 27",
+     "qty": "02",
+     "name": "FLEXIBLE PIN, 5-19",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "0537 33",
+     "qty": "04",
+     "name": "PIN, DIAM 8X15",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "0197 AE",
+     "qty": "01",
+     "name": "ENGINE GASKET KIT",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6968 35",
+     "qty": "02",
+     "name": "CENTRING PIN, DIAM 16X14",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F002A72A": {
+   "baslik": "CYLINDER HEAD - COVER",
+   "uygulama": "",
+   "tarih": "04.06.2013",
+   "img": "img/D2F002A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0200 EF",
+     "qty": "01",
+     "name": "CYLINDER-HEAD, (CYLINDER HEAD SUPPLIED WITH VALVES)",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0248 Q6",
+     "qty": "01",
+     "name": "CYLINDER-HEAD COVER, + 0137 69 (01)",
+     "applicable": "Until MOTEUR 4000218"
+    },
+    {
+     "code": "02",
+     "pn": "0248 Q6",
+     "qty": "01",
+     "name": "CYLINDER-HEAD COVER",
+     "applicable": "Since MOTEUR 4000219"
+    },
+    {
+     "code": "03",
+     "pn": "0209 AV",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,25",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AW",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,30",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AX",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,35",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0209 AY",
+     "qty": "01",
+     "name": "CYLINDER-HEAD GASKET, EP 1,40",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0233 08",
+     "qty": "01",
+     "name": "CYLINDER-HEAD WELL-PLUG, DIAM 25",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0234 42",
+     "qty": "01",
+     "name": "CYLINDER-HEAD WELL-PLUG, DIAM 20",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0235 27",
+     "qty": "01",
+     "name": "NON-RETURN VALVE, DIAM 3X12 LONG 22",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0217 07",
+     "qty": "04",
+     "name": "OIL PIPE OBTURATION BALL, DIAM 9,525",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0250 68",
+     "qty": "22",
+     "name": "FIXING BOLT, M6X100-40, Replaced by 98019104 80",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1011 16",
+     "qty": "08",
+     "name": "SCREW WITH BASE, DIAM 6X100-60",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0204 A6",
+     "qty": "10",
+     "name": "CYLINDER HEAD BOLT, M12X150 LONG 126, Replaced by 98020332 80",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0250 85",
+     "qty": "02",
+     "name": "CENTRING PIN, DIAM 6X12-15",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "0250 79",
+     "qty": "16",
+     "name": "BOLT H RPL, M6X100-30",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "0250 80",
+     "qty": "01",
+     "name": "BOLT H RPL, M6X100-55",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "0250 81",
+     "qty": "02",
+     "name": "BOLT H RPL, M6X100-70",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "0197 AC",
+     "qty": "01",
+     "name": "VALVE GRINDING GASKET KIT",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "0348 S3",
+     "qty": "01",
+     "name": "INLET MANIFOLD SEAL KIT, HMI",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F003C72A": {
+   "baslik": "GEAR HOUSING - PLUGS",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F003C72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0320 V8",
+     "qty": "01",
+     "name": "BELT PROTECTOR, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0320 V9",
+     "qty": "01",
+     "name": "BELT PROTECTOR, AR",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0320 Z8",
+     "qty": "01",
+     "name": "BELT PROTECTOR, INF",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1203 21",
+     "qty": "01",
+     "name": "COLUMN SCREW, 6X100-7X100-45-20-20",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6939 97",
+     "qty": "01",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 54",
+     "qty": "08",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F003L16A": {
+   "baslik": "TURBO CHARGER OIL RETURN HOSE",
+   "uygulama": "",
+   "tarih": "21.08.2013",
+   "img": "img/D2F003L16A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0375 K8",
+     "qty": "01",
+     "name": "TURBO CHARGER NEW",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "0375 K9",
+     "qty": "01",
+     "name": "TURBO CHARGER EXCHANGE",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "0375 K9",
+     "qty": "01",
+     "name": "TURBO CHARGER EXCHANGE",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "02",
+     "pn": "0377 63",
+     "qty": "01",
+     "name": "BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0379 44",
+     "qty": "01",
+     "name": "TURBO LUBRICATION PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0379 45",
+     "qty": "01",
+     "name": "TURBO OIL RETURN PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0381 25",
+     "qty": "01",
+     "name": "OIL RETURN HOSE",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0376 47",
+     "qty": "01",
+     "name": "HEX HEAD CAPSCREW, HR EMB M8X125-63",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0375 P0",
+     "qty": "01",
+     "name": "CONTROL CAPSULE TURBO KIT",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0376 46",
+     "qty": "01",
+     "name": "UNION SCREW, 12X18 M10X100-27",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "0380 21",
+     "qty": "02",
+     "name": "COPPER GASKET, 12-18 EP 2,5",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "0380 33",
+     "qty": "01",
+     "name": "OIL RETURN TUBE SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1164 46",
+     "qty": "01",
+     "name": "UNION SCREW, M16X150 LG 44,3-57,3",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "0376 41",
+     "qty": "02",
+     "name": "TURBO SUPPORT STUD, 8X125-25",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "0164 88",
+     "qty": "02",
+     "name": "CYLINDER HOUSING PLUG SEAL, 16X24-15",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1803 F4",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-50",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 H6",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M8X125-45",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6981 H7",
+     "qty": "02",
+     "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6935 A5",
+     "qty": "02",
+     "name": "SELF LOCKING NUT, 8X125-11-11",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6923 G6",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 8X125-20",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6921 C5",
+     "qty": "01",
+     "name": "TAPER HEADED HEX SCREW, M10X150-30",
+     "applicable": ""
+    },
+    {
+     "code": "77",
+     "pn": "6913 06",
+     "qty": "02",
+     "name": "SOCKET CHEESEHEAD SCREW, DIAM 6X100-16",
+     "applicable": ""
+    },
+    {
+     "code": "78",
+     "pn": "6936 C6",
+     "qty": "01",
+     "name": "NUT WITH WASHER, 8X125-9,7-22",
+     "applicable": ""
+    },
+    {
+     "code": "79",
+     "pn": "6947 79",
+     "qty": "01",
+     "name": "PLAIN WASHER, 8X22-2,5",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F003L36A": {
+   "baslik": "AIR AIR DISTRIBUTION CHAMBER",
+   "uygulama": "Until OPR 11283",
+   "tarih": "23.07.2011",
+   "img": "img/D2F003L36A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0384 G6",
+     "qty": "01",
+     "name": "AIR-AIR DISTRIBUTION CHAMBER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "E256093",
+     "qty": "01",
+     "name": "M:AIR AIR EXCHANGER PSA",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "8221 28",
+     "qty": "02",
+     "name": "GLOVE-BOX LID STOP, DIAM 10X16-2,5",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1312 A3",
+     "qty": "03",
+     "name": "ELASTIC DOWEL, INF DIAM 10X12X18-23",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1312 A4",
+     "qty": "01",
+     "name": "FLANGE, LG 41-EP 21",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F003L64A": {
+   "baslik": "TURBO AIR PIPING",
+   "uygulama": "Except MOUNTING DELPHI",
+   "tarih": "06.01.2012",
+   "img": "img/D2F003L64A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0382 AW",
+     "qty": "01",
+     "name": "SLEEVE",
+     "applicable": "Until OPR 10100"
+    },
+    {
+     "code": "01",
+     "pn": "0382 GH",
+     "qty": "01",
+     "name": "SLEEVE",
+     "applicable": "Since OPR 10101"
+    },
+    {
+     "code": "02",
+     "pn": "0382 AR",
+     "qty": "01",
+     "name": "TURBO SIDE AIR UNION, DIAM 42",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0382 AS",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0382 GS",
+     "qty": "01",
+     "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0382 LA",
+     "qty": "01",
+     "name": "DISTRIB.CHAMBER SIDE AIR UNION",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0345 F0",
+     "qty": "01",
+     "name": "AIR DOSER",
+     "applicable": "Until OPR 10688"
+    },
+    {
+     "code": "07",
+     "pn": "0345 E9",
+     "qty": "01",
+     "name": "AIR DOSER",
+     "applicable": "Since OPR 10689"
+    },
+    {
+     "code": "08",
+     "pn": "0382 H6",
+     "qty": "01",
+     "name": "ELASTIC COLLAR, DIAM 60",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0382 H7",
+     "qty": "01",
+     "name": "ELASTIC COLLAR, DIAM 70",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0382 H8",
+     "qty": "03",
+     "name": "ELASTIC COLLAR, DIAM 80",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1319 C7",
+     "qty": "02",
+     "name": "WORMDRIVE CLAMP, DIAM 32-50-LARG 9",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "0382 CP",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": "Until OPR 11129"
+    },
+    {
+     "code": "14",
+     "pn": "0382 KZ",
+     "qty": "01",
+     "name": "AIR HOSE",
+     "applicable": "Since OPR 11130"
+    },
+    {
+     "code": "15",
+     "pn": "0382 CQ",
+     "qty": "01",
+     "name": "AIR HOSE SEAL, Replaced by 0382 HS",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 69",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 6X100-30",
+     "applicable": "Until OPR 11129"
+    },
+    {
+     "code": "70",
+     "pn": "6925 45",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 6X100-25",
+     "applicable": "Since OPR 11130"
+    },
+    {
+     "code": "72",
+     "pn": "6922 54",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F005A72L": {
+   "baslik": "CRANKSHAFT PULLEY",
+   "uygulama": "Until OPR 11109",
+   "tarih": "14.12.2011",
+   "img": "img/D2F005A72L.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0501 K7",
+     "qty": "01",
+     "name": "ENGINE CRANKSHAFT, + 0117 79 (2) + 0606 Q5 (1) + 6976 06 (1) + 6976 14 (1)",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0537 33",
+     "qty": "01",
+     "name": "PIN, DIAM 8X15",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0113 Q6",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-SUP- EP 1,853, BLACK, GROOVE -FM-, Replaced by 0113 Z1",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0113 Q8",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,837, BLUE, SMOOTH -FM-",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0113 R0",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,845, BLACK, SMOOTH -FM-",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0113 R2",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,853, GREEN, SMOOTH -FM-",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0113 R4",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,861, RED, SMOOTH -FM-",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0113 R6",
+     "qty": "01",
+     "name": "BEARING HALF BEARING, CN-INF-EP 1,869, YELLOW, SMOOTH -FM-",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0118 G2",
+     "qty": "02",
+     "name": "CRANKSHAFT THRUST BEARING, CN EP 2,28",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0514 A5",
+     "qty": "01",
+     "name": "BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0127 47",
+     "qty": "01",
+     "name": "CRANKSHAFT BEARING SEAL, 42X62X7",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0127 45",
+     "qty": "01",
+     "name": "CRANKSHAFT BEARING SEAL, 90X110X7",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0532 R1",
+     "qty": "01",
+     "name": "FLYWHEEL NEW, SEE A",
+     "applicable": "HP AUTOMATIC GEARBOX"
+    },
+    {
+     "code": "11",
+     "pn": "0532 R2",
+     "qty": "01",
+     "name": "FLYWHEEL NEW, SEE A",
+     "applicable": "Auto gearbox AM6"
+    },
+    {
+     "code": "13",
+     "pn": "0537 40",
+     "qty": "08",
+     "name": "FLYWHEEL SCREW, M9X100-22",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "0515 V9",
+     "qty": "01",
+     "name": "SINGLE DAMPING PULLEY, + UP TO O 10912 0515 T7 (1)",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "0516 A6",
+     "qty": "01",
+     "name": "PULLEY WASHER, DIAM 14X40 EP 8",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "0516 60",
+     "qty": "01",
+     "name": "CRANKSHAFT PULLEY SCREW, M14X150-70",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "0513 A9",
+     "qty": "01",
+     "name": "ENGINE TIMING PINION, DIA62X70 EP28,5 21DT",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "0513 90",
+     "qty": "01",
+     "name": "ENGINE OIL PUMP CONTROL PINION, 18 DTS",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "0514 92",
+     "qty": "01",
+     "name": "RUBBER SEAL, DIAM 30X1,8",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "0515 Q9",
+     "qty": "01",
+     "name": "CRANK DAMPER PULLEY HUB, DIAM 100X30 EP 16,13",
+     "applicable": "Until OPR 10912"
+    },
+    {
+     "code": "23",
+     "pn": "0515 T7",
+     "qty": "01",
+     "name": "IGNITION DETECTOR TARGET, DIAM 100X30-EP 9,80",
+     "applicable": "Since OPR 10913"
+    },
+    {
+     "code": "70",
+     "pn": "6923 80",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 7X100-18",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 85",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 7X100-40",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6976 06",
+     "qty": "01",
+     "name": "CRANKSHAFT KEY, 13X6-7",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6976 14",
+     "qty": "01",
+     "name": "CRANKSHAFT KEY, 18,5X6-6",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F006A72A": {
+   "baslik": "ROD JACKET PISTON RINGS",
+   "uygulama": "Until OPR 12025",
+   "tarih": "11.01.2012",
+   "img": "img/D2F006A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0603 90",
+     "qty": "01",
+     "name": "SET OF 4 ENGINE CONNECTING ROD, DIAM 60X50",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0606 Q5",
+     "qty": "01",
+     "name": "SET 8 1/2 CONNECTG BEARING, CN DIAM 54 EP 1,833",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0628 R1",
+     "qty": "01",
+     "name": "SET OF 4 ASSEMBLY PISTON, CN, Replaced by 0628 S9",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0640 Q8",
+     "qty": "01",
+     "name": "SET OF 3 PISTON RING, CN DIAM 85",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0607 37",
+     "qty": "08",
+     "name": "ENGINE CONNECTING ROD BOLT, DIAM 9X100",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0630 19",
+     "qty": "08",
+     "name": "ENGINE PISTON-PIN SNAP-RING",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F008A72A": {
+   "baslik": "CAMSHAFT BELT CAMSHAFT GEAR",
+   "uygulama": "",
+   "tarih": "10.10.2012",
+   "img": "img/D2F008A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0805 E7",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT GEAR, 42 DTS",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0816 G3",
+     "qty": "01",
+     "name": "TIMING BELT, 116 DENTS",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "E117128",
+     "qty": "01",
+     "name": "EM:TIMING BELT PSA",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0816 F6",
+     "qty": "01",
+     "name": "TIMING CHAIN",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0829 A4",
+     "qty": "01",
+     "name": "TIMING TENSION ROLLER, DIAM 60",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0830 51",
+     "qty": "01",
+     "name": "RETRACTOR ROLLER, DIAM 60",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0849 22",
+     "qty": "01",
+     "name": "TIMING TENSIONER",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0829 94",
+     "qty": "01",
+     "name": "ENGINE TIMING PAD, 17X60",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0801 AC",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0801 AE",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0807 28",
+     "qty": "01",
+     "name": "ENGINE CAMSHAFT SEAL, 27X47X7",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0205 14",
+     "qty": "01",
+     "name": "PLAIN WASHER, 11,5X24-3",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "0806 50",
+     "qty": "01",
+     "name": "CAMSHAFT PULLEY SCREW, H EMB M10X150-40",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "0831 T5",
+     "qty": "01",
+     "name": "DISTRIBUTION MOTOR KIT",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "E118376",
+     "qty": "01",
+     "name": "EM:TIMING KIT PSA, Replaced by E118430",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "0849 23",
+     "qty": "01",
+     "name": "KIT TIMING TENSIONER + CHAIN",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1803 E8",
+     "qty": "01",
+     "name": "SHAFT SCREW, LEFT, H EMB M10X125-67AC10",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "2104 10",
+     "qty": "01",
+     "name": "PIN, 9,2 X 11,027 - 14",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "16095254 80",
+     "qty": "01",
+     "name": "COOLANT PUMP + TIMING KIT",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "16091208 80",
+     "qty": "01",
+     "name": "EM:TIMING KIT+COOLANT PUMP",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 84",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 8X125-55, Replaced by 6925 W5",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6913 L3",
+     "qty": "03",
+     "name": "SCREW, DIAM 5X80-25",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F009A72A": {
+   "baslik": "VALVES GUIDE ROCKER GEAR",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F009A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0942 49",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 32,85",
+     "applicable": "Until OPR 11108"
+    },
+    {
+     "code": "01",
+     "pn": "0942 G1",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT, DIAM 12 LONG 33,85",
+     "applicable": "Since OPR 11109 Until OPR 12074"
+    },
+    {
+     "code": "01",
+     "pn": "0942 88",
+     "qty": "16",
+     "name": "VALVE CLEARANCE TAKEUP BALLJNT",
+     "applicable": "Since OPR 12075"
+    },
+    {
+     "code": "02",
+     "pn": "0903 69",
+     "qty": "16",
+     "name": "LEVER, LG 17,5X58,7",
+     "applicable": "Until OPR 11108"
+    },
+    {
+     "code": "02",
+     "pn": "0903 J4",
+     "qty": "16",
+     "name": "LEVER, LG 17,5X58,7",
+     "applicable": "Since OPR 11109 Until OPR 12074"
+    },
+    {
+     "code": "02",
+     "pn": "0903 H4",
+     "qty": "16",
+     "name": "LEVER",
+     "applicable": "Since OPR 12075"
+    },
+    {
+     "code": "03",
+     "pn": "0910 37",
+     "qty": "16",
+     "name": "LEVER FIXING YOKE, 15,5X10,5",
+     "applicable": "Until OPR 11108"
+    },
+    {
+     "code": "03",
+     "pn": "0910 39",
+     "qty": "16",
+     "name": "LEVER FIXING YOKE, LARG 10,5",
+     "applicable": "Since OPR 11109"
+    },
+    {
+     "code": "05",
+     "pn": "0948 A3",
+     "qty": "08",
+     "name": "INTAKE VALVE, DIAM 5,97X30-LG 105",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "0949 A3",
+     "qty": "08",
+     "name": "EXHAUST VALVE, 5,92X25 - LONG 105, Replaced by 0949 F1",
+     "applicable": "Until OPR 11865"
+    },
+    {
+     "code": "06",
+     "pn": "0949 F1",
+     "qty": "08",
+     "name": "EXHAUST VALVE, DIAM 5,92-25 LONG105",
+     "applicable": "Since OPR 11866"
+    },
+    {
+     "code": "08",
+     "pn": "0952 93",
+     "qty": "16",
+     "name": "VALVE SPRING, DIAM 20,6",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0951 44",
+     "qty": "16",
+     "name": "VALVE SPRING RETAINER, DIAM 21,1X13,6",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0950 18",
+     "qty": "32",
+     "name": "VALVE HALF-CONE, DIAM 6X8,5 HT 5",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "0956 48",
+     "qty": "16",
+     "name": "ENGINE VALVE STEM SEAL, DIAM 10X20 - H 21,5",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F111A32A": {
+   "baslik": "ENGINE OIL SUMP FILTER PROBE",
+   "uygulama": "Except MOUNTING DELPHI",
+   "tarih": "14.12.2012",
+   "img": "img/D2F111A32A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0301 Q3",
+     "qty": "01",
+     "name": "ENGINE OIL SUMP",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0311 38",
+     "qty": "01",
+     "name": "ENGINE OIL DRAIN PLUG, M14X125",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0313 27",
+     "qty": "01",
+     "name": "CYLINDER HOUSING PLUG SEAL, 14X21-2, WITHOUT ASBESTOS",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1174 89",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1171 H7",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE GUIDE, INF",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1171 H8",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE GUIDE, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1131 C5",
+     "qty": "01",
+     "name": "ENGINE OIL PRESSURE SWITCH, DIAM 16X150, GREY",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1131 G9",
+     "qty": "01",
+     "name": "OIL GAUGE",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1103 T3",
+     "qty": "01",
+     "name": "FILTER CARTRIDGE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "1103 L4",
+     "qty": "01",
+     "name": "OIL FILTER SEAL POCKET",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "0355 64",
+     "qty": "03",
+     "name": "STUD, M8X125-12-10-28",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1109 CK",
+     "qty": "01",
+     "name": "OIL FILTER",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "E149234",
+     "qty": "01",
+     "name": "EM:OIL FILTER PSA",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "1103 L7",
+     "qty": "01",
+     "name": "OIL FILTER COVER",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "0307 15",
+     "qty": "01",
+     "name": "PIN, DIAM 4,1X15",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1171 H4",
+     "qty": "01",
+     "name": "THREADED FLANGE BOLT, M6X100 LG16",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "0162 15",
+     "qty": "04",
+     "name": "PISTON OIL JET, DIAM 6",
+     "applicable": ""
+    },
+    {
+     "code": "24",
+     "pn": "0610 03",
+     "qty": "04",
+     "name": "PISTON OIL JET SCREW, 6X100-16",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6928 02",
+     "qty": "20",
+     "name": "SCREW WITH BASE, DIAM 7X100-21",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6928 05",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 7X100-40",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6923 78",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-25",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6936 80",
+     "qty": "03",
+     "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6925 P2",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 8X125-25",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6988 70",
+     "qty": "02",
+     "name": "COPPER GASKET, DIAM 16-24 EP2 CU",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F112A72A": {
+   "baslik": "WATER PUMP GASKET WATER OUTL TANK",
+   "uygulama": "",
+   "tarih": "07.12.2011",
+   "img": "img/D2F112A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1201 E8",
+     "qty": "01",
+     "name": "WATER PUMP, DIAM 75, WITHOUT ASBESTOS, Replaced by 16094021 80",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "E111673",
+     "qty": "01",
+     "name": "EM:COOLANT PUMP PSA, Replaced by 16093144 80",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "VWP783",
+     "qty": "01",
+     "name": "M:COOLANT PUMP PSA",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1206 F0",
+     "qty": "01",
+     "name": "WATER PUMP GASKET",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1336 W9",
+     "qty": "01",
+     "name": "ENGINE WATER INTAKE TANK",
+     "applicable": "Until OPR 10313"
+    },
+    {
+     "code": "03",
+     "pn": "1336 Y7",
+     "qty": "01",
+     "name": "ENGINE WATER INTAKE TANK",
+     "applicable": "Since OPR 10314"
+    },
+    {
+     "code": "04",
+     "pn": "1339 83",
+     "qty": "01",
+     "name": "COOLANT MANIFOLD GASKET, DIAM 42",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1203 21",
+     "qty": "01",
+     "name": "COLUMN SCREW, 6X100-7X100-45-20-20",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6923 80",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 7X100-18",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6925 Q5",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 8X125-30, Replaced by 6925 W9",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F114G75A": {
+   "baslik": "AIR FILTER AIR HOSE AIR RESONATOR",
+   "uygulama": "Except MOUNTING DELPHI",
+   "tarih": "07.12.2011",
+   "img": "img/D2F114G75A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1427 K4",
+     "qty": "01",
+     "name": "DRY TYPE AIR FILTER",
+     "applicable": "NORMAL ATMOSPHERE"
+    },
+    {
+     "code": "01",
+     "pn": "1427 K5",
+     "qty": "01",
+     "name": "DRY TYPE AIR FILTER, Replaced by 1427 K4",
+     "applicable": "DUSTY ATMOSPHERE"
+    },
+    {
+     "code": "02",
+     "pn": "1444 EH",
+     "qty": "01",
+     "name": "AIR FILTER, Replaced by 1444 XF",
+     "applicable": "NORMAL ATMOSPHERE"
+    },
+    {
+     "code": "02",
+     "pn": "1444 EJ",
+     "qty": "01",
+     "name": "AIR FILTER, Replaced by 1444 XF",
+     "applicable": "DUSTY ATMOSPHERE"
+    },
+    {
+     "code": "02",
+     "pn": "E147223",
+     "qty": "01",
+     "name": "EM:AIR FILTER ELEMENT PSA",
+     "applicable": "NORMAL ATMOSPHERE"
+    },
+    {
+     "code": "02",
+     "pn": "VFA 105 2",
+     "qty": "01",
+     "name": "M:AIR FILTER PSA",
+     "applicable": "NORMAL ATMOSPHERE"
+    },
+    {
+     "code": "02",
+     "pn": "E147224",
+     "qty": "01",
+     "name": "EM:AIR FILTER ELEMENT PSA",
+     "applicable": "DUSTY ATMOSPHERE"
+    },
+    {
+     "code": "03",
+     "pn": "1440 58",
+     "qty": "01",
+     "name": "AIR INTAKE PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1436 E6",
+     "qty": "01",
+     "name": "INLET AIR DEFLECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1434 84",
+     "qty": "02",
+     "name": "TURBO SIDE AIR UNION",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1434 48",
+     "qty": "01",
+     "name": "AIR HOSE SEAL, DIAM 43 T 3,6",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "0382 L2",
+     "qty": "01",
+     "name": "SHAFT SCREW, M6X100-16",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1424 3P",
+     "qty": "01",
+     "name": "FLOWMETER SEAL, DIAM 75,57 EP 5,33",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6981 J9",
+     "qty": "01",
+     "name": "HOSE CLIP, DIAM 60-80 LARG 9",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6981 J7",
+     "qty": "01",
+     "name": "HOSE CLIP, DIAM 80-100 LARG 9",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6935 A6",
+     "qty": "01",
+     "name": "NUT WITH BASE, M6X100",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F114N32N": {
+   "baslik": "INJECTION PUMP BRACKET",
+   "uygulama": "Except MOUNTING DELPHI",
+   "tarih": "23.07.2011",
+   "img": "img/D2F114N32N.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1920 QH",
+     "qty": "01",
+     "name": "NE DIESEL HIGH PRESSURE PUMP",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "1921 N8",
+     "qty": "01",
+     "name": "ES DIESEL HIGH PRESSURE PUMP, + 193340 (1)",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "03",
+     "pn": "1927 24",
+     "qty": "01",
+     "name": "INJECTION PUMP GASKET",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6923 G7",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F114N87K": {
+   "baslik": "PIPE SET INJECTOR",
+   "uygulama": "BVA4",
+   "tarih": "23.07.2011",
+   "img": "img/D2F114N87K.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1570 J4",
+     "qty": "01",
+     "name": "INJECTION PUMP OUTLET PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1570 N5",
+     "qty": "01",
+     "name": "INJECTORS SUPPLY RAIL",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1570 J6",
+     "qty": "02",
+     "name": "INJECTION PUMP OUTLET PIPE, CUT 1 AND 2",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1570 J3",
+     "qty": "02",
+     "name": "INJECTION PUMP OUTLET PIPE, CUT 3 AND 4",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 J4",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Until OPR 10765"
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y5",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Until OPR 10256 And Age >= 2"
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y9",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 4",
+     "applicable": "Since OPR 12257 Until OPR 10765 And Age >= 2"
+    },
+    {
+     "code": "05",
+     "pn": "1980 J5",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Until OPR 10765"
+    },
+    {
+     "code": "05",
+     "pn": "1980 Y3",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Until OPR 10256 And Age >= 2"
+    },
+    {
+     "code": "05",
+     "pn": "1980 Z0",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 5",
+     "applicable": "Since OPR 10257 Until OPR 10765 And Age >= 2"
+    },
+    {
+     "code": "05",
+     "pn": "1980 J6",
+     "qty": "04",
+     "name": "NE HDI COMPLETE INJECT HOLDER, CL 6",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1980 Z1",
+     "qty": "04",
+     "name": "ES HDI COMPLETE INJECT HOLDER, CL 6",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "06",
+     "pn": "1568 71",
+     "qty": "01",
+     "name": "INJ PIPE ANTI-VIBRATION RING",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1568 72",
+     "qty": "01",
+     "name": "INJ PIPE ANTI-VIBRATION RING",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1574 68",
+     "qty": "01",
+     "name": "INJECTOR GAS-OIL RETURN PIPE, Replaced by 1574 HL",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1981 43",
+     "qty": "04",
+     "name": "ENGINE INJECTOR SEAL, CN DIA 7,3X16 EP 1,5, Replaced by 1981 96",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "1982 F1",
+     "qty": "04",
+     "name": "ENGINE INJECTOR PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1982 62",
+     "qty": "08",
+     "name": "INJECTOR HOLDER PILLAR BOLT, 6X100-7X100 LONG 58",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1982 63",
+     "qty": "08",
+     "name": "INJECTOR HOLDER FIXING NUT, 7X100 EP 21",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "1568 73",
+     "qty": "02",
+     "name": "INJECTOR SUPPLY MANIF SPACER, 8 D 17 E 30",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "1568 74",
+     "qty": "01",
+     "name": "INJ PIPE ANTI-VIBRATION RING",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1568 76",
+     "qty": "01",
+     "name": "RETAINING LUG",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1568 77",
+     "qty": "01",
+     "name": "SUPPORT CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "1568 78",
+     "qty": "01",
+     "name": "RETAINING LUG",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "5979 50",
+     "qty": "01",
+     "name": "SWIVEL CLIP, DIAM 9-8",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "4814 71",
+     "qty": "01",
+     "name": "HOG RING, DIAM 4,8-8",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "0341 G9",
+     "qty": "01",
+     "name": "STUD, 8X125-57-36, Replaced by 0341 P8",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1982 A2",
+     "qty": "01",
+     "name": "ENGINE INJECTOR CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "1570 N6",
+     "qty": "04",
+     "name": "DIESEL FUEL DAMPER",
+     "applicable": "Since OPR 11480 Until OPR 11767"
+    },
+    {
+     "code": "70",
+     "pn": "6936 70",
+     "qty": "02",
+     "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6936 A0",
+     "qty": "01",
+     "name": "BASE NUT, 6X100-6-10",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6922 73",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-12",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F115A25A": {
+   "baslik": "FUEL TANK FUEL GAUGE",
+   "uygulama": "PARTICLE FILTER",
+   "tarih": "23.07.2011",
+   "img": "img/D2F115A25A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1500 KT",
+     "qty": "01",
+     "name": "FUEL TANK",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1525 CW",
+     "qty": "01",
+     "name": "GAUGE WITHOUT PUMP",
+     "applicable": "WITHOUT ADDITIONNAL HEATING"
+    },
+    {
+     "code": "02",
+     "pn": "1525 CX",
+     "qty": "01",
+     "name": "GAUGE WITHOUT PUMP",
+     "applicable": "Except WITHOUT ADDITIONNAL HEATING"
+    },
+    {
+     "code": "03",
+     "pn": "1531 30",
+     "qty": "01",
+     "name": "FUEL TANK RING",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1531 29",
+     "qty": "01",
+     "name": "FUEL TANK SEAL, Replaced by 1531 41",
+     "applicable": "Until OPR 10949"
+    },
+    {
+     "code": "04",
+     "pn": "1531 41",
+     "qty": "01",
+     "name": "FUEL TANK SEAL",
+     "applicable": "Since OPR 10950"
+    },
+    {
+     "code": "05",
+     "pn": "1537 85",
+     "qty": "01",
+     "name": "FUEL TANK HEAT SHIELD",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1507 46",
+     "qty": "01",
+     "name": "FUEL PIPE GASKET",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1500 Z9",
+     "qty": "01",
+     "name": "PEF ADDITIVE RESERVOIR",
+     "applicable": "Until OPR 11191"
+    },
+    {
+     "code": "15",
+     "pn": "1500 NK",
+     "qty": "01",
+     "name": "PEF ADDITIVE RESERVOIR",
+     "applicable": "Since OPR 11192"
+    },
+    {
+     "code": "16",
+     "pn": "1507 69",
+     "qty": "01",
+     "name": "FUEL FEED PIPE, PEF SUPPLY",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "1507 70",
+     "qty": "01",
+     "name": "PLUG PRESENCE DETECT HARNESS, 150 OHMS",
+     "applicable": "Until OPR 10984"
+    },
+    {
+     "code": "17",
+     "pn": "1507 C1",
+     "qty": "01",
+     "name": "PLUG PRESENCE DETECT HARNESS, 680 OHMS, WHITE",
+     "applicable": "Since OPR 10985"
+    },
+    {
+     "code": "18",
+     "pn": "1537 87",
+     "qty": "01",
+     "name": "FUEL TANK HEAT SHIELD",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1537 A7",
+     "qty": "01",
+     "name": "TANK PROTECTOR SHIELD",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1525 CY",
+     "qty": "01",
+     "name": "PARTICLE FILTER EL CTRL BOX",
+     "applicable": "PART TO BE CONFIGURED"
+    },
+    {
+     "code": "22",
+     "pn": "1539 16",
+     "qty": "08",
+     "name": "RIVET, 6,2-20",
+     "applicable": ""
+    },
+    {
+     "code": "25",
+     "pn": "1539 45",
+     "qty": "01",
+     "name": "PARTIC FILT HARNESS CONN SUPP",
+     "applicable": ""
+    },
+    {
+     "code": "30",
+     "pn": "1525 ET",
+     "qty": "01",
+     "name": "FUEL FEED PIPE, HEATER SUPPLY",
+     "applicable": "AUTOMATIC ADDITIONAL HEATING"
+    },
+    {
+     "code": "41",
+     "pn": "6555 N7",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": ""
+    },
+    {
+     "code": "60",
+     "pn": "1537 89",
+     "qty": "02",
+     "name": "SPACER",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6925 P8",
+     "qty": "01",
+     "name": "SCREW RLX, M6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6925 S8",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 10X150-35, Replaced by 3522 68",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6922 54",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "1537 A4",
+     "qty": "02",
+     "name": "SCREW",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6923 95",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F115E70A": {
+   "baslik": "SECURING PIPING FUEL FILTER",
+   "uygulama": "SIEMENS ASSEMBLY",
+   "tarih": "23.07.2011",
+   "img": "img/D2F115E70A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1579 HW",
+     "qty": "01",
+     "name": "DUAL FUEL LINE, DIAM 6X8 - 8X10",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1579 JS",
+     "qty": "01",
+     "name": "FUEL FEED PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1579 HF",
+     "qty": "01",
+     "name": "TEMPERATURE SENSOR, DIAM 6X8",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1573 1E",
+     "qty": "01",
+     "name": "FUEL RETURN PIPE, DIAM 6X8-582",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1574 C3",
+     "qty": "01",
+     "name": "FUEL FILTER BLEED VALVE, DIAM 5 LG 5M",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1565 X2",
+     "qty": "01",
+     "name": "FUEL PIPE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1565 X3",
+     "qty": "01",
+     "name": "SUPPORT CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1639 14",
+     "qty": "02",
+     "name": "DEGASING BOX BRACKET WIR SHEAT, 5,5X12,5",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "1565 V0",
+     "qty": "01",
+     "name": "HOG RING, 3 T 12",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1579 Y2",
+     "qty": "01",
+     "name": "FUEL COOLER",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1565 C5",
+     "qty": "06",
+     "name": "PIPE FASTENER CLIP, 2T 4,8 A 10",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "5979 50",
+     "qty": "02",
+     "name": "SWIVEL CLIP, DIAM 9-8",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "4020 3F",
+     "qty": "01",
+     "name": "SUPPORT CLIP, DIAM 20-25",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1543 04",
+     "qty": "01",
+     "name": "HOG RING, 1T 12",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "6439 45",
+     "qty": "01",
+     "name": "HOG RING, 1T DIAM 10",
+     "applicable": "Until OPR 10086"
+    },
+    {
+     "code": "22",
+     "pn": "1568 90",
+     "qty": "01",
+     "name": "SUPPORT CLIP",
+     "applicable": "Since OPR 10087"
+    },
+    {
+     "code": "70",
+     "pn": "6991 H8",
+     "qty": "02",
+     "name": "SUPPORT CLIP, 2T 15",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6939 97",
+     "qty": "01",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F116J55B": {
+   "baslik": "REGULATOR BOX EXH TEMP PROBE",
+   "uygulama": "Since OPR 10192 Until OPR 10947",
+   "tarih": "23.07.2011",
+   "img": "img/D2F116J55B.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1618 09",
+     "qty": "01",
+     "name": "DIFFERENTIAL PRESSURE SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1618 30",
+     "qty": "01",
+     "name": "GAS TEMPERATURE SENSOR, LONG 1250, Replaced by 1618 PG",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1618 81",
+     "qty": "01",
+     "name": "SUPPORT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1618 86",
+     "qty": "01",
+     "name": "SUPPORT",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1618 82",
+     "qty": "01",
+     "name": "PARTICLE FILTER PRESSURE PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1628 SJ",
+     "qty": "02",
+     "name": "HOG RING, DIAM 15-15",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1618 C5",
+     "qty": "01",
+     "name": "SUPPORT",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6555 N7",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6935 A6",
+     "qty": "04",
+     "name": "NUT WITH BASE, M6X100",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6925 80",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 6X100-16, Replaced by 6925 W6",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6982 97",
+     "qty": "02",
+     "name": "HOSE CLIP, 6-13,5 L 6",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6980 A1",
+     "qty": "01",
+     "name": "STRAP, LG 200X5",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F116J87A": {
+   "baslik": "GAS RECYCLING CIRCUIT",
+   "uygulama": "BVA4",
+   "tarih": "23.07.2011",
+   "img": "img/D2F116J87A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1618 GZ",
+     "qty": "01",
+     "name": "VALVE EGR",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1618 32",
+     "qty": "01",
+     "name": "POLLUTION CONTROL CIRCUIT SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1618 S6",
+     "qty": "01",
+     "name": "ELECTRO-VALVE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1618 34",
+     "qty": "01",
+     "name": "GAS RECYCLING TUBE",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1618 35",
+     "qty": "01",
+     "name": "EXHAUST GAS WATER EXCHANGER",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1618 36",
+     "qty": "01",
+     "name": "GAS RECYCLING TUBE, DIAM INT 26",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1618 T8",
+     "qty": "02",
+     "name": "TUBE COLLAR, DIAM 38 EP 9",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1011 16",
+     "qty": "02",
+     "name": "SCREW WITH BASE, DIAM 6X100-60",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "0250 57",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0341 22",
+     "qty": "03",
+     "name": "NUT WITH BASE, 8X125-11-17,5",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1618 Q6",
+     "qty": "01",
+     "name": "POLLUTION CONTROL CIRCUIT SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1618 S9",
+     "qty": "01",
+     "name": "GEAR-BOX HOUSING COLUMN SCREW",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "1618 37",
+     "qty": "01",
+     "name": "VACUUM RESERVE",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "1618 FG",
+     "qty": "01",
+     "name": "BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1618 38",
+     "qty": "01",
+     "name": "HEAT SHIELD",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1618 41",
+     "qty": "01",
+     "name": "ELECTRO-VALVE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "0806 39",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 8X125-18",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "1618 42",
+     "qty": "02",
+     "name": "ELECTRO VALVE",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1622 Z5",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1622 CK",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE, Replaced by 1622 JA",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1622 EE",
+     "qty": "01",
+     "name": "EGR CONTROL VACUUM PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "0307 13",
+     "qty": "03",
+     "name": "SCREW WITH BASE, DIAM 6X100-18",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "1618 S5",
+     "qty": "01",
+     "name": "ELECTRO VALVE",
+     "applicable": ""
+    },
+    {
+     "code": "30",
+     "pn": "1618 FS",
+     "qty": "01",
+     "name": "POLLUTION CONTROL CIRCUIT SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6922 97",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6930 51",
+     "qty": "01",
+     "name": "STUD, 6X100-25-17-12",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6936 A0",
+     "qty": "08",
+     "name": "BASE NUT, 6X100-6-10",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6947 79",
+     "qty": "01",
+     "name": "PLAIN WASHER, 8X22-2,5",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6922 H3",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "77",
+     "pn": "6925 G5",
+     "qty": "04",
+     "name": "SCREW WITH BASE, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6992 E8",
+     "qty": "02",
+     "name": "PIPE FASTENER CLIP, DIAM 4,8-6",
+     "applicable": ""
+    },
+    {
+     "code": "81",
+     "pn": "6992 G6",
+     "qty": "01",
+     "name": "HOG RING, 1 T 13",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F117A70B": {
+   "baslik": "FRONT CATALYTIC EXHAUST MANIFOLD",
+   "uygulama": "Since OPR 10311 Until OPR 10919",
+   "tarih": "15.02.2013",
+   "img": "img/D2F117A70B.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "0341 H8",
+     "qty": "01",
+     "name": "EXHAUST MANIFOLD",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "0349 J2",
+     "qty": "01",
+     "name": "EXHAUST MANIFOLD GASKET, DIAM 26,5 LG394X79,3",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "0353 08",
+     "qty": "08",
+     "name": "EXHAUST SYSTEM PIPE SPACER, DIAM 8X16-HT 44",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "0341 22",
+     "qty": "09",
+     "name": "NUT WITH BASE, 8X125-11-17,5",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "0355 65",
+     "qty": "03",
+     "name": "CYLINDER-HEAD COVER STUD, M8X1,25-85-12-33",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "1706 94",
+     "qty": "01",
+     "name": "PRECATALYSEUR PIPING, TR PSA K255, Replaced by 1714 L2",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "16091614 80",
+     "qty": "01",
+     "name": "EM:CATALYTIC CONVERTER PSA",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1713 52",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM FIXING CLAMP, DIAM 66, Replaced by 1713 66",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1714 J2",
+     "qty": "01",
+     "name": "EXHAUST PIPE BRACKET, INF",
+     "applicable": "Until OPR 10632"
+    },
+    {
+     "code": "13",
+     "pn": "1714 K5",
+     "qty": "01",
+     "name": "EXHAUST PIPE BRACKET, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "1718 12",
+     "qty": "04",
+     "name": "NUT WITH BASE, 8X125",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1731 KA",
+     "qty": "01",
+     "name": "CATALYST MUFFLER, TR PSA K340 322, Replaced by 1714 L3",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "16091607 80",
+     "qty": "01",
+     "name": "EM:CATALYTIC CONVERTER PSA",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1731 KE",
+     "qty": "01",
+     "name": "OCTO SQUARE PARTICULATE FILTER, TR PSA F014",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1740 34",
+     "qty": "01",
+     "name": "OCTO SQUARE EST PARTICLE FILTE, TR PSA F014",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "17",
+     "pn": "1713 74",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM FIXING CLAMP, DIAM 61",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "1709 28",
+     "qty": "01",
+     "name": "EXHAUST BRACKET SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1714 F3",
+     "qty": "01",
+     "name": "PARTICLE FILTER PRESSURE PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1714 F4",
+     "qty": "01",
+     "name": "PARTICLE FILTER PRESSURE PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1755 H7",
+     "qty": "01",
+     "name": "EXHAUST FLEXIBLE MOUNTING",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 P2",
+     "qty": "04",
+     "name": "SCREW WITH BASE, DIAM 8X125-25",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6935 A5",
+     "qty": "01",
+     "name": "SELF LOCKING NUT, 8X125-11-11",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6947 78",
+     "qty": "01",
+     "name": "PLAIN WASHER, 8X16-1,5",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6922 73",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-12",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6939 97",
+     "qty": "01",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6923 G7",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6936 C9",
+     "qty": "02",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": ""
+    },
+    {
+     "code": "77",
+     "pn": "6930 94",
+     "qty": "05",
+     "name": "STUD, 8X125-72-16-12",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F117E70A": {
+   "baslik": "INTERMEDIATE AND REAR EXHAUST",
+   "uygulama": "Until OPR 10247",
+   "tarih": "03.08.2011",
+   "img": "img/D2F117E70A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1730 A6",
+     "qty": "01",
+     "name": "REAR SILENCER, PSA 4209, Replaced by 98005250 80",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1713 52",
+     "qty": "02",
+     "name": "EXHAUST SYSTEM FIXING CLAMP, DIAM 66, Replaced by 1713 66",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1717 Z6",
+     "qty": "01",
+     "name": "EXHAUST INTERMEDIATE PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1755 H3",
+     "qty": "01",
+     "name": "EXHAUST PIPE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1755 H4",
+     "qty": "01",
+     "name": "EXHAUST PIPE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1755 H5",
+     "qty": "01",
+     "name": "EXHAUST PIPE BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1755 H2",
+     "qty": "02",
+     "name": "EXHAUST FLEXIBLE MOUNTING",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1755 H8",
+     "qty": "01",
+     "name": "EXHAUST FLEXIBLE MOUNTING",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6922 97",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 H3",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6936 C9",
+     "qty": "03",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F117H60A": {
+   "baslik": "EXHAUST SYSTEM HEAT SHIELD",
+   "uygulama": "Until OPR 11311",
+   "tarih": "23.07.2011",
+   "img": "img/D2F117H60A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1723 T6",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Until OPR 10373"
+    },
+    {
+     "code": "01",
+     "pn": "1723 V7",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10374"
+    },
+    {
+     "code": "02",
+     "pn": "1723 T7",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Until OPR 09932"
+    },
+    {
+     "code": "02",
+     "pn": "1723 X9",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD",
+     "applicable": "Since OPR 09933 Until OPR 10373"
+    },
+    {
+     "code": "02",
+     "pn": "1723 V6",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10374 Until OPR 10559"
+    },
+    {
+     "code": "02",
+     "pn": "1723 AV",
+     "qty": "01",
+     "name": "MANIFOLD HEAT SHIELD",
+     "applicable": "Since OPR 10560"
+    },
+    {
+     "code": "03",
+     "pn": "1723 V9",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD, Replaced by 1723 JY",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1723 T8",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD, AV",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1723 T9",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD, AR",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "7030 16",
+     "qty": "02",
+     "name": "BUTTON, DIAM 16 EP 2 A 4,5",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "7030 18",
+     "qty": "02",
+     "name": "HOG RING",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "7013 V8",
+     "qty": "08",
+     "name": "RIVET",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1723 Z0",
+     "qty": "01",
+     "name": "EXHAUST SYSTEM HEAT SHIELD",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0341 22",
+     "qty": "01",
+     "name": "NUT WITH BASE, 8X125-11-17,5",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 35",
+     "qty": "02",
+     "name": "NUT WITH BASE, 8X125",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 H3",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6923 H0",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 6X100-16",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6936 C9",
+     "qty": "04",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6947 79",
+     "qty": "01",
+     "name": "PLAIN WASHER, 8X22-2,5",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F119A60A": {
+   "baslik": "STRAINER FILTER PRIMING PUMP",
+   "uygulama": "",
+   "tarih": "01.06.2012",
+   "img": "img/D2F119A60A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1901 77",
+     "qty": "01",
+     "name": "STRAINER FILTER",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1902 45",
+     "qty": "01",
+     "name": "FUEL FILTER BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1902 47",
+     "qty": "01",
+     "name": "DIESEL FILTER PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1913 11",
+     "qty": "01",
+     "name": "WATER SENSOR IN GASOIL FILTER",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1906 89",
+     "qty": "01",
+     "name": "FILTER CARTRIDGE, Replaced by 1906 C0",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "E148050",
+     "qty": "01",
+     "name": "EM: PSA DIESEL FUEL FILTER, Replaced by E148139",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "VFF477",
+     "qty": "01",
+     "name": "M: PSA DIESEL FUEL FILTER",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "0307 13",
+     "qty": "03",
+     "name": "SCREW WITH BASE, DIAM 6X100-18",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 A0",
+     "qty": "01",
+     "name": "BASE NUT, 6X100-6-10",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6997 96",
+     "qty": "01",
+     "name": "PLASTIC NUT, Replaced by 16087223 80",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6939 45",
+     "qty": "03",
+     "name": "SELF LOCKING NUT, 8X100-10-13",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6922 73",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-12",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6925 G5",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F119G73A": {
+   "baslik": "INJ CALCULATOR SENSOR",
+   "uygulama": "BVA4",
+   "tarih": "23.07.2011",
+   "img": "img/D2F119G73A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1940 ZJ",
+     "qty": "01",
+     "name": "INJECTION ELECTRONIC CALCULATO, Replaced by 0345 F0",
+     "applicable": "PART TO BE CONFIGURED And Until OPR 10451"
+    },
+    {
+     "code": "01",
+     "pn": "1943 33",
+     "qty": "01",
+     "name": "INJECTION ELECTRONIC CALCULATO, + 0345 F0 (1) + 1618 GZ (1)",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 10452"
+    },
+    {
+     "code": "02",
+     "pn": "6160 70",
+     "qty": "01",
+     "name": "SPEED SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "6555 JY",
+     "qty": "01",
+     "name": "PROTECTION SHEATH",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1920 GJ",
+     "qty": "01",
+     "name": "SPEED SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "5946 33",
+     "qty": "01",
+     "name": "ENGINE PINKING SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1920 CZ",
+     "qty": "01",
+     "name": "INTAKE AIR PRESSURE SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1920 PJ",
+     "qty": "01",
+     "name": "AIR INTAKE REMPERATURE SENSOR",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1338 C1",
+     "qty": "01",
+     "name": "WATER TEMPERATURE SENSOR, DIAM 25,4-LONG 53, GREEN",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1920 HH",
+     "qty": "01",
+     "name": "FLOWMETER, DIAM 72,7X80-96",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1920 FY",
+     "qty": "01",
+     "name": "SENSOR, Replaced by 1920 QN",
+     "applicable": "Until OPR 11563"
+    },
+    {
+     "code": "15",
+     "pn": "1920 QN",
+     "qty": "01",
+     "name": "SENSOR",
+     "applicable": "Since OPR 11564"
+    },
+    {
+     "code": "17",
+     "pn": "1922 J7",
+     "qty": "01",
+     "name": "ELECTRONIC BOX BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "1920 JJ",
+     "qty": "01",
+     "name": "ENGINE EXTRA WIRE-ASSEMBLY",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1424 3P",
+     "qty": "01",
+     "name": "FLOWMETER SEAL, DIAM 75,57 EP 5,33",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1628 YL",
+     "qty": "01",
+     "name": "ELECTRIC WIRING HARNESS CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "1922 P3",
+     "qty": "01",
+     "name": "COMPUTER HOUSING",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "1922 P4",
+     "qty": "01",
+     "name": "COMPUTER COVER",
+     "applicable": ""
+    },
+    {
+     "code": "24",
+     "pn": "1922 P5",
+     "qty": "01",
+     "name": "LOCKING CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "25",
+     "pn": "1922 P6",
+     "qty": "01",
+     "name": "BSM VENTILATION PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "26",
+     "pn": "8221 28",
+     "qty": "01",
+     "name": "GLOVE-BOX LID STOP, DIAM 10X16-2,5",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6921 42",
+     "qty": "01",
+     "name": "HEX HEAD CAPSCREW, DIAM 8X125-55, Replaced by 6921 20",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6968 A4",
+     "qty": "01",
+     "name": "PIN, 6,5 X 8 -12",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6910 A8",
+     "qty": "01",
+     "name": "SCREW CBLX RDL, DIAM 4X70-12",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6924 C3",
+     "qty": "02",
+     "name": "SCREW RLX, DIAM 6X100-12",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6925 Q4",
+     "qty": "02",
+     "name": "SCREW RLX, 4,5-18, Replaced by 6924 10",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6935 A6",
+     "qty": "02",
+     "name": "NUT WITH BASE, M6X100",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6928 01",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 7X100-15",
+     "applicable": ""
+    },
+    {
+     "code": "78",
+     "pn": "6980 A3",
+     "qty": "01",
+     "name": "STRAP, L =140 LARG=5,5",
+     "applicable": ""
+    },
+    {
+     "code": "79",
+     "pn": "6925 P5",
+     "qty": "02",
+     "name": "HEX HEAD TAPPING SCREW, DIAM 6-18",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6991 A6",
+     "qty": "01",
+     "name": "ELECTRIC WIRING HARNESS CLIP, 7-9--2,5-7,5",
+     "applicable": ""
+    },
+    {
+     "code": "81",
+     "pn": "6923 G7",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    }
+   ]
+  }
+ },
+ "guvenler": {
+  "D": [
+   "Doğrulanmış",
+   "Ölçü ya da numara katalog/dokümandan"
+  ],
+  "Y": [
+   "Yaklaşık",
+   "Ölçü bilinen sabitlerden türetildi"
+  ],
+  "T": [
+   "Temsili",
+   "Şekil çizimden yorumlandı, ölçü yok"
+  ]
+ }
+}

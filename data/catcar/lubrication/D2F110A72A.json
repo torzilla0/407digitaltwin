@@ -1,0 +1,119 @@
+{
+ "info": {
+  "Code": "D2F110A72A",
+  "Name": "ENGINE OIL PUMP CHAIN BELT SUCTION",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/37/00088137.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1001 C5",
+   "qty": "01",
+   "name": "ENGINE OIL PUMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1018 68",
+   "qty": "01",
+   "name": "OIL PUMP COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1011 11",
+   "qty": "02",
+   "name": "GEAR-BOX OIL PUMP FIXING SCREW, DIAM 7X100-70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1011 12",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 7X100-85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1133 13",
+   "qty": "01",
+   "name": "ENGINE OIL DISCHARGE PISTON, DIAM 16X25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "1157 13",
+   "qty": "01",
+   "name": "OIL DISCHARGE PISTON SPRING, 5 BARS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "1157 19",
+   "qty": "01",
+   "name": "GUIDE PIN, DIAM 7 LONG 40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1033 06",
+   "qty": "01",
+   "name": "ENGINE OIL PUMP CHAIN, Replaced by 1033 19",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "1011 05",
+   "qty": "01",
+   "name": "HEX HEAD CAPSCREW, 7X100-75, + 6962 28 (1)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "0163 78",
+   "qty": "02",
+   "name": "PLUG, 16X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 G0",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, M 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6923 53",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6962 28",
+   "qty": "01",
+   "name": "FLEXIBLE WASHER, 8X15-0,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "lubrication",
+ "title": "ENGINE OIL PUMP CHAIN BELT SUCTION",
+ "refdoc": "D2F110A72A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJsdWJyaWNhdGlvbiIsIjgwIjoiRU5HSU5FIE9JTCBQVU1QIENIQUlOIEJFTFQgU1VDVElPTiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDh8fHJlZmRvY3M9PUQyRjExMEE3MkF8fHJlZmRvYz09RDJGMTEwQTcyQXx8c3ViR3JwTmFtZT09RU5HSU5FIE9JTCBQVU1QIENIQUlOIEJFTFQgU1VDVElPTnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F110A72A_00088137.jpg"
+}

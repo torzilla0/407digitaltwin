@@ -1,0 +1,256 @@
+{
+ "info": {
+  "Code": "D2F113E65A",
+  "Name": "DURITE HOSE COOLING",
+  "Date": "23.07.2011",
+  "Application": "Until OPR 10310"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/94/00011194.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "1351 JV",
+   "qty": "01",
+   "name": "RADIATOR OUTLET HOSE, Replaced by 1317 TR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "1343 GR",
+   "qty": "01",
+   "name": "RADIATOR WATER INLET HOSE, DIAM 36-32",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1323 60",
+   "qty": "01",
+   "name": "RADIATOR DEGASSING WATER PIPE, DIAM INT 4",
+   "applicable": "Until OPR 10018",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "1323 83",
+   "qty": "01",
+   "name": "RADIATOR DEGASSING WATER PIPE",
+   "applicable": "Since OPR 10019",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1317 P2",
+   "qty": "01",
+   "name": "CYLINDER-HEAD WATER HOSE, LG 1152",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1317 P1",
+   "qty": "01",
+   "name": "EXPANSION CHAMBER WATER HOSE",
+   "applicable": "Until OPR 10018",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "1317 Q1",
+   "qty": "01",
+   "name": "EXPANSION CHAMBER WATER HOSE",
+   "applicable": "Since OPR 10019",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1323 80",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "Until OPR 10166",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "1323 H8",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "Since OPR 10167",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "4018 20",
+   "qty": "02",
+   "name": "SUPPORT CLIP, 2T DIAM 6 LONG 16,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "4538 21",
+   "qty": "03",
+   "name": "HOG RING, 2T 5-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "1319 J8",
+   "qty": "01",
+   "name": "SUPPORT CLIP, DIAM 24",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "4020 3F",
+   "qty": "01",
+   "name": "SUPPORT CLIP, DIAM 20-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "1323 33",
+   "qty": "01",
+   "name": "WATER DEGASSING SOLENOID",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "1323 34",
+   "qty": "01",
+   "name": "OUTLET HOSE, DIAM 15,2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "1103 L4",
+   "qty": "01",
+   "name": "OIL FILTER SEAL POCKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "1323 44",
+   "qty": "01",
+   "name": "WATER PUMP PIPE CLAMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "1323 35",
+   "qty": "01",
+   "name": "ENGINE WATER PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1323 JG",
+   "qty": "01",
+   "name": "WATER HOSE, DIAM 32-36",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "1323 37",
+   "qty": "01",
+   "name": "ENGINE WATER PIPE, DIAM 22(2)LG 448",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "1340 71",
+   "qty": "01",
+   "name": "O-RING, DIAM 31X40 EP 4,55",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "6464 HP",
+   "qty": "01",
+   "name": "PIPE FASTENER CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "6464 HN",
+   "qty": "01",
+   "name": "O-RING, DIAM INT 20 EP 2,62",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 F1",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 54",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6981 A5",
+   "qty": "02",
+   "name": "ADJUSTABLE COLLAR, DIAM 32-50 LARG 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6925 71",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 8X125-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6923 77",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-16, Replaced by 6923 H0",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6982 F8",
+   "qty": "02",
+   "name": "ELASTIC COLLAR, DIAM 23 LARG 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6992 F5",
+   "qty": "01",
+   "name": "HOG RING, DIAM 3-12",
+   "applicable": "Since OPR 10019",
+   "supplier": ""
+  }
+ ],
+ "group": "cooling system",
+ "title": "DURITE HOSE COOLING",
+ "refdoc": "D2F113E65A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJjb29saW5nIHN5c3RlbSIsIjgwIjoiRFVSSVRFIEhPU0UgQ09PTElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMDl8fHJlZmRvY3M9PUQyRjExM0U2NUF8fHJlZmRvYz09RDJGMTEzRTY1QXx8c3ViR3JwTmFtZT09RFVSSVRFIEhPU0UgQ09PTElOR3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "D2F113E65A_00011194.jpg"
+}
