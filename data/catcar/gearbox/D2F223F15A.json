@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F223F15A",
+  "Name": "GEAR BOX CLUTCH B BVA",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/14/00049114.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2307 88",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-3,90",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2307 84",
+   "qty": "03",
+   "name": "DISC LINING, 30DTS148,4X178,5-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2307 92",
+   "qty": "02",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 96",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 97",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 92",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,4",
+   "applicable": "-",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 98",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 99",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-1,8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2307 82",
+   "qty": "01",
+   "name": "AGB ELASTIC DISC, 30DTS155,4X185,2-1,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2307 A0",
+   "qty": "01",
+   "name": "AGB PRESSURE DISC",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2310 A6",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEAR BOX CLUTCH 'B' BVA",
+ "refdoc": "D2F223F15A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSIEJPWCBDTFVUQ0ggJ0InIEJWQSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0YxNUF8fHJlZmRvYz09RDJGMjIzRjE1QXx8c3ViR3JwTmFtZT09R0VBUiBCT1ggQ0xVVENIICdCJyBCVkF8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F15A_00049114.jpg"
+}

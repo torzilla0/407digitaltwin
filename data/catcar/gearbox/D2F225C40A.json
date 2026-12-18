@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F225C40A",
+  "Name": "ELECTRONIC BOX",
+  "Date": "23.07.2011",
+  "Application": "HP20 (AG) And Until OPR 10800"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/86/00013086.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001138"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- ( 6058001139 )"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001137"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001140"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001142"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001124"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001134"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001136"
+  },
+  {
+   "code": "01",
+   "pn": "2529 Q2",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "",
+   "supplier": "- 6058001141"
+  },
+  {
+   "code": "02",
+   "pn": "2529 H5",
+   "qty": "01",
+   "name": "GEARBOX ELECTR HARNESS BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "1628 9L",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, MULTIFUNCTION SWITCH / SUPPORT CONNECTOR FIXING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6992 F5",
+   "qty": "01",
+   "name": "HOG RING, DIAM 3-12, CONTACTOR HARNESS ATTACHMENT / ON AUTOMATIC GEARBOX HOUSING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6936 A0",
+   "qty": "01",
+   "name": "BASE NUT, 6X100-6-10, SUPPORT / TIE-DOWN PLATE FIXING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6923 G6",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 8X125-20, MOUNTING BRACKET HARNESS GEARBOX",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ELECTRONIC BOX",
+ "refdoc": "D2F225C40A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTEVDVFJPTklDIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyNUM0MEF8fHJlZmRvYz09RDJGMjI1QzQwQXx8c3ViR3JwTmFtZT09RUxFQ1RST05JQyBCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C40A_00013086.jpg"
+}

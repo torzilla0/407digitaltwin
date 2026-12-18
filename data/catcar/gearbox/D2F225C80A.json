@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F225C80A",
+  "Name": "ELECTRONIC BOX",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/20/00079620.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2529 W4",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER, Replaced by 2529 KH",
+   "applicable": "Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2529 KH",
+   "qty": "01",
+   "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 10920",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6923 G6",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 8X125-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ELECTRONIC BOX",
+ "refdoc": "D2F225C80A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTEVDVFJPTklDIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyNUM4MEF8fHJlZmRvYz09RDJGMjI1QzgwQXx8c3ViR3JwTmFtZT09RUxFQ1RST05JQyBCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C80A_00079620.jpg"
+}

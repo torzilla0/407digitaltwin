@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F440A66A",
+  "Name": "STEERING RACK",
+  "Date": "23.07.2011",
+  "Application": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And RIGHT HAND DRIVE And Until OPR 10597"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/53/00058353.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4000 LN",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60DHKN",
+   "applicable": "TRAVEL MECHANISM STEERING 174",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4000 LK",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60LYAL",
+   "applicable": "TRAVEL MECHANISM STEERING 184",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4010 F8",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, M 14X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4010 C7",
+   "qty": "02",
+   "name": "ADJUSTMENT SHIM, 2 MM",
+   "applicable": "17 INCH TYRE FITMENT",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4010 C8",
+   "qty": "02",
+   "name": "ADJUSTMENT SHIM, 3 MM",
+   "applicable": "Except 17 INCH TYRE FITMENT",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4022 C0",
+   "qty": "02",
+   "name": "SWIVEL BALL PIVOT PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "4010 F5",
+   "qty": "02",
+   "name": "STEERING GEAR NUT, 10X125-18,25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "STEERING RACK",
+ "refdoc": "D2F440A66A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiU1RFRVJJTkcgUkFDSyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAzMzl8fHJlZmRvY3M9PUQyRjQ0MEE2NkF8fHJlZmRvYz09RDJGNDQwQTY2QXx8c3ViR3JwTmFtZT09U1RFRVJJTkcgUkFDS3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440A66A_00058353.jpg"
+}

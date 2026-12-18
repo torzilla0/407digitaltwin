@@ -1,0 +1,56 @@
+{
+ "info": {
+  "Code": "D2F440A65E",
+  "Name": "STEERING RACK",
+  "Date": "23.07.2011",
+  "Application": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And LEFT HAND DRIVE And Since OPR 11921"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/12/00077412.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4001 V5",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60LYAM, ENS",
+   "applicable": "TRAVEL MECHANISM STEERING 174",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4001 V3",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60LHYF, ENS",
+   "applicable": "TRAVEL MECHANISM STEERING 184",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4010 F8",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, M 14X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4010 C8",
+   "qty": "02",
+   "name": "ADJUSTMENT SHIM, 3 MM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "4010 E3",
+   "qty": "02",
+   "name": "STEERING GEAR NUT, M12X150-212-19",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "STEERING RACK",
+ "refdoc": "D2F440A65E",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiU1RFRVJJTkcgUkFDSyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAzMzl8fHJlZmRvY3M9PUQyRjQ0MEE2NUV8fHJlZmRvYz09RDJGNDQwQTY1RXx8c3ViR3JwTmFtZT09U1RFRVJJTkcgUkFDS3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440A65E_00077412.jpg"
+}

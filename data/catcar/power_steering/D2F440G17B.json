@@ -1,0 +1,88 @@
+{
+ "info": {
+  "Code": "D2F440G17B",
+  "Name": "POWER STEERING PUMP",
+  "Date": "23.07.2011",
+  "Application": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And Since OPR 11516 Until OPR 11801"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/89/00077589.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4007 RJ",
+   "qty": "01",
+   "name": "ELECTRIC PUMP POWER STEERING, ASS, Replaced by 4007 ZH",
+   "applicable": "205X60X16 H TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4007 RK",
+   "qty": "01",
+   "name": "ELECTRIC PUMP POWER STEERING, ASS, Replaced by 4007 ZJ",
+   "applicable": "215X55X17 W TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4009 J8",
+   "qty": "01",
+   "name": "HYDRAULIC RESERVOIR CAP, Replaced by 4009 W7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4009 K9",
+   "qty": "01",
+   "name": "POWER STEERING PUMP BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6939 97",
+   "qty": "02",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "Until OPR 11741",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6935 A6",
+   "qty": "02",
+   "name": "NUT WITH BASE, M6X100",
+   "applicable": "Since OPR 11742",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 54",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "Until OPR 11741",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 H3",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "Since OPR 11742",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "POWER STEERING PUMP",
+ "refdoc": "D2F440G17B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiUE9XRVIgU1RFRVJJTkcgUFVNUCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAzMzl8fHJlZmRvY3M9PUQyRjQ0MEcxN0J8fHJlZmRvYz09RDJGNDQwRzE3Qnx8c3ViR3JwTmFtZT09UE9XRVIgU1RFRVJJTkcgUFVNUHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440G17B_00077589.jpg"
+}

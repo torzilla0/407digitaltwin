@@ -1,0 +1,56 @@
+{
+ "info": {
+  "Code": "D2F225C35A",
+  "Name": "HYDRAULIC UNIT HARNESS",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/23/00063723.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2529 N7",
+   "qty": "01",
+   "name": "ELEC-HYDRAU INTERFACE HARNESS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2530 62",
+   "qty": "01",
+   "name": "RETAINING CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2578 16",
+   "qty": "01",
+   "name": "AGB RING SEAL, 27,3 X 32,1",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2530 65",
+   "qty": "01",
+   "name": "RETAINER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6925 60",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 6X100-11, Replaced by 6925 W6",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "HYDRAULIC UNIT HARNESS",
+ "refdoc": "D2F225C35A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJIWURSQVVMSUMgVU5JVCBIQVJORVNTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI1QzM1QXx8cmVmZG9jPT1EMkYyMjVDMzVBfHxzdWJHcnBOYW1lPT1IWURSQVVMSUMgVU5JVCBIQVJORVNTfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C35A_00063723.jpg"
+}

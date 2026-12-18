@@ -1,0 +1,232 @@
+{
+ "info": {
+  "Code": "D2F667D17A",
+  "Name": "HEATER AND WATER HOSES",
+  "Date": "23.07.2011",
+  "Application": "Since OPR 11438 Except WITHOUT ADDITIONNAL HEATING"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/44/00072044.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6448 S7",
+   "qty": "01",
+   "name": "CAR HEATER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6448 S8",
+   "qty": "01",
+   "name": "PIPE SET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6448 S9",
+   "qty": "01",
+   "name": "AIR CONDITIONED PIPES STRAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6448 H2",
+   "qty": "01",
+   "name": "WIRING SHEATH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6448 H3",
+   "qty": "01",
+   "name": "FIXING PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "6466 FG",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "BVA4",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6466 Y6",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6466 Y6",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "BVM6",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "6466 Y8",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6466 Y7",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "BVM6 And Until OPR 11983",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6466 WG",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "BVM6 And Since OPR 11984",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6466 SS",
+   "qty": "01",
+   "name": "HEATER WATER PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "6466 SZ",
+   "qty": "01",
+   "name": "BOILER INLET COOLANT PIPE",
+   "applicable": "PROGRAMMABLE AUTOMATIC ADDITIONAL",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "6466 Y9",
+   "qty": "01",
+   "name": "RETAINING LUG",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "6466 Y9",
+   "qty": "01",
+   "name": "RETAINING LUG",
+   "applicable": "BVM6",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6466 CC",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "BVA4",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6466 CC",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1319 K3",
+   "qty": "02",
+   "name": "SUPPORT CLIP",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "1319 K3",
+   "qty": "02",
+   "name": "SUPPORT CLIP",
+   "applicable": "BVM6",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "6466 X1",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "BVM6 Except 8 1 BOSCH ESP",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "6466 QG",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "BVM6 And 8 1 BOSCH ESP",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "6466 AX",
+   "qty": "01",
+   "name": "SUPPORT CLIP, 1T 22",
+   "applicable": "BVM6",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6995 CX",
+   "qty": "01",
+   "name": "HOG RING, DIAM 15-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 54",
+   "qty": "05",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6924 10",
+   "qty": "01",
+   "name": "SCREW CBLX, DIAM 4,5X20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "1171 H4",
+   "qty": "01",
+   "name": "THREADED FLANGE BOLT, M6X100 LG16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6924 E9",
+   "qty": "01",
+   "name": "SCREW CBLX, DIAM 4,5-30",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "HEATER AND WATER HOSES",
+ "refdoc": "D2F667D17A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiSEVBVEVSIEFORCBXQVRFUiBIT1NFUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N0QxN0F8fHJlZmRvYz09RDJGNjY3RDE3QXx8c3ViR3JwTmFtZT09SEVBVEVSIEFORCBXQVRFUiBIT1NFU3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667D17A_00072044.jpg"
+}

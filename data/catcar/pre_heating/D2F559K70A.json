@@ -1,0 +1,87 @@
+{
+ "info": {
+  "Code": "D2F559K70A",
+  "Name": "PLUG - PREHEATING PLUG CONTROL BOX",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/44/00017644.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5960 64",
+   "qty": "04",
+   "name": "PREHEATING PLUG, M10X100 LONG 116,4, Replaced by 5960 F4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E161042",
+   "qty": "04",
+   "name": "EM:PREHEAT PLUG PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5969 91",
+   "qty": "01",
+   "name": "ENGINE EXTRA WIRE-ASSEMBLY",
+   "applicable": "Until OPR 10310",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5969 A5",
+   "qty": "01",
+   "name": "PRE-HEAT PLUG CONNECT LOOM",
+   "applicable": "Since OPR 10311",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5981 40",
+   "qty": "01",
+   "name": "GLOW PLUG PRE-HEATING BOX, 8V-59,5X74,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 99",
+   "qty": "04",
+   "name": "NUT WITH BASE, 4X70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6935 A6",
+   "qty": "01",
+   "name": "NUT WITH BASE, M6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6992 62",
+   "qty": "02",
+   "name": "HOG RING, 4-7X0,5-3",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "pre-heating",
+ "title": "PLUG - PREHEATING PLUG CONTROL BOX",
+ "refdoc": "D2F559K70A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InByZS1oZWF0aW5nIiwiODAiOiJQTFVHIC0gUFJFSEVBVElORyBQTFVHIENPTlRST0wgQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMwNHx8cmVmZG9jcz09RDJGNTU5SzcwQXx8cmVmZG9jPT1EMkY1NTlLNzBBfHxzdWJHcnBOYW1lPT1QTFVHIC0gUFJFSEVBVElORyBQTFVHIENPTlRST0wgQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/pre_heating/D2F559K70A_00017644.jpg"
+}

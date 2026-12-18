@@ -1,0 +1,216 @@
+{
+ "info": {
+  "Code": "D2F223F07A",
+  "Name": "GEAR BOX CLUTCH E",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/68/00017468.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2345 30",
+   "qty": "01",
+   "name": "AGB DRIVING SHAFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2312 45",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 23-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2319 01",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2312 46",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 57-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2304 48",
+   "qty": "01",
+   "name": "AGB DIAPHRAGM, H4,3X132,3-1,95-10,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2307 81",
+   "qty": "01",
+   "name": "AGB RETAINING DISC, 44,6X133,6-13,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2312 45",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 23-TO 2,65",
+   "applicable": "-",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2310 86",
+   "qty": "01",
+   "name": "A/GB 1/2 FLANGES SET, 38,4X44,2X48,3-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 82",
+   "qty": "01",
+   "name": "AGB ELASTIC DISC, 30DTS155,4X185,2-1,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2307 98",
+   "qty": "05",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2307 84",
+   "qty": "05",
+   "name": "DISC LINING, 30DTS148,4X178,5-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2307 87",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-4,80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2307 88",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 30DTS-155X185-3,90",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2310 88",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING, 175,7X185,7-3,05",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2347 62",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 30X48-4,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2303 24",
+   "qty": "01",
+   "name": "AGB DISK HOLDER, 30DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2310 89",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING, 20,3X2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2304 50",
+   "qty": "01",
+   "name": "AGB PISTON RING, 21X23-2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "2312 48",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 117-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "2312 49",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 53,64-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "2319 02",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "2319 03",
+   "qty": "01",
+   "name": "AGB RETAINING DISC, 56X111,7-16,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "2312 50",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 101,27-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "2304 49",
+   "qty": "01",
+   "name": "AGB DIAPHRAGM, 62,1X132-1,95-14",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "2310 87",
+   "qty": "01",
+   "name": "A/GB 1/2 FLANGES SET, 52,6X58,4X65,6-3,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEAR BOX CLUTCH 'E'",
+ "refdoc": "D2F223F07A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSIEJPWCBDTFVUQ0ggJ0UnIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjA3QXx8cmVmZG9jPT1EMkYyMjNGMDdBfHxzdWJHcnBOYW1lPT1HRUFSIEJPWCBDTFVUQ0ggJ0UnfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F07A_00017468.jpg"
+}

@@ -1,0 +1,65 @@
+{
+ "info": {
+  "Code": "D2F667E01A",
+  "Name": "HEATER CONTROL",
+  "Date": "23.07.2011",
+  "Supplier": "VISTEON",
+  "Application": "Until OPR 11437"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/36/00089636.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6452 A4",
+   "qty": "01",
+   "name": "HEATER/VENTILATION CONTROL, SILVER SATIN, Replaced by 6452 L6",
+   "applicable": "SATIN SILVER DECOR And AUTOMATIC AIR CONDITIONNED MONO-ZONE And Since OPR 10920",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6451 VW",
+   "qty": "01",
+   "name": "HEATER/VENTILATION CONTROL, SILVER SATIN",
+   "applicable": "SATIN SILVER DECOR And AUTOMATIC AIR CONDITIONNED BI-ZONE And Since OPR 10584",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6452 A6",
+   "qty": "01",
+   "name": "HEATER CONTROL FACIA, SILVER SATIN",
+   "applicable": "SATIN SILVER DECOR And AUTOMATIC AIR CONDITIONNED MONO-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6451 PW",
+   "qty": "01",
+   "name": "SET OF BUTTONS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6554 EA",
+   "qty": "01",
+   "name": "WARNING SWITCH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6924 J7",
+   "qty": "02",
+   "name": "SOFT MATERIAL SCREW, 4,5X15",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "HEATER CONTROL",
+ "refdoc": "D2F667E01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiSEVBVEVSIENPTlRST0wifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzQ3fHxyZWZkb2NzPT1EMkY2NjdFMDFBfHxyZWZkb2M9PUQyRjY2N0UwMUF8fHN1YkdycE5hbWU9PUhFQVRFUiBDT05UUk9MfHxzdXBwbGllcj09VklTVEVPTiA%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667E01A_00089636.jpg"
+}

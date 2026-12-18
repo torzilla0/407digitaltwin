@@ -1,0 +1,136 @@
+{
+ "info": {
+  "Code": "D2F332E36A",
+  "Name": "DRIVESHAFT",
+  "Date": "23.07.2011",
+  "Application": "HP AUTOMATIC GEARBOX"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/25/00089725.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "3272 GT",
+   "qty": "01",
+   "name": "DRIVE-SHAFT NEW, LEFT, Position 8MN69",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "3272 GV",
+   "qty": "01",
+   "name": "DRIVE-SHAFT EXCHANGE, LEFT, Position (8MN69)",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3273 GK",
+   "qty": "01",
+   "name": "DRIVE-SHAFT NEW, RIGHT, Position 8MN70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3273 GL",
+   "qty": "01",
+   "name": "DRIVE-SHAFT EXCHANGE, RIGHT, Position (8MN70)",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3293 02",
+   "qty": "02",
+   "name": "DRIVESHAFT GAITER KIT, WHEEL SIDE GAITER IDENTIFICATION 9620962680",
+   "applicable": "Until OPR 10556",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3293 C6",
+   "qty": "02",
+   "name": "DRIVESHAFT GAITER KIT, WHEEL SIDE GAITER IDENTIFICATION 9654894380",
+   "applicable": "Since OPR 10557",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3287 96",
+   "qty": "02",
+   "name": "DRIVESHAFT GAITER KIT, FINAL DRIVE SIDE GAITER IDENTIFICATION 9641152180",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3247 06",
+   "qty": "01",
+   "name": "DRIVE-SHAFT BEARING, 35 X 62 - 16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "3248 10",
+   "qty": "01",
+   "name": "DRIVE SHAFT BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "3297 33",
+   "qty": "02",
+   "name": "WHEEL HUB FIXING NUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3297 35",
+   "qty": "02",
+   "name": "LOCKING NUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3297 03",
+   "qty": "02",
+   "name": "HOLDING PIN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2645 09",
+   "qty": "02",
+   "name": "O-RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "3286 07",
+   "qty": "01",
+   "name": "LOCKING PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6913 V1",
+   "qty": "02",
+   "name": "SCREW CZX RDL, 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "driveshafts",
+ "title": "DRIVESHAFT",
+ "refdoc": "D2F332E36A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJkcml2ZXNoYWZ0cyIsIjgwIjoiRFJJVkVTSEFGVCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMjJ8fHJlZmRvY3M9PUQyRjMzMkUzNkF8fHJlZmRvYz09RDJGMzMyRTM2QXx8c3ViR3JwTmFtZT09RFJJVkVTSEFGVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/driveshafts/D2F332E36A_00089725.jpg"
+}

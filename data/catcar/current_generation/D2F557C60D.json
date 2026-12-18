@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F557C60D",
+  "Name": "ALTERNATOR DETAIL",
+  "Date": "23.07.2011",
+  "Supplier": "VALEO(ALTERNAT) TG 15 C 028"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/92/00057292.jpg",
+ "rows": [
+  {
+   "code": "03",
+   "pn": "5744 H5",
+   "qty": "01",
+   "name": "ALTERNATOR DIODE PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5761 C8",
+   "qty": "01",
+   "name": "ALTERNATOR REGULATOR",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "current generation",
+ "title": "ALTERNATOR DETAIL",
+ "refdoc": "D2F557C60D",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImN1cnJlbnQgZ2VuZXJhdGlvbiIsIjgwIjoiQUxURVJOQVRPUiBERVRBSUwifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzAzfHxyZWZkb2NzPT1EMkY1NTdDNjBEfHxyZWZkb2M9PUQyRjU1N0M2MER8fHN1YkdycE5hbWU9PUFMVEVSTkFUT1IgREVUQUlMfHxzdXBwbGllcj09VkFMRU8oQUxURVJOQVQpIFRHIDE1IEMgMDI4",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/current_generation/D2F557C60D_00057292.jpg"
+}

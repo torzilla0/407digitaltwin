@@ -1,0 +1,48 @@
+{
+ "info": {
+  "Code": "D2F226D02A",
+  "Name": "TACHOMETER CONTROL SCREW MANUAL GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "GEARBOX BE4R Or GEARBOX BE4R"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/36/00084236.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2643 02",
+   "qty": "01",
+   "name": "TACHOMETER CONTROL SCREW, 22DTS, BLACK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2644 07",
+   "qty": "01",
+   "name": "PLUG TOWBALL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2645 12",
+   "qty": "01",
+   "name": "GEAR-BOX RING-SEAL, DIAM 24-TO 3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6928 01",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 7X100-15",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "TACHOMETER CONTROL SCREW MANUAL GEARBOX",
+ "refdoc": "D2F226D02A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJUQUNIT01FVEVSIENPTlRST0wgU0NSRVcgTUFOVUFMIEdFQVJCT1gifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjZEMDJBfHxyZWZkb2M9PUQyRjIyNkQwMkF8fHN1YkdycE5hbWU9PVRBQ0hPTUVURVIgQ09OVFJPTCBTQ1JFVyBNQU5VQUwgR0VBUkJPWHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F226D02A_00084236.jpg"
+}

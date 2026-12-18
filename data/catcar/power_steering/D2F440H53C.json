@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F440H53C",
+  "Name": "HP/BP PIPING",
+  "Date": "23.07.2011",
+  "Application": "UNVARIABLE POWER STEERING And RIGHT HAND DRIVE And Since OPR 10836 Until OPR 11920"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/68/00064268.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4014 HA",
+   "qty": "01",
+   "name": "STEERING HIGH PRESSURE PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4012 C5",
+   "qty": "01",
+   "name": "STEERING LOW PRESSURE PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4013 55",
+   "qty": "01",
+   "name": "RADIATOR POWER-STEERING, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "4018 AF",
+   "qty": "01",
+   "name": "POWER STEERING PIPE CLAMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "4018 CK",
+   "qty": "01",
+   "name": "HOSE CLIP, DIAM 16-31 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "4019 C8",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "4019 E2",
+   "qty": "01",
+   "name": "STEERING HOSE SLEEVE, DIAM 19 MM",
+   "applicable": "Since OPR 10920",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6916 40",
+   "qty": "02",
+   "name": "SCREW CBX, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6913 J1",
+   "qty": "04",
+   "name": "SCREW, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6922 54",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6922 H3",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6939 97",
+   "qty": "01",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6941 15",
+   "qty": "02",
+   "name": "PRESSURE NUT, 6X100-15-9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6981 H7",
+   "qty": "01",
+   "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "HP/BP PIPING",
+ "refdoc": "D2F440H53C",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiSFBcL0JQIFBJUElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAzMzl8fHJlZmRvY3M9PUQyRjQ0MEg1M0N8fHJlZmRvYz09RDJGNDQwSDUzQ3x8c3ViR3JwTmFtZT09SFAvQlAgUElQSU5HfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440H53C_00064268.jpg"
+}

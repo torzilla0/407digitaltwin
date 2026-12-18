@@ -1,0 +1,25 @@
+{
+ "info": {
+  "Code": "D2F667B01A",
+  "Name": "AIR PULLER-AIR ENTRY-MODULE-REDUCER",
+  "Date": "23.07.2011",
+  "Supplier": "VISTEON",
+  "Application": "Until OPR 11437"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/38/00089638.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6441 S3",
+   "qty": "01",
+   "name": "HEATER AIR PULLER",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "AIR PULLER-AIR ENTRY-MODULE-REDUCER",
+ "refdoc": "D2F667B01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiQUlSIFBVTExFUi1BSVIgRU5UUlktTU9EVUxFLVJFRFVDRVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzQ3fHxyZWZkb2NzPT1EMkY2NjdCMDFBfHxyZWZkb2M9PUQyRjY2N0IwMUF8fHN1YkdycE5hbWU9PUFJUiBQVUxMRVItQUlSIEVOVFJZLU1PRFVMRS1SRURVQ0VSfHxzdXBwbGllcj09VklTVEVPTiA%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667B01A_00089638.jpg"
+}

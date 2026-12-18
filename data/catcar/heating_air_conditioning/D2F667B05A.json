@@ -1,0 +1,57 @@
+{
+ "info": {
+  "Code": "D2F667B05A",
+  "Name": "AIR PULLER-AIR ENTRY-MODULE-REDUCER",
+  "Date": "23.07.2011",
+  "Supplier": "BEHR",
+  "Application": "Since OPR 11438"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/46/00071546.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6441 AJ",
+   "qty": "01",
+   "name": "HEATER AIR PULLER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6480 Z8",
+   "qty": "01",
+   "name": "AIR INTAKE CASING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6436 92",
+   "qty": "01",
+   "name": "AIR QUALITY SENSOR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6479 47",
+   "qty": "01",
+   "name": "AIR CONDITIONER REDUCTION GEAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6480 37",
+   "qty": "01",
+   "name": "STUD",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "AIR PULLER-AIR ENTRY-MODULE-REDUCER",
+ "refdoc": "D2F667B05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiQUlSIFBVTExFUi1BSVIgRU5UUlktTU9EVUxFLVJFRFVDRVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzQ3fHxyZWZkb2NzPT1EMkY2NjdCMDVBfHxyZWZkb2M9PUQyRjY2N0IwNUF8fHN1YkdycE5hbWU9PUFJUiBQVUxMRVItQUlSIEVOVFJZLU1PRFVMRS1SRURVQ0VSfHxzdXBwbGllcj09QkVIUiA%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667B05A_00071546.jpg"
+}

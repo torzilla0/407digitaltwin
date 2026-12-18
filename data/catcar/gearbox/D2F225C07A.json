@@ -1,0 +1,56 @@
+{
+ "info": {
+  "Code": "D2F225C07A",
+  "Name": "BVA HYDRAULIC UNIT",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/22/00063722.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2570 E4",
+   "qty": "01",
+   "name": "BVA HYDRAULIC UNIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2572 19",
+   "qty": "01",
+   "name": "ASSY BREATHER COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2573 25",
+   "qty": "01",
+   "name": "BREATHER COVER SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2579 57",
+   "qty": "06",
+   "name": "GEAR-BOX HOUSING COLLAR SCREW, M6 X 100 - LG 47",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2272 23",
+   "qty": "02",
+   "name": "GEAR-BOX HOUSING COLLAR SCREW, M6 X 100 - 31",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "BVA HYDRAULIC UNIT",
+ "refdoc": "D2F225C07A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJCVkEgSFlEUkFVTElDIFVOSVQifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjVDMDdBfHxyZWZkb2M9PUQyRjIyNUMwN0F8fHN1YkdycE5hbWU9PUJWQSBIWURSQVVMSUMgVU5JVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C07A_00063722.jpg"
+}

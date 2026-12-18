@@ -25,7 +25,7 @@ def decode(u):
 
 with sync_playwright() as p:
     px = os.environ.get('HTTPS_PROXY')
-    b = p.chromium.launch(**({'proxy': {'server': px}} if px else {}))
+    b = p.chromium.launch(executable_path=os.environ.get('CHROME') or None, **({'proxy': {'server': px}} if px else {}))
     ctx = b.new_context(viewport={'width': 1400, 'height': 1000}, ignore_https_errors=False)
     # reklam/izleyici isteklerini kes
     ctx.route(re.compile(r'(googlesyndication|doubleclick|google-analytics|googletagmanager|yandex|mc\.yandex)'), lambda r: r.abort())

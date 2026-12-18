@@ -1,0 +1,280 @@
+{
+ "info": {
+  "Code": "D2F225C50A",
+  "Name": "ELECTRONIC BOX",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/02/00017502.jpg",
+ "rows": [
+  {
+   "code": "03",
+   "pn": "2529 24",
+   "qty": "01",
+   "name": "PRESSURE SENSOR, 3 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2529 25",
+   "qty": "01",
+   "name": "ELECTRO VALVE, 3 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2529 79",
+   "qty": "01",
+   "name": "ELECTRO VALVE, 2 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2535 24",
+   "qty": "01",
+   "name": "EXHAUST SOLENOID PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2530 56",
+   "qty": "01",
+   "name": "U BOLT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2529 27",
+   "qty": "01",
+   "name": "MULTIUSE CONTACTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2529 28",
+   "qty": "01",
+   "name": "SENSOR 2 WAY OUTLET, 2 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2529 80",
+   "qty": "01",
+   "name": "SENSOR 2 WAY OUTLET, 3 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2644 08",
+   "qty": "01",
+   "name": "PLUG TOWBALL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2529 29",
+   "qty": "01",
+   "name": "SENSOR ENTRY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2530 41",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2530 40",
+   "qty": "01",
+   "name": "GEARBOX ELECTR HARNESS BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2530 27",
+   "qty": "01",
+   "name": "MODULE HOLDER, 33 VOIES",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2530 54",
+   "qty": "01",
+   "name": "GEARBOX ELECTR HARNESS BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2530 29",
+   "qty": "02",
+   "name": "FLANGE, 1T14",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "1565 C1",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2210 60",
+   "qty": "02",
+   "name": "SCREW, DIAM 8X125-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2210 73",
+   "qty": "04",
+   "name": "SCREW RLX, 6X100-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "6555 48",
+   "qty": "01",
+   "name": "RELAY, 25 AMP, MAROON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "6555 JJ",
+   "qty": "01",
+   "name": "RELAY, 12V 25A, GREY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "6992 W9",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "2530 36",
+   "qty": "01",
+   "name": "AGB RING SEAL, 15,6 X 19,16 - 1,78",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "2530 37",
+   "qty": "01",
+   "name": "AGB RING SEAL, 11,5 X 17,5 - 3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "27",
+   "pn": "2530 38",
+   "qty": "01",
+   "name": "AGB RING SEAL, 14 X 17,56 - 1,78",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6980 99",
+   "qty": "02",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6984 25",
+   "qty": "01",
+   "name": "CAGE SCREW, 5X80-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6984 26",
+   "qty": "01",
+   "name": "CAGE SCREW, 6X100-20 EP2,8 EP3,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6922 54",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6923 G7",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6913 Q0",
+   "qty": "02",
+   "name": "SOCKET CHEESEHEAD SCREW, DIAM 5X80-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6936 48",
+   "qty": "02",
+   "name": "NUT WITH WASHER, 5X80-6-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6939 97",
+   "qty": "01",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ELECTRONIC BOX",
+ "refdoc": "D2F225C50A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTEVDVFJPTklDIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyNUM1MEF8fHJlZmRvYz09RDJGMjI1QzUwQXx8c3ViR3JwTmFtZT09RUxFQ1RST05JQyBCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C50A_00017502.jpg"
+}

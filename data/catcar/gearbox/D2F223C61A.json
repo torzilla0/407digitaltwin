@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F223C61A",
+  "Name": "SET OF GEARS FOR 5TH SPEED",
+  "Date": "21.02.2012",
+  "Application": "GEARBOX BE4 N"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/91/00063691.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2344 E1",
+   "qty": "01",
+   "name": "PINION ASSEMBLY, 5 EME ( 47X35 ), Replaced by 2339 33",
+   "applicable": "Until OPR 12049",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2344 F6",
+   "qty": "01",
+   "name": "PINION ASSEMBLY, 5 EME ( 47X35 )",
+   "applicable": "Since OPR 12050",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2304 60",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT SPACER, DIAM 25X39-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2388 04",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 5EME 22X24, Replaced by 2321 19",
+   "applicable": "Until OPR 12049",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2388 32",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 5 EME",
+   "applicable": "Since OPR 12050",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2321 19",
+   "qty": "01",
+   "name": "SYNCHRO HUB, 5 EME 24 DTS",
+   "applicable": "Until OPR 12049",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2321 20",
+   "qty": "01",
+   "name": "SYNCHRO HUB, 5EM 24DTS",
+   "applicable": "Since OPR 12050",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2304 81",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING NUT, 20 X 150 - 11",
+   "applicable": "Until OPR 12049",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2304 85",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING NUT, M20X150-12,3",
+   "applicable": "Since OPR 12050",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2304 59",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING NUT, 20 X 150 - 11",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2339 33",
+   "qty": "01",
+   "name": "GEAR SPACER, 25,043 X 32 - 27,275",
+   "applicable": "Until OPR 12049",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2339 34",
+   "qty": "01",
+   "name": "GEAR SPACER, 25,043X32-24,275",
+   "applicable": "Since OPR 12050",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "SET OF GEARS FOR 5TH SPEED",
+ "refdoc": "D2F223C61A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJTRVQgT0YgR0VBUlMgRk9SIDVUSCBTUEVFRCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0M2MUF8fHJlZmRvYz09RDJGMjIzQzYxQXx8c3ViR3JwTmFtZT09U0VUIE9GIEdFQVJTIEZPUiA1VEggU1BFRUR8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223C61A_00063691.jpg"
+}

@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F222B05A",
+  "Name": "AUTOMATIC GEARBOX",
+  "Date": "23.07.2011",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/85/00031885.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2222 JS",
+   "qty": "01",
+   "name": "NEW AUT GEARBOX, Position (HZ32), CP 23X66 - CD 58X71",
+   "applicable": "",
+   "supplier": "- 1019000068"
+  },
+  {
+   "code": "01",
+   "pn": "2223 PW",
+   "qty": "01",
+   "name": "EXCHANGE AUTOMATIC GEARBOX, CP 23X66 - CD 58X71",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "AUTOMATIC GEARBOX",
+ "refdoc": "D2F222B05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJBVVRPTUFUSUMgR0VBUkJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkIwNUF8fHJlZmRvYz09RDJGMjIyQjA1QXx8c3ViR3JwTmFtZT09QVVUT01BVElDIEdFQVJCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222B05A_00031885.jpg"
+}

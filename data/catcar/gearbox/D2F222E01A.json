@@ -1,0 +1,152 @@
+{
+ "info": {
+  "Code": "D2F222E01A",
+  "Name": "CONVERTER HOUSING",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/58/00098558.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2101 J4",
+   "qty": "01",
+   "name": "AGB CONVERTER CASING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2221 57",
+   "qty": "01",
+   "name": "CASING PLUG AGB, 16X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2241 10",
+   "qty": "01",
+   "name": "GEARBOX SLINGING BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2209 38",
+   "qty": "01",
+   "name": "AGB CONVERTER HSG GASKT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2209 39",
+   "qty": "01",
+   "name": "AGB CONVERTER HSG GASKT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2208 52",
+   "qty": "01",
+   "name": "CASING PLUG AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2263 28",
+   "qty": "01",
+   "name": "OIL FILTER FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2212 19",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 45-TO 2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2208 53",
+   "qty": "01",
+   "name": "CASING PLUG AGB, 12X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2213 21",
+   "qty": "01",
+   "name": "OIL DEFLECTOR FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2221 17",
+   "qty": "02",
+   "name": "AGB MAGNETIC BLOCK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2213 31",
+   "qty": "01",
+   "name": "AGB OIL-TANK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2210 A5",
+   "qty": "14",
+   "name": "AGB SCREW, DIAM 8X125-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2210 A6",
+   "qty": "07",
+   "name": "AGB SCREW, DIAM 8X125-50",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2219 15",
+   "qty": "01",
+   "name": "AGB PLUG SEAL, 10,5X18-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "2210 A3",
+   "qty": "02",
+   "name": "AGB SCREW, DIAM 6X100-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "2210 A7",
+   "qty": "03",
+   "name": "AGB TORX SCREW, DIAM 6X100-10",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "CONVERTER HOUSING",
+ "refdoc": "D2F222E01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJDT05WRVJURVIgSE9VU0lORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkUwMUF8fHJlZmRvYz09RDJGMjIyRTAxQXx8c3ViR3JwTmFtZT09Q09OVkVSVEVSIEhPVVNJTkd8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222E01A_00098558.jpg"
+}

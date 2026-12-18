@@ -1,0 +1,184 @@
+{
+ "info": {
+  "Code": "D2F223F08A",
+  "Name": "GEAR BOX CLUTCH E",
+  "Date": "04.12.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/51/00084751.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2345 29",
+   "qty": "01",
+   "name": "INPUT SHAFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2304 56",
+   "qty": "01",
+   "name": "RING, 18-1,8-1,75",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2319 08",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON, 63,6X102,8-43,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2315 16",
+   "qty": "01",
+   "name": "CLUTCH RETURN SET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2319 09",
+   "qty": "01",
+   "name": "COUNTERPISTON, 62,4X112,9-5,9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2307 E6",
+   "qty": "03",
+   "name": "AUTO GEAR-BOX INT DISC, 120,5X159,2-1,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 J4",
+   "qty": "03",
+   "name": "AUTO GEAR-BOX EXT DISC, 132,8 X 164,7 - 1,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 E8",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-7,19",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F0",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-7,73",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F1",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F2",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-8,27",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F3",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-8,54",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F4",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-8,81",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F5",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-9,08",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F6",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-9,35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 F7",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-9,62",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2312 51",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 50-TO 3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 E9",
+   "qty": "01",
+   "name": "BVA CLUTCH THRUST PLATE, 120,5X131,9-7,46",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2347 65",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 35,8X53 EP3,98",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2306 33",
+   "qty": "01",
+   "name": "AGB ADJUSTING WASHERS SET, 36X50-EP 0,25 A 3, Replaced by 2306 38",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2310 A3",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING, 57,9 X 62,9 - 1,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEAR BOX CLUTCH 'E'",
+ "refdoc": "D2F223F08A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSIEJPWCBDTFVUQ0ggJ0UnIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjA4QSIsIkQyRjIyM0YwOEZ8fHJlZmRvYz09RDJGMjIzRjA4QXx8c3ViR3JwTmFtZT09R0VBUiBCT1ggQ0xVVENIICdFJ3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F08A_00084751.jpg"
+}

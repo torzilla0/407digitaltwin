@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F223F40A",
+  "Name": "EPICYCLIC TRAIN",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/46/00026846.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2379 05",
+   "qty": "01",
+   "name": "AGB CROWN-WHEEL, 81DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2379 06",
+   "qty": "01",
+   "name": "AGB EPICYCLIC GEAR, 20DTS-95DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2379 07",
+   "qty": "01",
+   "name": "AGB DRIVING-PINION, 39DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2310 90",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING, 30,8X35,4-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2347 63",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 40X59-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2379 08",
+   "qty": "01",
+   "name": "AGB EPICYCLIC GEAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2310 91",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING, 130,8X137,6-2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2385 25",
+   "qty": "02",
+   "name": "OIL DEFLECTOR FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2379 09",
+   "qty": "01",
+   "name": "AGB DRIVING-PINION, 37DTS -30DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2348 86",
+   "qty": "01",
+   "name": "AGB STOP WASHER, 37,7X50,7-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2347 64",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 33X50-4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "EPICYCLIC TRAIN",
+ "refdoc": "D2F223F40A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFUElDWUNMSUMgVFJBSU4ifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjNGNDBBfHxyZWZkb2M9PUQyRjIyM0Y0MEF8fHN1YkdycE5hbWU9PUVQSUNZQ0xJQyBUUkFJTnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F40A_00026846.jpg"
+}

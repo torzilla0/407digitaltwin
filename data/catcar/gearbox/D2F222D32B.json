@@ -1,0 +1,176 @@
+{
+ "info": {
+  "Code": "D2F222D32B",
+  "Name": "ENGINE CLUTCH HOUSING MANUAL GEARBOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL And Since OPR 10343"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/36/00017436.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2206 EF",
+   "qty": "01",
+   "name": "TRANSMISSION FRONT AXLE HOUSG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2206 AH",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING",
+   "applicable": "Until OPR 11077",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2207 A9",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2105 50",
+   "qty": "01",
+   "name": "CLUTCH BUFFER GUIDE BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2121 49",
+   "qty": "01",
+   "name": "CLUTCH FOLK BELLOWS, Replaced by 2121 58",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2105 43",
+   "qty": "04",
+   "name": "FORK SHAFT BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2107 H2",
+   "qty": "01",
+   "name": "GEARBOX OIL SPOUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2106 26",
+   "qty": "01",
+   "name": "OIL DEFLECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2538 22",
+   "qty": "01",
+   "name": "HARDNESS TESTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2208 47",
+   "qty": "01",
+   "name": "PLUG SENSOR DEAD POINT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "0164 30",
+   "qty": "01",
+   "name": "PLUG SEAL, DIAM 16X22-2, WITHOUT ASBESTOS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2257 53",
+   "qty": "01",
+   "name": "SWITCH-REVERSE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2218 15",
+   "qty": "01",
+   "name": "GEAR-BOX OIL SUMP MAGNET, DIAM 35-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2221 11",
+   "qty": "01",
+   "name": "ENGINE OIL DRAIN PLUG, 16X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2221 49",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2314 55",
+   "qty": "02",
+   "name": "SCREW CBX, DIAM 8X125-17",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "2268 12",
+   "qty": "01",
+   "name": "GEAR-BOX BREATHER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "2268 13",
+   "qty": "01",
+   "name": "GEAR-BOX BREATHER PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "2209 48",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX COVER GASKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "9181 E0",
+   "qty": "08",
+   "name": "SCREW, DIAM 8X125-22",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ENGINE CLUTCH HOUSING MANUAL GEARBOX",
+ "refdoc": "D2F222D32B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTkdJTkUgQ0xVVENIIEhPVVNJTkcgTUFOVUFMIEdFQVJCT1gifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjJEMzJCfHxyZWZkb2M9PUQyRjIyMkQzMkJ8fHN1YkdycE5hbWU9PUVOR0lORSBDTFVUQ0ggSE9VU0lORyBNQU5VQUwgR0VBUkJPWHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222D32B_00017436.jpg"
+}

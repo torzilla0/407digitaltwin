@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F222G01A",
+  "Name": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/98/00049098.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2275 41",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX OIL-WATER DISTR, EP = 70",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2275 38",
+   "qty": "02",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 13X19-2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2275 62",
+   "qty": "02",
+   "name": "HOLLOW SCREW, 12X150-83",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2212 16",
+   "qty": "02",
+   "name": "AGB RING SEAL, DIAM 12,5-TO 3,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2277 12",
+   "qty": "01",
+   "name": "AGB OIL RIGID PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2212 17",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 10,84 TO 1,78",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2284 21",
+   "qty": "01",
+   "name": "HOLLOW SCREW, DIAM 14X150-32",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2219 12",
+   "qty": "02",
+   "name": "AGB PLUG SEAL, 14,2X17,9-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2215 10",
+   "qty": "01",
+   "name": "FLANGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2210 A4",
+   "qty": "01",
+   "name": "AGB SCREW, DIAM 8X125-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2268 17",
+   "qty": "01",
+   "name": "AGB VENT PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2268 18",
+   "qty": "01",
+   "name": "GEAR-BOX BREATHER COVER",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+ "refdoc": "D2F222G01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJPSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIyRzAxQXx8cmVmZG9jPT1EMkYyMjJHMDFBfHxzdWJHcnBOYW1lPT1PSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222G01A_00049098.jpg"
+}

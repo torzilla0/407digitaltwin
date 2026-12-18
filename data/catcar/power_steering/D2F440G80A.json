@@ -1,0 +1,64 @@
+{
+ "info": {
+  "Code": "D2F440G80A",
+  "Name": "PUMP RESERVOIR",
+  "Date": "21.02.2012",
+  "Application": "ASSISTED MANUAL STEERING"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/53/00067753.jpg",
+ "rows": [
+  {
+   "code": "02",
+   "pn": "4009 N4",
+   "qty": "01",
+   "name": "HYDRAULIC RESERVOIR CAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4009 L1",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4009 K9",
+   "qty": "01",
+   "name": "POWER STEERING PUMP BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "1327 05",
+   "qty": "02",
+   "name": "RING, 10X14,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6939 97",
+   "qty": "02",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 54",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "PUMP RESERVOIR",
+ "refdoc": "D2F440G80A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiUFVNUCBSRVNFUlZPSVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMzM5fHxyZWZkb2NzPT1EMkY0NDBHODBBfHxyZWZkb2M9PUQyRjQ0MEc4MEF8fHN1YkdycE5hbWU9PVBVTVAgUkVTRVJWT0lSfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440G80A_00067753.jpg"
+}

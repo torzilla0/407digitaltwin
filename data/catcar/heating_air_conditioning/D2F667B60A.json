@@ -1,0 +1,103 @@
+{
+ "info": {
+  "Code": "D2F667B60A",
+  "Name": "AIR OUTLET",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/90/00089790.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6447 RL",
+   "qty": "01",
+   "name": "FACIA PANEL VENTILATION CHANNL, LEFT",
+   "applicable": "LEFT HAND DRIVE",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6447 RT",
+   "qty": "01",
+   "name": "FACIA PANEL VENTILATION CHANNL, LEFT",
+   "applicable": "RIGHT HAND DRIVE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6447 RN",
+   "qty": "01",
+   "name": "FACIA PANEL VENTILATION CHANNL, RIGHT",
+   "applicable": "LEFT HAND DRIVE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6447 RV",
+   "qty": "01",
+   "name": "FACIA PANEL VENTILATION CHANNL, RIGHT",
+   "applicable": "RIGHT HAND DRIVE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "7589 C8",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, LEFT, AV",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "7589 C9",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, RIGHT, AV",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "7588 SQ",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "7589 F8",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "7589 F4",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, LEFT, Replaced by 7591 ZG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "7589 F5",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT, RIGHT, Replaced by 7591 ZH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "7589 E0",
+   "qty": "01",
+   "name": "CONSOLE WARM AIR DUCT",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "AIR OUTLET",
+ "refdoc": "D2F667B60A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiQUlSIE9VVExFVCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N0I2MEF8fHJlZmRvYz09RDJGNjY3QjYwQXx8c3ViR3JwTmFtZT09QUlSIE9VVExFVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667B60A_00089790.jpg"
+}

@@ -362,7 +362,7 @@ BUILD.krank = ({ mat }) => {
     }
   });
   mesh(cylX(0.021, -0.30, -0.198), m, g);                 // ön uç
-  mesh(cylX(0.047, 0.198, 0.219), m, g);                  // arka flanş
+  mesh(cylX(0.047, 0.198, 0.233), m, g);                  // arka flanş
   mesh(gearX(18, 0.0155, 0.0175, -0.207, 0.009), m, g);   // yağ pompası dişlisi (18 diş)
   g.userData.anim = th => { g.rotation.x = th; };
   return g;
@@ -463,9 +463,9 @@ BUILD.kasnak = ({ mat }) => {
 };
 BUILD.flexplate = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#7c8288', { roughness: 0.55, metalness: 0.6 });
-  mesh(latheX([[0.03, -0.0012], [0.138, -0.0012], [0.138, 0.0012], [0.03, 0.0012], [0.03, -0.0012]], 64).translate(0.224, 0, 0), m, g);
-  mesh(gearX(135, 0.141, 0.1455, 0.228, 0.011, [circHole(0, 0, 0.136)]), m, g);
-  for (let i = 0; i < 8; i++) { const a = i * TAU / 8; mesh(cylX(0.006, 0.22, 0.227, 6).translate(0, 0.037 * Math.cos(a), 0.037 * Math.sin(a)), m, g); }
+  mesh(latheX([[0.03, -0.0012], [0.138, -0.0012], [0.138, 0.0012], [0.03, 0.0012], [0.03, -0.0012]], 64).translate(0.234, 0, 0), m, g);
+  mesh(gearX(135, 0.141, 0.1455, 0.238, 0.011, [circHole(0, 0, 0.136)]), m, g);
+  for (let i = 0; i < 8; i++) { const a = i * TAU / 8; mesh(cylX(0.006, 0.232, 0.238, 6).translate(0, 0.037 * Math.cos(a), 0.037 * Math.sin(a)), m, g); }
   g.userData.anim = th => { g.rotation.x = th; }; return g;
 };
 
@@ -730,7 +730,7 @@ BUILD.intercooler = ({ mat }) => {
 };
 BUILD.ichortum = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#25282c', { roughness: 0.85, metalness: 0.05 });
-  mesh(tube([COMP_OUT, [0.12, 0.0, -0.17], [0.28, -0.12, -0.05], [0.42, -0.16, 0.3], [ICP.x - 0.12, ICP.y - 0.14, ICP.z]], 0.025), m, g);
+  mesh(tube([COMP_OUT, [0.125, 0.0, -0.22], [0.2, -0.2, -0.24], [0.36, -0.27, -0.04], [0.45, -0.25, 0.3], [ICP.x - 0.12, ICP.y - 0.14, ICP.z]], 0.025), m, g);
   mesh(tube([[ICP.x - 0.12, ICP.y + 0.14, ICP.z], [0.42, 0.3, 0.45], [0.3, 0.44, 0.33], [DOSER[0], DOSER[1], DOSER[2] + 0.03]], 0.028), m, g);
   return g;
 };
@@ -789,7 +789,7 @@ BUILD.fapsensor = ({ mat }) => {
 };
 BUILD.arkaegzoz = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#8d9297', { roughness: 0.5, metalness: 0.7 });
-  const zr = -2.805;   // arka aks (araç: -2,725)
+  const zr = -2.885;   // arka aks (araç: -2,725; motor aksın 16 cm önünde)
   mesh(tube([[FX, FLOOR + 0.02, FAP_Z1 - 0.06], [-0.12, FLOOR - 0.02, -1.4], [-0.42, FLOOR - 0.03, -2.0], [-0.44, FLOOR + 0.02, zr + 0.25],
     [-0.44, FLOOR + 0.12, zr], [-0.36, FLOOR + 0.03, zr - 0.3], [-0.22, FLOOR - 0.01, -3.13]], 0.025), m, g);
   mesh(rbox(0.5, 0.17, 0.3, 0.05, -0.12, FLOOR - 0.01, -3.3), m, g);
@@ -817,7 +817,8 @@ BUILD.egrsogutucu = ({ mat }) => {
 BUILD.egrvakum = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#2b2e33', { roughness: 0.6, metalness: 0.2 }), l = mat('#1c1e21', { roughness: 0.8 });
   for (const z of [0.1, 0.15]) mesh(rbox(0.035, 0.04, 0.03, 0.005, 0.275, 0.22, z), m, g);
-  mesh(rbox(0.05, 0.08, 0.06, 0.01, 0.28, 0.13, 0.04), m, g);                                             // vakum deposu
+  mesh(rbox(0.05, 0.08, 0.06, 0.01, -0.02, -0.04, 0.17), m, g);                                            // vakum deposu
+  mesh(tube([[-0.02, 0.0, 0.17], [0.05, 0.12, 0.2], [0.2, 0.2, 0.17], [0.275, 0.2, 0.12]], 0.0025, 6), l, g);
   mesh(tube([[0.275, 0.245, 0.1], [0.28, 0.32, 0.12], [EGR.x, EGR.y + 0.06, 0.14]], 0.0025, 6), l, g);
   mesh(tube([[0.275, 0.245, 0.15], [0.25, 0.3, 0.0], [0.17, 0.25, -0.2], [TB.x + 0.02, TB.y - 0.06, TB.z - 0.05]], 0.0025, 6), l, g);
   return g;
@@ -873,7 +874,7 @@ BUILD.yakitfiltre = ({ mat }) => {
 const TANK = { x: 0.08, z: -2.28 };
 BUILD.yakithatti = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#3b3f44', { roughness: 0.6, metalness: 0.3 });
-  for (const dx of [0, 0.02]) mesh(tube([[FF[0] + dx, FF[1] - 0.085, FF[2]], [0.28 + dx, -0.15, 0.2], [0.16 + dx, FLOOR - 0.05, -0.3],
+  for (const dx of [0, 0.02]) mesh(tube([[FF[0] + dx, FF[1] - 0.085, FF[2]], [0.3 + dx, -0.15, 0.22], [0.2 + dx, FLOOR - 0.06, 0.05], [0.16 + dx, FLOOR - 0.06, -0.3],
     [0.13 + dx, FLOOR - 0.07, -1.2], [0.13 + dx, FLOOR - 0.07, -1.9], [TANK.x + 0.05 + dx, FLOOR, TANK.z + 0.23]], 0.004, 6), m, g);
   mesh(box(0.06, 0.014, 0.2, 0.14, FLOOR - 0.085, -1.0), mat('#9aa0a6', { metalness: 0.7, roughness: 0.4 }), g); // yakıt soğutucu
   return g;
@@ -893,6 +894,219 @@ BUILD.beyin = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#33363b', { roughness: 0.7, metalness: 0.15 });
   mesh(rbox(0.2, 0.08, 0.15, 0.012, 0.52, 0.42, 0.28), m, g);
   mesh(rbox(0.16, 0.035, 0.11, 0.006, 0.52, 0.48, 0.28), mat('#9aa0a6', { roughness: 0.5, metalness: 0.6 }), g);
+  return g;
+};
+
+
+// =====================================================================
+// Üçüncü dalga: soğutma, yağlama, aksesuar kayışı, elektrik, şanzıman ve aktarma (konumlar temsili)
+// =====================================================================
+const AXLE = { y: 0.321 - 0.42, z: -0.16 };       // ön aks (tekerlek merkezi) motor çerçevesinde
+const DIFF = { y: -0.10, z: -0.16 };
+const HUB = { L: 0.86, R: -0.70 };
+const RAD = { x: -0.05, y: -0.02, z: 0.56 };
+
+BUILD.radyator = ({ mat }) => {
+  const g = new THREE.Group(), core = mat('#5a6168', { roughness: 0.7, metalness: 0.5 }), tank = mat('#2c2f34', { roughness: 0.8, metalness: 0.05 });
+  mesh(box(0.557, 0.38, 0.027, RAD.x, RAD.y, RAD.z), core, g);
+  for (let i = 0; i < 24; i++) mesh(box(0.559, 0.002, 0.028, RAD.x, RAD.y - 0.18 + i * 0.0157, RAD.z), mat('#9aa0a6', { metalness: 0.7, roughness: 0.4 }), g);
+  for (const s of [-1, 1]) mesh(rbox(0.04, 0.4, 0.05, 0.01, RAD.x + s * 0.2985, RAD.y, RAD.z), tank, g);
+  mesh(cylY(0.02, 0, 0.03).rotateX(PI / 2).translate(0.249, 0.14, RAD.z - 0.04), tank, g);           // giriş
+  mesh(cylY(0.02, 0, 0.03).rotateX(PI / 2).translate(-0.349, -0.17, RAD.z - 0.04), tank, g);          // çıkış
+  return g;
+};
+BUILD.fan = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#26292d', { roughness: 0.75, metalness: 0.1 });
+  const z = RAD.z - 0.045;
+  const ring = new THREE.TorusGeometry(0.19, 0.012, 8, 64); ring.translate(RAD.x, RAD.y, z); mesh(ring, m, g);
+  for (let i = 0; i < 4; i++) {
+    const a = i * PI / 2 + PI / 4, st = mesh(new THREE.BoxGeometry(0.008, 0.18, 0.008), m, g);
+    st.position.set(RAD.x + 0.1 * Math.cos(a), RAD.y + 0.1 * Math.sin(a), z); st.rotation.z = a - PI / 2;
+  }
+  const rotor = new THREE.Group(); rotor.position.set(RAD.x, RAD.y, z - 0.01); g.add(rotor);
+  mesh(cylY(0.05, -0.03, 0.03, 28).rotateX(PI / 2), m, rotor);
+  for (let i = 0; i < 7; i++) { const b = mesh(new THREE.BoxGeometry(0.13, 0.05, 0.004), m, rotor); const a = i * TAU / 7;
+    b.position.set(0.1 * Math.cos(a), 0.1 * Math.sin(a), 0); b.rotation.set(0.35, 0, a); }
+  g.userData.anim = th => { rotor.rotation.z = -th * 1.3; };
+  return g;
+};
+BUILD.genlesme = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#d9d4c4', { roughness: 0.6, metalness: 0.0, kabuk: 0.7 });
+  mesh(rbox(0.17, 0.13, 0.12, 0.02, -0.40, 0.33, 0.25), m, g);
+  mesh(cylY(0.03, 0.395, 0.415, 24).translate(-0.44, 0, 0.25), mat('#2b2e33'), g);
+  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.37, 0.24, 0.45], [-0.40, 0.27, 0.32]], 0.006, 8), mat('#1f2226', { roughness: 0.8 }), g);
+  return g;
+};
+BUILD.sucikis = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8f969d', { roughness: 0.6, metalness: 0.4 });
+  mesh(rbox(0.06, 0.07, 0.08, 0.012, 0.245, 0.255, 0.0), m, g);
+  mesh(cylY(0.018, 0, 0.04).rotateX(PI / 2).translate(0.25, 0.255, 0.04), m, g);
+  mesh(cylY(0.012, 0, 0.035).rotateZ(-PI / 2).translate(0.275, 0.24, -0.02), m, g);
+  mesh(cylY(0.007, 0.29, 0.31).translate(0.235, 0, -0.025), mat('#3c9a4b', { roughness: 0.6 }), g);     // yeşil sıcaklık sensörü
+  return g;
+};
+BUILD.hortumlar = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#1f2226', { roughness: 0.85, metalness: 0.05 });
+  mesh(tube([[0.25, 0.255, 0.075], [0.32, 0.3, 0.22], [0.3, 0.22, 0.42], [0.249, 0.14, RAD.z - 0.045]], 0.018), m, g);
+  mesh(tube([[-0.349, -0.17, RAD.z - 0.045], [-0.33, -0.15, 0.35], [-0.33, -0.06, 0.2], [-0.25, -0.03, 0.12]], 0.018), m, g);
+  return g;
+};
+
+// ---- yağlama ----
+BUILD.yagpompasi = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8e949a', { roughness: 0.55, metalness: 0.55 }), c = mat('#4a4f55', { roughness: 0.5, metalness: 0.8 });
+  const x = -0.207, py = -0.11;
+  mesh(rbox(0.065, 0.05, 0.1, 0.008, -0.18, py, 0.0), m, g);
+  const sp = mesh(gearX(22, 0.0195, 0.0225, x, 0.007), c, g); sp.position.set(0, py, 0);
+  mesh(ribbon(beltPath([[0, 0, 0.0185], [0, py, 0.0215]], 0.003), x, 0.007, -0.002, 0.004), c, g);
+  mesh(tube([[-0.16, py - 0.02, 0.0], [-0.06, -0.165, 0.0], [0.04, -0.195, 0.0]], 0.009), m, g);
+  mesh(cylY(0.035, -0.212, -0.205, 28).translate(0.06, 0, 0), m, g);                                     // süzgeç
+  g.userData.anim = th => { sp.rotation.x = th * (0.0175 / 0.0215); };
+  return g;
+};
+BUILD.yagfiltresi = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#9aa0a6', { roughness: 0.55, metalness: 0.5 }), k = mat('#2b2e33');
+  const x = -0.08, z = 0.158;
+  mesh(latheY([[0, 0], [0.042, 0], [0.042, 0.1], [0, 0.1]], 32).translate(x, -0.005, z), m, g);
+  mesh(latheY([[0, 0], [0.036, 0], [0.036, 0.03], [0.03, 0.042], [0, 0.042]], 32).translate(x, 0.095, z), k, g);
+  mesh(rbox(0.05, 0.06, 0.04, 0.006, x, 0.02, 0.122), m, g);
+  mesh(cylY(0.006, 0, 0.025).rotateZ(PI / 2).translate(x - 0.042, 0.02, z), k, g);                       // basınç müşürü
+  return g;
+};
+BUILD.yagcubugu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#c9b16a', { roughness: 0.5, metalness: 0.4 });
+  mesh(tube([[0.07, -0.04, 0.138], [0.072, 0.15, 0.148], [0.07, 0.4, 0.152]], 0.005, 8), m, g);
+  mesh(new THREE.TorusGeometry(0.014, 0.004, 8, 20).translate(0.07, 0.418, 0.152), mat('#e8a33a', { roughness: 0.6 }), g);
+  return g;
+};
+BUILD.fiskiyeler = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#b0b5ba', { roughness: 0.4, metalness: 0.7 });
+  for (const x of C.cylX) {
+    mesh(box(0.012, 0.012, 0.012, x, 0.052, -0.05), m, g);
+    mesh(tube([[x, 0.055, -0.048], [x, 0.07, -0.038], [x, 0.082, -0.022]], 0.0028, 6), m, g);
+  }
+  return g;
+};
+
+// ---- aksesuar kayışı ----
+const AX0 = -0.282;
+const ACC = { krank: [0, 0, 0.072], komp: [0.22, -0.15, 0.055], alt: [0.27, 0.12, 0.028], gergi: [0.10, 0.13, 0.035] };
+const accRatio = r => 0.072 / r;
+BUILD.akskayis = ({ mat }) => mesh(ribbon(beltPath([ACC.krank, ACC.komp, ACC.alt, ACC.gergi], 0.003), AX0, 0.0214, -0.002, 0.0035),
+  mat('#1e2023', { roughness: 0.85, metalness: 0.05 }));
+function vPulley(r, w) {
+  const pts = [[0.008, -w / 2]], n = 10;
+  for (let i = 0; i <= n; i++) pts.push([i % 2 ? r - 0.003 : r, -w / 2 + w * i / n]);
+  pts.push([0.008, w / 2], [0.008, -w / 2]);
+  return latheX(pts, 40);
+}
+BUILD.alternator = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#b5bac0', { roughness: 0.5, metalness: 0.6 }), k = mat('#3a3e43', { roughness: 0.6, metalness: 0.4 });
+  const [u, v, r] = ACC.alt;
+  const body = mesh(latheX([[0, 0], [0.07, 0], [0.075, 0.01], [0.075, 0.1], [0.06, 0.13], [0, 0.13]], 36), m, g); body.position.set(-0.27, v, u);
+  for (let i = 0; i < 12; i++) { const a = i * TAU / 12; mesh(box(0.06, 0.004, 0.012, -0.22, v + 0.076 * Math.sin(a), u + 0.076 * Math.cos(a)).rotateX(0), k, g); }
+  const pul = mesh(vPulley(r, 0.024), k, g); pul.position.set(AX0, v, u);
+  g.userData.anim = th => { pul.rotation.x = th * accRatio(r); };
+  return g;
+};
+BUILD.kompresor = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#a3a9af', { roughness: 0.5, metalness: 0.55 }), k = mat('#2f3236', { roughness: 0.6, metalness: 0.4 });
+  const [u, v, r] = ACC.komp;
+  mesh(cylX(0.06, -0.265, -0.12, 32).translate(0, v, u), m, g);
+  mesh(rbox(0.06, 0.04, 0.05, 0.008, -0.17, v + 0.07, u), m, g);                                         // basınç bloğu
+  const pul = mesh(vPulley(r, 0.024), k, g); pul.position.set(AX0, v, u);
+  mesh(cylX(0.045, AX0 - 0.018, AX0 - 0.012, 28).translate(0, v, u), k, g);                             // kavrama diski
+  g.userData.anim = th => { pul.rotation.x = th * accRatio(r); };
+  return g;
+};
+BUILD.akgergi = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#c9ccd0', { roughness: 0.35, metalness: 0.7 });
+  const [u, v, r] = ACC.gergi;
+  const rl = mesh(latheX([[0.008, -0.012], [r, -0.012], [r, 0.012], [0.008, 0.012], [0.008, -0.012]], 36), m, g); rl.position.set(AX0, v, u);
+  mesh(box(0.01, 0.07, 0.025, AX0 + 0.016, v - 0.03, u + 0.01), mat('#3a3e43'), g);
+  g.userData.anim = th => { rl.rotation.x = th * accRatio(r); };
+  return g;
+};
+
+// ---- elektrik ----
+BUILD.mars = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#3d4146', { roughness: 0.55, metalness: 0.5 }), a = mat('#b5bac0', { roughness: 0.5, metalness: 0.6 });
+  const y = 0.05, z = -0.19;
+  mesh(cylX(0.045, 0.27, 0.40, 28).translate(0, y, z), m, g);
+  mesh(latheX([[0, 0], [0.045, 0], [0.03, 0.04], [0.015, 0.045], [0, 0.045]], 28).translate(0.225, y, z), a, g);
+  mesh(cylX(0.024, 0.28, 0.37, 20).translate(0, y + 0.06, z), m, g);                                     // solenoid
+  return g;
+};
+BUILD.aku = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#1f2328', { roughness: 0.7, metalness: 0.05 });
+  mesh(rbox(0.175, 0.19, 0.278, 0.01, 0.66, 0.26, 0.28), m, g);
+  mesh(rbox(0.177, 0.02, 0.28, 0.006, 0.66, 0.36, 0.28), mat('#3b5f8a', { roughness: 0.6 }), g);
+  mesh(cylY(0.01, 0.365, 0.385).translate(0.62, 0, 0.17), mat('#c0392b'), g);
+  mesh(cylY(0.01, 0.365, 0.385).translate(0.62, 0, 0.39), mat('#2b2e33'), g);
+  return g;
+};
+BUILD.kizdirma = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#c7cbd0', { roughness: 0.4, metalness: 0.75 });
+  for (const x of C.cylX) {
+    mesh(tube([[x, C.headBot + 0.008, 0.028], [x, 0.345, 0.083]], 0.0045, 8), m, g);
+    mesh(new THREE.CylinderGeometry(0.007, 0.007, 0.01, 6).translate(x, 0.35, 0.086), m, g);
+  }
+  mesh(rbox(0.06, 0.075, 0.035, 0.006, -0.30, 0.33, -0.10), mat('#2b2e33'), g);
+  return g;
+};
+
+// ---- şanzıman ve aktarma ----
+BUILD.sanziman = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#a6acb2', { roughness: 0.6, metalness: 0.5 });
+  mesh(latheX([[0, 0], [0.185, 0], [0.185, 0.012], [0.175, 0.03], [0.16, 0.13], [0, 0.135]], 48).translate(0.227, 0, 0), m, g);
+  mesh(rbox(0.245, 0.335, 0.26, 0.03, 0.4625, -0.0025, 0.0), m, g);
+  mesh(cylX(0.095, 0.30, 0.56, 36).translate(0, DIFF.y, DIFF.z), m, g);
+  mesh(rbox(0.18, 0.04, 0.2, 0.01, 0.47, -0.19, 0.0), m, g);                                               // yağ karteri
+  mesh(cylX(0.03, 0.56, 0.6).translate(0, DIFF.y, DIFF.z), m, g);
+  mesh(cylX(0.03, 0.27, 0.30).translate(0, DIFF.y, DIFF.z), m, g);
+  return g;
+};
+BUILD.sanzimanbeyni = ({ mat }) => mesh(rbox(0.12, 0.03, 0.09, 0.006, 0.45, 0.182, 0.07), mat('#33363b', { roughness: 0.7, metalness: 0.15 }));
+BUILD.sanzimansogutucu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8d9399', { roughness: 0.5, metalness: 0.6 });
+  mesh(rbox(0.07, 0.08, 0.07, 0.01, 0.40, 0.04, 0.165), m, g);
+  mesh(tube([[0.42, 0.0, 0.14], [0.44, -0.05, 0.12], [0.46, -0.08, 0.13]], 0.005, 6), m, g);
+  return g;
+};
+BUILD.akslar = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#7f858b', { roughness: 0.45, metalness: 0.7 }), b = mat('#25282c', { roughness: 0.85, metalness: 0.05 });
+  const y = DIFF.y, z = DIFF.z;
+  const shaft = (x0, x1) => mesh(cylX(0.014, x0, x1, 16).translate(0, y + (AXLE.y - y) * 0.5, z), m, g);
+  shaft(0.62, HUB.L - 0.08); shaft(HUB.R + 0.08, 0.25);
+  for (const [x0, x1] of [[0.60, 0.66], [HUB.L - 0.1, HUB.L - 0.03], [0.25, 0.19], [HUB.R + 0.1, HUB.R + 0.03]])
+    mesh(canBetween([x0, y, z], [x1, y, z], 0.04, 0.016, 3), b, g);                                       // körükler
+  for (const x of [HUB.L, HUB.R]) mesh(cylX(0.06, x - 0.03, x, 28).translate(0, AXLE.y, AXLE.z), m, g);  // göbekler
+  mesh(cylX(0.031, -0.04, 0.0, 20).translate(0, y, z), m, g);                                               // ara yatak
+  mesh(box(0.03, 0.05, 0.03, -0.02, y + 0.04, z + 0.02), m, g);
+  return g;
+};
+BUILD.takozsag = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#6f757b', { roughness: 0.6, metalness: 0.5 }), r = mat('#25282c', { roughness: 0.85 });
+  mesh(box(0.22, 0.025, 0.07, -0.325, 0.47, 0.03), m, g);
+  mesh(cylY(0.0465, 0.41, 0.47, 32).translate(-0.46, 0, 0.03), r, g);
+  mesh(rbox(0.13, 0.015, 0.13, 0.004, -0.47, 0.405, 0.03), m, g);
+  mesh(cylY(0.012, 0, 0.16).rotateX(PI / 2).translate(-0.40, 0.475, 0.07), m, g);                        // üst tork kolu
+  for (const z of [0.07, 0.23]) mesh(cylX(0.026, -0.41, -0.39, 20).translate(0, 0.475, z), r, g);
+  return g;
+};
+BUILD.takozsol = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#6f757b', { roughness: 0.6, metalness: 0.5 }), r = mat('#25282c', { roughness: 0.85 });
+  mesh(box(0.08, 0.03, 0.12, 0.58, 0.18, -0.03), m, g);
+  mesh(cylY(0.035, 0, 0.06).rotateX(PI / 2).translate(0.58, 0.215, -0.06), r, g);
+  mesh(box(0.2, 0.03, 0.05, 0.68, 0.215, -0.03), m, g);
+  return g;
+};
+BUILD.torkkolu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#6f757b', { roughness: 0.6, metalness: 0.5 }), r = mat('#25282c', { roughness: 0.85 });
+  const a = [0.12, -0.19, -0.13], b = [0.12, -0.24, -0.36];
+  mesh(tube([a, b], 0.012, 8), m, g);
+  for (const p of [a, b]) mesh(cylX(0.025, p[0] - 0.015, p[0] + 0.015, 20).translate(0, p[1], p[2]), r, g);
+  mesh(box(0.05, 0.04, 0.04, 0.12, -0.18, -0.115), m, g);
   return g;
 };
 

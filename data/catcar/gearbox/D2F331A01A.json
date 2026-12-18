@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F331A01A",
+  "Name": "DIFFERENTIAL MANUAL GEAR BOX",
+  "Date": "21.02.2012",
+  "Application": "GEARBOX BE4R And DIFFERENTIAL 77 Or GEARBOX BE4R And DIFFERENTIAL 77"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/14/00075314.jpg",
+ "rows": [
+  {
+   "code": "02",
+   "pn": "3106 09",
+   "qty": "01",
+   "name": "PLANETARY + SATELLITE GEAR SET, 14/10DTS DIAM 77, Replaced by 3106 16",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3108 28",
+   "qty": "01",
+   "name": "SUN GEARS SPINDLE, DIAM 15,99 LONG 93,5, Replaced by 3108 58",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3110 22",
+   "qty": "02",
+   "name": "PLANET GEAR CUP, 16,15 X 36 - 0,45, Replaced by 3110 64",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3111 13",
+   "qty": "01",
+   "name": "CENTRING BUSH, 32X0,5-6",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "3115 A8",
+   "qty": "02",
+   "name": "SUN FRICTION CUP, 31 X 57 - 0,45, Replaced by 3115 C4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "3118 53",
+   "qty": "01",
+   "name": "DIFFERENTIAL HOUSING, DIAM 77",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "3125 18",
+   "qty": "02",
+   "name": "DIFFERENTIAL BEARING, 38 X 63 - 17",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3119 59",
+   "qty": "08",
+   "name": "HEX HEAD CAPSCREW, EMBASE M10X100-21, Replaced by 98002669 80",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3121 44",
+   "qty": "01",
+   "name": "GEAR-BOX SEAL, 40X58-10, Replaced by 16088167 80",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "3121 46",
+   "qty": "01",
+   "name": "GEAR-BOX SEAL, RIGHT, 29X47-11",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "3127 53",
+   "qty": "01",
+   "name": "AGB ADJUSTING WASHERS SET, 55,2X62(EP0,35A1,05)",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6968 58",
+   "qty": "02",
+   "name": "PIN, DIAM 3,5 - LONG 25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "DIFFERENTIAL MANUAL GEAR BOX",
+ "refdoc": "D2F331A01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJESUZGRVJFTlRJQUwgTUFOVUFMIEdFQVIgQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMzMxQTAxQXx8cmVmZG9jPT1EMkYzMzFBMDFBfHxzdWJHcnBOYW1lPT1ESUZGRVJFTlRJQUwgTUFOVUFMIEdFQVIgQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F331A01A_00075314.jpg"
+}

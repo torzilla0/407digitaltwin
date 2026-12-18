@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F331A95A",
+  "Name": "FRONT DIFFERENTIAL",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/27/00063727.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "3121 63",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, 38,5 X 63 -8,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3121 51",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, RIGHT, 38,2 X 55 - 13,9",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "FRONT DIFFERENTIAL",
+ "refdoc": "D2F331A95A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJGUk9OVCBESUZGRVJFTlRJQUwifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYzMzFBOTVBfHxyZWZkb2M9PUQyRjMzMUE5NUF8fHN1YkdycE5hbWU9PUZST05UIERJRkZFUkVOVElBTHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F331A95A_00063727.jpg"
+}

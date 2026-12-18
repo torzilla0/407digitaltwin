@@ -1,0 +1,327 @@
+{
+ "info": {
+  "Code": "D2F557A55A",
+  "Name": "ALTERNATOR AND FIXINGS",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/32/00017632.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5705 AS",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+   "applicable": "ALTERNATOR 150 AMP",
+   "supplier": "- TG 15 C 020"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AS",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+   "applicable": "ALTERNATOR 150 AMP",
+   "supplier": "- TG 15 C 118"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AS",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+   "applicable": "ALTERNATOR 150 AMP",
+   "supplier": "- TG 15 C 053"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AS",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+   "applicable": "ALTERNATOR 150 AMP",
+   "supplier": "- TG 15 C 028"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AS",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+   "applicable": "ALTERNATOR 150 AMP",
+   "supplier": "- 0124525 035"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EY",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+   "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+   "supplier": "- TG 15 C 028"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EY",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+   "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+   "supplier": "- TG 15 C 118"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EY",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+   "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+   "supplier": "- TG 15 C 020"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EY",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+   "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+   "supplier": "- TG 15 C 053"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EY",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+   "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+   "supplier": "- 0124525 035"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AX",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP",
+   "supplier": "- FG 18 S 048"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AX",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP",
+   "supplier": "- A 004 TJ 0084"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AX",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP",
+   "supplier": "- FG 18 S 017"
+  },
+  {
+   "code": "01",
+   "pn": "5705 AX",
+   "qty": "01",
+   "name": "ALTERNATOR NEW, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP",
+   "supplier": "- A 004 TJ 0081"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2",
+   "supplier": "- FG 18 S 017"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2",
+   "supplier": "- FG 18 S 048"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2",
+   "supplier": "- A 004 TJ 0084"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2",
+   "supplier": "- A 004 TJ 0081"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2",
+   "supplier": "- FG 18 S 017"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2",
+   "supplier": "- FG 18 S 048"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2",
+   "supplier": "- A 004 TJ 0084"
+  },
+  {
+   "code": "01",
+   "pn": "5705 EE",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, 180 AMP",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2",
+   "supplier": "- A 004 TJ 0081"
+  },
+  {
+   "code": "01",
+   "pn": "5702 K8",
+   "qty": "01",
+   "name": "ALTERNATOR EXCHANGE, CLASSE 18",
+   "applicable": "ALTERNATOR CLASS 18 180 AMP And Since OPR 12603 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5706 J5",
+   "qty": "01",
+   "name": "ALTERNATOR BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5706 J6",
+   "qty": "02",
+   "name": "SUPPORT LUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5703 84",
+   "qty": "02",
+   "name": "CENTRING BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5751 A7",
+   "qty": "01",
+   "name": "ALTERNATOR TENSION ROLLER",
+   "applicable": "Until OPR 11193",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5751 F6",
+   "qty": "01",
+   "name": "ALTERNATOR TENSION ROLLER, DIAM 70 EP 68, Replaced by 5751 A7",
+   "applicable": "Since OPR 11194",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "5733 75",
+   "qty": "01",
+   "name": "ALTERNATOR PROTECTOR, DIAM EXT 22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5703 98",
+   "qty": "01",
+   "name": "SHAFT SCREW, 10X150-28",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5733 A9",
+   "qty": "01",
+   "name": "ALTERNATOR PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5750 XN",
+   "qty": "01",
+   "name": "DRIVE BELT ALTERNATEUR, K6 - LE 1217",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5703 97",
+   "qty": "01",
+   "name": "ALTERNATOR FIXING SCREW, M10X150-21-24",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6555 EZ",
+   "qty": "01",
+   "name": "STRAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6968 38",
+   "qty": "02",
+   "name": "PIN, 10X10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6923 G7",
+   "qty": "05",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6923 E9",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 10X150-50",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6913 D0",
+   "qty": "01",
+   "name": "SOCKET CHEESEHEAD SCREW, DIAM 10X150-60",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6936 75",
+   "qty": "01",
+   "name": "SELF LOCKING NUT, 8X125-8,8-13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "current generation",
+ "title": "ALTERNATOR AND FIXINGS",
+ "refdoc": "D2F557A55A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImN1cnJlbnQgZ2VuZXJhdGlvbiIsIjgwIjoiQUxURVJOQVRPUiBBTkQgRklYSU5HUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDN8fHJlZmRvY3M9PUQyRjU1N0E1NUF8fHJlZmRvYz09RDJGNTU3QTU1QXx8c3ViR3JwTmFtZT09QUxURVJOQVRPUiBBTkQgRklYSU5HU3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/current_generation/D2F557A55A_00017632.jpg"
+}

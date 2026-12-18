@@ -1,0 +1,97 @@
+{
+ "info": {
+  "Code": "D2F225C29A",
+  "Name": "ELECTRO VALVE - PRESSURE REGULATOR",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4",
+  "Notes": "A) SOLENOID VALVES SUPPLIED BY \" BORG-WARNER \"\nB) REQUIRES UPDATING OF THE AUTOMATIC GEARBOX ECU"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/17/00073417.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2574 19",
+   "qty": "06",
+   "name": "ELECTRO VALVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2574 16",
+   "qty": "02",
+   "name": "ELECTRO VALVE, SEE A & SEE B",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2530 30",
+   "qty": "01",
+   "name": "FLANGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2210 63",
+   "qty": "06",
+   "name": "SCREW, DIAM 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2574 17",
+   "qty": "01",
+   "name": "OIL FILTER FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2599 02",
+   "qty": "01",
+   "name": "THREADED PLUG SET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2578 12",
+   "qty": "06",
+   "name": "AGB RING SEAL, FOR SEQUENCE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2578 13",
+   "qty": "02",
+   "name": "AGB RING SEAL, 19,2 X 22,6 - 3,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2574 15",
+   "qty": "01",
+   "name": "CONVERTER ANTI-DRAIN VALVE, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2573 24",
+   "qty": "01",
+   "name": "HYDRAULIC DISTRIBUTOR MAGNET, 5 X 9,8 - 6",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ELECTRO VALVE - PRESSURE REGULATOR",
+ "refdoc": "D2F225C29A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTEVDVFJPIFZBTFZFIC0gUFJFU1NVUkUgUkVHVUxBVE9SIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI1QzI5QXx8cmVmZG9jPT1EMkYyMjVDMjlBfHxzdWJHcnBOYW1lPT1FTEVDVFJPIFZBTFZFIC0gUFJFU1NVUkUgUkVHVUxBVE9SfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C29A_00073417.jpg"
+}

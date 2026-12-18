@@ -13,7 +13,7 @@ time.sleep(1)
 steps = sys.argv[1:] or ['front', 'krank', 'piston', 'explode', 'portrait']
 try:
     with sync_playwright() as p:
-        b = p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+        b = p.chromium.launch(executable_path=os.environ.get('CHROME') or None, args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
         def route(r):
             u = r.request.url
             if 'cdn.jsdelivr.net/npm/three@0.170.0/' in u:

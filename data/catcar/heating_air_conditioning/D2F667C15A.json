@@ -1,0 +1,169 @@
+{
+ "info": {
+  "Code": "D2F667C15A",
+  "Name": "HEATER DETAIL",
+  "Date": "07.06.2013",
+  "Supplier": "BEHR",
+  "Application": "Since OPR 11438"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/47/00071547.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6479 47",
+   "qty": "03",
+   "name": "AIR CONDITIONER REDUCTION GEAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6479 48",
+   "qty": "01",
+   "name": "AIR CONDITIONER REDUCTION GEAR, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6479 49",
+   "qty": "01",
+   "name": "AIR CONDITIONER REDUCTION GEAR, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6436 91",
+   "qty": "01",
+   "name": "AIR REHEATING RESISTANCE",
+   "applicable": "DIESEL FUEL",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6479 46",
+   "qty": "01",
+   "name": "PASSENG COMPART CARBON FILTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "16099990 80",
+   "qty": "01",
+   "name": "EM:CARBON FILTER PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6479 44",
+   "qty": "01",
+   "name": "PARTICLES FILTER PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "6480 Z9",
+   "qty": "01",
+   "name": "HEATER HOUSING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6454 67",
+   "qty": "01",
+   "name": "WATER EVACUATION PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6441 S7",
+   "qty": "01",
+   "name": "HEATER MOTOR CONTROL MODULE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6480 87",
+   "qty": "01",
+   "name": "SET OF HARNESS DUCTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "6480 40",
+   "qty": "01",
+   "name": "SOUNDPROOF RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6480 42",
+   "qty": "01",
+   "name": "ACOUSTIC FOAM KIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6924 K4",
+   "qty": "01",
+   "name": "SCREW WITH BASE, 6X100-22, Replaced by 6925 45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6556 97",
+   "qty": "01",
+   "name": "STOP PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6450 TX",
+   "qty": "03",
+   "name": "WEAR COMPENSATION NOTCH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6922 H3",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "Until OPR 12242",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "9204 A1",
+   "qty": "02",
+   "name": "NUT+CAPTIVE WASHER, 6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6992 80",
+   "qty": "02",
+   "name": "PLASTIC NUT, LONG 12,5-LARG 6,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "HEATER DETAIL",
+ "refdoc": "D2F667C15A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiSEVBVEVSIERFVEFJTCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N0MxNUF8fHJlZmRvYz09RDJGNjY3QzE1QXx8c3ViR3JwTmFtZT09SEVBVEVSIERFVEFJTHx8c3VwcGxpZXI9PUJFSFIg",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667C15A_00071547.jpg"
+}

@@ -1,0 +1,64 @@
+{
+ "info": {
+  "Code": "D2F222G40A",
+  "Name": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/21/00063721.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2275 57",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX OIL-WATER DISTR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2275 58",
+   "qty": "01",
+   "name": "HOLLOW SCREW, M12 X 125 - 130",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2271 10",
+   "qty": "01",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 77,5 X 81",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2271 11",
+   "qty": "01",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 20 X 24,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2267 06",
+   "qty": "01",
+   "name": "EXCHANGER WASHER, 20,8 X 35 - 2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2267 07",
+   "qty": "01",
+   "name": "EXCHANGER WASHER, 21,6 X 32,75 - 2,55",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+ "refdoc": "D2F222G40A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJPSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIyRzQwQXx8cmVmZG9jPT1EMkYyMjJHNDBBfHxzdWJHcnBOYW1lPT1PSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222G40A_00063721.jpg"
+}

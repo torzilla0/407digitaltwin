@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F225C30A",
+  "Name": "HYDRAULIC UNIT HARNESS",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/07/00049107.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2529 C8",
+   "qty": "01",
+   "name": "ELEC-HYDRAU INTERFACE HARNESS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2578 09",
+   "qty": "02",
+   "name": "AGB RING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2529 75",
+   "qty": "01",
+   "name": "WIRE-DRAWN PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2529 08",
+   "qty": "01",
+   "name": "RETAINING CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2240 08",
+   "qty": "01",
+   "name": "SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2210 24",
+   "qty": "01",
+   "name": "AGB SCREW, DIAM 6X100-35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2529 09",
+   "qty": "01",
+   "name": "CLIP FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "HYDRAULIC UNIT HARNESS",
+ "refdoc": "D2F225C30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJIWURSQVVMSUMgVU5JVCBIQVJORVNTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI1QzMwQXx8cmVmZG9jPT1EMkYyMjVDMzBBfHxzdWJHcnBOYW1lPT1IWURSQVVMSUMgVU5JVCBIQVJORVNTfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C30A_00049107.jpg"
+}

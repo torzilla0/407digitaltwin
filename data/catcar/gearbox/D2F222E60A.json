@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F222E60A",
+  "Name": "GEARBOX HOUSING AND FIXING",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/19/00063719.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2207 A6",
+   "qty": "01",
+   "name": "AGB OIL-DISTRIBUTOR COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2210 88",
+   "qty": "11",
+   "name": "AGB CBLX SCREW, M8 X 125 - 15,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEARBOX HOUSING AND FIXING",
+ "refdoc": "D2F222E60A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSQk9YIEhPVVNJTkcgQU5EIEZJWElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkU2MEEiLCJEMkYyMjJFNjVBfHxyZWZkb2M9PUQyRjIyMkU2MEF8fHN1YkdycE5hbWU9PUdFQVJCT1ggSE9VU0lORyBBTkQgRklYSU5HfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222E60A_00063719.jpg"
+}

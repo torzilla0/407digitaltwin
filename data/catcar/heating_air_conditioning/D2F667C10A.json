@@ -1,0 +1,177 @@
+{
+ "info": {
+  "Code": "D2F667C10A",
+  "Name": "HEATER DETAIL",
+  "Date": "07.06.2013",
+  "Supplier": "VISTEON",
+  "Application": "Until OPR 11437"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/16/00011216.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6447 RF",
+   "qty": "01",
+   "name": "AIR CONDITIONER REDUCTION GEAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6447 RJ",
+   "qty": "02",
+   "name": "AIR CONDITIONER REDUCTION GEAR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED MONO-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6447 RJ",
+   "qty": "04",
+   "name": "AIR CONDITIONER REDUCTION GEAR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6454 56",
+   "qty": "01",
+   "name": "WATER EVACUATION PIPE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6445 TX",
+   "qty": "01",
+   "name": "AIR REHEATING RESISTANCE",
+   "applicable": "WITHOUT ADDITIONNAL HEATING And AUTOMATIC AIR CONDITIONNED MONO-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6445 TX",
+   "qty": "01",
+   "name": "AIR REHEATING RESISTANCE",
+   "applicable": "WITHOUT ADDITIONNAL HEATING And AUTOMATIC AIR CONDITIONNED BI-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6447 RG",
+   "qty": "01",
+   "name": "PASSENG COMPART CARBON FILTER, Replaced by 6441 EJ",
+   "applicable": "Except DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "E146106",
+   "qty": "01",
+   "name": "EM:POLLEN FILTER PSA",
+   "applicable": "Except DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "VCF218",
+   "qty": "01",
+   "name": "M:PASS COMPARTMENT FILTER PSA",
+   "applicable": "Except DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6479 43",
+   "qty": "01",
+   "name": "PASS COMPART ANTI-ALLERG FILT, PREMIUM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6479 04",
+   "qty": "01",
+   "name": "PASSEN COMPART PARTICLE FILTER",
+   "applicable": "DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "16096947 80",
+   "qty": "01",
+   "name": "EM:POLLEN FILTER PSA",
+   "applicable": "DUSTY ATMOSPHERE",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6447 RH",
+   "qty": "01",
+   "name": "PARTICLES FILTER PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "6450 PQ",
+   "qty": "01",
+   "name": "HEATER HOUSING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6924 K4",
+   "qty": "01",
+   "name": "SCREW WITH BASE, 6X100-22, Replaced by 6925 45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6556 97",
+   "qty": "01",
+   "name": "STOP PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6453 F4",
+   "qty": "03",
+   "name": "HEATER BRACKET",
+   "applicable": "Until OPR 10674",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6450 TX",
+   "qty": "03",
+   "name": "WEAR COMPENSATION NOTCH",
+   "applicable": "Since OPR 10675",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6922 H3",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "9204 A1",
+   "qty": "02",
+   "name": "NUT+CAPTIVE WASHER, 6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "HEATER DETAIL",
+ "refdoc": "D2F667C10A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiSEVBVEVSIERFVEFJTCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N0MxMEF8fHJlZmRvYz09RDJGNjY3QzEwQXx8c3ViR3JwTmFtZT09SEVBVEVSIERFVEFJTHx8c3VwcGxpZXI9PVZJU1RFT04g",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667C10A_00011216.jpg"
+}

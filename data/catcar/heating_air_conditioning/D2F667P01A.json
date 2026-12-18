@@ -1,0 +1,31 @@
+{
+ "info": {
+  "Code": "D2F667P01A",
+  "Name": "CONDENSER - DRIER UNIT",
+  "Date": "26.09.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/59/00089759.jpg",
+ "rows": [
+  {
+   "code": "07",
+   "pn": "1312 A3",
+   "qty": "02",
+   "name": "ELASTIC DOWEL, INF DIAM 10X12X18-23",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6460 WG",
+   "qty": "01",
+   "name": "INSTRUCTION LABEL",
+   "applicable": "(RC)",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "CONDENSER - DRIER UNIT",
+ "refdoc": "D2F667P01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiQ09OREVOU0VSIC0gRFJJRVIgVU5JVCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N1AwMUF8fHJlZmRvYz09RDJGNjY3UDAxQXx8c3ViR3JwTmFtZT09Q09OREVOU0VSIC0gRFJJRVIgVU5JVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667P01A_00089759.jpg"
+}

@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F440G01A",
+  "Name": "POWER STEERING PUMP",
+  "Date": "21.02.2012",
+  "Application": "UNVARIABLE POWER STEERING And ASSISTED MANUAL STEERING"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/28/00017528.jpg",
+ "rows": [
+  {
+   "code": "04",
+   "pn": "4010 82",
+   "qty": "01",
+   "name": "SHAFT SCREW, 8X125-26",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4010 81",
+   "qty": "01",
+   "name": "SHAFT SCREW, 8X125-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "4009 J7",
+   "qty": "01",
+   "name": "RING",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "power steering",
+ "title": "POWER STEERING PUMP",
+ "refdoc": "D2F440G01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwb3dlciBzdGVlcmluZyIsIjgwIjoiUE9XRVIgU1RFRVJJTkcgUFVNUCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAzMzl8fHJlZmRvY3M9PUQyRjQ0MEcwMUF8fHJlZmRvYz09RDJGNDQwRzAxQXx8c3ViR3JwTmFtZT09UE9XRVIgU1RFRVJJTkcgUFVNUHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/power_steering/D2F440G01A_00017528.jpg"
+}

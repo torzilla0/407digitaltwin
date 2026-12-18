@@ -1,0 +1,136 @@
+{
+ "info": {
+  "Code": "D2F331A32A",
+  "Name": "DIFFERENTIAL MANUAL GEAR BOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/10/00066610.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "3009 34",
+   "qty": "01",
+   "name": "AXLE HOUSING CAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3103 Q2",
+   "qty": "01",
+   "name": "REAR AXLE RING GEAR, 71 DTS (17X71)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3108 47",
+   "qty": "01",
+   "name": "SUN GEARS SPINDLE, 18X107,75",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3109 30",
+   "qty": "04",
+   "name": "REAR AXLE PLANET GEAR, 10 DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "3110 27",
+   "qty": "04",
+   "name": "PLANET GEAR CUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "3114 54",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SUN GEAR ASSY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3110 33",
+   "qty": "01",
+   "name": "SUN FRICTION CUP, ENS, Replaced by 16063026 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3118 F2",
+   "qty": "01",
+   "name": "DIFFERENTIAL HOUSING, CAST IRON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "3121 44",
+   "qty": "01",
+   "name": "GEAR-BOX SEAL, 40X58-10, Replaced by 16088167 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "3121 24",
+   "qty": "01",
+   "name": "GEAR-BOX SEAL, RIGHT, 32X50-10, Replaced by 3121 65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "3125 37",
+   "qty": "02",
+   "name": "DIFFERENTIAL BEARING, 46X75-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "3108 48",
+   "qty": "02",
+   "name": "SUN GEARS SPINDLE, 18X45,15, Replaced by 3108 56",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "3111 22",
+   "qty": "01",
+   "name": "PLANET GEAR SPINDLE SPIDER, 29,5 X 43 - 24",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6923 78",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6925 S2",
+   "qty": "12",
+   "name": "SCREW WITH BASE, M12X125-35, Replaced by 96753745 80",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "DIFFERENTIAL MANUAL GEAR BOX",
+ "refdoc": "D2F331A32A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJESUZGRVJFTlRJQUwgTUFOVUFMIEdFQVIgQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMzMxQTMyQXx8cmVmZG9jPT1EMkYzMzFBMzJBfHxzdWJHcnBOYW1lPT1ESUZGRVJFTlRJQUwgTUFOVUFMIEdFQVIgQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F331A32A_00066610.jpg"
+}

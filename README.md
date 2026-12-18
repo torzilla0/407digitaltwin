@@ -11,7 +11,7 @@ dokunursun: o parça öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orij
 
 Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md)
 
-## Neler var (v2)
+## Neler var (v3 · 82 parça)
 
 | Sistem | Parçalar |
 |---|---|
@@ -23,7 +23,11 @@ Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPI
 | Egzoz ve FAP | manifold, ısı kalkanı, ön katalizör, katalizör + FAP, fark basınç sensörü, arka susturucu |
 | EGR | EGR valfi, EGR soğutucusu, vakum elektrovalfleri |
 | Yakıt sistemi | yüksek basınç pompası, common rail, enjektörler, borular, filtre, depo + katkı deposu, motor beyni |
-| Soğutma | su pompası |
+| Soğutma | su pompası, radyatör, fan, genleşme kabı, su çıkış gövdesi + termostat, hortumlar |
+| Yağlama | yağ pompası + zinciri, filtre gövdesi, yağ çubuğu, piston yağ fıskiyeleri |
+| Aksesuar kayışı | alternatör, klima kompresörü, 6PK kayış, gergi |
+| Elektrik | marş motoru, akü, kızdırma bujileri |
+| Şanzıman ve aktarma | ZF 4HP20 otomatik şanzıman, şanzıman beyni, yağ soğutucusu, aks milleri, motor takozları, tork kolu |
 | Cıvatalar | silindir kapağı, ana yatak ve biyel cıvataları |
 
 Düğmeler: **X-ray** (odak dışını saydamlaştır), **Patlat** (sök), **Çalıştır** (pistonlar, biyeller,
@@ -42,7 +46,7 @@ Derleme yok: `index.html` + `app.js` + `builders.js` + `parts.json` + `img/`. th
 
 1. **Katalog** — `tools/ccb.py` ve `tools/crawl.py`, catcar.info'daki PSA parça kataloğundan
    "407 · 4 kapı sedan · 2.0 HDi 138 FAP" motor gruplarının çizimlerini ve parça listelerini indirir
-   → `data/catcar/<grup>/<çizim>.json` (89 çizim, 1658 satır).
+   → `data/catcar/<grup>/<çizim>.json` (motor, şanzıman, aks, direksiyon, elektrik ve klima grupları).
 2. **Parça ağacı** — `tools/make_parts.py` hangi parçanın hangi çizimde, hangi numarayla geçtiğini,
    ölçüsünü, notunu ve güven etiketini yazar → `parts.json`, kullanılan çizimleri `img/` altına koyar.
 3. **Şekiller** — `builders.js` her parçayı kodla üretir (Roadster Atlas yaklaşımı): profil çizip
@@ -59,7 +63,7 @@ Derleme yok: `index.html` + `app.js` + `builders.js` + `parts.json` + `img/`. th
 
 Birim metre. Motor çerçevesi: orijin krank ekseni ortası, **+X** krank boyunca şanzıman tarafına
 (1. silindir bu uçta, PSA numaralandırması), **+Y** yukarı, **+Z** aracın önüne (emme önde, egzoz arkada).
-Araç çerçevesi: orijin zeminde ön aks ortası; motor krank ekseni zeminden ~42 cm, aksın ~8 cm önünde (tahmini).
+Araç çerçevesi: orijin zeminde ön aks ortası; motor krank ekseni zeminden ~42 cm, aksın ~16 cm önünde (tahmini; sağ aks mili karterin arkasından geçebilsin diye).
 
 ### Güven etiketleri
 
@@ -67,7 +71,7 @@ Araç çerçevesi: orijin zeminde ön aks ortası; motor krank ekseni zeminden ~
 - **Yaklaşık** — ölçü bilinen sabitlerden türetildi
 - **Temsili** — şekil ya da konum çizimden yorumlandı, ölçü yok
 
-Üretim tarihi (OPR) bilinmiyor; 2004 sonu varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.
+Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik en geç OPR 10555'e kadar var; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.
 4 ileri otomatik araçların enjeksiyon parçaları katalogda Siemens sürümüyle aynı çıktığı için Siemens seçildi.
 
 ## Sırada

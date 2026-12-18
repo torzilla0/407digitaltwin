@@ -1,0 +1,208 @@
+{
+ "info": {
+  "Code": "D2F225A75A",
+  "Name": "SPINDLES FORKS GEAR CHANGE CONTROL EXT",
+  "Date": "21.02.2012",
+  "Application": "BVM ML6 CL Or ML6 CJ MANUAL GEARBOX"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/91/00017491.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2525 80",
+   "qty": "01",
+   "name": "MANUAL GRBOX GRSHIFT SPIND+LVR",
+   "applicable": "Until OPR 12083",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2525 A3",
+   "qty": "01",
+   "name": "MANUAL GRBOX GRSHIFT SPIND+LVR",
+   "applicable": "Since OPR 12084",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2551 14",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2538 20",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL LEVER SPACER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2523 18",
+   "qty": "01",
+   "name": "BALL BEARING GUIDE, 16X24-30",
+   "applicable": "Until OPR 12061",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2523 22",
+   "qty": "01",
+   "name": "BALL BEARING GUIDE, 16X24-30",
+   "applicable": "Since OPR 12062",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2523 20",
+   "qty": "01",
+   "name": "BALL BEARING GUIDE, 16 X 22 - 23",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2507 14",
+   "qty": "01",
+   "name": "REVERSE INTERLOCKING STOP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2538 21",
+   "qty": "01",
+   "name": "HARDNESS TESTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2170 18",
+   "qty": "01",
+   "name": "SHAFT SCREW, 10X150-LONG 53",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "2539 62",
+   "qty": "01",
+   "name": "RETURN SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "2539 63",
+   "qty": "01",
+   "name": "RETURN SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "29",
+   "pn": "2449 A8",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SELECTION LEVR",
+   "applicable": "Until OPR 12083",
+   "supplier": ""
+  },
+  {
+   "code": "29",
+   "pn": "2449 C1",
+   "qty": "01",
+   "name": "INTERIOR SELECTION LEVER",
+   "applicable": "Since OPR 12084",
+   "supplier": ""
+  },
+  {
+   "code": "31",
+   "pn": "2541 28",
+   "qty": "01",
+   "name": "MANUAL GEARSHIFT SHAFT SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "32",
+   "pn": "2541 24",
+   "qty": "01",
+   "name": "MANUAL GEARSHIFT SHAFT SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "33",
+   "pn": "2450 57",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL SHAFT PROTEC",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6966 68",
+   "qty": "02",
+   "name": "PIN, 8X15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6969 66",
+   "qty": "02",
+   "name": "PIN, 8X15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6969 92",
+   "qty": "01",
+   "name": "PIN, 7X46",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6912 A7",
+   "qty": "03",
+   "name": "SCREW CBX, DIAM 8X125-40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6925 R1",
+   "qty": "02",
+   "name": "SCREW CBX, DIAM 8X125-75",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6925 R3",
+   "qty": "01",
+   "name": "SCREW CX, M12X175-19",
+   "applicable": "Until OPR 12061",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6949 09",
+   "qty": "01",
+   "name": "PLAIN WASHER, 10X27-3,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "SPINDLES FORKS GEAR CHANGE CONTROL EXT",
+ "refdoc": "D2F225A75A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJTUElORExFUyBGT1JLUyBHRUFSIENIQU5HRSBDT05UUk9MIEVYVCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyNUE3NUF8fHJlZmRvYz09RDJGMjI1QTc1QXx8c3ViR3JwTmFtZT09U1BJTkRMRVMgRk9SS1MgR0VBUiBDSEFOR0UgQ09OVFJPTCBFWFR8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225A75A_00017491.jpg"
+}

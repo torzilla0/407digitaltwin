@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F223F03F",
+  "Name": "OIL PUMP",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/45/00073445.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2262 26",
+   "qty": "01",
+   "name": "AGB OILPUMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2212 25",
+   "qty": "01",
+   "name": "AGB RING SEAL, 143X149-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2264 30",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, 54 X 72 -6,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2263 33",
+   "qty": "01",
+   "name": "AGB STRAINER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2225 16",
+   "qty": "01",
+   "name": "CLIP FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2210 52",
+   "qty": "01",
+   "name": "AGB SCREW-TAP SCREW, DIAM 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2221 40",
+   "qty": "01",
+   "name": "AGB MAGNETIC BLOCK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2212 27",
+   "qty": "08",
+   "name": "AGB RING SEAL, 5,5 X 8,5 - 1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2210 56",
+   "qty": "10",
+   "name": "SCREW, DIAM 6X100-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2210 54",
+   "qty": "06",
+   "name": "SCREW, DIAM 6X100-35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2299 60",
+   "qty": "01",
+   "name": "OIL PUMP RENOVATION KIT, BVA AL4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "OIL PUMP",
+ "refdoc": "D2F223F03F",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJPSUwgUFVNUCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0YwM0Z8fHJlZmRvYz09RDJGMjIzRjAzRnx8c3ViR3JwTmFtZT09T0lMIFBVTVB8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F03F_00073445.jpg"
+}

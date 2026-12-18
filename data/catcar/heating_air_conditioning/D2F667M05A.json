@@ -1,0 +1,57 @@
+{
+ "info": {
+  "Code": "D2F667M05A",
+  "Name": "REGULATOR HOUSING AND PROBES",
+  "Date": "23.07.2011",
+  "Supplier": "BEHR",
+  "Application": "Since OPR 11438"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/48/00071548.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6445 YY",
+   "qty": "01",
+   "name": "EVAPORATOR SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6436 93",
+   "qty": "01",
+   "name": "SENSOR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6436 94",
+   "qty": "01",
+   "name": "SENSOR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED MONO-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6436 95",
+   "qty": "02",
+   "name": "AIR TEMPERATURE PROBE",
+   "applicable": "Until OPR 12119",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6436 95",
+   "qty": "01",
+   "name": "AIR TEMPERATURE PROBE",
+   "applicable": "Since OPR 12120",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "REGULATOR HOUSING AND PROBES",
+ "refdoc": "D2F667M05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiUkVHVUxBVE9SIEhPVVNJTkcgQU5EIFBST0JFUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N00wNUF8fHJlZmRvYz09RDJGNjY3TTA1QXx8c3ViR3JwTmFtZT09UkVHVUxBVE9SIEhPVVNJTkcgQU5EIFBST0JFU3x8c3VwcGxpZXI9PUJFSFIg",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667M05A_00071548.jpg"
+}

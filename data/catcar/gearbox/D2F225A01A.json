@@ -1,0 +1,289 @@
+{
+ "info": {
+  "Code": "D2F225A01A",
+  "Name": "SPINDLES FORKS GEAR CHANGE CONTROL INT",
+  "Date": "28.02.2012",
+  "Application": "GEARBOX BE4R Or GEARBOX BE4R",
+  "Notes": "A) ASSEMBLY WITHOUT PRIOR DETENT DEVICE\nB) FOR GEARBOX WITH THE PRIOR DETENT DEVICE"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/90/00030190.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2553 60",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX FORK 1+2",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2553 60",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX FORK 1+2",
+   "applicable": "GEARBOX BE4R And Until OPR 11976",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2553 81",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX FORK 1+2",
+   "applicable": "GEARBOX BE4R And Since OPR 11977",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2554 62",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX FORK 3+4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2546 38",
+   "qty": "01",
+   "name": "FORK SHAFT, 1-2-3-4",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2546 38",
+   "qty": "01",
+   "name": "FORK SHAFT, 1-2-3-4, SEE A",
+   "applicable": "GEARBOX BE4R And Until OPR 11017",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2546 48",
+   "qty": "01",
+   "name": "FORK SHAFT, 1-2-3-4, SEE B",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2549 14",
+   "qty": "01",
+   "name": "MANUAL GR-BX FORK STOP PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2539 52",
+   "qty": "03",
+   "name": "FORK SPRING, 5,3 X 7,7 - 35,55",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2538 07",
+   "qty": "03",
+   "name": "LOCKING BALL, DIAM 8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2558 25",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX FORK+PIN, 5EME",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2552 19",
+   "qty": "01",
+   "name": "REVERSE ROCKING MEMBER, MAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2552 06",
+   "qty": "01",
+   "name": "REVERSE ROCKING MEMBER SHAFT, MAR DIAM 12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2540 33",
+   "qty": "01",
+   "name": "REVERSE LOCKING FINGER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2539 34",
+   "qty": "01",
+   "name": "GEARSHIFT LOCKING SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2519 76",
+   "qty": "01",
+   "name": "MANUAL GRBX GRSHIFT SPNDL+FING",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2519 76",
+   "qty": "01",
+   "name": "MANUAL GRBX GRSHIFT SPNDL+FING, SEE A",
+   "applicable": "GEARBOX BE4R And Until OPR 11017",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2519 A1",
+   "qty": "01",
+   "name": "MANUAL GRBX GRSHIFT SPNDL+FING, SEE B",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2525 64",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SELECTION LEVR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2541 20",
+   "qty": "01",
+   "name": "O-RING, DIAM 15X21-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2527 34",
+   "qty": "01",
+   "name": "GEAR-BOX CONTROL LEVER SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2528 16",
+   "qty": "01",
+   "name": "MANUAL GR-BX SEL SPRING BRACKT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2515 22",
+   "qty": "01",
+   "name": "MANUAL GEARSHIFT SHAFT SEAL, DIAM 16X30-7-11",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6969 60",
+   "qty": "02",
+   "name": "PIN, 3,3X15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6921 09",
+   "qty": "01",
+   "name": "HEX HEAD CAPSCREW, DIAM 7X100-22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6934 28",
+   "qty": "01",
+   "name": "NUT WITH BASE, DIAM 12X150-12-26",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6968 23",
+   "qty": "01",
+   "name": "PIN, DIAM 3 LON 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6968 71",
+   "qty": "01",
+   "name": "PIN, DIAM 4,5 LON 22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6968 A7",
+   "qty": "01",
+   "name": "PIN, E7 L25 - DIA7,25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6968 C1",
+   "qty": "01",
+   "name": "CENTRING PIN, E7 L32, SEE A",
+   "applicable": "Until OPR 11017",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "2509 31",
+   "qty": "01",
+   "name": "MANUEL GEAR-BX FORK COTTER PIN, ELASTIQUE 7L40, SEE B",
+   "applicable": "Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6913 98",
+   "qty": "02",
+   "name": "SCREW, DIAM 7X100-22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6947 84",
+   "qty": "02",
+   "name": "GEARSHIFT CONTROL SHAFT WASHER, 16X28-1",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6979 86",
+   "qty": "01",
+   "name": "STOP-RING, S7,5X13,3-0,8",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "SPINDLES FORKS GEAR CHANGE CONTROL INT",
+ "refdoc": "D2F225A01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJTUElORExFUyBGT1JLUyBHRUFSIENIQU5HRSBDT05UUk9MIElOVCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyNUEwMUF8fHJlZmRvYz09RDJGMjI1QTAxQXx8c3ViR3JwTmFtZT09U1BJTkRMRVMgRk9SS1MgR0VBUiBDSEFOR0UgQ09OVFJPTCBJTlR8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225A01A_00030190.jpg"
+}

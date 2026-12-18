@@ -1,0 +1,88 @@
+{
+ "info": {
+  "Code": "D2F223F80A",
+  "Name": "BRAKE F BVA",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/29/00084829.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2319 12",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON, 142X158-8,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2348 87",
+   "qty": "01",
+   "name": "AGB STOP WASHER, 36X56 EP 1,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2347 67",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 35X53 EP3,9",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2379 14",
+   "qty": "01",
+   "name": "AGB DRIVING-PINION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2315 18",
+   "qty": "01",
+   "name": "BVA PISTON RETURN SET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2307 J1",
+   "qty": "03",
+   "name": "AUTO GEAR-BOX INT DISC, 137X170,8-1,6 (INT)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 J0",
+   "qty": "03",
+   "name": "AUTO GEAR-BOX EXT DISC, 146X199-1,6 (EXT)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 J6",
+   "qty": "01",
+   "name": "THRUST BREAK PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2348 88",
+   "qty": "01",
+   "name": "WASHER, 55,4 X 48",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "BRAKE 'F' BVA",
+ "refdoc": "D2F223F80A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJCUkFLRSAnRicgQlZBIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjgwQSIsIkQyRjIyM0Y4MEUiLCJEMkYyMjNGODBIfHxyZWZkb2M9PUQyRjIyM0Y4MEF8fHN1YkdycE5hbWU9PUJSQUtFICdGJyBCVkF8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F80A_00084829.jpg"
+}

@@ -1,0 +1,184 @@
+{
+ "info": {
+  "Code": "D2F223B30A",
+  "Name": "SECOND LINE MANUAL GEAR BOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/44/00000944.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2316 Y4",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SECONDAR SHAFT, 17 DTS (17X71)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2304 64",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING SCREW, DIAM 12X125-59,2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2372 73",
+   "qty": "01",
+   "name": "BEARING SECONDARY KIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2334 54",
+   "qty": "01",
+   "name": "DRIVEN PINION, 1ERE 41 DTS (12X41), Replaced by 2334 74",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2335 80",
+   "qty": "01",
+   "name": "DRIVEN PINION, 2}ME 41 DTS (23X41)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2336 72",
+   "qty": "01",
+   "name": "DRIVEN PINION, 3EME 37 DTS (33X37), Replaced by 2336 82",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2337 81",
+   "qty": "01",
+   "name": "DRIVEN PINION, 4EME 35 DTS (44X35)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2338 56",
+   "qty": "01",
+   "name": "DRIVEN PINION, 5EME 33 DTS (51X33)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2338 58",
+   "qty": "01",
+   "name": "DRIVEN PINION, 6EME 31 DTS (58X31)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2333 57",
+   "qty": "01",
+   "name": "DRIVE GEAR, 5EME 51 DTS (51X33)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2333 59",
+   "qty": "01",
+   "name": "DRIVE GEAR, 6EME 58 DTS (58X31)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2323 97",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 1ERE / 2EME",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2353 66",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, ENS SYNCHRO 3/4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2388 26",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 5EME/6EME",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2314 52",
+   "qty": "04",
+   "name": "SECONDARY SHAFT HALF WASHER, 34,24 X 45,8 - 3,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2325 22",
+   "qty": "02",
+   "name": "MANUAL GR-BX SYNCHRONIZ SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2325 19",
+   "qty": "03",
+   "name": "MANUAL GR-BX SYNCHRONIZ SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "2325 20",
+   "qty": "02",
+   "name": "MANUAL GR-BX SYNCHRONIZ SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "2326 14",
+   "qty": "03",
+   "name": "MANUAL GEAR-BOX SELECTOR FORK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "2383 34",
+   "qty": "01",
+   "name": "SUPPORT WASHER, 37X43 60-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "2314 55",
+   "qty": "02",
+   "name": "SCREW CBX, DIAM 8X125-17",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "SECOND LINE MANUAL GEAR BOX",
+ "refdoc": "D2F223B30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJTRUNPTkQgTElORSBNQU5VQUwgR0VBUiBCT1gifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjNCMzBBfHxyZWZkb2M9PUQyRjIyM0IzMEF8fHN1YkdycE5hbWU9PVNFQ09ORCBMSU5FIE1BTlVBTCBHRUFSIEJPWHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223B30A_00000944.jpg"
+}

@@ -1,0 +1,136 @@
+{
+ "info": {
+  "Code": "D2F223A03A",
+  "Name": "FIRST LINE MANUAL GEAR BOX",
+  "Date": "21.02.2012",
+  "Application": "GEARBOX BE4 N"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/21/00090721.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2311 V3",
+   "qty": "01",
+   "name": "GEAR-BOX PRIMARY SHAFT, 11/12/15 DTS, Replaced by 2304 85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2372 40",
+   "qty": "02",
+   "name": "BEARING, 25 X 47 - 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2306 31",
+   "qty": "01",
+   "name": "ADJUSTMENT SHIM SET, 39X46-EP 0,7 A 1,95",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2331 16",
+   "qty": "01",
+   "name": "DRIVE GEAR, 3 EME 31 DTS (31X40)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2353 60",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 3/4EME 25X24",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2332 11",
+   "qty": "01",
+   "name": "DRIVE GEAR, 4EME 41 DTS (41X39)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2304 60",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT SPACER, DIAM 25X39-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2333 42",
+   "qty": "01",
+   "name": "DRIVE GEAR, 5EME 47DTS (47X35)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2388 04",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, 5EME 22X24, Replaced by 2321 19",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2304 81",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING NUT, 20 X 150 - 11",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2381 50",
+   "qty": "01",
+   "name": "MANUAL GR-BX REVERS SLIDG GEAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2382 23",
+   "qty": "01",
+   "name": "MANUAL G-BOX REVERS RET SHAFT, MAR - DIAM 18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2385 09",
+   "qty": "01",
+   "name": "REVERSE PINION SHAFT SEAL, DIAM 8X15-2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6933 04",
+   "qty": "01",
+   "name": "HEX HEAD CAPSCREW, DIAM 8X125-50",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6968 A2",
+   "qty": "01",
+   "name": "PIN, 4 X 20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "FIRST LINE MANUAL GEAR BOX",
+ "refdoc": "D2F223A03A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJGSVJTVCBMSU5FIE1BTlVBTCBHRUFSIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0EwM0F8fHJlZmRvYz09RDJGMjIzQTAzQXx8c3ViR3JwTmFtZT09RklSU1QgTElORSBNQU5VQUwgR0VBUiBCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223A03A_00090721.jpg"
+}

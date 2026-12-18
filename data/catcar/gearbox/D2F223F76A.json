@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F223F76A",
+  "Name": "BRAKE F BVA",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/26/00049126.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2319 07",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2312 47",
+   "qty": "01",
+   "name": "AGB RING SEAL, HIAM 160-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2312 38",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 107,62-TO 2,65",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2304 55",
+   "qty": "01",
+   "name": "AGB DIAPHRAGM, 12DTS-87,1X130,9-1,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2315 15",
+   "qty": "01",
+   "name": "A/GB 1/2 FLANGES SET, 79,4X85,2X91,4-3,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2307 C6",
+   "qty": "01",
+   "name": "AGB ELASTIC DISC, 16DTS-146X181,2-1-7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 C8",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 17DTS-146X181-2,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2307 A4",
+   "qty": "01",
+   "name": "DISC LINING, 40DTS-137X168,5-1,57",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 E2",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 17DTS-146X181-3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 E3",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 17DTS-146X181-3,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 E4",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 17DTS-146X181-3,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2345 28",
+   "qty": "01",
+   "name": "AGB PLANET SHAFT, 40DTS-23,3X142,4-93",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "BRAKE 'F' BVA",
+ "refdoc": "D2F223F76A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJCUkFLRSAnRicgQlZBIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjc2QXx8cmVmZG9jPT1EMkYyMjNGNzZBfHxzdWJHcnBOYW1lPT1CUkFLRSAnRicgQlZBfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F76A_00049126.jpg"
+}

@@ -18,7 +18,12 @@ for f in glob.glob(f'{CAT}/*/*.json'):
     DIAG[d['refdoc']] = d
 
 def rows(ref, codes):
-    return [r for r in DIAG[ref]['rows'] if r['code'] in codes]
+    out, seen = [], set()
+    for r in DIAG[ref]['rows']:
+        k = (r['code'], r['pn'], r['applicable'])
+        if r['code'] in codes and k not in seen:
+            seen.add(k); out.append(r)
+    return out
 
 SYSTEMS = [
     {'id': 'govde',  'ad': 'Motor gövdesi',       'renk': '#9aa6b2'},
@@ -30,6 +35,10 @@ SYSTEMS = [
     {'id': 'egzoz',  'ad': 'Egzoz ve FAP',        'renk': '#e0605a'},
     {'id': 'egr',    'ad': 'EGR',                 'renk': '#d77fd0'},
     {'id': 'yakit',  'ad': 'Yakıt sistemi',       'renk': '#9bd35a'},
+    {'id': 'yag',    'ad': 'Yağlama',             'renk': '#b8864b'},
+    {'id': 'aksesuar','ad': 'Aksesuar kayışı',    'renk': '#2ec4a0'},
+    {'id': 'elektrik','ad': 'Elektrik',           'renk': '#f2e24f'},
+    {'id': 'aktarma','ad': 'Şanzıman ve aktarma', 'renk': '#7a8cff'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
 ]
 
@@ -204,6 +213,70 @@ part('depo', 'Yakıt deposu ve FAP katkı deposu', 'yakit', 'D2F115A25A', ['01',
 part('beyin', 'Motor beyni (enjeksiyon kontrol ünitesi)', 'yakit', 'D2F119G73A', ['01', '22', '23'],
      '—', 'T', 'Sensörleri okuyup enjeksiyonu, turboyu, EGR\'yi yönetir. OBD cihazının konuştuğu ünite. Yeri temsili.', '', (0.10, 0.15, 0.10))
 
+# --- soğutma (3. dalga) ---
+part('radyator', 'Radyatör', 'sogutma', 'D2F113A73A', ['01', '02', '03'],
+     'Petek ≈ 557 × 380 × 27 mm', 'Y',
+     'Motor suyunu soğutur. OPR 11238 öncesi 1330 J8. Önde, intercooler\'ın yanında.',
+     f'{EPC}, çizim D2F113A73A; petek ölçüsü: spareto.co.uk (NRF 50438)', (0, 0, 0.25))
+part('fan', 'Elektrikli soğutma fanı', 'sogutma', 'D2F112C75A', ['01', '04'],
+     'Ø ≈ 380 mm (temsili) · 150 W', 'T',
+     'Radyatörün arkasında. Katalogda 150 W ve 160 W iki sürüm var; hangisi olduğu donanıma bağlı (160 W: D2F112C76A, 1253 N8).', '', (0, 0, 0.15))
+part('genlesme', 'Genleşme (su) kabı', 'sogutma', 'D2F113G72A', ['01', '02', '03'],
+     'Kapak 1,4 bar', 'T', 'Soğutma suyu buradan eklenir; seviye sensörü var. Yeri temsili.', '', (-0.08, 0.10, 0.05))
+part('sucikis', 'Su çıkış gövdesi ve termostat', 'sogutma', 'D2F113E95B', ['01', '02', '03', '06'],
+     'Termostat contası Ø19,6 × 26,9', 'T',
+     'Silindir kapağından çıkan sıcak su buradan radyatöre gider; termostat ve su sıcaklık sensörü (yeşil) burada.', '', (0.10, 0.05, 0))
+part('hortumlar', 'Radyatör hortumları', 'sogutma', 'D2F113E67B', ['01', '02', '03', '04'],
+     'Giriş hortumu Ø36 – 32 mm', 'T',
+     '4 ileri otomatik ve OPR 10311–10555 sürümü. Bu aralık, 4 ileri otomatiğin üretildiği son dönem; aracın büyük olasılıkla burada.', '', (0, 0, 0.12))
+
+# --- yağlama ---
+part('yagpompasi', 'Yağ pompası ve zinciri', 'yag', 'D2F110A72A', ['01', '02', '05', '06', '08'],
+     'Basınç tahliye yayı 5 bar', 'T', 'Krank milindeki 18 dişli dişliden zincirle döner; karterdeki yağı emip motora basar.', '', (0, -0.18, 0))
+part('yagfiltresi', 'Yağ filtresi gövdesi ve kartuşu', 'yag', 'D2F111A32A', ['12', '13', '16', '17', '07'],
+     '—', 'T', 'Kartuş tipi filtre (Ø65 × 69); üstteki kapak açılarak değişir. Yağ basınç müşürü gövdede.', '', (0, 0.04, 0.12))
+part('yagcubugu', 'Yağ çubuğu ve kılavuzu', 'yag', 'D2F111A32A', ['04', '05', '06'],
+     '—', 'T', 'Yağ seviyesi buradan bakılır. Yeri temsili.', '', (0, 0.2, 0.06))
+part('fiskiyeler', 'Piston yağ fıskiyeleri (4)', 'yag', 'D2F111A32A', ['22', '24'],
+     'Ø6', 'T', 'Pistonların altına yağ püskürterek soğutur.', '', (0, -0.05, 0), '4')
+
+# --- aksesuar kayışı ---
+part('alternator', 'Alternatör (şarj dinamosu)', 'aksesuar', 'D2F557A55A', ['01', '02'],
+     '150 A (180 A sürümü de var)', 'T', 'Aküyü şarj eder. Kayışla krank kasnağından döner. Yeri temsili.', '', (-0.10, 0.06, 0.10))
+part('kompresor', 'Klima kompresörü', 'aksesuar', 'D2F667N10A', ['01', '02', '03'],
+     '—', 'T', 'Elektromanyetik kavramalı; klima kapalıyken kasnak boşta döner. Yeri temsili.', '', (-0.10, -0.06, 0.10))
+part('akskayis', 'Aksesuar (V) kayışı', 'aksesuar', 'D2F557A55A', ['12'],
+     '6PK × 1217 mm', 'D', 'Krank kasnağı → alternatör → klima kompresörü. Direksiyon pompası elektrikli olduğu için kayışta yok.', '', (-0.14, 0, 0))
+part('akgergi', 'Aksesuar kayışı gergi makarası', 'aksesuar', 'D2F557A55A', ['06'],
+     'Ø70', 'D', 'Kayışı otomatik gerer.', '', (-0.12, 0.04, 0.05))
+
+# --- elektrik ---
+part('mars', 'Marş motoru', 'elektrik', 'D2F558A55A', ['01'],
+     'Sınıf 5', 'T', 'Tahrik plakasının dişlisini çevirerek motoru çalıştırır. Şanzıman çanına bağlı; yeri temsili.', '', (0.08, -0.05, -0.12))
+part('aku', 'Akü', 'elektrik', 'D2F556A01A', ['01', '10'],
+     'L3 ≈ 278 × 175 × 190 mm (temsili)', 'T', 'Donanıma göre L1–L3 sürümleri var. Sol önde, hava filtresinin önünde varsayıldı.', '', (0.10, 0.10, 0.08))
+part('kizdirma', 'Kızdırma bujileri (4) ve kontrol kutusu', 'elektrik', 'D2F559K70A', ['01', '03'],
+     'Buji M10 × 1,0 · boy 116,4 mm', 'D', 'Soğuk çalıştırmada yanma odasını ısıtır (gösterge panelindeki "helezon" lambası).', '', (0, 0.22, 0.04))
+
+# --- şanzıman ve aktarma ---
+part('sanziman', 'Otomatik şanzıman (ZF 4HP20)', 'aktarma', 'D2F222B05A', ['01'],
+     '4 ileri · tork konvertörlü', 'T',
+     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür.',
+     f'{EPC}, çizimler D2F222B05A, D2F222E01A, D2F222E50A', (0.25, 0, 0))
+part('sanzimanbeyni', 'Şanzıman beyni (TCU)', 'aktarma', 'D2F225C40A', ['01'],
+     '—', 'T', 'Vites geçişlerini yönetir. OPR 10800 öncesi sürüm. Yeri temsili.', '', (0.25, 0.10, 0.05))
+part('sanzimansogutucu', 'Şanzıman yağ soğutucusu', 'aktarma', 'D2F222G01A', ['01', '05'],
+     'Kalınlık 70 mm', 'T', 'Şanzıman yağını motor suyuyla soğutan küçük eşanjör.', '', (0.25, 0, 0.08))
+part('akslar', 'Aks milleri (sol, sağ)', 'aktarma', 'D2F332E36A', ['01', '02', '05'],
+     'Ara yatak 35 × 62 × 16', 'Y',
+     'Sağ aks motorun arkasından geçer ve ara yatağa sahiptir. Tekerlek konumları aks mesafesinden; şanzıman çıkışı temsili.', '', (0, -0.08, 0))
+part('takozsag', 'Sağ motor takozu (hidrolik)', 'aktarma', 'D2F118A66L', ['08', '10', '14', '18'],
+     'Takoz Ø93', 'T', 'Motoru triger tarafından gövdeye bağlar.', '', (-0.12, 0.10, 0))
+part('takozsol', 'Sol takoz (şanzıman)', 'aktarma', 'D2F118A66L', ['12', '13', '23'],
+     '—', 'T', 'Şanzımanı gövdeye bağlar.', '', (0.15, 0.10, 0))
+part('torkkolu', 'Tork kolu (alt bağlantı)', 'aktarma', 'D2F118A66L', ['03', '17', '01'],
+     'Üst kol boyu 163,5 mm · Ø52', 'T', 'Motorun ileri-geri sallanmasını sınırlar.', '', (0, -0.10, -0.10))
+
 # --- cıvatalar ---
 part('kafacivata', 'Silindir kapağı cıvataları (10)', 'civata', 'D2F002A72A', ['10'],
      'M12×1,5 · boy 126 mm', 'D', 'Tek kullanımlık; sökülünce yenisi takılır.', '', (0, 0.46, 0), '10')
@@ -227,9 +300,9 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v2 · ikinci dalga (turbo, egzoz, EGR, yakıt)',
+    'surum': 'v3 · üçüncü dalga (soğutma, yağlama, aksesuar, elektrik, şanzıman)',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
-    'varsayim': 'Üretim tarihi (OPR) bilinmiyor; 2004 sonu varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
+    'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,
     'guvenler': {'D': ['Doğrulanmış', 'Ölçü ya da numara katalog/dokümandan'],
                  'Y': ['Yaklaşık', 'Ölçü bilinen sabitlerden türetildi'],

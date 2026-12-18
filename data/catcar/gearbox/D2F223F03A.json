@@ -1,0 +1,80 @@
+{
+ "info": {
+  "Code": "D2F223F03A",
+  "Name": "OIL PUMP",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/41/00026841.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2262 27",
+   "qty": "01",
+   "name": "AGB OILPUMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2265 06",
+   "qty": "01",
+   "name": "CENTRING BUSH, 6X8-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2262 28",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX INTERMED PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2579 30",
+   "qty": "11",
+   "name": "AGB TORX SCREW, DIAM 6X100-17",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2227 18",
+   "qty": "01",
+   "name": "AGB STOP WASHER, 45,2X50/50-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2264 20",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, 45,2X58-7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2263 29",
+   "qty": "01",
+   "name": "AGB RING SEAL, DIAM 178-TO 3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2210 47",
+   "qty": "09",
+   "name": "AGB TORX SCREW, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "OIL PUMP",
+ "refdoc": "D2F223F03A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJPSUwgUFVNUCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0YwM0F8fHJlZmRvYz09RDJGMjIzRjAzQXx8c3ViR3JwTmFtZT09T0lMIFBVTVB8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F03A_00026841.jpg"
+}

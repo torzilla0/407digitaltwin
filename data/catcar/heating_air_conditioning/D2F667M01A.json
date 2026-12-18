@@ -1,0 +1,49 @@
+{
+ "info": {
+  "Code": "D2F667M01A",
+  "Name": "REGULATOR HOUSING AND PROBES",
+  "Date": "23.07.2011",
+  "Supplier": "VISTEON",
+  "Application": "Until OPR 11437"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/35/00089635.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6445 TZ",
+   "qty": "01",
+   "name": "EVAPORATOR SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6445 VA",
+   "qty": "01",
+   "name": "SENSOR",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6445 VC",
+   "qty": "01",
+   "name": "SENSOR HYGROMETRY TEMPERATURE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6445 YG",
+   "qty": "01",
+   "name": "PLUG TOWBALL",
+   "applicable": "AUTOMATIC AIR CONDITIONNED MONO-ZONE",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "REGULATOR HOUSING AND PROBES",
+ "refdoc": "D2F667M01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiUkVHVUxBVE9SIEhPVVNJTkcgQU5EIFBST0JFUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N00wMUF8fHJlZmRvYz09RDJGNjY3TTAxQXx8c3ViR3JwTmFtZT09UkVHVUxBVE9SIEhPVVNJTkcgQU5EIFBST0JFU3x8c3VwcGxpZXI9PVZJU1RFT04g",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667M01A_00089635.jpg"
+}

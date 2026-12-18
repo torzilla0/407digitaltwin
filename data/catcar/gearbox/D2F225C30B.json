@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F225C30B",
+  "Name": "HYDRAULIC UNIT HARNESS",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/21/00073421.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2529 26",
+   "qty": "01",
+   "name": "ELEC-HYDRAU INTERFACE HARNESS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2530 26",
+   "qty": "01",
+   "name": "RETAINING CLIP, Replaced by 2530 84",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2578 14",
+   "qty": "01",
+   "name": "AGB RING SEAL",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "HYDRAULIC UNIT HARNESS",
+ "refdoc": "D2F225C30B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJIWURSQVVMSUMgVU5JVCBIQVJORVNTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI1QzMwQnx8cmVmZG9jPT1EMkYyMjVDMzBCfHxzdWJHcnBOYW1lPT1IWURSQVVMSUMgVU5JVCBIQVJORVNTfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C30B_00073421.jpg"
+}

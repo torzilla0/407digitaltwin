@@ -8,7 +8,9 @@ from playwright.sync_api import sync_playwright
 DL = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'data' / 'catcar_html')
 OUT = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'data' / 'catcar')
 os.makedirs(OUT, exist_ok=True)
-SUBGROUPS = [int(x) for x in sys.argv[1:]] or list(range(3, 15))
+ARGS = sys.argv[1:]
+LINKS = ARGS.pop(0)[1:] if ARGS and ARGS[0].startswith('@') else 'mech'   # @sayfa: hangi kategori sayfasının linkleri
+SUBGROUPS = [int(x) for x in ARGS] or list(range(3, 15))
 
 def decode(u):
     q = urllib.parse.urlparse(html.unescape(u)).query
@@ -24,7 +26,7 @@ def https(u):
 def slug(t):
     return re.sub(r'[^a-z0-9]+', '_', t.lower()).strip('_')
 
-mech = json.load(open(f'{DL}/mech.links.json'))
+mech = json.load(open(f'{DL}/{LINKS}.links.json'))
 index = json.load(open(f'{OUT}/index.json')) if os.path.exists(f'{OUT}/index.json') else {}
 
 EXTRACT = r"""() => {
@@ -44,7 +46,7 @@ EXTRACT = r"""() => {
 
 with sync_playwright() as p:
     px = os.environ.get('HTTPS_PROXY')
-    b = p.chromium.launch(**({'proxy': {'server': px}} if px else {}))
+    b = p.chromium.launch(executable_path=os.environ.get('CHROME') or None, **({'proxy': {'server': px}} if px else {}))
     ctx = b.new_context(viewport={'width': 1300, 'height': 900})
     ctx.route(re.compile(r'(googlesyndication|doubleclick|google-analytics|googletagmanager|yandex|tradesoft|ci\.catcar\.info)'),
               lambda r: r.abort())

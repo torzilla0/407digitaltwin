@@ -1,0 +1,64 @@
+{
+ "info": {
+  "Code": "D2F225C25A",
+  "Name": "ELECTRO VALVE - PRESSURE REGULATOR",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/05/00049105.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2574 14",
+   "qty": "01",
+   "name": "ELECTRO VALVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2574 08",
+   "qty": "02",
+   "name": "PRESSURE REGULATOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2530 20",
+   "qty": "01",
+   "name": "FLANGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2530 21",
+   "qty": "01",
+   "name": "FLANGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2578 07",
+   "qty": "02",
+   "name": "AGB RING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2579 31",
+   "qty": "02",
+   "name": "AGB SCREW, DIAM 5X80-12",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ELECTRO VALVE - PRESSURE REGULATOR",
+ "refdoc": "D2F225C25A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTEVDVFJPIFZBTFZFIC0gUFJFU1NVUkUgUkVHVUxBVE9SIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI1QzI1QSIsIkQyRjIyNUMyN0F8fHJlZmRvYz09RDJGMjI1QzI1QXx8c3ViR3JwTmFtZT09RUxFQ1RSTyBWQUxWRSAtIFBSRVNTVVJFIFJFR1VMQVRPUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C25A_00049105.jpg"
+}

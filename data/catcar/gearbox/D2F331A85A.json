@@ -1,0 +1,144 @@
+{
+ "info": {
+  "Code": "D2F331A85A",
+  "Name": "FRONT DIFFERENTIAL",
+  "Date": "17.04.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/96/00077896.jpg",
+ "rows": [
+  {
+   "code": "02",
+   "pn": "3118 A7",
+   "qty": "01",
+   "name": "AGB DIFFERENTIAL HOUSING, GHISA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3127 69",
+   "qty": "02",
+   "name": "FRICTION WASHER, 40,5 X 60 - 1,05",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3114 56",
+   "qty": "01",
+   "name": "PLANETARY RIGHT, RIGHT, 16DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3110 24",
+   "qty": "02",
+   "name": "PLANET GEAR CUP, 17,16 X 35 - 0,45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "3109 35",
+   "qty": "02",
+   "name": "AGB DIFFERENTIAL PLANET GEAR, 10DTS-CP10X16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "3108 53",
+   "qty": "01",
+   "name": "AGB DIFFERENTIAL SHAFT, DIAM 17 LONG 103",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "3114 53",
+   "qty": "01",
+   "name": "PLANETARY LEFT, LEFT, 16DTS ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3118 A8",
+   "qty": "01",
+   "name": "FLANGE DIFFERENTIAL HOUSING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3128 11",
+   "qty": "01",
+   "name": "STOP RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2210 61",
+   "qty": "06",
+   "name": "SCREW, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "3119 53",
+   "qty": "12",
+   "name": "COLLAR SCREW, DIAM 10X100-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "3111 23",
+   "qty": "01",
+   "name": "AGB RING SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "3121 64",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, LEFT, 40 X 54 -6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "3121 42",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX SEAL, RIGHT, 28X56 EP 8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "3125 36",
+   "qty": "01",
+   "name": "SET OF 2 BEARING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "3111 27",
+   "qty": "01",
+   "name": "SUN GEAR PLUG, LEFT, 28 X 8",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "FRONT DIFFERENTIAL",
+ "refdoc": "D2F331A85A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJGUk9OVCBESUZGRVJFTlRJQUwifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYzMzFBODVBfHxyZWZkb2M9PUQyRjMzMUE4NUF8fHN1YkdycE5hbWU9PUZST05UIERJRkZFUkVOVElBTHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F331A85A_00077896.jpg"
+}

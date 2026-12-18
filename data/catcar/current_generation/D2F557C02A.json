@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F557C02A",
+  "Name": "ALTERNATOR DETAIL",
+  "Date": "23.07.2011",
+  "Supplier": "BOSCH 0124525 035"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/91/00057291.jpg",
+ "rows": [
+  {
+   "code": "03",
+   "pn": "5744 F9",
+   "qty": "01",
+   "name": "ALTERNATOR DIODE CONTACT PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5761 C7",
+   "qty": "01",
+   "name": "ALTERNATOR REGULATOR",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "current generation",
+ "title": "ALTERNATOR DETAIL",
+ "refdoc": "D2F557C02A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImN1cnJlbnQgZ2VuZXJhdGlvbiIsIjgwIjoiQUxURVJOQVRPUiBERVRBSUwifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzAzfHxyZWZkb2NzPT1EMkY1NTdDMDJBfHxyZWZkb2M9PUQyRjU1N0MwMkF8fHN1YkdycE5hbWU9PUFMVEVSTkFUT1IgREVUQUlMfHxzdXBwbGllcj09Qk9TQ0ggMDEyNDUyNSAwMzU%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/current_generation/D2F557C02A_00057291.jpg"
+}

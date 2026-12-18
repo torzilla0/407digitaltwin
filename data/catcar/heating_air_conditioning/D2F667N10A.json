@@ -1,0 +1,191 @@
+{
+ "info": {
+  "Code": "D2F667N10A",
+  "Name": "AIR CONDITIONED COMPRESSOR DETAIL",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/50/00089750.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6453 WW",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Until OPR 11563",
+   "supplier": "- SD7C16 1301"
+  },
+  {
+   "code": "01",
+   "pn": "6453 WW",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Until OPR 11563",
+   "supplier": "- SD7C16 1318"
+  },
+  {
+   "code": "01",
+   "pn": "6453 WW",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Until OPR 11563",
+   "supplier": "- SD7C16 1311"
+  },
+  {
+   "code": "01",
+   "pn": "6453 XE",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 11564 Until OPR 11983",
+   "supplier": "- SD7C16 1333"
+  },
+  {
+   "code": "01",
+   "pn": "6487 04",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 11984 Until OPR 12291",
+   "supplier": "- SD7C16 1346"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 C1P4 1324"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 1311"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 1318"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 1333"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 1346"
+  },
+  {
+   "code": "01",
+   "pn": "6487 69",
+   "qty": "01",
+   "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+   "applicable": "Since OPR 12292",
+   "supplier": "- SD7C16 1301"
+  },
+  {
+   "code": "01",
+   "pn": "6453 RF",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH",
+   "applicable": "Until OPR 10705 And Age >= 2",
+   "supplier": "- SD7C16 1301"
+  },
+  {
+   "code": "01",
+   "pn": "6453 SP",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH, Replaced by 6453 WX",
+   "applicable": "Since OPR 10706 Until OPR 11073 And Age >= 2",
+   "supplier": "- SD7C16 1311"
+  },
+  {
+   "code": "01",
+   "pn": "6453 WX",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH",
+   "applicable": "Since OPR 11074 Until OPR 11563 And Age >= 2",
+   "supplier": "- SD7C16 1318"
+  },
+  {
+   "code": "01",
+   "pn": "6453 XF",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH",
+   "applicable": "Since OPR 11564 Until OPR 11864 And Age >= 2",
+   "supplier": "- SD7C16 1333"
+  },
+  {
+   "code": "01",
+   "pn": "6487 05",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6487 70",
+   "qty": "01",
+   "name": "AIR COND COMPRESSOR ST EXCH",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6453 PZ",
+   "qty": "01",
+   "name": "COMPRESSOR CLUTH",
+   "applicable": "Until OPR 10705",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "6453 PY",
+   "qty": "01",
+   "name": "COMPRESSOR PULLEY MOUNTING ASY",
+   "applicable": "Until OPR 10705",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2104 10",
+   "qty": "01",
+   "name": "PIN, 9,2 X 11,027 - 14",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "6453 PH",
+   "qty": "03",
+   "name": "HEX HEAD CAPSCREW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6453 PG",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING COLUMN SCREW, Replaced by 96784074 80",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "AIR CONDITIONED COMPRESSOR DETAIL",
+ "refdoc": "D2F667N10A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiQUlSIENPTkRJVElPTkVEIENPTVBSRVNTT1IgREVUQUlMIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDM0N3x8cmVmZG9jcz09RDJGNjY3TjEwQXx8cmVmZG9jPT1EMkY2NjdOMTBBfHxzdWJHcnBOYW1lPT1BSVIgQ09ORElUSU9ORUQgQ09NUFJFU1NPUiBERVRBSUx8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667N10A_00089750.jpg"
+}

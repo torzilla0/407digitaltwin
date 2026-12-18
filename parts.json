@@ -1,7 +1,7 @@
 {
- "surum": "v2 · ikinci dalga (turbo, egzoz, EGR, yakıt)",
+ "surum": "v3 · üçüncü dalga (soğutma, yağlama, aksesuar, elektrik, şanzıman)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
- "varsayim": "Üretim tarihi (OPR) bilinmiyor; 2004 sonu varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
+ "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
   {
    "id": "govde",
@@ -47,6 +47,26 @@
    "id": "yakit",
    "ad": "Yakıt sistemi",
    "renk": "#9bd35a"
+  },
+  {
+   "id": "yag",
+   "ad": "Yağlama",
+   "renk": "#b8864b"
+  },
+  {
+   "id": "aksesuar",
+   "ad": "Aksesuar kayışı",
+   "renk": "#2ec4a0"
+  },
+  {
+   "id": "elektrik",
+   "ad": "Elektrik",
+   "renk": "#f2e24f"
+  },
+  {
+   "id": "aktarma",
+   "ad": "Şanzıman ve aktarma",
+   "renk": "#7a8cff"
   },
   {
    "id": "civata",
@@ -1319,14 +1339,6 @@
      "qty": "01",
      "name": "TURBO CHARGER NEW",
      "applicable": "",
-     "supplier": ""
-    },
-    {
-     "code": "01",
-     "pn": "0375 K9",
-     "qty": "01",
-     "name": "TURBO CHARGER EXCHANGE",
-     "applicable": "Age >= 2",
      "supplier": ""
     },
     {
@@ -2747,6 +2759,1318 @@
    "adet": ""
   },
   {
+   "id": "radyator",
+   "ad": "Radyatör",
+   "sistem": "sogutma",
+   "ref": "D2F113A73A",
+   "cagri": [
+    "01",
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1330 J8",
+     "qty": "01",
+     "name": "ENGINE RADIATOR NEW, Replaced by 1330 T1",
+     "applicable": "Until OPR 11238",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1333 39",
+     "qty": "01",
+     "name": "ENGINE RADIATOR EXCHANGE, Replaced by 1333 81",
+     "applicable": "Until OPR 11238 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1330 T1",
+     "qty": "01",
+     "name": "ENGINE RADIATOR NEW",
+     "applicable": "Since OPR 11239",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1333 81",
+     "qty": "01",
+     "name": "ENGINE RADIATOR EXCHANGE",
+     "applicable": "Since OPR 11239 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1312 A3",
+     "qty": "04",
+     "name": "ELASTIC DOWEL, INF DIAM 10X12X18-23",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1312 A4",
+     "qty": "02",
+     "name": "FLANGE, LG 41-EP 21",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Petek ≈ 557 × 380 × 27 mm",
+   "guven": "Y",
+   "not": "Motor suyunu soğutur. OPR 11238 öncesi 1330 J8. Önde, intercooler'ın yanında.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113A73A; petek ölçüsü: spareto.co.uk (NRF 50438)",
+   "patlat": [
+    0,
+    0,
+    0.25
+   ],
+   "adet": ""
+  },
+  {
+   "id": "fan",
+   "ad": "Elektrikli soğutma fanı",
+   "sistem": "sogutma",
+   "ref": "D2F112C75A",
+   "cagri": [
+    "01",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1253 N5",
+     "qty": "01",
+     "name": "ENGINE MOTOR-DRIVEN FAN",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "6555 VL",
+     "qty": "01",
+     "name": "ELECTRIC RELAY, 45 AMP, GREY",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø ≈ 380 mm (temsili) · 150 W",
+   "guven": "T",
+   "not": "Radyatörün arkasında. Katalogda 150 W ve 160 W iki sürüm var; hangisi olduğu donanıma bağlı (160 W: D2F112C76A, 1253 N8).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F112C75A",
+   "patlat": [
+    0,
+    0,
+    0.15
+   ],
+   "adet": ""
+  },
+  {
+   "id": "genlesme",
+   "ad": "Genleşme (su) kabı",
+   "sistem": "sogutma",
+   "ref": "D2F113G72A",
+   "cagri": [
+    "01",
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1323 S7",
+     "qty": "01",
+     "name": "ENGINE WATER DEGASSING TANK",
+     "applicable": "Until OPR 11648",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "1323 V1",
+     "qty": "01",
+     "name": "ENGINE WATER DEGASSING TANK",
+     "applicable": "Since OPR 11649",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1306 E4",
+     "qty": "01",
+     "name": "RADIATOR CAP, 1,4 BAR, Replaced by 1306 J5",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1306 F2",
+     "qty": "01",
+     "name": "LIQUID LEVEL DETECTOR, DIAM 9",
+     "applicable": "Until OPR 10527",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kapak 1,4 bar",
+   "guven": "T",
+   "not": "Soğutma suyu buradan eklenir; seviye sensörü var. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113G72A",
+   "patlat": [
+    -0.08,
+    0.1,
+    0.05
+   ],
+   "adet": ""
+  },
+  {
+   "id": "sucikis",
+   "ad": "Su çıkış gövdesi ve termostat",
+   "sistem": "sogutma",
+   "ref": "D2F113E95B",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1336 Y9",
+     "qty": "01",
+     "name": "ENGINE WATER OUTLET TANK",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1338 C1",
+     "qty": "01",
+     "name": "WATER TEMPERATURE SENSOR, DIAM 25,4-LONG 53, GREEN",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1338 G5",
+     "qty": "01",
+     "name": "ENGINE WATER THERMOSTAT GASKET, DIAM19,6X26,9 EP3,65",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1340 75",
+     "qty": "01",
+     "name": "ENGINE WATER HOUSING SEAL",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Termostat contası Ø19,6 × 26,9",
+   "guven": "T",
+   "not": "Silindir kapağından çıkan sıcak su buradan radyatöre gider; termostat ve su sıcaklık sensörü (yeşil) burada.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113E95B",
+   "patlat": [
+    0.1,
+    0.05,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "hortumlar",
+   "ad": "Radyatör hortumları",
+   "sistem": "sogutma",
+   "ref": "D2F113E67B",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1351 JW",
+     "qty": "01",
+     "name": "RADIATOR OUTLET HOSE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1343 GR",
+     "qty": "01",
+     "name": "RADIATOR WATER INLET HOSE, DIAM 36-32",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1323 83",
+     "qty": "01",
+     "name": "RADIATOR DEGASSING WATER PIPE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "1317 Q8",
+     "qty": "01",
+     "name": "CYLINDER-HEAD WATER HOSE, LONG 1492",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Giriş hortumu Ø36 – 32 mm",
+   "guven": "T",
+   "not": "4 ileri otomatik ve OPR 10311–10555 sürümü. Bu aralık, 4 ileri otomatiğin üretildiği son dönem; aracın büyük olasılıkla burada.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113E67B",
+   "patlat": [
+    0,
+    0,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "yagpompasi",
+   "ad": "Yağ pompası ve zinciri",
+   "sistem": "yag",
+   "ref": "D2F110A72A",
+   "cagri": [
+    "01",
+    "02",
+    "05",
+    "06",
+    "08"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1001 C5",
+     "qty": "01",
+     "name": "ENGINE OIL PUMP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "1018 68",
+     "qty": "01",
+     "name": "OIL PUMP COVER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1133 13",
+     "qty": "01",
+     "name": "ENGINE OIL DISCHARGE PISTON, DIAM 16X25",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1157 13",
+     "qty": "01",
+     "name": "OIL DISCHARGE PISTON SPRING, 5 BARS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "1033 06",
+     "qty": "01",
+     "name": "ENGINE OIL PUMP CHAIN, Replaced by 1033 19",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Basınç tahliye yayı 5 bar",
+   "guven": "T",
+   "not": "Krank milindeki 18 dişli dişliden zincirle döner; karterdeki yağı emip motora basar.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F110A72A",
+   "patlat": [
+    0,
+    -0.18,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "yagfiltresi",
+   "ad": "Yağ filtresi gövdesi ve kartuşu",
+   "sistem": "yag",
+   "ref": "D2F111A32A",
+   "cagri": [
+    "12",
+    "13",
+    "16",
+    "17",
+    "07"
+   ],
+   "satirlar": [
+    {
+     "code": "07",
+     "pn": "1131 C5",
+     "qty": "01",
+     "name": "ENGINE OIL PRESSURE SWITCH, DIAM 16X150, GREY",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "1103 T3",
+     "qty": "01",
+     "name": "FILTER CARTRIDGE BRACKET",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "1103 L4",
+     "qty": "01",
+     "name": "OIL FILTER SEAL POCKET",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "1109 CK",
+     "qty": "01",
+     "name": "OIL FILTER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "16",
+     "pn": "E149234",
+     "qty": "01",
+     "name": "EM:OIL FILTER PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "17",
+     "pn": "1103 L7",
+     "qty": "01",
+     "name": "OIL FILTER COVER",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Kartuş tipi filtre (Ø65 × 69); üstteki kapak açılarak değişir. Yağ basınç müşürü gövdede.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F111A32A",
+   "patlat": [
+    0,
+    0.04,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "yagcubugu",
+   "ad": "Yağ çubuğu ve kılavuzu",
+   "sistem": "yag",
+   "ref": "D2F111A32A",
+   "cagri": [
+    "04",
+    "05",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "04",
+     "pn": "1174 89",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "1171 H7",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE GUIDE, INF",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "1171 H8",
+     "qty": "01",
+     "name": "ENGINE OIL GAUGE GUIDE, SUP",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yağ seviyesi buradan bakılır. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F111A32A",
+   "patlat": [
+    0,
+    0.2,
+    0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "fiskiyeler",
+   "ad": "Piston yağ fıskiyeleri (4)",
+   "sistem": "yag",
+   "ref": "D2F111A32A",
+   "cagri": [
+    "22",
+    "24"
+   ],
+   "satirlar": [
+    {
+     "code": "22",
+     "pn": "0162 15",
+     "qty": "04",
+     "name": "PISTON OIL JET, DIAM 6",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "24",
+     "pn": "0610 03",
+     "qty": "04",
+     "name": "PISTON OIL JET SCREW, 6X100-16",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø6",
+   "guven": "T",
+   "not": "Pistonların altına yağ püskürterek soğutur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F111A32A",
+   "patlat": [
+    0,
+    -0.05,
+    0
+   ],
+   "adet": "4"
+  },
+  {
+   "id": "alternator",
+   "ad": "Alternatör (şarj dinamosu)",
+   "sistem": "aksesuar",
+   "ref": "D2F557A55A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP",
+     "supplier": "- TG 15 C 020"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2",
+     "supplier": "- TG 15 C 028"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AX",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP",
+     "supplier": "- FG 18 S 048"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2",
+     "supplier": "- FG 18 S 017"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2",
+     "supplier": "- FG 18 S 017"
+    },
+    {
+     "code": "01",
+     "pn": "5702 K8",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, CLASSE 18",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Since OPR 12603 And Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5706 J5",
+     "qty": "01",
+     "name": "ALTERNATOR BRACKET",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "150 A (180 A sürümü de var)",
+   "guven": "T",
+   "not": "Aküyü şarj eder. Kayışla krank kasnağından döner. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F557A55A",
+   "patlat": [
+    -0.1,
+    0.06,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kompresor",
+   "ad": "Klima kompresörü",
+   "sistem": "aksesuar",
+   "ref": "D2F667N10A",
+   "cagri": [
+    "01",
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6453 WW",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Until OPR 11563",
+     "supplier": "- SD7C16 1301"
+    },
+    {
+     "code": "01",
+     "pn": "6453 XE",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 11564 Until OPR 11983",
+     "supplier": "- SD7C16 1333"
+    },
+    {
+     "code": "01",
+     "pn": "6487 04",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 11984 Until OPR 12291",
+     "supplier": "- SD7C16 1346"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292",
+     "supplier": "- SD7C16 C1P4 1324"
+    },
+    {
+     "code": "01",
+     "pn": "6453 RF",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Until OPR 10705 And Age >= 2",
+     "supplier": "- SD7C16 1301"
+    },
+    {
+     "code": "01",
+     "pn": "6453 SP",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH, Replaced by 6453 WX",
+     "applicable": "Since OPR 10706 Until OPR 11073 And Age >= 2",
+     "supplier": "- SD7C16 1311"
+    },
+    {
+     "code": "01",
+     "pn": "6453 WX",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Since OPR 11074 Until OPR 11563 And Age >= 2",
+     "supplier": "- SD7C16 1318"
+    },
+    {
+     "code": "01",
+     "pn": "6453 XF",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Since OPR 11564 Until OPR 11864 And Age >= 2",
+     "supplier": "- SD7C16 1333"
+    },
+    {
+     "code": "01",
+     "pn": "6487 05",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "6487 70",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "6453 PZ",
+     "qty": "01",
+     "name": "COMPRESSOR CLUTH",
+     "applicable": "Until OPR 10705",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "6453 PY",
+     "qty": "01",
+     "name": "COMPRESSOR PULLEY MOUNTING ASY",
+     "applicable": "Until OPR 10705",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Elektromanyetik kavramalı; klima kapalıyken kasnak boşta döner. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F667N10A",
+   "patlat": [
+    -0.1,
+    -0.06,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "akskayis",
+   "ad": "Aksesuar (V) kayışı",
+   "sistem": "aksesuar",
+   "ref": "D2F557A55A",
+   "cagri": [
+    "12"
+   ],
+   "satirlar": [
+    {
+     "code": "12",
+     "pn": "5750 XN",
+     "qty": "01",
+     "name": "DRIVE BELT ALTERNATEUR, K6 - LE 1217",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "6PK × 1217 mm",
+   "guven": "D",
+   "not": "Krank kasnağı → alternatör → klima kompresörü. Direksiyon pompası elektrikli olduğu için kayışta yok.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F557A55A",
+   "patlat": [
+    -0.14,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "akgergi",
+   "ad": "Aksesuar kayışı gergi makarası",
+   "sistem": "aksesuar",
+   "ref": "D2F557A55A",
+   "cagri": [
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "06",
+     "pn": "5751 A7",
+     "qty": "01",
+     "name": "ALTERNATOR TENSION ROLLER",
+     "applicable": "Until OPR 11193",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "5751 F6",
+     "qty": "01",
+     "name": "ALTERNATOR TENSION ROLLER, DIAM 70 EP 68, Replaced by 5751 A7",
+     "applicable": "Since OPR 11194",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø70",
+   "guven": "D",
+   "not": "Kayışı otomatik gerer.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F557A55A",
+   "patlat": [
+    -0.12,
+    0.04,
+    0.05
+   ],
+   "adet": ""
+  },
+  {
+   "id": "mars",
+   "ad": "Marş motoru",
+   "sistem": "elektrik",
+   "ref": "D2F558A55A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920",
+     "supplier": "- D 7 R 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2",
+     "supplier": "- D 7 R 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FJ",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921",
+     "supplier": "- M 000 T 20872ZE"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FP",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 4",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921",
+     "supplier": "- M000T93581"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FK",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921 And Age >= 2",
+     "supplier": "- M000T20872ZE"
+    },
+    {
+     "code": "01",
+     "pn": "5802 Z5",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+",
+     "supplier": "- D 8 R 27"
+    },
+    {
+     "code": "01",
+     "pn": "5802 EF",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+ And Age >= 2",
+     "supplier": "- MS428000-1620"
+    },
+    {
+     "code": "01",
+     "pn": "5802 AW",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 6 +",
+     "applicable": "STARTER MOTOR CLASS 6+",
+     "supplier": "- D 8 R 28"
+    },
+    {
+     "code": "01",
+     "pn": "5802 AT",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 6 +, Replaced by 5802 CA",
+     "applicable": "STARTER MOTOR CLASS 6+ And Age >= 2",
+     "supplier": "- D 8 R 28"
+    }
+   ],
+   "olcu": "Sınıf 5",
+   "guven": "T",
+   "not": "Tahrik plakasının dişlisini çevirerek motoru çalıştırır. Şanzıman çanına bağlı; yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F558A55A",
+   "patlat": [
+    0.08,
+    -0.05,
+    -0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "aku",
+   "ad": "Akü",
+   "sistem": "elektrik",
+   "ref": "D2F556A01A",
+   "cagri": [
+    "01",
+    "10"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5600 TN",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L1-300-480A-50AH",
+     "applicable": "BATTERY L1 300",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5600 TJ",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L2-400-640A-60AH",
+     "applicable": "BATTERY L2 400",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5600 TC",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L3/800",
+     "applicable": "BATTERY L3 450",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5600 RC",
+     "qty": "01",
+     "name": "MAINTAINANCE-FREE PRO BATTERY, L3 /500, Replaced by 5600 TC",
+     "applicable": "BATTERY L3 500",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5600 TK",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L5 600 EN950",
+     "applicable": "BATTERY L3 600 DEGASSING +",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E364041",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L1D 50/420",
+     "applicable": "BATTERY L1 300",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E364046",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L2D 50/480",
+     "applicable": "BATTERY L2 400",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E364043",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L3D 75/800, Replaced by 16092324 80",
+     "applicable": "BATTERY L3 450",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "5603 G0",
+     "qty": "01",
+     "name": "BATTERY TRAY",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "L3 ≈ 278 × 175 × 190 mm (temsili)",
+   "guven": "T",
+   "not": "Donanıma göre L1–L3 sürümleri var. Sol önde, hava filtresinin önünde varsayıldı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F556A01A",
+   "patlat": [
+    0.1,
+    0.1,
+    0.08
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kizdirma",
+   "ad": "Kızdırma bujileri (4) ve kontrol kutusu",
+   "sistem": "elektrik",
+   "ref": "D2F559K70A",
+   "cagri": [
+    "01",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5960 64",
+     "qty": "04",
+     "name": "PREHEATING PLUG, M10X100 LONG 116,4, Replaced by 5960 F4",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E161042",
+     "qty": "04",
+     "name": "EM:PREHEAT PLUG PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5981 40",
+     "qty": "01",
+     "name": "GLOW PLUG PRE-HEATING BOX, 8V-59,5X74,5",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Buji M10 × 1,0 · boy 116,4 mm",
+   "guven": "D",
+   "not": "Soğuk çalıştırmada yanma odasını ısıtır (gösterge panelindeki \"helezon\" lambası).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F559K70A",
+   "patlat": [
+    0,
+    0.22,
+    0.04
+   ],
+   "adet": ""
+  },
+  {
+   "id": "sanziman",
+   "ad": "Otomatik şanzıman (ZF 4HP20)",
+   "sistem": "aktarma",
+   "ref": "D2F222B05A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2222 JS",
+     "qty": "01",
+     "name": "NEW AUT GEARBOX, Position (HZ32), CP 23X66 - CD 58X71",
+     "applicable": "",
+     "supplier": "- 1019000068"
+    },
+    {
+     "code": "01",
+     "pn": "2223 PW",
+     "qty": "01",
+     "name": "EXCHANGE AUTOMATIC GEARBOX, CP 23X66 - CD 58X71",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    }
+   ],
+   "olcu": "4 ileri · tork konvertörlü",
+   "guven": "T",
+   "not": "Katalogda \"HP20\": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F222B05A, D2F222E01A, D2F222E50A",
+   "patlat": [
+    0.25,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "sanzimanbeyni",
+   "ad": "Şanzıman beyni (TCU)",
+   "sistem": "aktarma",
+   "ref": "D2F225C40A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": "",
+     "supplier": "- 6058001138"
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Vites geçişlerini yönetir. OPR 10800 öncesi sürüm. Yeri temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F225C40A",
+   "patlat": [
+    0.25,
+    0.1,
+    0.05
+   ],
+   "adet": ""
+  },
+  {
+   "id": "sanzimansogutucu",
+   "ad": "Şanzıman yağ soğutucusu",
+   "sistem": "aktarma",
+   "ref": "D2F222G01A",
+   "cagri": [
+    "01",
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2275 41",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX OIL-WATER DISTR, EP = 70",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "2277 12",
+     "qty": "01",
+     "name": "AGB OIL RIGID PIPE",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kalınlık 70 mm",
+   "guven": "T",
+   "not": "Şanzıman yağını motor suyuyla soğutan küçük eşanjör.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F222G01A",
+   "patlat": [
+    0.25,
+    0,
+    0.08
+   ],
+   "adet": ""
+  },
+  {
+   "id": "akslar",
+   "ad": "Aks milleri (sol, sağ)",
+   "sistem": "aktarma",
+   "ref": "D2F332E36A",
+   "cagri": [
+    "01",
+    "02",
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3272 GT",
+     "qty": "01",
+     "name": "DRIVE-SHAFT NEW, LEFT, Position 8MN69",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "3272 GV",
+     "qty": "01",
+     "name": "DRIVE-SHAFT EXCHANGE, LEFT, Position (8MN69)",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "3273 GK",
+     "qty": "01",
+     "name": "DRIVE-SHAFT NEW, RIGHT, Position 8MN70",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "3273 GL",
+     "qty": "01",
+     "name": "DRIVE-SHAFT EXCHANGE, RIGHT, Position (8MN70)",
+     "applicable": "Age >= 2",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "3247 06",
+     "qty": "01",
+     "name": "DRIVE-SHAFT BEARING, 35 X 62 - 16",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ara yatak 35 × 62 × 16",
+   "guven": "Y",
+   "not": "Sağ aks motorun arkasından geçer ve ara yatağa sahiptir. Tekerlek konumları aks mesafesinden; şanzıman çıkışı temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F332E36A",
+   "patlat": [
+    0,
+    -0.08,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "takozsag",
+   "ad": "Sağ motor takozu (hidrolik)",
+   "sistem": "aktarma",
+   "ref": "D2F118A66L",
+   "cagri": [
+    "08",
+    "10",
+    "14",
+    "18"
+   ],
+   "satirlar": [
+    {
+     "code": "08",
+     "pn": "1839 E0",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, SUP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "1844 93",
+     "qty": "01",
+     "name": "ENGINE ELASTIC MOUNTING BRACKT, RIGHT, DIAM 93 M10X150",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "1807 V4",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, RIGHT, INTM SUP, Replaced by 1807 HJ",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "18",
+     "pn": "1809 21",
+     "qty": "01",
+     "name": "ENGINE FLEXIBLE-BUSH, RIGHT, DIAM 70X10-53",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Takoz Ø93",
+   "guven": "T",
+   "not": "Motoru triger tarafından gövdeye bağlar.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F118A66L",
+   "patlat": [
+    -0.12,
+    0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "takozsol",
+   "ad": "Sol takoz (şanzıman)",
+   "sistem": "aktarma",
+   "ref": "D2F118A66L",
+   "cagri": [
+    "12",
+    "13",
+    "23"
+   ],
+   "satirlar": [
+    {
+     "code": "12",
+     "pn": "1807 AX",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, LEFT, SUP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "1813 G9",
+     "qty": "01",
+     "name": "ENGINE FLEXIBLE-BUSH, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "23",
+     "pn": "1813 A1",
+     "qty": "01",
+     "name": "ENGINE SUSPENSION STRUT, LEFT, SUP",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Şanzımanı gövdeye bağlar.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F118A66L",
+   "patlat": [
+    0.15,
+    0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "torkkolu",
+   "ad": "Tork kolu (alt bağlantı)",
+   "sistem": "aktarma",
+   "ref": "D2F118A66L",
+   "cagri": [
+    "03",
+    "17",
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1806 74",
+     "qty": "01",
+     "name": "ANTI-TORQUE LINK, RIGHT, SUP LG 163,5 DIAM 52",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "1806 70",
+     "qty": "01",
+     "name": "ANTI-TORQUE LINK, RIGHT, INF",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "17",
+     "pn": "1807 X9",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, INF",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Üst kol boyu 163,5 mm · Ø52",
+   "guven": "T",
+   "not": "Motorun ileri-geri sallanmasını sınırlar.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F118A66L",
+   "patlat": [
+    0,
+    -0.1,
+    -0.1
+   ],
+   "adet": ""
+  },
+  {
    "id": "kafacivata",
    "ad": "Silindir kapağı cıvataları (10)",
    "sistem": "civata",
@@ -4050,6 +5374,105 @@
     }
    ]
   },
+  "D2F110A72A": {
+   "baslik": "ENGINE OIL PUMP CHAIN BELT SUCTION",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F110A72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1001 C5",
+     "qty": "01",
+     "name": "ENGINE OIL PUMP",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1018 68",
+     "qty": "01",
+     "name": "OIL PUMP COVER",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1011 11",
+     "qty": "02",
+     "name": "GEAR-BOX OIL PUMP FIXING SCREW, DIAM 7X100-70",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1011 12",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 7X100-85",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1133 13",
+     "qty": "01",
+     "name": "ENGINE OIL DISCHARGE PISTON, DIAM 16X25",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1157 13",
+     "qty": "01",
+     "name": "OIL DISCHARGE PISTON SPRING, 5 BARS",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1157 19",
+     "qty": "01",
+     "name": "GUIDE PIN, DIAM 7 LONG 40",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1033 06",
+     "qty": "01",
+     "name": "ENGINE OIL PUMP CHAIN, Replaced by 1033 19",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1011 05",
+     "qty": "01",
+     "name": "HEX HEAD CAPSCREW, 7X100-75, + 6962 28 (1)",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "0163 78",
+     "qty": "02",
+     "name": "PLUG, 16X150",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 G0",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6923 53",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-40",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6962 28",
+     "qty": "01",
+     "name": "FLEXIBLE WASHER, 8X15-0,5",
+     "applicable": ""
+    }
+   ]
+  },
   "D2F111A32A": {
    "baslik": "ENGINE OIL SUMP FILTER PROBE",
    "uygulama": "Except MOUNTING DELPHI",
@@ -4300,6 +5723,466 @@
      "pn": "6925 Q5",
      "qty": "02",
      "name": "SCREW WITH BASE, 8X125-30, Replaced by 6925 W9",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F112C75A": {
+   "baslik": "ENGINE MOTOR DRIVEN FAN TUBE",
+   "uygulama": "1 ELECTRONIC FAN INTEGRAL CTRL 150W And Until OPR 10919",
+   "tarih": "23.07.2011",
+   "img": "img/D2F112C75A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1253 N5",
+     "qty": "01",
+     "name": "ENGINE MOTOR-DRIVEN FAN",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1313 20",
+     "qty": "04",
+     "name": "RUBBER GROMMET, DIAM 16X25 EP 14,7",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1308 V4",
+     "qty": "02",
+     "name": "AIR ANTIRECYCLING GRILLE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "6555 VL",
+     "qty": "01",
+     "name": "ELECTRIC RELAY, 45 AMP, GREY",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6922 H3",
+     "qty": "04",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6992 A6",
+     "qty": "02",
+     "name": "HOG RING, DIAM 6-12-30",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F113A73A": {
+   "baslik": "COOLING RADIATOR",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F113A73A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1330 J8",
+     "qty": "01",
+     "name": "ENGINE RADIATOR NEW, Replaced by 1330 T1",
+     "applicable": "Until OPR 11238"
+    },
+    {
+     "code": "01",
+     "pn": "1333 39",
+     "qty": "01",
+     "name": "ENGINE RADIATOR EXCHANGE, Replaced by 1333 81",
+     "applicable": "Until OPR 11238 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "1330 T1",
+     "qty": "01",
+     "name": "ENGINE RADIATOR NEW",
+     "applicable": "Since OPR 11239"
+    },
+    {
+     "code": "01",
+     "pn": "1333 81",
+     "qty": "01",
+     "name": "ENGINE RADIATOR EXCHANGE",
+     "applicable": "Since OPR 11239 And Age >= 2"
+    },
+    {
+     "code": "02",
+     "pn": "1312 A3",
+     "qty": "04",
+     "name": "ELASTIC DOWEL, INF DIAM 10X12X18-23",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1312 A4",
+     "qty": "02",
+     "name": "FLANGE, LG 41-EP 21",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F113E67B": {
+   "baslik": "DURITE HOSE COOLING",
+   "uygulama": "BVA4 And Since OPR 10311 Until OPR 10555",
+   "tarih": "23.07.2011",
+   "img": "img/D2F113E67B.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1351 JW",
+     "qty": "01",
+     "name": "RADIATOR OUTLET HOSE",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1343 GR",
+     "qty": "01",
+     "name": "RADIATOR WATER INLET HOSE, DIAM 36-32",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1323 83",
+     "qty": "01",
+     "name": "RADIATOR DEGASSING WATER PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1317 Q8",
+     "qty": "01",
+     "name": "CYLINDER-HEAD WATER HOSE, LONG 1492",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1323 81",
+     "qty": "01",
+     "name": "ENGINE WATER PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1323 82",
+     "qty": "01",
+     "name": "OUTLET HOSE",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1319 K3",
+     "qty": "02",
+     "name": "SUPPORT CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "4018 20",
+     "qty": "02",
+     "name": "SUPPORT CLIP, 2T DIAM 6 LONG 16,4",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "4538 21",
+     "qty": "03",
+     "name": "HOG RING, 2T 5-5",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "4020 3F",
+     "qty": "02",
+     "name": "SUPPORT CLIP, DIAM 20-25",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "1664 J3",
+     "qty": "01",
+     "name": "PIPE SUPPORT, DIAM 22",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "6466 Y9",
+     "qty": "01",
+     "name": "RETAINING LUG",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "1103 L4",
+     "qty": "01",
+     "name": "OIL FILTER SEAL POCKET",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1323 44",
+     "qty": "01",
+     "name": "WATER PUMP PIPE CLAMP",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1323 35",
+     "qty": "01",
+     "name": "ENGINE WATER PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1323 JG",
+     "qty": "01",
+     "name": "WATER HOSE, DIAM 32-36",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "1323 37",
+     "qty": "01",
+     "name": "ENGINE WATER PIPE, DIAM 22(2)LG 448",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "1340 71",
+     "qty": "01",
+     "name": "O-RING, DIAM 31X40 EP 4,55",
+     "applicable": ""
+    },
+    {
+     "code": "24",
+     "pn": "6464 HP",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "25",
+     "pn": "6464 HN",
+     "qty": "01",
+     "name": "O-RING, DIAM INT 20 EP 2,62",
+     "applicable": ""
+    },
+    {
+     "code": "26",
+     "pn": "1323 F6",
+     "qty": "01",
+     "name": "OUTLET HOSE, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "27",
+     "pn": "1323 F5",
+     "qty": "01",
+     "name": "OUTLET HOSE, INF",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6922 F1",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 54",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6925 80",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 6X100-16, Replaced by 6925 W6",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6924 10",
+     "qty": "01",
+     "name": "SCREW CBLX, DIAM 4,5X20",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6990 A9",
+     "qty": "01",
+     "name": "HOG RING, 1T 22",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6981 A5",
+     "qty": "02",
+     "name": "ADJUSTABLE COLLAR, DIAM 32-50 LARG 12",
+     "applicable": ""
+    },
+    {
+     "code": "77",
+     "pn": "6981 H7",
+     "qty": "04",
+     "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+     "applicable": ""
+    },
+    {
+     "code": "78",
+     "pn": "6925 71",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 8X125-20",
+     "applicable": ""
+    },
+    {
+     "code": "79",
+     "pn": "6923 77",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-16, Replaced by 6923 H0",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6982 F8",
+     "qty": "03",
+     "name": "ELASTIC COLLAR, DIAM 23 LARG 12",
+     "applicable": ""
+    },
+    {
+     "code": "81",
+     "pn": "6992 F5",
+     "qty": "01",
+     "name": "HOG RING, DIAM 3-12",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F113E95B": {
+   "baslik": "OUTLET TANK SWITCH PROBE",
+   "uygulama": "Since OPR 10311",
+   "tarih": "23.07.2011",
+   "img": "img/D2F113E95B.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1336 Y9",
+     "qty": "01",
+     "name": "ENGINE WATER OUTLET TANK",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1338 C1",
+     "qty": "01",
+     "name": "WATER TEMPERATURE SENSOR, DIAM 25,4-LONG 53, GREEN",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1338 G5",
+     "qty": "01",
+     "name": "ENGINE WATER THERMOSTAT GASKET, DIAM19,6X26,9 EP3,65",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1338 C3",
+     "qty": "01",
+     "name": "WATER TEMP SENSOR RETAINING CL, LONG 36",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1338 G2",
+     "qty": "01",
+     "name": "SEALED CONNECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1340 75",
+     "qty": "01",
+     "name": "ENGINE WATER HOUSING SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1336 X7",
+     "qty": "03",
+     "name": "STUD, M8X1,25 MI15 L98 E70",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "2210 31",
+     "qty": "01",
+     "name": "GEAR-BOX HOUSING COLUMN SCREW, 8X125-55/15",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 70",
+     "qty": "03",
+     "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F113G72A": {
+   "baslik": "EXPANSN CHAMBER WATER PIPING",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F113G72A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1323 S7",
+     "qty": "01",
+     "name": "ENGINE WATER DEGASSING TANK",
+     "applicable": "Until OPR 11648"
+    },
+    {
+     "code": "01",
+     "pn": "1323 V1",
+     "qty": "01",
+     "name": "ENGINE WATER DEGASSING TANK",
+     "applicable": "Since OPR 11649"
+    },
+    {
+     "code": "02",
+     "pn": "1306 E4",
+     "qty": "01",
+     "name": "RADIATOR CAP, 1,4 BAR, Replaced by 1306 J5",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1306 F2",
+     "qty": "01",
+     "name": "LIQUID LEVEL DETECTOR, DIAM 9",
+     "applicable": "Until OPR 10527"
+    },
+    {
+     "code": "70",
+     "pn": "6922 54",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6983 91",
+     "qty": "02",
+     "name": "WIRING SHEATH, DIAM 12X18 EP 1",
      "applicable": ""
     }
    ]
@@ -5770,6 +7653,294 @@
     }
    ]
   },
+  "D2F118A66L": {
+   "baslik": "FIXING POWER UNIT",
+   "uygulama": "BVA4",
+   "tarih": "23.07.2011",
+   "img": "img/D2F118A66L.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "1806 74",
+     "qty": "01",
+     "name": "ANTI-TORQUE LINK, RIGHT, SUP LG 163,5 DIAM 52",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "1803 91",
+     "qty": "01",
+     "name": "SHAFT SCREW, 10X150 LONG 100",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "1806 70",
+     "qty": "01",
+     "name": "ANTI-TORQUE LINK, RIGHT, INF",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1812 62",
+     "qty": "01",
+     "name": "NUT SOCKET",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "1812 58",
+     "qty": "01",
+     "name": "DULLING PLATE FOR ENGINE BRACK",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "1803 F1",
+     "qty": "01",
+     "name": "BOLT PIN, M 12X175-100, Replaced by 1803 Q8",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "1803 33",
+     "qty": "01",
+     "name": "HEX HEAD CAPSCREW, DIAM 10X150-72",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "1839 E0",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "1803 C6",
+     "qty": "04",
+     "name": "SCREW CX, M 10X150-60",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "1844 93",
+     "qty": "01",
+     "name": "ENGINE ELASTIC MOUNTING BRACKT, RIGHT, DIAM 93 M10X150",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "1812 38",
+     "qty": "01",
+     "name": "ENGINE SUSPENSION FIXING NUT, M10X150",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "1807 AX",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, LEFT, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "1813 G9",
+     "qty": "01",
+     "name": "ENGINE FLEXIBLE-BUSH, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "1807 V4",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, RIGHT, INTM SUP, Replaced by 1807 HJ",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "1803 E7",
+     "qty": "02",
+     "name": "SHAFT SCREW, M10X125-92",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "1803 E8",
+     "qty": "01",
+     "name": "SHAFT SCREW, LEFT, H EMB M10X125-67AC10",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "1807 X9",
+     "qty": "01",
+     "name": "ENGINE MOUNTING BRACKET, INF",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "1809 21",
+     "qty": "01",
+     "name": "ENGINE FLEXIBLE-BUSH, RIGHT, DIAM 70X10-53",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "1808 35",
+     "qty": "01",
+     "name": "HEATSHIELD SECURING BLOCK, Replaced by 1815 31",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "1803 E5",
+     "qty": "02",
+     "name": "GEAR-BOX HOUSING COLUMN SCREW, M10X150-39 M6X100-19",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "1890 42",
+     "qty": "01",
+     "name": "ENGINE-G/BOX ASSY IMPACTOR",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "1803 30",
+     "qty": "01",
+     "name": "SCREW WITH WASHER, DIAM 14X150-40",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "1813 A1",
+     "qty": "01",
+     "name": "ENGINE SUSPENSION STRUT, LEFT, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "24",
+     "pn": "1880 A6",
+     "qty": "01",
+     "name": "ENGINE HOISTING HOOK",
+     "applicable": ""
+    },
+    {
+     "code": "25",
+     "pn": "1880 C4",
+     "qty": "01",
+     "name": "ENGINE HOISTING HOOK",
+     "applicable": ""
+    },
+    {
+     "code": "26",
+     "pn": "1813 E7",
+     "qty": "02",
+     "name": "TAPER HEADED HEX SCREW, M10X150-55",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 A6",
+     "qty": "01",
+     "name": "SCREW WITH BASE, DIAM 10X150-80, Replaced by 1803 T7",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6949 48",
+     "qty": "01",
+     "name": "PLAIN WASHER, 10,5X65 EP 3",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6912 G8",
+     "qty": "02",
+     "name": "SCREW CBLX RDL, 8X125-25, Replaced by 6925 T7",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6922 G9",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 12X150-55",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6935 C9",
+     "qty": "02",
+     "name": "NUT WITH WASHER",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6924 G7",
+     "qty": "05",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M 10X150-65",
+     "applicable": ""
+    },
+    {
+     "code": "77",
+     "pn": "6968 81",
+     "qty": "02",
+     "name": "PIN, DIAM 13 LG 10",
+     "applicable": ""
+    },
+    {
+     "code": "78",
+     "pn": "6917 A8",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, RCN M10X125-70AC10",
+     "applicable": ""
+    },
+    {
+     "code": "79",
+     "pn": "6922 G7",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 10X150-40",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6939 97",
+     "qty": "02",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": ""
+    },
+    {
+     "code": "81",
+     "pn": "6923 G7",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    },
+    {
+     "code": "82",
+     "pn": "6922 H0",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M 10X150-30",
+     "applicable": ""
+    },
+    {
+     "code": "86",
+     "pn": "6923 77",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-16, Replaced by 6923 H0",
+     "applicable": ""
+    },
+    {
+     "code": "87",
+     "pn": "6923 78",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-25",
+     "applicable": ""
+    }
+   ]
+  },
   "D2F119A60A": {
    "baslik": "STRAINER FILTER PRIMING PUMP",
    "uygulama": "",
@@ -6097,6 +8268,1534 @@
      "pn": "6923 G7",
      "qty": "01",
      "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F222B05A": {
+   "baslik": "AUTOMATIC GEARBOX",
+   "uygulama": "HP20 (AG)",
+   "tarih": "23.07.2011",
+   "img": "img/D2F222B05A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2222 JS",
+     "qty": "01",
+     "name": "NEW AUT GEARBOX, Position (HZ32), CP 23X66 - CD 58X71",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2223 PW",
+     "qty": "01",
+     "name": "EXCHANGE AUTOMATIC GEARBOX, CP 23X66 - CD 58X71",
+     "applicable": "Age >= 2"
+    }
+   ]
+  },
+  "D2F222G01A": {
+   "baslik": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F222G01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2275 41",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX OIL-WATER DISTR, EP = 70",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "2275 38",
+     "qty": "02",
+     "name": "AUT GR-BX OIL-WATER DIST GASKT, 13X19-2,5",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "2275 62",
+     "qty": "02",
+     "name": "HOLLOW SCREW, 12X150-83",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "2212 16",
+     "qty": "02",
+     "name": "AGB RING SEAL, DIAM 12,5-TO 3,5",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "2277 12",
+     "qty": "01",
+     "name": "AGB OIL RIGID PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "2212 17",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 10,84 TO 1,78",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "2284 21",
+     "qty": "01",
+     "name": "HOLLOW SCREW, DIAM 14X150-32",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "2219 12",
+     "qty": "02",
+     "name": "AGB PLUG SEAL, 14,2X17,9-15",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "2215 10",
+     "qty": "01",
+     "name": "FLANGE",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "2210 A4",
+     "qty": "01",
+     "name": "AGB SCREW, DIAM 8X125-18",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "2268 17",
+     "qty": "01",
+     "name": "AGB VENT PIPE",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "2268 18",
+     "qty": "01",
+     "name": "GEAR-BOX BREATHER COVER",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F225C40A": {
+   "baslik": "ELECTRONIC BOX",
+   "uygulama": "HP20 (AG) And Until OPR 10800",
+   "tarih": "23.07.2011",
+   "img": "img/D2F225C40A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "2529 Q2",
+     "qty": "01",
+     "name": "AUTO-GEARBOX ELECTRON COMPUTER",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "2529 H5",
+     "qty": "01",
+     "name": "GEARBOX ELECTR HARNESS BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "1628 9L",
+     "qty": "01",
+     "name": "ELECTRIC WIRING HARNESS CLIP, MULTIFUNCTION SWITCH / SUPPORT CONNECTOR FIXING",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "6992 F5",
+     "qty": "01",
+     "name": "HOG RING, DIAM 3-12, CONTACTOR HARNESS ATTACHMENT / ON AUTOMATIC GEARBOX HOUSING",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6936 A0",
+     "qty": "01",
+     "name": "BASE NUT, 6X100-6-10, SUPPORT / TIE-DOWN PLATE FIXING",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6923 G6",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 8X125-20, MOUNTING BRACKET HARNESS GEARBOX",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F332E36A": {
+   "baslik": "DRIVESHAFT",
+   "uygulama": "HP AUTOMATIC GEARBOX",
+   "tarih": "23.07.2011",
+   "img": "img/D2F332E36A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3272 GT",
+     "qty": "01",
+     "name": "DRIVE-SHAFT NEW, LEFT, Position 8MN69",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "3272 GV",
+     "qty": "01",
+     "name": "DRIVE-SHAFT EXCHANGE, LEFT, Position (8MN69)",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "02",
+     "pn": "3273 GK",
+     "qty": "01",
+     "name": "DRIVE-SHAFT NEW, RIGHT, Position 8MN70",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "3273 GL",
+     "qty": "01",
+     "name": "DRIVE-SHAFT EXCHANGE, RIGHT, Position (8MN70)",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "03",
+     "pn": "3293 02",
+     "qty": "02",
+     "name": "DRIVESHAFT GAITER KIT, WHEEL SIDE GAITER IDENTIFICATION 9620962680",
+     "applicable": "Until OPR 10556"
+    },
+    {
+     "code": "03",
+     "pn": "3293 C6",
+     "qty": "02",
+     "name": "DRIVESHAFT GAITER KIT, WHEEL SIDE GAITER IDENTIFICATION 9654894380",
+     "applicable": "Since OPR 10557"
+    },
+    {
+     "code": "04",
+     "pn": "3287 96",
+     "qty": "02",
+     "name": "DRIVESHAFT GAITER KIT, FINAL DRIVE SIDE GAITER IDENTIFICATION 9641152180",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "3247 06",
+     "qty": "01",
+     "name": "DRIVE-SHAFT BEARING, 35 X 62 - 16",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "3248 10",
+     "qty": "01",
+     "name": "DRIVE SHAFT BUSH",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "3297 33",
+     "qty": "02",
+     "name": "WHEEL HUB FIXING NUT",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "3297 35",
+     "qty": "02",
+     "name": "LOCKING NUT",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "3297 03",
+     "qty": "02",
+     "name": "HOLDING PIN",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "2645 09",
+     "qty": "02",
+     "name": "O-RING",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "3286 07",
+     "qty": "01",
+     "name": "LOCKING PLATE",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6913 V1",
+     "qty": "02",
+     "name": "SCREW CZX RDL, 8X125-25",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F556A01A": {
+   "baslik": "BATTERY - WIRES",
+   "uygulama": "",
+   "tarih": "04.11.2011",
+   "img": "img/D2F556A01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5600 TN",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L1-300-480A-50AH",
+     "applicable": "BATTERY L1 300"
+    },
+    {
+     "code": "01",
+     "pn": "5600 TJ",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L2-400-640A-60AH",
+     "applicable": "BATTERY L2 400"
+    },
+    {
+     "code": "01",
+     "pn": "5600 TC",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L3/800",
+     "applicable": "BATTERY L3 450"
+    },
+    {
+     "code": "01",
+     "pn": "5600 RC",
+     "qty": "01",
+     "name": "MAINTAINANCE-FREE PRO BATTERY, L3 /500, Replaced by 5600 TC",
+     "applicable": "BATTERY L3 500"
+    },
+    {
+     "code": "01",
+     "pn": "5600 TK",
+     "qty": "01",
+     "name": "12V STARTING BATTERY, L5 600 EN950",
+     "applicable": "BATTERY L3 600 DEGASSING +"
+    },
+    {
+     "code": "01",
+     "pn": "E364041",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L1D 50/420",
+     "applicable": "BATTERY L1 300"
+    },
+    {
+     "code": "01",
+     "pn": "E364046",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L2D 50/480",
+     "applicable": "BATTERY L2 400"
+    },
+    {
+     "code": "01",
+     "pn": "E364043",
+     "qty": "01",
+     "name": "EM:BATTERY PSA, L3D 75/800, Replaced by 16092324 80",
+     "applicable": "BATTERY L3 450"
+    },
+    {
+     "code": "02",
+     "pn": "5638 VZ",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9663716180",
+     "applicable": "BVM5 And Until OPR 12291"
+    },
+    {
+     "code": "02",
+     "pn": "5642 XL",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9670848280, Replaced by 6598 YJ",
+     "applicable": "BVM5 And Since OPR 12292 Until OPR 12403"
+    },
+    {
+     "code": "02",
+     "pn": "6598 KE",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9676142280, Replaced by 6598 YJ",
+     "applicable": "BVM5 And Since OPR 12404 Until OPR 12438"
+    },
+    {
+     "code": "02",
+     "pn": "5642 XP",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9670848480",
+     "applicable": "BVA AM6 And Since OPR 12292 Until OPR 12403"
+    },
+    {
+     "code": "02",
+     "pn": "6598 KG",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9676142480",
+     "applicable": "BVA AM6 And Since OPR 12404 Until OPR 12529"
+    },
+    {
+     "code": "02",
+     "pn": "5638 K4",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9663716280",
+     "applicable": "BVM6 And Until OPR 12291"
+    },
+    {
+     "code": "02",
+     "pn": "5642 XN",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9670848380, Replaced by 6598 YK",
+     "applicable": "BVM6 And Since OPR 12292 Until OPR 12403"
+    },
+    {
+     "code": "02",
+     "pn": "6598 KF",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9676142380, Replaced by 6598 YK",
+     "applicable": "BVM6 And Since OPR 12404 Until OPR 12529"
+    },
+    {
+     "code": "02",
+     "pn": "5638 K5",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9663716480",
+     "applicable": "BVA4"
+    },
+    {
+     "code": "02",
+     "pn": "5638 K6",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9663716380",
+     "applicable": "Auto gearbox AL4 And Until OPR 12291"
+    },
+    {
+     "code": "02",
+     "pn": "6598 YK",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9676828580",
+     "applicable": "BVM6 And Since OPR 12530"
+    },
+    {
+     "code": "02",
+     "pn": "6598 YL",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9676828680",
+     "applicable": "BVA AM6 And Since OPR 12530 Until OPR 12592"
+    },
+    {
+     "code": "03",
+     "pn": "5642 FL",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9647951380, Replaced by 5642 JC",
+     "applicable": "Until OPR 09932"
+    },
+    {
+     "code": "03",
+     "pn": "5642 FW",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9654468780, Replaced by 5642 JC",
+     "applicable": "Since OPR 09933 Until OPR 10080"
+    },
+    {
+     "code": "03",
+     "pn": "5642 GX",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9657293780, Replaced by 5642 JC",
+     "applicable": "Since OPR 10081 Until OPR 10310"
+    },
+    {
+     "code": "03",
+     "pn": "5642 HF",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9662166080, Replaced by 5642 JC",
+     "applicable": "BVM6 And Since OPR 10311 Except 8 1 BOSCH ESP"
+    },
+    {
+     "code": "03",
+     "pn": "5642 HF",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9662166080, Replaced by 5642 JC",
+     "applicable": "BVA4 And Since OPR 10311 Except 8 1 BOSCH ESP"
+    },
+    {
+     "code": "03",
+     "pn": "5642 RA",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9684771580, Replaced by 5642 YS",
+     "applicable": "BVM6 And Since OPR 11644"
+    },
+    {
+     "code": "03",
+     "pn": "5642 JC",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9662166480",
+     "applicable": "BVA AM6 And Until OPR 11319 Except 8 1 BOSCH ESP"
+    },
+    {
+     "code": "03",
+     "pn": "5642 NN",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9663642180, Replaced by 5642 QE",
+     "applicable": "BVA AM6 And 8 1 BOSCH ESP And Until OPR 11191"
+    },
+    {
+     "code": "03",
+     "pn": "5642 QE",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9664904680",
+     "applicable": "BVA AM6 And 8 1 BOSCH ESP And Since OPR 11192 Until OPR 11647"
+    },
+    {
+     "code": "03",
+     "pn": "5642 QZ",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9684771480",
+     "applicable": "BVA AM6 And Since OPR 11648"
+    },
+    {
+     "code": "05",
+     "pn": "6754 15",
+     "qty": "01",
+     "name": "LIFTING JACK FIXING STRAP",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "6754 13",
+     "qty": "01",
+     "name": "LIFTG JACK HOOK",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "7159 22",
+     "qty": "01",
+     "name": "FUEL FILTER BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "5642 PT",
+     "qty": "01",
+     "name": "LINK WIRE, Position 9664902780, FOR BATTERY CABLE FROM O11192",
+     "applicable": "Since OPR 11192 Except DIESEL FUEL"
+    },
+    {
+     "code": "10",
+     "pn": "5603 G0",
+     "qty": "01",
+     "name": "BATTERY TRAY",
+     "applicable": ""
+    },
+    {
+     "code": "26",
+     "pn": "5615 97",
+     "qty": "01",
+     "name": "BATTERY CABLE SUPPORT",
+     "applicable": "BVA AM6"
+    },
+    {
+     "code": "30",
+     "pn": "6545 K5",
+     "qty": "01",
+     "name": "WIRING HARNESS FIXING CLAMP",
+     "applicable": ""
+    },
+    {
+     "code": "31",
+     "pn": "6588 49",
+     "qty": "01",
+     "name": "BATTERY MTG",
+     "applicable": ""
+    },
+    {
+     "code": "45",
+     "pn": "96669196 80",
+     "qty": "01",
+     "name": "BATTERY CHARGE STATUS UNIT, FR BATTERY VERSION, Replaced by 98010315 80",
+     "applicable": "Until OPR 12529"
+    },
+    {
+     "code": "45",
+     "pn": "96766000 80",
+     "qty": "01",
+     "name": "BATTERY CHARGE STATUS UNIT, FR BATTERY VERSION, Replaced by 98010315 80",
+     "applicable": "Since OPR 12530"
+    },
+    {
+     "code": "46",
+     "pn": "96669197 80",
+     "qty": "01",
+     "name": "BATTERY CHARGE STATUS UNIT, RR BATTERY VERSION, Replaced by 98021289 80",
+     "applicable": "Until OPR 12655"
+    },
+    {
+     "code": "46",
+     "pn": "96766059 80",
+     "qty": "01",
+     "name": "BATTERY CHARGE STATUS UNIT, RR BATTERY VERSION, Replaced by 98021289 80",
+     "applicable": "Since OPR 12656"
+    },
+    {
+     "code": "50",
+     "pn": "5615 J5",
+     "qty": "01",
+     "name": "BATTERY INFORMATION LABEL",
+     "applicable": "(RC)"
+    },
+    {
+     "code": "69",
+     "pn": "4018 S6",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6992 N2",
+     "qty": "01",
+     "name": "SUPPORT CLIP, DIAM 19",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6992 F5",
+     "qty": "01",
+     "name": "HOG RING, DIAM 3-12",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6990 89",
+     "qty": "01",
+     "name": "WIRING HARNESS CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6992 G6",
+     "qty": "01",
+     "name": "HOG RING, 1 T 13",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6980 A7",
+     "qty": "02",
+     "name": "STRAP, LONG 100",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6980 A3",
+     "qty": "01",
+     "name": "STRAP, L =140 LARG=5,5",
+     "applicable": ""
+    },
+    {
+     "code": "81",
+     "pn": "6990 59",
+     "qty": "01",
+     "name": "STRAP, LONG 150",
+     "applicable": ""
+    },
+    {
+     "code": "82",
+     "pn": "6980 99",
+     "qty": "01",
+     "name": "STRAP, LONG 140 LARG =5,5",
+     "applicable": ""
+    },
+    {
+     "code": "85",
+     "pn": "6541 Q3",
+     "qty": "01",
+     "name": "ELECTRIC CLIP-HOLDER, BLUE",
+     "applicable": ""
+    },
+    {
+     "code": "86",
+     "pn": "6541 X7",
+     "qty": "01",
+     "name": "CLIP SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "87",
+     "pn": "6995 CP",
+     "qty": "01",
+     "name": "CONNECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "90",
+     "pn": "6922 54",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F557A55A": {
+   "baslik": "ALTERNATOR AND FIXINGS",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F557A55A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AS",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 150 AMP-K6-RL, Replaced by 5705 NH",
+     "applicable": "ALTERNATOR 150 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EY",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 150 AMP-K6 RL",
+     "applicable": "ALTERNATOR 150 AMP And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AX",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AX",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AX",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 AX",
+     "qty": "01",
+     "name": "ALTERNATOR NEW, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5705 EE",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, 180 AMP",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And - And Since OPR 11075 Until OPR 12602 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5702 K8",
+     "qty": "01",
+     "name": "ALTERNATOR EXCHANGE, CLASSE 18",
+     "applicable": "ALTERNATOR CLASS 18 180 AMP And Since OPR 12603 And Age >= 2"
+    },
+    {
+     "code": "02",
+     "pn": "5706 J5",
+     "qty": "01",
+     "name": "ALTERNATOR BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5706 J6",
+     "qty": "02",
+     "name": "SUPPORT LUG",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "5703 84",
+     "qty": "02",
+     "name": "CENTRING BUSH",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "5751 A7",
+     "qty": "01",
+     "name": "ALTERNATOR TENSION ROLLER",
+     "applicable": "Until OPR 11193"
+    },
+    {
+     "code": "06",
+     "pn": "5751 F6",
+     "qty": "01",
+     "name": "ALTERNATOR TENSION ROLLER, DIAM 70 EP 68, Replaced by 5751 A7",
+     "applicable": "Since OPR 11194"
+    },
+    {
+     "code": "08",
+     "pn": "5733 75",
+     "qty": "01",
+     "name": "ALTERNATOR PROTECTOR, DIAM EXT 22",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "5703 98",
+     "qty": "01",
+     "name": "SHAFT SCREW, 10X150-28",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "5733 A9",
+     "qty": "01",
+     "name": "ALTERNATOR PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "5750 XN",
+     "qty": "01",
+     "name": "DRIVE BELT ALTERNATEUR, K6 - LE 1217",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "5703 97",
+     "qty": "01",
+     "name": "ALTERNATOR FIXING SCREW, M10X150-21-24",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "6555 EZ",
+     "qty": "01",
+     "name": "STRAP",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6968 38",
+     "qty": "02",
+     "name": "PIN, 10X10",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6923 G7",
+     "qty": "05",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-35",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6923 E9",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, 10X150-50",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6913 D0",
+     "qty": "01",
+     "name": "SOCKET CHEESEHEAD SCREW, DIAM 10X150-60",
+     "applicable": ""
+    },
+    {
+     "code": "78",
+     "pn": "6936 75",
+     "qty": "01",
+     "name": "SELF LOCKING NUT, 8X125-8,8-13",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F558A55A": {
+   "baslik": "FASTENING STARTER MOTOR",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F558A55A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 M3",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 5, Replaced by 5802 FJ",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 CP",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 5",
+     "applicable": "STARTER MOTOR CL 5 And Until OPR 11920 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FJ",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FJ",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FP",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 4",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FP",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 4",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FK",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 FK",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 5",
+     "applicable": "STARTER MOTOR CL 5 And Since OPR 11921 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 Z5",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+"
+    },
+    {
+     "code": "01",
+     "pn": "5802 Z5",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+"
+    },
+    {
+     "code": "01",
+     "pn": "5802 EF",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+ And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 EF",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CL 6+",
+     "applicable": "STARTER MOTOR CLASS 6+ And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "5802 AW",
+     "qty": "01",
+     "name": "STARTER-MOTOR NEW, CLASSE 6 +",
+     "applicable": "STARTER MOTOR CLASS 6+"
+    },
+    {
+     "code": "01",
+     "pn": "5802 AT",
+     "qty": "01",
+     "name": "STARTER-MOTOR EXCHANGE, CLASSE 6 +, Replaced by 5802 CA",
+     "applicable": "STARTER MOTOR CLASS 6+ And Age >= 2"
+    },
+    {
+     "code": "70",
+     "pn": "6968 43",
+     "qty": "01",
+     "name": "CENTRING PIN, DIAM 11X14 LG 15",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6913 S0",
+     "qty": "03",
+     "name": "SCREW WITH BASE, DIAM 10X150-80",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6936 39",
+     "qty": "01",
+     "name": "NUT WITH BASE, 5 X 80 - 4 - 8",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6936 51",
+     "qty": "01",
+     "name": "NUT WITH BASE, 8X125-8-13",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F559K70A": {
+   "baslik": "PLUG - PREHEATING PLUG CONTROL BOX",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F559K70A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5960 64",
+     "qty": "04",
+     "name": "PREHEATING PLUG, M10X100 LONG 116,4, Replaced by 5960 F4",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "E161042",
+     "qty": "04",
+     "name": "EM:PREHEAT PLUG PSA",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "5969 91",
+     "qty": "01",
+     "name": "ENGINE EXTRA WIRE-ASSEMBLY",
+     "applicable": "Until OPR 10310"
+    },
+    {
+     "code": "02",
+     "pn": "5969 A5",
+     "qty": "01",
+     "name": "PRE-HEAT PLUG CONNECT LOOM",
+     "applicable": "Since OPR 10311"
+    },
+    {
+     "code": "03",
+     "pn": "5981 40",
+     "qty": "01",
+     "name": "GLOW PLUG PRE-HEATING BOX, 8V-59,5X74,5",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "6555 N7",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 99",
+     "qty": "04",
+     "name": "NUT WITH BASE, 4X70",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6935 A6",
+     "qty": "01",
+     "name": "NUT WITH BASE, M6X100",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6992 62",
+     "qty": "02",
+     "name": "HOG RING, 4-7X0,5-3",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F667N10A": {
+   "baslik": "AIR CONDITIONED COMPRESSOR DETAIL",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F667N10A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6453 WW",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Until OPR 11563"
+    },
+    {
+     "code": "01",
+     "pn": "6453 WW",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Until OPR 11563"
+    },
+    {
+     "code": "01",
+     "pn": "6453 WW",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Until OPR 11563"
+    },
+    {
+     "code": "01",
+     "pn": "6453 XE",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 11564 Until OPR 11983"
+    },
+    {
+     "code": "01",
+     "pn": "6487 04",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 11984 Until OPR 12291"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6487 69",
+     "qty": "01",
+     "name": "NEW COMPRESSOR, Replaced by 98008403 80",
+     "applicable": "Since OPR 12292"
+    },
+    {
+     "code": "01",
+     "pn": "6453 RF",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Until OPR 10705 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "6453 SP",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH, Replaced by 6453 WX",
+     "applicable": "Since OPR 10706 Until OPR 11073 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "6453 WX",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Since OPR 11074 Until OPR 11563 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "6453 XF",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Since OPR 11564 Until OPR 11864 And Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "6487 05",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "01",
+     "pn": "6487 70",
+     "qty": "01",
+     "name": "AIR COND COMPRESSOR ST EXCH",
+     "applicable": "Age >= 2"
+    },
+    {
+     "code": "02",
+     "pn": "6453 PZ",
+     "qty": "01",
+     "name": "COMPRESSOR CLUTH",
+     "applicable": "Until OPR 10705"
+    },
+    {
+     "code": "03",
+     "pn": "6453 PY",
+     "qty": "01",
+     "name": "COMPRESSOR PULLEY MOUNTING ASY",
+     "applicable": "Until OPR 10705"
+    },
+    {
+     "code": "06",
+     "pn": "2104 10",
+     "qty": "01",
+     "name": "PIN, 9,2 X 11,027 - 14",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "6453 PH",
+     "qty": "03",
+     "name": "HEX HEAD CAPSCREW",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "6453 PG",
+     "qty": "01",
+     "name": "GEAR-BOX HOUSING COLUMN SCREW, Replaced by 96784074 80",
      "applicable": ""
     }
    ]

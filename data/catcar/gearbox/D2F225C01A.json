@@ -1,0 +1,24 @@
+{
+ "info": {
+  "Code": "D2F225C01A",
+  "Name": "BVA HYDRAULIC UNIT",
+  "Date": "23.07.2011",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/32/00026832.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2570 C8",
+   "qty": "01",
+   "name": "BVA HYDRAULIC UNIT, Position 326",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "BVA HYDRAULIC UNIT",
+ "refdoc": "D2F225C01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJCVkEgSFlEUkFVTElDIFVOSVQifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjVDMDFBIiwiRDJGMjI1QzA1QXx8cmVmZG9jPT1EMkYyMjVDMDFBfHxzdWJHcnBOYW1lPT1CVkEgSFlEUkFVTElDIFVOSVR8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F225C01A_00026832.jpg"
+}

@@ -1,0 +1,201 @@
+{
+ "info": {
+  "Code": "D2F222D01A",
+  "Name": "ENGINE CLUTCH HOUSING MANUAL GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "GEARBOX BE4R Or GEARBOX BE4R",
+  "Notes": "A) UPSTREAM BALLS:\nORDER ALSO (2523 20, 2540 43, 2538 26 & 2218 29) QTY 1\nB) NO UPSTREAM BALLS:\nORDER ALSO (2523 21 & 2218 29) QTY 1\nC) FOR UPSTREAM BALLS\nD) WITHOUT UPSTREAM BALLS"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/93/00008793.jpg",
+ "rows": [
+  {
+   "code": "02",
+   "pn": "2207 95",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2212 23",
+   "qty": "01",
+   "name": "GEAR-BOX RING-SEAL, DIAM 60-TO 3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2105 35",
+   "qty": "01",
+   "name": "CLUTCH BUFFER GUIDE BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2109 40",
+   "qty": "01",
+   "name": "GEAR-BOX PRIMARY SHAFT SEAL, 23X36-6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2211 46",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT OIL FEED FITTG, 8X12,15-20,3-19,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2218 07",
+   "qty": "01",
+   "name": "GEARSHIFT LEVER SHAFT PROTECTR, 20 X 24,3 - 34",
+   "applicable": "GEARBOX BE4R",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2218 07",
+   "qty": "01",
+   "name": "GEARSHIFT LEVER SHAFT PROTECTR, 20 X 24,3 - 34",
+   "applicable": "GEARBOX BE4R And Until OPR 11017",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2218 31",
+   "qty": "01",
+   "name": "GEARSHIFT LEVER SHAFT PROTECTR",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2523 21",
+   "qty": "01",
+   "name": "BALL BEARING GUIDE, 16 X 21 - 23, SEE C",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2523 20",
+   "qty": "01",
+   "name": "BALL BEARING GUIDE, 16 X 22 - 23, SEE D",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2268 14",
+   "qty": "01",
+   "name": "GEAR-BOX BREATHER, Replaced by 2268 30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2218 16",
+   "qty": "01",
+   "name": "GEAR-BOX BREATHER PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2221 30",
+   "qty": "01",
+   "name": "GEAR-BOX FILLER CAP, DIAM 14X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2221 32",
+   "qty": "01",
+   "name": "CASING PLUG AGB, DIAM 16X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2225 17",
+   "qty": "02",
+   "name": "CENTRING BUSH, 9X12-15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2218 15",
+   "qty": "01",
+   "name": "GEAR-BOX OIL SUMP MAGNET, DIAM 35-5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2213 27",
+   "qty": "01",
+   "name": "GEARBOX OIL SPOUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2121 49",
+   "qty": "01",
+   "name": "CLUTCH FOLK BELLOWS, Replaced by 2121 58",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "2257 59",
+   "qty": "01",
+   "name": "SWITCH-REVERSE, GREY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "2538 26",
+   "qty": "01",
+   "name": "HARDNESS TESTER, 8,731 X 16 - 46, SEE C",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "2540 43",
+   "qty": "01",
+   "name": "GEAR SELECTION FINGER, 8 X 31, SEE C",
+   "applicable": "GEARBOX BE4R And Since OPR 11018",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6923 80",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 7X100-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6988 42",
+   "qty": "02",
+   "name": "PLUG SEAL, S4,3X21-1",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "ENGINE CLUTCH HOUSING MANUAL GEARBOX",
+ "refdoc": "D2F222D01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJFTkdJTkUgQ0xVVENIIEhPVVNJTkcgTUFOVUFMIEdFQVJCT1gifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE3fHxyZWZkb2NzPT1EMkYyMjJEMDFBfHxyZWZkb2M9PUQyRjIyMkQwMUF8fHN1YkdycE5hbWU9PUVOR0lORSBDTFVUQ0ggSE9VU0lORyBNQU5VQUwgR0VBUkJPWHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222D01A_00008793.jpg"
+}

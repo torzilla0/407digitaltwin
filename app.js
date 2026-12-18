@@ -29,9 +29,9 @@ const rim = new THREE.DirectionalLight(0x9fb4cc, 0.6); rim.position.set(-2, 1.2,
 scene.add(new THREE.HemisphereLight(0xdfe6ee, 0x1a1c20, 0.5));
 const grid = new THREE.GridHelper(8, 80, 0x2c323a, 0x1f242a); grid.position.z = -1.4; scene.add(grid);
 
-// araç çerçevesi: zemin, ön aks ortası. Motor krank ekseni zeminden ~42 cm, aksın ~8 cm önünde (tahmini)
+// araç çerçevesi: zemin, ön aks ortası. Motor krank ekseni zeminden ~42 cm, aksın ~16 cm önünde (tahmini)
 const arac = new THREE.Group(); scene.add(arac);
-const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.08); arac.add(motor);
+const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.16); arac.add(motor);
 { // tekerlek izleri (215/55 R16 ≈ Ø642), iz ≈ 1,56 m, aks mesafesi 2,725 m
   const m = new THREE.LineBasicMaterial({ color: 0x3a414b });
   for (const s of [-1, 1]) for (const az of [0, -2.725]) {
@@ -155,7 +155,7 @@ $('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
   <p>Parça adları, numaraları ve çizimler PSA'nın orijinal parça kataloğundan (catcar.info). Şekiller bu çizimlere bakılarak kodla üretildi; ölçek bilinen sabitlerden: çap 85, strok 88, silindir aralığı 93, biyel 145, kafa yüksekliği 134 mm.</p>
   <dl>${Object.entries(GUVEN).map(([k, [a, b]]) => `<dt><span class="badge b-${esc(k)}">${esc(a)}</span></dt><dd>${esc(b)}</dd>`).join('')}</dl>
   <p class="src">${esc(DATA.varsayim)}</p>
-  <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~8 cm önünde. Çizgiyle gösterilen halkalar tekerlekler (aks mesafesi 2,725 m). Turbo, egzoz, EGR ve yakıt parçalarının yerleri temsili.</p>
+  <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~16 cm önünde (sağ aks milinin karterin arkasından geçebilmesi için). Çizgiyle gösterilen halkalar tekerlekler (aks mesafesi 2,725 m). Turbo, egzoz, EGR, yakıt, soğutma, aksesuar, elektrik ve şanzıman parçalarının yerleri temsili.</p>
   <p class="src">${esc(DATA.surum)}</p>`;
 $('bHelp').onclick = () => { const h = $('help'); const show = !h.classList.contains('show'); h.classList.toggle('show', show);
   if (show) { info.classList.remove('show'); $('list').classList.remove('show'); } frame(); };
@@ -179,7 +179,7 @@ function pick(x, y) {
 }
 
 // ---- kamera ----
-const FRONT = { pos: new THREE.Vector3(0.05, 1.42, 1.38), tgt: new THREE.Vector3(-0.06, 0.6, 0.06) };
+const FRONT = { pos: new THREE.Vector3(0.05, 1.42, 1.5), tgt: new THREE.Vector3(-0.04, 0.58, 0.16) };
 let fly = null;
 function flyTo(p) {
   const box = new THREE.Box3().setFromObject(p._e.obj), c = box.getCenter(new THREE.Vector3());

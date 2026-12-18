@@ -1,0 +1,463 @@
+{
+ "info": {
+  "Code": "D2F556A01A",
+  "Name": "BATTERY - WIRES",
+  "Date": "04.11.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/67/00009667.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5600 TN",
+   "qty": "01",
+   "name": "12V STARTING BATTERY, L1-300-480A-50AH",
+   "applicable": "BATTERY L1 300",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5600 TJ",
+   "qty": "01",
+   "name": "12V STARTING BATTERY, L2-400-640A-60AH",
+   "applicable": "BATTERY L2 400",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5600 TC",
+   "qty": "01",
+   "name": "12V STARTING BATTERY, L3/800",
+   "applicable": "BATTERY L3 450",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5600 RC",
+   "qty": "01",
+   "name": "MAINTAINANCE-FREE PRO BATTERY, L3 /500, Replaced by 5600 TC",
+   "applicable": "BATTERY L3 500",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5600 TK",
+   "qty": "01",
+   "name": "12V STARTING BATTERY, L5 600 EN950",
+   "applicable": "BATTERY L3 600 DEGASSING +",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E364041",
+   "qty": "01",
+   "name": "EM:BATTERY PSA, L1D 50/420",
+   "applicable": "BATTERY L1 300",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E364046",
+   "qty": "01",
+   "name": "EM:BATTERY PSA, L2D 50/480",
+   "applicable": "BATTERY L2 400",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E364043",
+   "qty": "01",
+   "name": "EM:BATTERY PSA, L3D 75/800, Replaced by 16092324 80",
+   "applicable": "BATTERY L3 450",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5638 VZ",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9663716180",
+   "applicable": "BVM5 And Until OPR 12291",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5642 XL",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9670848280, Replaced by 6598 YJ",
+   "applicable": "BVM5 And Since OPR 12292 Until OPR 12403",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6598 KE",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9676142280, Replaced by 6598 YJ",
+   "applicable": "BVM5 And Since OPR 12404 Until OPR 12438",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5642 XP",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9670848480",
+   "applicable": "BVA AM6 And Since OPR 12292 Until OPR 12403",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6598 KG",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9676142480",
+   "applicable": "BVA AM6 And Since OPR 12404 Until OPR 12529",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5638 K4",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9663716280",
+   "applicable": "BVM6 And Until OPR 12291",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5642 XN",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9670848380, Replaced by 6598 YK",
+   "applicable": "BVM6 And Since OPR 12292 Until OPR 12403",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6598 KF",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9676142380, Replaced by 6598 YK",
+   "applicable": "BVM6 And Since OPR 12404 Until OPR 12529",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5638 K5",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9663716480",
+   "applicable": "BVA4",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5638 K6",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9663716380",
+   "applicable": "Auto gearbox AL4 And Until OPR 12291",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6598 YK",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9676828580",
+   "applicable": "BVM6 And Since OPR 12530",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6598 YL",
+   "qty": "01",
+   "name": "BATTERY NEGATIVE CABLE, Position 9676828680",
+   "applicable": "BVA AM6 And Since OPR 12530 Until OPR 12592",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 FL",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9647951380, Replaced by 5642 JC",
+   "applicable": "Until OPR 09932",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 FW",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9654468780, Replaced by 5642 JC",
+   "applicable": "Since OPR 09933 Until OPR 10080",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 GX",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9657293780, Replaced by 5642 JC",
+   "applicable": "Since OPR 10081 Until OPR 10310",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 HF",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9662166080, Replaced by 5642 JC",
+   "applicable": "BVM6 And Since OPR 10311 Except 8 1 BOSCH ESP",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 HF",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9662166080, Replaced by 5642 JC",
+   "applicable": "BVA4 And Since OPR 10311 Except 8 1 BOSCH ESP",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 RA",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9684771580, Replaced by 5642 YS",
+   "applicable": "BVM6 And Since OPR 11644",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 JC",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9662166480",
+   "applicable": "BVA AM6 And Until OPR 11319 Except 8 1 BOSCH ESP",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 NN",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9663642180, Replaced by 5642 QE",
+   "applicable": "BVA AM6 And 8 1 BOSCH ESP And Until OPR 11191",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 QE",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9664904680",
+   "applicable": "BVA AM6 And 8 1 BOSCH ESP And Since OPR 11192 Until OPR 11647",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5642 QZ",
+   "qty": "01",
+   "name": "BATTERY POSITIVE CABLE, Position 9684771480",
+   "applicable": "BVA AM6 And Since OPR 11648",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6754 15",
+   "qty": "01",
+   "name": "LIFTING JACK FIXING STRAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6754 13",
+   "qty": "01",
+   "name": "LIFTG JACK HOOK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "7159 22",
+   "qty": "01",
+   "name": "FUEL FILTER BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "5642 PT",
+   "qty": "01",
+   "name": "LINK WIRE, Position 9664902780, FOR BATTERY CABLE FROM O11192",
+   "applicable": "Since OPR 11192 Except DIESEL FUEL",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5603 G0",
+   "qty": "01",
+   "name": "BATTERY TRAY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "5615 97",
+   "qty": "01",
+   "name": "BATTERY CABLE SUPPORT",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "30",
+   "pn": "6545 K5",
+   "qty": "01",
+   "name": "WIRING HARNESS FIXING CLAMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "31",
+   "pn": "6588 49",
+   "qty": "01",
+   "name": "BATTERY MTG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "45",
+   "pn": "96669196 80",
+   "qty": "01",
+   "name": "BATTERY CHARGE STATUS UNIT, FR BATTERY VERSION, Replaced by 98010315 80",
+   "applicable": "Until OPR 12529",
+   "supplier": ""
+  },
+  {
+   "code": "45",
+   "pn": "96766000 80",
+   "qty": "01",
+   "name": "BATTERY CHARGE STATUS UNIT, FR BATTERY VERSION, Replaced by 98010315 80",
+   "applicable": "Since OPR 12530",
+   "supplier": ""
+  },
+  {
+   "code": "46",
+   "pn": "96669197 80",
+   "qty": "01",
+   "name": "BATTERY CHARGE STATUS UNIT, RR BATTERY VERSION, Replaced by 98021289 80",
+   "applicable": "Until OPR 12655",
+   "supplier": ""
+  },
+  {
+   "code": "46",
+   "pn": "96766059 80",
+   "qty": "01",
+   "name": "BATTERY CHARGE STATUS UNIT, RR BATTERY VERSION, Replaced by 98021289 80",
+   "applicable": "Since OPR 12656",
+   "supplier": ""
+  },
+  {
+   "code": "50",
+   "pn": "5615 J5",
+   "qty": "01",
+   "name": "BATTERY INFORMATION LABEL",
+   "applicable": "(RC)",
+   "supplier": ""
+  },
+  {
+   "code": "69",
+   "pn": "4018 S6",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6992 N2",
+   "qty": "01",
+   "name": "SUPPORT CLIP, DIAM 19",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6992 F5",
+   "qty": "01",
+   "name": "HOG RING, DIAM 3-12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6990 89",
+   "qty": "01",
+   "name": "WIRING HARNESS CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6992 G6",
+   "qty": "01",
+   "name": "HOG RING, 1 T 13",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6980 A7",
+   "qty": "02",
+   "name": "STRAP, LONG 100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6990 59",
+   "qty": "01",
+   "name": "STRAP, LONG 150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "82",
+   "pn": "6980 99",
+   "qty": "01",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "85",
+   "pn": "6541 Q3",
+   "qty": "01",
+   "name": "ELECTRIC CLIP-HOLDER, BLUE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "86",
+   "pn": "6541 X7",
+   "qty": "01",
+   "name": "CLIP SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "87",
+   "pn": "6995 CP",
+   "qty": "01",
+   "name": "CONNECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "90",
+   "pn": "6922 54",
+   "qty": "03",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "battery",
+ "title": "BATTERY - WIRES",
+ "refdoc": "D2F556A01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImJhdHRlcnkiLCI4MCI6IkJBVFRFUlkgLSBXSVJFUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDV8fHJlZmRvY3M9PUQyRjU1NkEwMUF8fHJlZmRvYz09RDJGNTU2QTAxQXx8c3ViR3JwTmFtZT09QkFUVEVSWSAtIFdJUkVTfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/battery/D2F556A01A_00009667.jpg"
+}

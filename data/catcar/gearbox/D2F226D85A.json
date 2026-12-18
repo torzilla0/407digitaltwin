@@ -1,0 +1,24 @@
+{
+ "info": {
+  "Code": "D2F226D85A",
+  "Name": "TACHOMETER CONTROL SCREW AUTO GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/48/00084748.jpg",
+ "rows": [
+  {
+   "code": "70",
+   "pn": "6913 J1",
+   "qty": "01",
+   "name": "SCREW, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "TACHOMETER CONTROL SCREW AUTO GEARBOX",
+ "refdoc": "D2F226D85A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJUQUNIT01FVEVSIENPTlRST0wgU0NSRVcgQVVUTyBHRUFSQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjI2RDg1QXx8cmVmZG9jPT1EMkYyMjZEODVBfHxzdWJHcnBOYW1lPT1UQUNIT01FVEVSIENPTlRST0wgU0NSRVcgQVVUTyBHRUFSQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F226D85A_00084748.jpg"
+}

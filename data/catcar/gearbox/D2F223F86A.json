@@ -1,0 +1,113 @@
+{
+ "info": {
+  "Code": "D2F223F86A",
+  "Name": "GEAR BOX SHAFT LINE",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4",
+  "Notes": "B) ASSEMBLY WITH TAPER BEARINGS"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/32/00084832.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2347 68",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 35X50 EP3,2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2347 69",
+   "qty": "01",
+   "name": "AGB NEEDLE BEARING, 40,8 X 56,5 - 3,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2379 12",
+   "qty": "01",
+   "name": "AGB DRIVING-PINION, 40DTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2379 17",
+   "qty": "01",
+   "name": "AUTOGBOX EPICY TRAIN RING GEAR, 80 DTS (80X19), Replaced by 2379 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2310 A4",
+   "qty": "01",
+   "name": "AGB SHAFT STOP-RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2373 15",
+   "qty": "01",
+   "name": "DOUBLE BEARING, 55X88 EP29",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2366 13",
+   "qty": "01",
+   "name": "BASE NUT, 54X125-7, Replaced by 2366 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2315 19",
+   "qty": "01",
+   "name": "FRICTION WASHER, 67,6 EP10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2306 37",
+   "qty": "01",
+   "name": "AGB ADJUSTING WASHERS SET, 36X45-EP1,12 A 1,4, SEE B",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2372 70",
+   "qty": "02",
+   "name": "AGB BEARING, 35 X 72 - 18, SEE B",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2210 57",
+   "qty": "05",
+   "name": "SCREW, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2372 80",
+   "qty": "02",
+   "name": "TAPER ROLLER BEARING WASHER, 58 X 72 - 15",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEAR BOX SHAFT LINE",
+ "refdoc": "D2F223F86A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSIEJPWCBTSEFGVCBMSU5FIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjg2QXx8cmVmZG9jPT1EMkYyMjNGODZBfHxzdWJHcnBOYW1lPT1HRUFSIEJPWCBTSEFGVCBMSU5FfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F86A_00084832.jpg"
+}

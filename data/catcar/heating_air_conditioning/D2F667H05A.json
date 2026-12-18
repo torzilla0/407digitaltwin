@@ -1,0 +1,73 @@
+{
+ "info": {
+  "Code": "D2F667H05A",
+  "Name": "EVAPORATOR - PRESSURE RELIEF VALVE",
+  "Date": "23.07.2011",
+  "Supplier": "BEHR",
+  "Application": "AUTOMATIC AIR CONDITIONNED MONO-ZONE And Since OPR 11438 Or AUTOMATIC AIR CONDITIONNED BI-ZONE And Since OPR 11438"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/71/00071371.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6480 C3",
+   "qty": "01",
+   "name": "EVAPORATOR HOUSING",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE And Since OPR 12025 Except WITHOUT ADDITIONNAL HEATING",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6480 28",
+   "qty": "01",
+   "name": "EVAPORATOR HOUSING",
+   "applicable": "AUTOMATIC AIR CONDITIONNED BI-ZONE And Until OPR 12024",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6480 C4",
+   "qty": "01",
+   "name": "EVAPORATOR HOUSING",
+   "applicable": "WITHOUT ADDITIONNAL HEATING And AUTOMATIC AIR CONDITIONNED BI-ZONE And Since OPR 11921",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6480 30",
+   "qty": "01",
+   "name": "EVAPORATOR HOUSING",
+   "applicable": "AUTOMATIC AIR CONDITIONNED MONO-ZONE And Until OPR 12096",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6480 C6",
+   "qty": "01",
+   "name": "EVAPORATOR HOUSING",
+   "applicable": "WITHOUT ADDITIONNAL HEATING And AUTOMATIC AIR CONDITIONNED MONO-ZONE And Since OPR 12097",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6461 N2",
+   "qty": "01",
+   "name": "REFRIGERAT PRESS RELIEF VALVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6461 J8",
+   "qty": "01",
+   "name": "FIXING PLATE",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating / air conditioning",
+ "title": "EVAPORATOR - PRESSURE RELIEF VALVE",
+ "refdoc": "D2F667H05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyIsIjgwIjoiRVZBUE9SQVRPUiAtIFBSRVNTVVJFIFJFTElFRiBWQUxWRSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDd8fHJlZmRvY3M9PUQyRjY2N0gwNUF8fHJlZmRvYz09RDJGNjY3SDA1QXx8c3ViR3JwTmFtZT09RVZBUE9SQVRPUiAtIFBSRVNTVVJFIFJFTElFRiBWQUxWRXx8c3VwcGxpZXI9PUJFSFIg",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/heating_air_conditioning/D2F667H05A_00071371.jpg"
+}

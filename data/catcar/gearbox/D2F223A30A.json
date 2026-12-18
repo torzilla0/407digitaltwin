@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F223A30A",
+  "Name": "FIRST LINE MANUAL GEAR BOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/43/00000943.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2311 R6",
+   "qty": "01",
+   "name": "GEAR-BOX PRIMARY SHAFT, 12/23/33/44/51",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2338 62",
+   "qty": "01",
+   "name": "DRIVEN PINION, MAR 39 DTS (22X39)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2382 43",
+   "qty": "01",
+   "name": "MANUAL G-BOX REVERS RET SHAFT, MAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2383 33",
+   "qty": "01",
+   "name": "SUPPORT WASHER, 18X30-1,50, Replaced by 2383 64",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2370 74",
+   "qty": "01",
+   "name": "ENGINE INTERMEDIATE PINION, MAR (12X23X41)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2381 49",
+   "qty": "01",
+   "name": "MANUAL GEAR-BOX SYNCHRONIZER, MAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2372 74",
+   "qty": "01",
+   "name": "BEARING PRIMARY KIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2385 28",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT BEARING, 18X23-28,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2385 29",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT BEARING, 18X23-39,7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2385 27",
+   "qty": "01",
+   "name": "NEEDLE BEARING, MAR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2325 23",
+   "qty": "01",
+   "name": "MANUAL GR-BX SYNCHRONIZ SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2304 63",
+   "qty": "01",
+   "name": "GEAR-BOX SHAFT FIXING SCREW, DIAM M18X150-30,3",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "FIRST LINE MANUAL GEAR BOX",
+ "refdoc": "D2F223A30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJGSVJTVCBMSU5FIE1BTlVBTCBHRUFSIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyM0EzMEF8fHJlZmRvYz09RDJGMjIzQTMwQXx8c3ViR3JwTmFtZT09RklSU1QgTElORSBNQU5VQUwgR0VBUiBCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223A30A_00000943.jpg"
+}

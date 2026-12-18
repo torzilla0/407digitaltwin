@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F222A50A",
+  "Name": "MANUAL GEARBOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL And REAR AXLE HYPOID GEARSET 17 X 71"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/88/00075488.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2231 Y3",
+   "qty": "01",
+   "name": "NEW MEC GEARBOX, Position (MB28), CP(17X71)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2232 Z3",
+   "qty": "01",
+   "name": "EXCHANGE MEC GEARBOX, Position MB28, CP(17X71)",
+   "applicable": "Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "9736 41",
+   "qty": "01",
+   "name": "OIL, 75W80-EZL848-2L, Replaced by 9730 AA",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "MANUAL GEARBOX",
+ "refdoc": "D2F222A50A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJNQU5VQUwgR0VBUkJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkE1MEF8fHJlZmRvYz09RDJGMjIyQTUwQXx8c3ViR3JwTmFtZT09TUFOVUFMIEdFQVJCT1h8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222A50A_00075488.jpg"
+}

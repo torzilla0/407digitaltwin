@@ -1,0 +1,152 @@
+{
+ "info": {
+  "Code": "D2F222E50A",
+  "Name": "GEARBOX HOUSING AND FIXING",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/89/00049089.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2206 P7",
+   "qty": "01",
+   "name": "AGB/FRONT-AXLE HOUSING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2225 07",
+   "qty": "02",
+   "name": "CENTRING BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2575 10",
+   "qty": "01",
+   "name": "AGB RECTANGULAR SEAL, 12 X 22 - 7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2213 20",
+   "qty": "01",
+   "name": "OIL DEFLECTOR FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2210 A7",
+   "qty": "03",
+   "name": "AGB TORX SCREW, DIAM 6X100-10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2240 09",
+   "qty": "01",
+   "name": "SENSOR, GEARCHANGE FOR OUTLET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2225 11",
+   "qty": "01",
+   "name": "AGB STOP WASHER, 6,4X12 EP2,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2579 29",
+   "qty": "01",
+   "name": "AGB SCREW, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2225 18",
+   "qty": "01",
+   "name": "CLIP FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2225 19",
+   "qty": "01",
+   "name": "AGB ADJUSTING LUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2210 45",
+   "qty": "02",
+   "name": "AGB TORX SCREW, DIAM 6X100-13",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2257 47",
+   "qty": "01",
+   "name": "MULTIUSE CONTACTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2210 A3",
+   "qty": "02",
+   "name": "AGB SCREW, DIAM 6X100-18",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2275 45",
+   "qty": "01",
+   "name": "AGB TIGHTNESS BUSH, 6X11-25,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2228 15",
+   "qty": "01",
+   "name": "AGB SHAFT BUSH, 120X124-6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2227 19",
+   "qty": "01",
+   "name": "AGB ADJUSTING WASHERS SET, 53X61,6(EP1,1 A 2,1)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2227 20",
+   "qty": "01",
+   "name": "AGB ADJUSTING WASHERS SET, 70,4X79,6(EP1,1 A 2)",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEARBOX HOUSING AND FIXING",
+ "refdoc": "D2F222E50A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSQk9YIEhPVVNJTkcgQU5EIEZJWElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkU1MEEiLCJEMkYyMjJFNThBfHxyZWZkb2M9PUQyRjIyMkU1MEF8fHN1YkdycE5hbWU9PUdFQVJCT1ggSE9VU0lORyBBTkQgRklYSU5HfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222E50A_00049089.jpg"
+}

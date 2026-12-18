@@ -1,0 +1,160 @@
+{
+ "info": {
+  "Code": "D2F223F65A",
+  "Name": "BRAKES C AND D BVA",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/74/00017474.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2319 04",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2307 A2",
+   "qty": "01",
+   "name": "AGB ELASTIC DISC, 155,4X170-1,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2303 26",
+   "qty": "01",
+   "name": "AGB DISK HOLDER, 24 DTS-147X223-38,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2307 C0",
+   "qty": "04",
+   "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-1,8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2307 A4",
+   "qty": "04",
+   "name": "DISC LINING, 40DTS-137X168,5-1,57",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2304 52",
+   "qty": "01",
+   "name": "AGB DIAPHRAGM, 12DTS-173X212,8-1,95",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 C0",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-1,8",
+   "applicable": "-",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 C1",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-2:10",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2307 C2",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-2/40",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2310 92",
+   "qty": "01",
+   "name": "AGB SHAFT SNAP-RING, 182-1,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2307 C3",
+   "qty": "02",
+   "name": "DISC LINING, 24DTS-155X214-2,22",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2307 C5",
+   "qty": "01",
+   "name": "AGB EXTERNAL DISC, H0DTS-148,4X197-3,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2304 54",
+   "qty": "01",
+   "name": "AGB DIAPHRAGM, 200X210-1,15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2310 A5",
+   "qty": "01",
+   "name": "AGB BLOCKING RINGS SET, 207,9X213,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2322 20",
+   "qty": "01",
+   "name": "AGB KEY, 7X8-12,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "2301 A9",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX CYLINDER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2319 06",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2310 A7",
+   "qty": "01",
+   "name": "AGB BLOCKING RINGS SET, 218,2 X 230,2 EP*",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "BRAKES 'C' AND 'D' BVA",
+ "refdoc": "D2F223F65A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJCUkFLRVMgJ0MnIEFORCAnRCcgQlZBIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIzRjY1QXx8cmVmZG9jPT1EMkYyMjNGNjVBfHxzdWJHcnBOYW1lPT1CUkFLRVMgJ0MnIEFORCAnRCcgQlZBfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F223F65A_00017474.jpg"
+}

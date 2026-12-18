@@ -1,0 +1,40 @@
+{
+ "info": {
+  "Code": "D2F222A32A",
+  "Name": "MANUAL GEARBOX",
+  "Date": "23.07.2011",
+  "Application": "BVM ML6 CL"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/86/00083286.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2223 QA",
+   "qty": "01",
+   "name": "EXCHANGE MEC GEARBOX, Position (MBK2), CP (17X71)",
+   "applicable": "REAR AXLE HYPOID GEARSET 17 X 71 And Until OPR 10737 And Age >= 2",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2222 YW",
+   "qty": "01",
+   "name": "NEW MEC GEARBOX, Position (MB17), CP (17X71)",
+   "applicable": "REAR AXLE HYPOID GEARSET 17 X 71 And Since OPR 12119 Except STEEL SUBFRAME WITH FRAME",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "2232 55",
+   "qty": "01",
+   "name": "EXCHANGE MEC GEARBOX, Position (MBA7), CP (17X71)",
+   "applicable": "REAR AXLE HYPOID GEARSET 17 X 71 And Since OPR 12119 Except STEEL SUBFRAME WITH FRAME And Age >= 2",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "MANUAL GEARBOX",
+ "refdoc": "D2F222A32A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJNQU5VQUwgR0VBUkJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkEzMkEiLCJEMkYyMjJBMzNBfHxyZWZkb2M9PUQyRjIyMkEzMkF8fHN1YkdycE5hbWU9PU1BTlVBTCBHRUFSQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222A32A_00083286.jpg"
+}

@@ -1,0 +1,57 @@
+{
+ "info": {
+  "Code": "D2F222G15B",
+  "Name": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4 And Since OPR 11354",
+  "Notes": "A) FITTING 12 BLADE WATER/OIL COOLER(AUTO BOX ID TS40)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/15/00066115.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2275 54",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX OIL-WATER DISTR, 12 LAMES, SEE A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2271 09",
+   "qty": "01",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 20X28 EP1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2275 64",
+   "qty": "01",
+   "name": "HOLLOW SCREW, 20 X 150 - 64,525, SEE A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2275 52",
+   "qty": "01",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 23,6X30-4,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2275 53",
+   "qty": "01",
+   "name": "AUT GR-BX OIL-WATER DIST GASKT, 67X72,5-3,6",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
+ "refdoc": "D2F222G15B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJPSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxN3x8cmVmZG9jcz09RDJGMjIyRzE1Qnx8cmVmZG9jPT1EMkYyMjJHMTVCfHxzdWJHcnBOYW1lPT1PSUwgUkFESUFUT1IgLSBFWENIQU5HRVIgRk9SIEFVVCBHRUFSQk9YfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222G15B_00066115.jpg"
+}

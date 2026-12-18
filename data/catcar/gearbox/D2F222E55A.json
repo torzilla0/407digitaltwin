@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F222E55A",
+  "Name": "GEARBOX HOUSING AND FIXING",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/45/00017445.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2206 W9",
+   "qty": "01",
+   "name": "AGB/FRONT-AXLE HOUSING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2225 05",
+   "qty": "04",
+   "name": "CENTRING BUSH, 8,5X11-16,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2225 20",
+   "qty": "04",
+   "name": "CENTRING BUSH, 7,4 X 9 - 8,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2208 54",
+   "qty": "01",
+   "name": "AGB CX PLUG, 10X100-13",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2219 17",
+   "qty": "01",
+   "name": "AGB PLUG SEAL, 10X16-1,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2213 29",
+   "qty": "01",
+   "name": "OIL DEFLECTOR FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2210 52",
+   "qty": "03",
+   "name": "AGB SCREW-TAP SCREW, DIAM 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2208 44",
+   "qty": "01",
+   "name": "AGB PLUG, 16X150-12, Replaced by 2208 55",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "0164 30",
+   "qty": "01",
+   "name": "PLUG SEAL, DIAM 16X22-2, WITHOUT ASBESTOS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "2219 16",
+   "qty": "02",
+   "name": "AGB CONVERTER HSG GASKT, 10X14-4,8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "2213 35",
+   "qty": "01",
+   "name": "AGB OIL-LEVEL OUTFALL, M16X150 - 48 MM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "2219 22",
+   "qty": "01",
+   "name": "AGB PLUG SEAL, 16X24, Replaced by 0164 88",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "2208 44",
+   "qty": "01",
+   "name": "AGB PLUG, 16X150-12, Replaced by 2208 55",
+   "applicable": "-",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "2268 25",
+   "qty": "01",
+   "name": "AGB SNIFTING-VALVE, ASS",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "GEARBOX HOUSING AND FIXING",
+ "refdoc": "D2F222E55A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJHRUFSQk9YIEhPVVNJTkcgQU5EIEZJWElORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkU1NUEiLCJEMkYyMjJFNzBCfHxyZWZkb2M9PUQyRjIyMkU1NUF8fHN1YkdycE5hbWU9PUdFQVJCT1ggSE9VU0lORyBBTkQgRklYSU5HfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222E55A_00017445.jpg"
+}

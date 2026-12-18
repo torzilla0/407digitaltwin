@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F222E40C",
+  "Name": "CONVERTER HOUSING",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/31/00078631.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2208 49",
+   "qty": "01",
+   "name": "AGB PLUG, M18 X 150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2209 46",
+   "qty": "01",
+   "name": "PLUG SEAL, 15,41 X 2,21",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2213 39",
+   "qty": "01",
+   "name": "AGB OIL-LEVEL OUTFALL, M20X150-LG76S/S TETE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2208 48",
+   "qty": "01",
+   "name": "CASING PLUG AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2219 23",
+   "qty": "01",
+   "name": "AGB PLUG SEAL, 20 X 27 - 2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2209 45",
+   "qty": "01",
+   "name": "AGB PLUG SEAL, 6,07 X 9,63 - 1,78",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 G8",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, 10X150-55",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6925 J6",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 8X125-70, Replaced by 6925 R5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6923 E7",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 10X150-40, Replaced by 6922 G7",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6923 81",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, M10 X 150 - 75",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "0131 16",
+   "qty": "02",
+   "name": "PIN, DIAM 16X16",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox",
+ "title": "CONVERTER HOUSING",
+ "refdoc": "D2F222E40C",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IiwiODAiOiJDT05WRVJURVIgSE9VU0lORyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTd8fHJlZmRvY3M9PUQyRjIyMkU0MEN8fHJlZmRvYz09RDJGMjIyRTQwQ3x8c3ViR3JwTmFtZT09Q09OVkVSVEVSIEhPVVNJTkd8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/gearbox/D2F222E40C_00078631.jpg"
+}
