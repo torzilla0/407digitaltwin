@@ -7,7 +7,9 @@ Açınca kaputun önünde duruyormuş gibi motora bakarsın. Parmağınla etraf�
 dokunursun: o parça öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orijinal PSA parça numarası,
 ölçüsü, güven etiketi ve parçanın katalog çizimi görünür.
 
-**Canlı sayfa:** https://torzilla0.github.io/407digitaltwin/ (GitHub Pages açıldıktan sonra)
+**Canlı sayfa:** https://torzilla0.github.io/407digitaltwin/
+
+Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md)
 
 ## Neler var (v2)
 
@@ -70,11 +72,8 @@ Araç çerçevesi: orijin zeminde ön aks ortası; motor krank ekseni zeminden ~
 
 ## Sırada
 
-- Soğutma: radyatör, termostat, hortumlar, fan
-- Yağlama: yağ pompası, filtre gövdesi, eşanjör
-- Şanzıman (ZF 4HP20) ve aktarma
-- Aksesuar kayışı: alternatör, klima kompresörü, direksiyon pompası
-- 407 gövdesi (tek GLB) ve kaput önü görünümü
+Ayrıntılı liste: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md). Kısaca: motor bölmesi fotoğraflarıyla
+konum doğrulama, soğutma/yağlama/şanzıman, araç gövdesi, OBDKayit verisini atlasa bağlama.
 
 ## Kaynaklar
 
