@@ -1,0 +1,357 @@
+[
+ {
+  "t": "Model",
+  "d": "",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l="
+ },
+ {
+  "t": "407",
+  "d": "st==20||sts=={\"10\":\"Model\",\"20\":\"407\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTIwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3In18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDA%3D"
+ },
+ {
+  "t": "Body: 4 DOOR SALOON / Engine: 2.0 HDi 138 particle emission filter",
+  "d": "st==40||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTQwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDA%3D"
+ },
+ {
+  "t": "matching of fuses",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"matching of fuses\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0701",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Im1hdGNoaW5nIG9mIGZ1c2VzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDcwMQ%3D%3D"
+ },
+ {
+  "t": "sockets / terminals / connectors",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"sockets \\/ terminals \\/ connectors\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0703",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNvY2tldHMgXC8gdGVybWluYWxzIFwvIGNvbm5lY3RvcnMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzAz"
+ },
+ {
+  "t": "splices",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"splices\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0704",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNwbGljZXMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzA0"
+ },
+ {
+  "t": "interconnections",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"interconnections\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0705",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImludGVyY29ubmVjdGlvbnMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzA1"
+ },
+ {
+  "t": "installations",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"installations\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0706",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Imluc3RhbGxhdGlvbnMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzA2"
+ },
+ {
+  "t": "units / connector boards / kits",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"units \\/ connector boards \\/ kits\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0942",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InVuaXRzIFwvIGNvbm5lY3RvciBib2FyZHMgXC8ga2l0cyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA5NDI%3D"
+ },
+ {
+  "t": "miscellaneaous",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"miscellaneaous\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0946",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Im1pc2NlbGxhbmVhb3VzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDk0Ng%3D%3D"
+ },
+ {
+  "t": "starting",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"starting\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0302",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InN0YXJ0aW5nIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMwMg%3D%3D"
+ },
+ {
+  "t": "current generation",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"current generation\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0303",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImN1cnJlbnQgZ2VuZXJhdGlvbiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDM%3D"
+ },
+ {
+  "t": "pre-heating",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"pre-heating\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0304",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InByZS1oZWF0aW5nIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMwNA%3D%3D"
+ },
+ {
+  "t": "battery",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"battery\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0305",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImJhdHRlcnkifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzA1"
+ },
+ {
+  "t": "traction battery",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"traction battery\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0766",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InRyYWN0aW9uIGJhdHRlcnkifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzY2"
+ },
+ {
+  "t": "connections",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"connections\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0307",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbm5lY3Rpb25zIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMwNw%3D%3D"
+ },
+ {
+  "t": "front harnesses",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"front harnesses\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0308",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImZyb250IGhhcm5lc3NlcyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDg%3D"
+ },
+ {
+  "t": "central harnesses",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"central harnesses\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0309",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNlbnRyYWwgaGFybmVzc2VzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMwOQ%3D%3D"
+ },
+ {
+  "t": "rear harnesses",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"rear harnesses\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0310",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InJlYXIgaGFybmVzc2VzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMxMA%3D%3D"
+ },
+ {
+  "t": "12V / high voltage cable",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"12V \\/ high voltage cable\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0767",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6IjEyViBcLyBoaWdoIHZvbHRhZ2UgY2FibGUifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzY3"
+ },
+ {
+  "t": "interior lighting",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"interior lighting\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0202",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImludGVyaW9yIGxpZ2h0aW5nIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDIwMg%3D%3D"
+ },
+ {
+  "t": "exterior lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"exterior lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0203",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImV4dGVyaW9yIGxhbXBzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDIwMw%3D%3D"
+ },
+ {
+  "t": "signalling",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"signalling\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0314",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNpZ25hbGxpbmcifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzE0"
+ },
+ {
+  "t": "controls under the steering wheel",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"controls under the steering wheel\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0051",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbnRyb2xzIHVuZGVyIHRoZSBzdGVlcmluZyB3aGVlbCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAwNTE%3D"
+ },
+ {
+  "t": "instrument panel",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"instrument panel\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0213",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Imluc3RydW1lbnQgcGFuZWwifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMjEz"
+ },
+ {
+  "t": "power train messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"power train messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0954",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InBvd2VyIHRyYWluIG1lc3NhZ2VzLCBzb3VuZHMgYW5kIHdhcm5pbmcgbGFtcHMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTU0"
+ },
+ {
+  "t": "lighting-signalling messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"lighting-signalling messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0955",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImxpZ2h0aW5nLXNpZ25hbGxpbmcgbWVzc2FnZXMsIHNvdW5kcyBhbmQgd2FybmluZyBsYW1wcyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA5NTU%3D"
+ },
+ {
+  "t": "driver information messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"driver information messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0503",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRyaXZlciBpbmZvcm1hdGlvbiBtZXNzYWdlcywgc291bmRzIGFuZCB3YXJuaW5nIGxhbXBzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDUwMw%3D%3D"
+ },
+ {
+  "t": "wash/wipe messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"wash\\/wipe messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0956",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Indhc2hcL3dpcGUgbWVzc2FnZXMsIHNvdW5kcyBhbmQgd2FybmluZyBsYW1wcyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA5NTY%3D"
+ },
+ {
+  "t": "doors and protections messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"doors and protections messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0957",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRvb3JzIGFuZCBwcm90ZWN0aW9ucyBtZXNzYWdlcywgc291bmRzIGFuZCB3YXJuaW5nIGxhbXBzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDk1Nw%3D%3D"
+ },
+ {
+  "t": "instruments and controls messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"instruments and controls messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0958",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Imluc3RydW1lbnRzIGFuZCBjb250cm9scyBtZXNzYWdlcywgc291bmRzIGFuZCB3YXJuaW5nIGxhbXBzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDk1OA%3D%3D"
+ },
+ {
+  "t": "driving assistance messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"driving assistance messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0959",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRyaXZpbmcgYXNzaXN0YW5jZSBtZXNzYWdlcywgc291bmRzIGFuZCB3YXJuaW5nIGxhbXBzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDk1OQ%3D%3D"
+ },
+ {
+  "t": "comfort and convenience messages, sounds and warning lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"comfort and convenience messages, sounds and warning lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0960",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbWZvcnQgYW5kIGNvbnZlbmllbmNlIG1lc3NhZ2VzLCBzb3VuZHMgYW5kIHdhcm5pbmcgbGFtcHMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTYw"
+ },
+ {
+  "t": "accessory messages, sounds and indicator lamps",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"accessory messages, sounds and indicator lamps\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0961",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImFjY2Vzc29yeSBtZXNzYWdlcywgc291bmRzIGFuZCBpbmRpY2F0b3IgbGFtcHMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTYx"
+ },
+ {
+  "t": "display systems",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"display systems\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0319",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRpc3BsYXkgc3lzdGVtcyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMTk%3D"
+ },
+ {
+  "t": "wash",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"wash\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0321",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Indhc2gifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzIx"
+ },
+ {
+  "t": "wipe",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"wipe\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0322",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6IndpcGUifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzIy"
+ },
+ {
+  "t": "controls under the steering wheel",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"controls under the steering wheel\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0051",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbnRyb2xzIHVuZGVyIHRoZSBzdGVlcmluZyB3aGVlbCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAwNTE%3D"
+ },
+ {
+  "t": "immobiliser",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"immobiliser\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0324",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImltbW9iaWxpc2VyIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMyNA%3D%3D"
+ },
+ {
+  "t": "alarm",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"alarm\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0311",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImFsYXJtIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMxMQ%3D%3D"
+ },
+ {
+  "t": "locking / unlocking",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"locking \\/ unlocking\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0325",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImxvY2tpbmcgXC8gdW5sb2NraW5nIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMyNQ%3D%3D"
+ },
+ {
+  "t": "the side sliding door",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"the side sliding door\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0857",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InRoZSBzaWRlIHNsaWRpbmcgZG9vciJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA4NTc%3D"
+ },
+ {
+  "t": "electric windows",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"electric windows\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0329",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImVsZWN0cmljIHdpbmRvd3MifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzI5"
+ },
+ {
+  "t": "Motorised boot",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"Motorised boot\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0858",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Ik1vdG9yaXNlZCBib290In18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDg1OA%3D%3D"
+ },
+ {
+  "t": "seat belts",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"seat belts\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0952",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNlYXQgYmVsdHMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTUy"
+ },
+ {
+  "t": "airbags",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"airbags\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0953",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImFpcmJhZ3MifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTUz"
+ },
+ {
+  "t": "pedestrian impact",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"pedestrian impact\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0327",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InBlZGVzdHJpYW4gaW1wYWN0In18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMyNw%3D%3D"
+ },
+ {
+  "t": "roof / screen",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"roof \\/ screen\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0328",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InJvb2YgXC8gc2NyZWVuIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMyOA%3D%3D"
+ },
+ {
+  "t": "rear view mirrors",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"rear view mirrors\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0331",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InJlYXIgdmlldyBtaXJyb3JzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMzMQ%3D%3D"
+ },
+ {
+  "t": "steering column",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"steering column\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0035",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InN0ZWVyaW5nIGNvbHVtbiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAwMzU%3D"
+ },
+ {
+  "t": "seats",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"seats\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0333",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNlYXRzIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMzMw%3D%3D"
+ },
+ {
+  "t": "driving position memorisation",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"driving position memorisation\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0877",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRyaXZpbmcgcG9zaXRpb24gbWVtb3Jpc2F0aW9uIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDg3Nw%3D%3D"
+ },
+ {
+  "t": "controls under the steering wheel",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"controls under the steering wheel\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0051",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbnRyb2xzIHVuZGVyIHRoZSBzdGVlcmluZyB3aGVlbCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAwNTE%3D"
+ },
+ {
+  "t": "parking assistance",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"parking assistance\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0951",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InBhcmtpbmcgYXNzaXN0YW5jZSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA5NTE%3D"
+ },
+ {
+  "t": "lane departure warning system",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"lane departure warning system\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0336",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImxhbmUgZGVwYXJ0dXJlIHdhcm5pbmcgc3lzdGVtIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMzNg%3D%3D"
+ },
+ {
+  "t": "suspension",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"suspension\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0337",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InN1c3BlbnNpb24ifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzM3"
+ },
+ {
+  "t": "under inflation detection",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"under inflation detection\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0338",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InVuZGVyIGluZmxhdGlvbiBkZXRlY3Rpb24ifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzM4"
+ },
+ {
+  "t": "power steering",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"power steering\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0339",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InBvd2VyIHN0ZWVyaW5nIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMzOQ%3D%3D"
+ },
+ {
+  "t": "ABS/ASR/ESP",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"ABS\\/ASR\\/ESP\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0340",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6IkFCU1wvQVNSXC9FU1AifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzQw"
+ },
+ {
+  "t": "parking brake",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"parking brake\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0351",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InBhcmtpbmcgYnJha2UifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzUx"
+ },
+ {
+  "t": "blind spot monitoring",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"blind spot monitoring\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0341",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImJsaW5kIHNwb3QgbW9uaXRvcmluZyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDE%3D"
+ },
+ {
+  "t": "mobile boot deflector",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"mobile boot deflector\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0343",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6Im1vYmlsZSBib290IGRlZmxlY3RvciJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDM%3D"
+ },
+ {
+  "t": "cruise control / speed limiter",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"cruise control \\/ speed limiter\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0344",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNydWlzZSBjb250cm9sIFwvIHNwZWVkIGxpbWl0ZXIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwMzQ0"
+ },
+ {
+  "t": "brake servo",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"brake servo\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0044",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImJyYWtlIHNlcnZvIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDA0NA%3D%3D"
+ },
+ {
+  "t": "distance alert",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"distance alert\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0345",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImRpc3RhbmNlIGFsZXJ0In18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDM0NQ%3D%3D"
+ },
+ {
+  "t": "heating / air conditioning",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"heating \\/ air conditioning\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0347",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgXC8gYWlyIGNvbmRpdGlvbmluZyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDc%3D"
+ },
+ {
+  "t": "additional heating",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"additional heating\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0348",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImFkZGl0aW9uYWwgaGVhdGluZyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDg%3D"
+ },
+ {
+  "t": "heating equipment",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"heating equipment\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0349",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgZXF1aXBtZW50In18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDM0OQ%3D%3D"
+ },
+ {
+  "t": "audio / navigation / telematics / telephone / multimedia",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"audio \\/ navigation \\/ telematics \\/ telephone \\/ multimedia\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0350",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImF1ZGlvIFwvIG5hdmlnYXRpb24gXC8gdGVsZW1hdGljcyBcLyB0ZWxlcGhvbmUgXC8gbXVsdGltZWRpYSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNTA%3D"
+ },
+ {
+  "t": "controls under the steering wheel",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"controls under the steering wheel\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0051",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNvbnRyb2xzIHVuZGVyIHRoZSBzdGVlcmluZyB3aGVlbCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAwNTE%3D"
+ },
+ {
+  "t": "sockets / terminals / connectors",
+  "d": "st==70||sts=={\"10\":\"Model\",\"20\":\"407\",\"40\":\"Body: 4 DOOR SALOON \\/ Engine: 2.0 HDi 138 particle emission filter\",\"50\":\"electrical components\",\"70\":\"sockets \\/ terminals \\/ connectors\"}||code==1PD2||body==B0DA4||engine==B0F9Q||cat_id==FCT0300||subGrp_id==FCT0703",
+  "h": "http://www.catcar.info/peugeot/?lang=en&l=c3Q9PTcwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InNvY2tldHMgXC8gdGVybWluYWxzIFwvIGNvbm5lY3RvcnMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwNzAz"
+ }
+]

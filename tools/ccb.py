@@ -9,7 +9,10 @@ os.makedirs(DL, exist_ok=True)
 if sys.argv[1].startswith('@'):  # @sayfa:indeks -> önceki sayfanın linki
     import json
     pn, ix = sys.argv[1][1:].split(':')
-    sys.argv[1] = json.load(open(f'{DL}/{pn}.links.json'))[int(ix)]['h']
+    _lp = f'{DL}/{pn}.links.json'
+    if not os.path.exists(_lp):
+        _lp = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'docs' / 'catcar_linkler' / f'{pn}.links.json')
+    sys.argv[1] = json.load(open(_lp))[int(ix)]['h']
 url = html.unescape(sys.argv[1]).replace('http://', 'https://', 1)
 name = sys.argv[2]
 

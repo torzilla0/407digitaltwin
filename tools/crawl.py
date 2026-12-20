@@ -26,7 +26,10 @@ def https(u):
 def slug(t):
     return re.sub(r'[^a-z0-9]+', '_', t.lower()).strip('_')
 
-mech = json.load(open(f'{DL}/{LINKS}.links.json'))
+_lp = f'{DL}/{LINKS}.links.json'
+if not os.path.exists(_lp):   # repoda saklanan gezinme linkleri
+    _lp = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'docs' / 'catcar_linkler' / f'{LINKS}.links.json')
+mech = json.load(open(_lp))
 index = json.load(open(f'{OUT}/index.json')) if os.path.exists(f'{OUT}/index.json') else {}
 
 EXTRACT = r"""() => {

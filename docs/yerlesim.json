@@ -1,0 +1,1314 @@
+[
+ {
+  "id": "blok",
+  "ad": "Silindir bloğu",
+  "sistem": "govde",
+  "guven": "Y",
+  "min": [
+   -0.215,
+   -0.107,
+   -0.167
+  ],
+  "max": [
+   0.229,
+   0.235,
+   0.167
+  ]
+ },
+ {
+  "id": "kepler",
+  "ad": "Ana yatak kepleri (5)",
+  "sistem": "govde",
+  "guven": "T",
+  "min": [
+   -0.198,
+   -0.043,
+   -0.061
+  ],
+  "max": [
+   0.198,
+   0.001,
+   0.061
+  ]
+ },
+ {
+  "id": "karter",
+  "ad": "Yağ karteri",
+  "sistem": "govde",
+  "guven": "T",
+  "min": [
+   -0.22,
+   -0.231,
+   -0.135
+  ],
+  "max": [
+   0.22,
+   -0.073,
+   0.135
+  ]
+ },
+ {
+  "id": "kafa",
+  "ad": "Silindir kapağı",
+  "sistem": "govde",
+  "guven": "D",
+  "min": [
+   -0.215,
+   0.237,
+   -0.124
+  ],
+  "max": [
+   0.215,
+   0.401,
+   0.112
+  ]
+ },
+ {
+  "id": "conta",
+  "ad": "Silindir kapağı contası",
+  "sistem": "govde",
+  "guven": "D",
+  "min": [
+   -0.215,
+   0.235,
+   -0.106
+  ],
+  "max": [
+   0.215,
+   0.237,
+   0.106
+  ]
+ },
+ {
+  "id": "kamyatagi",
+  "ad": "Eksantrik yatak gövdesi",
+  "sistem": "govde",
+  "guven": "T",
+  "min": [
+   -0.217,
+   0.371,
+   -0.098
+  ],
+  "max": [
+   0.215,
+   0.405,
+   0.098
+  ]
+ },
+ {
+  "id": "kapak",
+  "ad": "Üst kapak (emme odası dahil)",
+  "sistem": "govde",
+  "guven": "T",
+  "min": [
+   -0.209,
+   0.401,
+   -0.096
+  ],
+  "max": [
+   0.263,
+   0.496,
+   0.219
+  ]
+ },
+ {
+  "id": "motorkapagi",
+  "ad": "Motor üst koruma kapağı",
+  "sistem": "govde",
+  "guven": "T",
+  "min": [
+   -0.212,
+   0.472,
+   -0.127
+  ],
+  "max": [
+   0.237,
+   0.529,
+   0.162
+  ]
+ },
+ {
+  "id": "krank",
+  "ad": "Krank mili",
+  "sistem": "krank",
+  "guven": "Y",
+  "min": [
+   -0.3,
+   -0.098,
+   -0.091
+  ],
+  "max": [
+   0.233,
+   0.098,
+   0.091
+  ]
+ },
+ {
+  "id": "pistonlar",
+  "ad": "Pistonlar (4)",
+  "sistem": "krank",
+  "guven": "Y",
+  "min": [
+   -0.182,
+   0.07,
+   -0.042
+  ],
+  "max": [
+   0.182,
+   0.232,
+   0.042
+  ]
+ },
+ {
+  "id": "segmanlar",
+  "ad": "Segmanlar (3 × 4)",
+  "sistem": "krank",
+  "guven": "D",
+  "min": [
+   -0.182,
+   0.124,
+   -0.042
+  ],
+  "max": [
+   0.182,
+   0.223,
+   0.042
+  ]
+ },
+ {
+  "id": "biyeller",
+  "ad": "Biyeller (4)",
+  "sistem": "krank",
+  "guven": "D",
+  "min": [
+   -0.152,
+   -0.094,
+   -0.067
+  ],
+  "max": [
+   0.152,
+   0.213,
+   0.067
+  ]
+ },
+ {
+  "id": "krankdisli",
+  "ad": "Krank triger dişlisi (21 diş)",
+  "sistem": "krank",
+  "guven": "D",
+  "min": [
+   -0.25,
+   -0.04,
+   -0.04
+  ],
+  "max": [
+   -0.222,
+   0.04,
+   0.04
+  ]
+ },
+ {
+  "id": "hedef",
+  "ad": "Krank göbeği / devir sensörü hedefi",
+  "sistem": "krank",
+  "guven": "D",
+  "min": [
+   -0.262,
+   -0.064,
+   -0.064
+  ],
+  "max": [
+   -0.253,
+   0.064,
+   0.064
+  ]
+ },
+ {
+  "id": "kasnak",
+  "ad": "Krank kasnağı (titreşim sönümleyici)",
+  "sistem": "krank",
+  "guven": "T",
+  "min": [
+   -0.309,
+   -0.092,
+   -0.092
+  ],
+  "max": [
+   -0.229,
+   0.092,
+   0.092
+  ]
+ },
+ {
+  "id": "flexplate",
+  "ad": "Tahrik plakası (otomatik şanzıman)",
+  "sistem": "krank",
+  "guven": "Y",
+  "min": [
+   0.232,
+   -0.187,
+   -0.187
+  ],
+  "max": [
+   0.243,
+   0.187,
+   0.187
+  ]
+ },
+ {
+  "id": "kamlar",
+  "ad": "Eksantrik milleri (emme + egzoz)",
+  "sistem": "supap",
+  "guven": "T",
+  "min": [
+   -0.25,
+   0.345,
+   -0.059
+  ],
+  "max": [
+   0.205,
+   0.4,
+   0.06
+  ]
+ },
+ {
+  "id": "emmesupap",
+  "ad": "Emme supapları (8)",
+  "sistem": "supap",
+  "guven": "D",
+  "min": [
+   -0.171,
+   0.237,
+   -0.0
+  ],
+  "max": [
+   0.171,
+   0.343,
+   0.029
+  ]
+ },
+ {
+  "id": "egzozsupap",
+  "ad": "Egzoz supapları (8)",
+  "sistem": "supap",
+  "guven": "D",
+  "min": [
+   -0.169,
+   0.232,
+   -0.027
+  ],
+  "max": [
+   0.169,
+   0.343,
+   -0.002
+  ]
+ },
+ {
+  "id": "yaylar",
+  "ad": "Supap yayları ve tablaları (16)",
+  "sistem": "supap",
+  "guven": "D",
+  "min": [
+   -0.167,
+   0.298,
+   -0.026
+  ],
+  "max": [
+   0.167,
+   0.344,
+   0.026
+  ]
+ },
+ {
+  "id": "kulbutor",
+  "ad": "Makaralı parmak külbütörler (16)",
+  "sistem": "supap",
+  "guven": "D",
+  "min": [
+   -0.161,
+   0.334,
+   -0.055
+  ],
+  "max": [
+   0.161,
+   0.355,
+   0.055
+  ]
+ },
+ {
+  "id": "itici",
+  "ad": "Hidrolik boşluk ayarlayıcılar (16)",
+  "sistem": "supap",
+  "guven": "D",
+  "min": [
+   -0.162,
+   0.311,
+   -0.061
+  ],
+  "max": [
+   0.162,
+   0.344,
+   0.061
+  ]
+ },
+ {
+  "id": "kamzincir",
+  "ad": "Eksantrikler arası zincir",
+  "sistem": "supap",
+  "guven": "T",
+  "min": [
+   -0.199,
+   0.346,
+   -0.058
+  ],
+  "max": [
+   -0.191,
+   0.403,
+   0.058
+  ]
+ },
+ {
+  "id": "kayis",
+  "ad": "Triger kayışı (116 diş)",
+  "sistem": "triger",
+  "guven": "D",
+  "min": [
+   -0.249,
+   -0.035,
+   -0.139
+  ],
+  "max": [
+   -0.223,
+   0.439,
+   0.187
+  ]
+ },
+ {
+  "id": "kamdisli",
+  "ad": "Eksantrik dişlisi (42 diş)",
+  "sistem": "triger",
+  "guven": "D",
+  "min": [
+   -0.25,
+   0.299,
+   -0.105
+  ],
+  "max": [
+   -0.222,
+   0.446,
+   0.041
+  ]
+ },
+ {
+  "id": "gergi",
+  "ad": "Gergi makarası",
+  "sistem": "triger",
+  "guven": "D",
+  "min": [
+   -0.25,
+   0.279,
+   0.033
+  ],
+  "max": [
+   -0.217,
+   0.361,
+   0.111
+  ]
+ },
+ {
+  "id": "avara",
+  "ad": "Avara makarası",
+  "sistem": "triger",
+  "guven": "D",
+  "min": [
+   -0.25,
+   0.199,
+   -0.145
+  ],
+  "max": [
+   -0.222,
+   0.277,
+   -0.067
+  ]
+ },
+ {
+  "id": "pompadisli",
+  "ad": "Yakıt pompası dişlisi",
+  "sistem": "triger",
+  "guven": "T",
+  "min": [
+   -0.25,
+   0.126,
+   0.108
+  ],
+  "max": [
+   -0.222,
+   0.21,
+   0.192
+  ]
+ },
+ {
+  "id": "kapaklar",
+  "ad": "Triger kapakları (üst, alt, arka)",
+  "sistem": "triger",
+  "guven": "Y",
+  "min": [
+   -0.266,
+   -0.054,
+   -0.158
+  ],
+  "max": [
+   -0.217,
+   0.458,
+   0.205
+  ]
+ },
+ {
+  "id": "supompasi",
+  "ad": "Su pompası",
+  "sistem": "sogutma",
+  "guven": "D",
+  "min": [
+   -0.25,
+   0.055,
+   -0.135
+  ],
+  "max": [
+   -0.207,
+   0.145,
+   -0.045
+  ]
+ },
+ {
+  "id": "turbo",
+  "ad": "Turbo (Garrett GT1749V, değişken geometrili)",
+  "sistem": "hava",
+  "guven": "T",
+  "min": [
+   -0.03,
+   0.1,
+   -0.337
+  ],
+  "max": [
+   0.178,
+   0.253,
+   -0.171
+  ]
+ },
+ {
+  "id": "turboyag",
+  "ad": "Turbo yağ besleme ve dönüş boruları",
+  "sistem": "hava",
+  "guven": "T",
+  "min": [
+   0.059,
+   -0.034,
+   -0.252
+  ],
+  "max": [
+   0.126,
+   0.239,
+   -0.126
+  ]
+ },
+ {
+  "id": "havakutusu",
+  "ad": "Hava filtresi kutusu",
+  "sistem": "hava",
+  "guven": "Y",
+  "min": [
+   0.33,
+   0.126,
+   -0.14
+  ],
+  "max": [
+   0.71,
+   0.405,
+   0.547
+  ]
+ },
+ {
+  "id": "debimetre",
+  "ad": "Hava debimetresi (MAF)",
+  "sistem": "hava",
+  "guven": "D",
+  "min": [
+   0.24,
+   0.272,
+   -0.148
+  ],
+  "max": [
+   0.33,
+   0.37,
+   -0.072
+  ]
+ },
+ {
+  "id": "turbogiris",
+  "ad": "Turbo emiş hortumu",
+  "sistem": "hava",
+  "guven": "Y",
+  "min": [
+   0.166,
+   0.156,
+   -0.277
+  ],
+  "max": [
+   0.277,
+   0.342,
+   -0.095
+  ]
+ },
+ {
+  "id": "intercooler",
+  "ad": "Intercooler (hava-hava soğutucu)",
+  "sistem": "hava",
+  "guven": "Y",
+  "min": [
+   0.46,
+   -0.186,
+   0.498
+  ],
+  "max": [
+   0.66,
+   0.148,
+   0.582
+  ]
+ },
+ {
+  "id": "ichortum",
+  "ad": "Turbo basınç hortumları",
+  "sistem": "hava",
+  "guven": "T",
+  "min": [
+   0.088,
+   -0.3,
+   -0.274
+  ],
+  "max": [
+   0.487,
+   0.482,
+   0.565
+  ]
+ },
+ {
+  "id": "dozaj",
+  "ad": "Hava kelebeği (dozaj valfi)",
+  "sistem": "hava",
+  "guven": "T",
+  "min": [
+   0.203,
+   0.423,
+   0.215
+  ],
+  "max": [
+   0.295,
+   0.487,
+   0.265
+  ]
+ },
+ {
+  "id": "egzozman",
+  "ad": "Egzoz manifoldu",
+  "sistem": "egzoz",
+  "guven": "D",
+  "min": [
+   -0.199,
+   0.222,
+   -0.228
+  ],
+  "max": [
+   0.199,
+   0.333,
+   -0.116
+  ]
+ },
+ {
+  "id": "isikalkani",
+  "ad": "Manifold ısı kalkanı",
+  "sistem": "egzoz",
+  "guven": "T",
+  "min": [
+   -0.2,
+   0.237,
+   -0.228
+  ],
+  "max": [
+   0.2,
+   0.345,
+   -0.122
+  ]
+ },
+ {
+  "id": "oncat",
+  "ad": "Ön katalizör (turbo çıkışı)",
+  "sistem": "egzoz",
+  "guven": "T",
+  "min": [
+   -0.122,
+   -0.06,
+   -0.365
+  ],
+  "max": [
+   -0.013,
+   0.214,
+   -0.217
+  ]
+ },
+ {
+  "id": "fap",
+  "ad": "Katalizör + partikül filtresi (FAP)",
+  "sistem": "egzoz",
+  "guven": "Y",
+  "min": [
+   -0.112,
+   -0.282,
+   -1.12
+  ],
+  "max": [
+   0.052,
+   -0.031,
+   -0.304
+  ]
+ },
+ {
+  "id": "fapsensor",
+  "ad": "FAP fark basınç sensörü ve boruları",
+  "sistem": "egzoz",
+  "guven": "T",
+  "min": [
+   -0.054,
+   -0.153,
+   -1.081
+  ],
+  "max": [
+   0.192,
+   0.345,
+   -0.155
+  ]
+ },
+ {
+  "id": "arkaegzoz",
+  "ad": "Ara boru ve arka susturucu",
+  "sistem": "egzoz",
+  "guven": "T",
+  "min": [
+   -0.474,
+   -0.315,
+   -3.646
+  ],
+  "max": [
+   0.13,
+   -0.075,
+   -1.112
+  ]
+ },
+ {
+  "id": "egrvalf",
+  "ad": "EGR valfi",
+  "sistem": "egr",
+  "guven": "T",
+  "min": [
+   0.233,
+   0.343,
+   0.107
+  ],
+  "max": [
+   0.305,
+   0.454,
+   0.241
+  ]
+ },
+ {
+  "id": "egrsogutucu",
+  "ad": "EGR soğutucusu ve boruları",
+  "sistem": "egr",
+  "guven": "T",
+  "min": [
+   0.18,
+   0.294,
+   -0.151
+  ],
+  "max": [
+   0.303,
+   0.395,
+   0.122
+  ]
+ },
+ {
+  "id": "egrvakum",
+  "ad": "Vakum elektrovalfleri ve vakum deposu",
+  "sistem": "egr",
+  "guven": "T",
+  "min": [
+   -0.045,
+   -0.08,
+   -0.297
+  ],
+  "max": [
+   0.292,
+   0.411,
+   0.203
+  ]
+ },
+ {
+  "id": "ybpompa",
+  "ad": "Yüksek basınç pompası (Siemens)",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.222,
+   0.126,
+   0.108
+  ],
+  "max": [
+   -0.115,
+   0.23,
+   0.192
+  ]
+ },
+ {
+  "id": "rail",
+  "ad": "Common rail (yakıt rampası)",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.19,
+   0.334,
+   0.117
+  ],
+  "max": [
+   0.225,
+   0.362,
+   0.139
+  ]
+ },
+ {
+  "id": "enjektorler",
+  "ad": "Enjektörler (4)",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.15,
+   0.243,
+   -0.021
+  ],
+  "max": [
+   0.15,
+   0.48,
+   0.02
+  ]
+ },
+ {
+  "id": "ybborular",
+  "ad": "Yüksek basınç boruları",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.206,
+   0.211,
+   0.018
+  ],
+  "max": [
+   0.151,
+   0.481,
+   0.154
+  ]
+ },
+ {
+  "id": "donus",
+  "ad": "Enjektör dönüş hattı",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.273,
+   0.2,
+   -0.025
+  ],
+  "max": [
+   0.14,
+   0.485,
+   0.003
+  ]
+ },
+ {
+  "id": "yakitfiltre",
+  "ad": "Yakıt filtresi (su sensörlü)",
+  "sistem": "yakit",
+  "guven": "Y",
+  "min": [
+   -0.216,
+   0.195,
+   0.164
+  ],
+  "max": [
+   -0.124,
+   0.354,
+   0.29
+  ]
+ },
+ {
+  "id": "yakithatti",
+  "ad": "Yakıt gidiş-dönüş hatları ve yakıt soğutucu",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.173,
+   -0.312,
+   -2.052
+  ],
+  "max": [
+   0.17,
+   0.197,
+   0.244
+  ]
+ },
+ {
+  "id": "depo",
+  "ad": "Yakıt deposu ve FAP katkı deposu",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   -0.717,
+   -0.26,
+   -3.046
+  ],
+  "max": [
+   0.645,
+   0.299,
+   -2.04
+  ]
+ },
+ {
+  "id": "beyin",
+  "ad": "Motor beyni (enjeksiyon kontrol ünitesi)",
+  "sistem": "yakit",
+  "guven": "T",
+  "min": [
+   0.42,
+   0.38,
+   0.205
+  ],
+  "max": [
+   0.62,
+   0.498,
+   0.355
+  ]
+ },
+ {
+  "id": "radyator",
+  "ad": "Radyatör",
+  "sistem": "sogutma",
+  "guven": "Y",
+  "min": [
+   -0.369,
+   -0.22,
+   0.52
+  ],
+  "max": [
+   0.269,
+   0.18,
+   0.585
+  ]
+ },
+ {
+  "id": "fan",
+  "ad": "Elektrikli soğutma fanı",
+  "sistem": "sogutma",
+  "guven": "T",
+  "min": [
+   -0.252,
+   -0.222,
+   0.475
+  ],
+  "max": [
+   0.152,
+   0.182,
+   0.535
+  ]
+ },
+ {
+  "id": "genlesme",
+  "ad": "Genleşme (su) kabı",
+  "sistem": "sogutma",
+  "guven": "T",
+  "min": [
+   -0.485,
+   0.156,
+   0.19
+  ],
+  "max": [
+   -0.315,
+   0.415,
+   0.534
+  ]
+ },
+ {
+  "id": "sucikis",
+  "ad": "Su çıkış gövdesi ve termostat",
+  "sistem": "sogutma",
+  "guven": "T",
+  "min": [
+   0.215,
+   0.22,
+   -0.04
+  ],
+  "max": [
+   0.31,
+   0.31,
+   0.08
+  ]
+ },
+ {
+  "id": "hortumlar",
+  "ad": "Radyatör hortumları",
+  "sistem": "sogutma",
+  "guven": "T",
+  "min": [
+   -0.367,
+   -0.188,
+   0.066
+  ],
+  "max": [
+   0.342,
+   0.318,
+   0.528
+  ]
+ },
+ {
+  "id": "yagpompasi",
+  "ad": "Yağ pompası ve zinciri",
+  "sistem": "yag",
+  "guven": "T",
+  "min": [
+   -0.213,
+   -0.212,
+   -0.05
+  ],
+  "max": [
+   0.095,
+   0.023,
+   0.05
+  ]
+ },
+ {
+  "id": "yagfiltresi",
+  "ad": "Yağ filtresi gövdesi ve kartuşu",
+  "sistem": "yag",
+  "guven": "T",
+  "min": [
+   -0.147,
+   -0.01,
+   0.102
+  ],
+  "max": [
+   -0.038,
+   0.137,
+   0.2
+  ]
+ },
+ {
+  "id": "yagcubugu",
+  "ad": "Yağ çubuğu ve kılavuzu",
+  "sistem": "yag",
+  "guven": "Y",
+  "min": [
+   0.139,
+   -0.03,
+   0.135
+  ],
+  "max": [
+   0.171,
+   0.474,
+   0.155
+  ]
+ },
+ {
+  "id": "fiskiyeler",
+  "ad": "Piston yağ fıskiyeleri (4)",
+  "sistem": "yag",
+  "guven": "T",
+  "min": [
+   -0.146,
+   0.046,
+   -0.056
+  ],
+  "max": [
+   0.146,
+   0.084,
+   -0.021
+  ]
+ },
+ {
+  "id": "alternator",
+  "ad": "Alternatör (şarj dinamosu)",
+  "sistem": "aksesuar",
+  "guven": "T",
+  "min": [
+   -0.294,
+   0.042,
+   0.188
+  ],
+  "max": [
+   -0.14,
+   0.198,
+   0.352
+  ]
+ },
+ {
+  "id": "kompresor",
+  "ad": "Klima kompresörü",
+  "sistem": "aksesuar",
+  "guven": "T",
+  "min": [
+   -0.3,
+   -0.224,
+   0.146
+  ],
+  "max": [
+   -0.12,
+   -0.06,
+   0.294
+  ]
+ },
+ {
+  "id": "akskayis",
+  "ad": "Aksesuar (V) kayışı",
+  "sistem": "aksesuar",
+  "guven": "D",
+  "min": [
+   -0.293,
+   -0.208,
+   -0.075
+  ],
+  "max": [
+   -0.271,
+   0.168,
+   0.301
+  ]
+ },
+ {
+  "id": "akgergi",
+  "ad": "Aksesuar kayışı gergi makarası",
+  "sistem": "aksesuar",
+  "guven": "D",
+  "min": [
+   -0.294,
+   0.065,
+   0.051
+  ],
+  "max": [
+   -0.261,
+   0.179,
+   0.149
+  ]
+ },
+ {
+  "id": "mars",
+  "ad": "Marş motoru",
+  "sistem": "elektrik",
+  "guven": "T",
+  "min": [
+   0.225,
+   0.005,
+   -0.235
+  ],
+  "max": [
+   0.4,
+   0.134,
+   -0.145
+  ]
+ },
+ {
+  "id": "aku",
+  "ad": "Akü",
+  "sistem": "elektrik",
+  "guven": "Y",
+  "min": [
+   0.572,
+   0.165,
+   0.14
+  ],
+  "max": [
+   0.748,
+   0.385,
+   0.42
+  ]
+ },
+ {
+  "id": "kizdirma",
+  "ad": "Kızdırma bujileri (4) ve kontrol kutusu",
+  "sistem": "elektrik",
+  "guven": "D",
+  "min": [
+   -0.33,
+   0.243,
+   -0.117
+  ],
+  "max": [
+   0.146,
+   0.368,
+   0.093
+  ]
+ },
+ {
+  "id": "sanziman",
+  "ad": "Otomatik şanzıman (ZF 4HP20)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.227,
+   -0.21,
+   -0.255
+  ],
+  "max": [
+   0.6,
+   0.185,
+   0.185
+  ]
+ },
+ {
+  "id": "sanzimanbeyni",
+  "ad": "Şanzıman beyni (TCU)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.39,
+   0.167,
+   0.025
+  ],
+  "max": [
+   0.51,
+   0.197,
+   0.115
+  ]
+ },
+ {
+  "id": "sanzimansogutucu",
+  "ad": "Şanzıman yağ soğutucusu",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.365,
+   -0.083,
+   0.115
+  ],
+  "max": [
+   0.464,
+   0.08,
+   0.2
+  ]
+ },
+ {
+  "id": "akslar",
+  "ad": "Aks milleri (sol, sağ)",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   -0.73,
+   -0.159,
+   -0.22
+  ],
+  "max": [
+   0.86,
+   -0.035,
+   -0.1
+  ]
+ },
+ {
+  "id": "takozsag",
+  "ad": "Sağ motor takozu (hidrolik)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   -0.535,
+   0.398,
+   -0.035
+  ],
+  "max": [
+   -0.215,
+   0.501,
+   0.256
+  ]
+ },
+ {
+  "id": "takozsol",
+  "ad": "Sol takoz (şanzıman)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.54,
+   0.165,
+   -0.09
+  ],
+  "max": [
+   0.78,
+   0.25,
+   0.03
+  ]
+ },
+ {
+  "id": "torkkolu",
+  "ad": "Tork kolu (alt bağlantı)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.095,
+   -0.265,
+   -0.385
+  ],
+  "max": [
+   0.145,
+   -0.16,
+   -0.095
+  ]
+ },
+ {
+  "id": "kafacivata",
+  "ad": "Silindir kapağı cıvataları (10)",
+  "sistem": "civata",
+  "guven": "D",
+  "min": [
+   -0.198,
+   0.192,
+   -0.087
+  ],
+  "max": [
+   0.198,
+   0.327,
+   0.087
+  ]
+ },
+ {
+  "id": "kepcivata",
+  "ad": "Ana yatak cıvataları (10)",
+  "sistem": "civata",
+  "guven": "D",
+  "min": [
+   -0.198,
+   -0.051,
+   -0.057
+  ],
+  "max": [
+   0.198,
+   0.039,
+   0.057
+  ]
+ },
+ {
+  "id": "biyelcivata",
+  "ad": "Biyel cıvataları (8)",
+  "sistem": "civata",
+  "guven": "D",
+  "min": [
+   -0.148,
+   -0.08,
+   -0.06
+  ],
+  "max": [
+   0.148,
+   0.068,
+   0.06
+  ]
+ }
+]

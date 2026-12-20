@@ -1,5 +1,7 @@
 # Yapılanlar ve yapılacaklar
 
+> Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
+
 Son güncelleme: 18 Aralık 2026 · Sürüm: **v3.1** (82 parça, araç videosuyla düzeltildi)
 Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
 
