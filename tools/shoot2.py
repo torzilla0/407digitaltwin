@@ -72,6 +72,14 @@ try:
                 pg.click(f'#chips button[data-s="{sid}"]')
                 pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set({cam}); a.controls.target.set({tgt}); a.controls.update();}})()''')
                 snap(name)
+        for st in steps:
+            if st.startswith('part:'):   # part:<id>:<kam>:<hedef>:<ad>  — sadece o parça, düz gri arka plan
+                _, pid, cam, tgt, name = st.split(':')
+                pg.evaluate('document.querySelector("[data-close=info]")?.click()')
+                pg.evaluate(f'''(()=>{{const a={A}; for (const e of a.entries) e.obj.visible = (e.p.id === '{pid}');
+                  a.camera.position.set({cam}); a.controls.target.set({tgt}); a.controls.update();}})()''')
+                snap(name)
+                pg.evaluate(f'''(()=>{{const a={A}; a.applyLook();}})()''')
         if 'video' in steps:
             pg.evaluate('document.querySelector("[data-close=info]")?.click()')
             pg.click('#chips button[data-s=""]')

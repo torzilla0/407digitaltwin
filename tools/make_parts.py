@@ -144,7 +144,7 @@ part('supompasi', 'Su pompası', 'sogutma', 'D2F112A72A', ['01', '02'],
 # --- hava ve turbo ---
 part('turbo', 'Turbo (Garrett GT1749V, değişken geometrili)', 'hava', 'D2F003L16A', ['01', '08'],
      'Kompresör ve türbin gövdesi ölçüsü yayımlanmamış (temsili)', 'T',
-     'Değişken kanatçıklarını vakum kapsülü (08) ayarlar. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.',
+     'Değişken kanatçıklarını vakum kapsülü (08) ve ayar çubuğu ayarlar. Şekil katalog çiziminden detaylandırıldı (v3.3): kompresör ve türbin salyangozları, 4 saplamalı giriş, 3 kulaklı çıkış flanşı, üstte yağ girişi, altta 2 cıvatalı dönüş flanşı. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.',
      f'{EPC}, çizim D2F003L16A; Garrett numarası: winparts.co.uk, opisto.fr', (0, -0.05, -0.30))
 part('turboyag', 'Turbo yağ besleme ve dönüş boruları', 'hava', 'D2F003L16A', ['03', '04', '05'],
      '—', 'T', 'Turbo milini bloktan gelen motor yağı yağlar ve soğutur; yağ karterine geri döner.', '', (0, -0.05, -0.30))
@@ -365,7 +365,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3.2 · ön takım, tekerlek ve fren',
+    'surum': 'v3.3 · turbo detaylandırıldı',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

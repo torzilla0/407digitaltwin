@@ -677,18 +677,94 @@ const ICP = { x: 0.58, y: -0.02, z: 0.54 };      // intercooler merkezi (temsili
 const AB = { x: 0.52, y: 0.34, z: 0.0 };         // hava kutusu merkezi (temsili)
 const FLOOR = -0.22;                              // araç tabanı (motor çerçevesinde, temsili)
 
+// Salyangoz: (z, y) düzleminde büyüyen spiral boyunca dairesel kesit + teğet ağız. dir: +1 saat yönü tersi, -1 saat yönü.
+// tEnd: ağzın başladığı açı; Rc0→Rc1 merkez yarıçapı, rs0→rs1 kesit yarıçapı, L: teğet ağız boyu.
+function scrollGeo(Rc0, Rc1, rs0, rs1, tEnd, dir, L, sweep = 5.7, n = 72, m = 20) {
+  const P = [], idx = [];
+  const ring = (cz, cy, uz, uy, tz, ty, r) => {             // u: radyal, t: ilerleme yönü; kesit u-x düzleminde
+    for (let j = 0; j <= m; j++) { const f = j / m * TAU; P.push(Math.sin(f) * r, cy + uy * Math.cos(f) * r, cz + uz * Math.cos(f) * r); }
+  };
+  let k = 0;
+  for (let i = 0; i <= n; i++, k++) {
+    const q = i / n, t = tEnd - dir * sweep * (1 - q), Rc = Rc0 + (Rc1 - Rc0) * q, r = rs0 + (rs1 - rs0) * Math.pow(q, 0.8);
+    ring(Rc * Math.cos(t), Rc * Math.sin(t), Math.cos(t), Math.sin(t), 0, 0, r);
+  }
+  const vz = -dir * Math.sin(tEnd), vy = dir * Math.cos(tEnd), ez = Rc1 * Math.cos(tEnd), ey = Rc1 * Math.sin(tEnd);
+  for (let i = 1; i <= 6; i++, k++) {                        // teğet ağız (kesit yarıçapı sabit, yönü düzleşir)
+    const d = L * i / 6, cz = ez + vz * d, cy = ey + vy * d;
+    ring(cz, cy, Math.cos(tEnd), Math.sin(tEnd), 0, 0, rs1);   // kesit düzlemi teğete dik (radyal + x)
+  }
+  for (let i = 0; i < k - 1; i++) for (let j = 0; j < m; j++) {
+    const a = i * (m + 1) + j, b = a + m + 1;
+    idx.push(a, b, a + 1, b, b + 1, a + 1);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(idx); g.computeVertexNormals();
+  return { geo: g, mouth: [ez + vz * L, ey + vy * L], dirv: [vz, vy] };
+}
+function earsX(r, n, rEar, x0, x1, a0 = 0) {                  // yuvarlak flanş + cıvata kulakları (X eksenli)
+  const sh = new THREE.Shape(); const N = 72;
+  for (let i = 0; i <= N; i++) {
+    const a = i / N * TAU; let rr = r;
+    for (let k = 0; k < n; k++) { const da = Math.atan2(Math.sin(a - a0 - k * TAU / n), Math.cos(a - a0 - k * TAU / n)); rr = Math.max(rr, r + rEar * Math.max(0, 1 - Math.abs(da) / 0.45)); }
+    sh[i ? 'lineTo' : 'moveTo'](rr * Math.cos(a), rr * Math.sin(a));
+  }
+  const g = new THREE.ExtrudeGeometry(sh, { depth: x1 - x0, bevelEnabled: false, curveSegments: 4 });
+  g.rotateY(PI / 2); g.translate(x0, 0, 0);                  // şekil (z?,y) — rotateY sonrası (x,y) → (·, y, -x)
+  return g;
+}
+// GT1749V (Garrett 756047 / 753556). Katalog çizimi D2F003L16A'daki görünüme göre: kompresör salyangozu ve teğet çıkışı,
+// yatak gövdesi (üstte yağ girişi, altta 2 cıvatalı dönüş flanşı), türbin salyangozu + 4 saplamalı giriş flanşı,
+// 3 kulaklı çıkış flanşı, değişken kanat vakum kapsülü (A) ve ayar çubuğu. Ölçüler temsili; bağlantı noktaları önceki sürümle aynı.
 BUILD.turbo = ({ mat }) => {
   const g = new THREE.Group();
-  const iron = mat('#5f6368', { roughness: 0.75, metalness: 0.45 }), alu = mat('#b8bdc2', { roughness: 0.5, metalness: 0.55 });
-  const tur = mesh(volute(0.040, 0.060, 0.026, 0.05, 0.05, true), iron, g); tur.position.x = 0.025;
-  const cmp = mesh(volute(0.045, 0.068, 0.03, 0.055, 0.06, false), alu, g); cmp.position.x = 0.1125; cmp.rotation.x = PI;
-  mesh(cylX(0.033, 0.05, 0.085, 28), mat('#8a8f94', { roughness: 0.5, metalness: 0.6 }), g);     // yatak gövdesi
-  mesh(latheX([[0.022, 0], [0.031, 0], [0.031, 0.03], [0.034, 0.03], [0.034, 0.038], [0.022, 0.038]], 32).translate(0.14, 0, 0), alu, g); // kompresör girişi
-  mesh(latheX([[0.02, 0], [0.034, 0], [0.034, 0.008], [0.03, 0.008], [0.03, 0.03], [0.02, 0.03]], 32).translate(-0.03, 0, 0), iron, g);  // türbin çıkışı
-  // değişken geometri vakum kapsülü + kolu
-  const cap = mat('#2f3236', { roughness: 0.6, metalness: 0.3 });
-  mesh(latheY([[0, 0], [0.03, 0], [0.032, 0.012], [0.03, 0.026], [0, 0.026]], 28).translate(0.02, -0.085, -0.06), cap, g);
-  mesh(cylY(0.0025, -0.06, -0.01, 8).translate(0.02, 0, -0.06), cap, g);
+  const iron = mat('#5b5f63', { roughness: 0.8, metalness: 0.45 }), alu = mat('#b9bec3', { roughness: 0.45, metalness: 0.6 }),
+    ch = mat('#7d8287', { roughness: 0.55, metalness: 0.6 }), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }),
+    cap = mat('#2b2e32', { roughness: 0.55, metalness: 0.35 });
+  const loc = p => [p[0], p[1] - TB.y, p[2] - TB.z];
+  // --- kompresör (alüminyum) ---
+  const xc = 0.112, co = loc(COMP_OUT);
+  const tC = Math.atan2(co[1], co[2]) - 0.84;
+  const cs = scrollGeo(0.047, 0.055, 0.012, 0.023, tC, 1, 0.062);
+  mesh(cs.geo.translate(xc, 0, 0), alu, g);
+  mesh(latheX([[0.0, 0.088], [0.066, 0.088], [0.069, 0.092], [0.069, 0.1], [0.058, 0.104], [0.05, 0.118], [0.038, 0.13], [0.03, 0.136], [0.0, 0.136]], 56), alu, g); // arka plaka + iç cidar
+  mesh(latheX([[0.024, 0.134], [0.0285, 0.134], [0.0285, 0.163], [0.031, 0.166], [0.031, 0.171], [0.0285, 0.173], [0.0285, 0.178], [0.024, 0.178]], 40), alu, g);   // giriş ağzı + boncuk
+  mesh(latheX([[0.0, 0.14], [0.012, 0.14], [0.012, 0.142], [0.0, 0.142]], 16), st, g);                                          // kompresör çark somunu
+  for (let i = 0; i < 7; i++) { const a = i * TAU / 7, b = box(0.02, 0.002, 0.012, 0.142, 0.01, 0); b.rotateX(a); mesh(b, mat('#d8dce0', { roughness: 0.3, metalness: 0.9 }), g); } // çark kanatları (görünen)
+  { const [mz, my] = cs.mouth, [vz, vy] = cs.dirv;                                                                                // çıkış ağzı boncuğu
+    const r = new THREE.TorusGeometry(0.024, 0.0025, 8, 32); r.lookAt(new THREE.Vector3(0, vy, vz)); r.translate(xc, my - vy * 0.008, mz - vz * 0.008); mesh(r, alu, g); }
+  mesh(latheX([[0.068, 0.084], [0.071, 0.084], [0.071, 0.091], [0.068, 0.091]], 48), st, g);                                   // kelepçe halkası
+  // --- yatak gövdesi (dökme demir) ---
+  mesh(latheX([[0.0, 0.044], [0.05, 0.044], [0.05, 0.05], [0.036, 0.054], [0.034, 0.07], [0.038, 0.082], [0.06, 0.084], [0.06, 0.088], [0.0, 0.088]], 40), ch, g);
+  mesh(rbox(0.026, 0.05, 0.03, 0.006, 0.066, 0.03, 0.0), ch, g);                                                                // üst yağ girişi çıkıntısı
+  mesh(cylY(0.007, 0.055, 0.064, 6).translate(0.066, 0, 0), st, g);                                                            // banjo/rakor
+  mesh(rbox(0.032, 0.03, 0.026, 0.005, 0.066, -0.038, 0.0), ch, g);                                                             // alt yağ dönüş boynu
+  mesh(rbox(0.05, 0.006, 0.03, 0.002, 0.066, -0.055, 0.0), ch, g);                                                              // dönüş flanşı
+  for (const dx of [-0.018, 0.018]) mesh(cylY(0.0045, -0.052, -0.046, 6).translate(0.066 + dx, 0, 0), st, g);                  // 2 cıvata
+  mesh(latheX([[0.03, 0.04], [0.058, 0.04], [0.058, 0.042], [0.03, 0.042]], 40), st, g);                                       // ısı kalkanı
+  // --- türbin (dökme demir) ---
+  const xt = 0.02, ti = [0.05, 0.07];                        // giriş ağzı hedefi (z, y): üstteki egzoz manifoldu toplayıcısına
+  const tT = Math.atan2(ti[1], ti[0]) + 0.9;
+  const ts = scrollGeo(0.040, 0.047, 0.010, 0.020, tT, -1, 0.045);
+  mesh(ts.geo.translate(xt, 0, 0), iron, g);
+  mesh(latheX([[0.0, 0.0], [0.05, 0.0], [0.052, 0.006], [0.052, 0.034], [0.048, 0.04], [0.0, 0.04]], 48), iron, g);            // türbin gövdesi göbeği
+  { const [mz, my] = ts.mouth, [vz, vy] = ts.dirv, f = new THREE.Group();                                                        // giriş flanşı (4 saplama)
+    mesh(rbox(0.06, 0.008, 0.056, 0.008, 0, 0, 0), iron, f);
+    for (const [a, b] of [[-0.022, -0.02], [0.022, -0.02], [-0.022, 0.02], [0.022, 0.02]]) {
+      mesh(cylY(0.0045, 0.004, 0.022, 8).translate(a, 0, b), st, f); mesh(cylY(0.0075, 0.004, 0.011, 6).translate(a, 0, b), st, f); }
+    f.position.set(xt, my, mz); f.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, vy, vz)); g.add(f); }
+  mesh(latheX([[0.024, -0.03], [0.034, -0.03], [0.036, -0.026], [0.036, 0.002], [0.024, 0.002]], 40), iron, g);               // çıkış boynu
+  mesh(earsX(0.042, 3, 0.012, -0.03, -0.022, 0.5), iron, g);                                                                     // 3 kulaklı çıkış flanşı
+  for (let k = 0; k < 3; k++) { const a = 0.5 + k * TAU / 3; const n = mesh(cylX(0.006, -0.036, -0.03, 6), st, g); n.position.set(0, 0.049 * Math.sin(a), -0.049 * Math.cos(a)); }
+  // --- değişken kanat aktüatörü (A): vakum kapsülü, braket, ayar çubuğu, kol ---
+  const AC = [0.105, -0.085, -0.055];
+  mesh(latheY([[0, 0], [0.026, 0], [0.031, 0.004], [0.033, 0.011], [0.035, 0.012], [0.035, 0.015], [0.032, 0.017], [0.028, 0.028], [0.012, 0.032], [0, 0.032]], 40)
+    .translate(...AC), cap, g);                                                                                                  // iki kabuklu kapsül, kıvrık kenar
+  mesh(cylY(0.0035, AC[1] - 0.012, AC[1], 8).translate(AC[0] + 0.012, 0, AC[2]), cap, g);                                      // vakum hortum memesi
+  mesh(rbox(0.012, 0.05, 0.05, 0.003, AC[0] - 0.004, AC[1] + 0.05, AC[2] + 0.01), st, g);                                       // braket (kompresör gövdesine)
+  mesh(tube([[AC[0], AC[1] + 0.032, AC[2]], [AC[0] - 0.03, AC[1] + 0.055, AC[2] + 0.004], [0.03, -0.035, -0.05]], 0.0025, 6), st, g); // çubuk
+  mesh(cylX(0.004, AC[0] - 0.05, AC[0] - 0.035, 6).translate(0, AC[1] + 0.05, AC[2] + 0.003), st, g);                          // ayar somunu
+  mesh(rbox(0.006, 0.03, 0.01, 0.002, 0.03, -0.025, -0.05), st, g);                                                             // kanat ayar kolu
   g.position.set(0, TB.y, TB.z);
   return g;
 };

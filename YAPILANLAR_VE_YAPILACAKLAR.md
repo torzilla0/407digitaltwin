@@ -77,7 +77,12 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - Ön aks çizimi OPR 10373/10374'te ikiye bölünüyor; araç bu aralıkta olabilir (ana numaralar aynı, alt rotil farklı).
 - Bu motor-gövde için katalogda **ön fren** ve **aks şasisi** sayfaları boş: disk ve kaliper numarasız, temsili. Aks şasisi çizilmedi.
 
-### 8. Yayın
+### 8. Katalog çiziminden detaylandırma (v3.3, deneme: turbo)
+- [x] Turbo, katalog çizimi D2F003L16A'ya bakılarak yeniden modellendi: gerçek spiral salyangozlar (kompresör + türbin), teğet kompresör çıkışı, 4 saplamalı türbin giriş flanşı, 3 kulaklı çıkış flanşı, yatak gövdesinde yağ giriş/dönüş bağlantıları, ısı kalkanı, değişken kanat vakum kapsülü + çubuk + kol. Bağlantı noktaları (hortumlar, manifold) değişmedi.
+- [x] `tools/shoot2.py` yeni adım: `part:<id>:<kamera>:<hedef>:<ad>` (tek parçayı yalnız gösterir).
+- [ ] Sıradakiler: blok, silindir kapağı, şanzıman, jant.
+
+### 9. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.

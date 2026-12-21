@@ -184,6 +184,11 @@ Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıc�
 - **B6 Şanzıman içi** — HP20 çizimleri (indirildi): tork konvertörü, yağ pompası, valf gövdesi. Şanzıman gövdesi
   seçiliyken iç parçalar görünsün (gövdeye `kabuk` ya da kesit).
 
+### G — Katalog çiziminden detaylandırma (2. yol)
+Parçanın katalog çizimine bak, görünen ayrıntıları (salyangoz, kaburga, flanş, saplama, kulak, çıkıntı) mevcut ana ölçüleri ve
+bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ekran görüntüsü al. Yardımcılar: `scrollGeo` (spiral salyangoz),
+`earsX` (kulaklı flanş). **Bitenler:** turbo (v3.3). **Sıradakiler:** blok, silindir kapağı, şanzıman, jant.
+
 ### C — Görüntüleyici
 - **C1 Türkçe katalog adları** — `tools/ceviri.json` (İngilizce terim → Türkçe) ve make_parts'ta `name_tr`.
   Panelde Türkçe ad + küçük harfle orijinal. **Kabul:** parçaların kendi satırlarının hepsi Türkçe.
