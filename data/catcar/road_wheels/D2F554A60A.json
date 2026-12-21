@@ -1,0 +1,95 @@
+{
+ "info": {
+  "Code": "D2F554A60A",
+  "Name": "WHEEL BADGE CAP",
+  "Date": "22.02.2012"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/08/00017608.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5421 06",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, GREY",
+   "applicable": "WHEEL COSMOS 17 POUCES Except 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 06",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, GREY",
+   "applicable": "WHEEL ETOILE 17 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 06",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, GREY",
+   "applicable": "WHEEL GALAXIE 18 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 06",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, GREY",
+   "applicable": "18 INCH SOLEIL WHEEL Except 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 06",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, GREY",
+   "applicable": "NINETEEN 19 INCH ALLOY WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 61",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, LION GREY, Replaced by 5421 72",
+   "applicable": "WHEEL COSMOS 17 POUCES And 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5421 61",
+   "qty": "04",
+   "name": "WHEEL BADGE CAP, LION GREY, Replaced by 5421 72",
+   "applicable": "18 INCH SOLEIL WHEEL And 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5421 19",
+   "qty": "04",
+   "name": "BRAND NAME EMBLEM",
+   "applicable": "WHEEL UNIVERS 16 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5421 19",
+   "qty": "04",
+   "name": "BRAND NAME EMBLEM",
+   "applicable": "WHEEL QUAZAR 17 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5421 12",
+   "qty": "04",
+   "name": "BRAND NAME EMBLEM",
+   "applicable": "16 INCH HORTAZ WHEEL",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "WHEEL BADGE CAP",
+ "refdoc": "D2F554A60A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiV0hFRUwgQkFER0UgQ0FQIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNTU0QTYwQXx8cmVmZG9jPT1EMkY1NTRBNjBBfHxzdWJHcnBOYW1lPT1XSEVFTCBCQURHRSBDQVB8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F554A60A_00017608.jpg"
+}

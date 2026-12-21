@@ -1,5 +1,5 @@
 {
- "surum": "v3.1 · araç videosuyla düzeltmeler",
+ "surum": "v3.2 · ön takım, tekerlek ve fren",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -67,6 +67,11 @@
    "id": "aktarma",
    "ad": "Şanzıman ve aktarma",
    "renk": "#7a8cff"
+  },
+  {
+   "id": "ontakim",
+   "ad": "Ön takım ve fren",
+   "renk": "#ff9f5a"
   },
   {
    "id": "civata",
@@ -4081,6 +4086,860 @@
    "patlat": [
     0,
     -0.1,
+    -0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "lastik",
+   "ad": "Ön lastikler (205/60 R16)",
+   "sistem": "ontakim",
+   "ref": "D2F554D01A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5400 L0",
+     "qty": "04",
+     "name": "SUMMER TYRE GOODYEAR+PIRELLI, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE",
+     "supplier": "- NCT5"
+    },
+    {
+     "code": "01",
+     "pn": "5400 C9",
+     "qty": "04",
+     "name": "SUMMER TYRE MICHELIN, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE",
+     "supplier": "- PRIMACY"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G8",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 205/60 R16 92V",
+     "applicable": "205X60X16 V TYRE",
+     "supplier": "- P6"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G9",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 94W",
+     "applicable": "215X55X17 W TYRE",
+     "supplier": "- P7"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H2",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 98W",
+     "applicable": "TYRE 215X55X17 W REINFORCED",
+     "supplier": "- P7"
+    },
+    {
+     "code": "01",
+     "pn": "5400 S7",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/40 R19 96Y",
+     "applicable": "235/40 R19 Y REINFORCED TYRE",
+     "supplier": "- PZERO NERO"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "235X45X18 W TYRE",
+     "supplier": "- PZERO NERO"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "TYRE 235X45X18 Y REINFORCED",
+     "supplier": "- PZERO NERO"
+    }
+   ],
+   "olcu": "205/60 R16 · Ø ≈ 652 mm · genişlik 205 mm",
+   "guven": "Y",
+   "not": "Ebat varsayım: 16 inç jantın katalogdaki lastiği. Katalog çizimi OPR 11481 sonrası için; ebat aynı. Lastik yanağındaki yazıyla doğrulanacak.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F554D01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "jant",
+   "ad": "Ön jantlar (6,5J16)",
+   "sistem": "ontakim",
+   "ref": "D2F554A20A",
+   "cagri": [
+    "01",
+    "02",
+    "10",
+    "15"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5402 J2",
+     "qty": "05",
+     "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+     "applicable": "WHEEL UNIVERS 16 POUCES",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5402 S4",
+     "qty": "05",
+     "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+     "applicable": "16 INCH HORTAZ WHEEL",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "5401 N9",
+     "qty": "01",
+     "name": "STEEL WHEEL, 6,50 J16 H2 5-44",
+     "applicable": "STEEL WHEEL + STANDARD TYRE",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "5405 67",
+     "qty": "16",
+     "name": "WHEEL MOUNTING SCREW, 12X125",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "6,5J × 16 · ET44 · 5 bijon (12×1,25)",
+   "guven": "Y",
+   "not": "Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F554A20A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "frendiski",
+   "ad": "Ön fren diskleri",
+   "sistem": "ontakim",
+   "ref": "",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Ø ≈ 290 mm, havalandırmalı (temsili)",
+   "guven": "T",
+   "not": "Bu motor-gövde için katalogda ön fren sayfası boş (\"not found\"); numara verilmedi, ölçü temsili.",
+   "kaynak": "Katalogda sayfa yok",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "kaliper",
+   "ad": "Ön fren kaliperleri ve balatalar",
+   "sistem": "ontakim",
+   "ref": "",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Tek pistonlu kayar kaliper (temsili)",
+   "guven": "T",
+   "not": "Disk gibi katalogda sayfası yok. Aksın arkasında, üstte varsayıldı.",
+   "kaynak": "Katalogda sayfa yok",
+   "patlat": [
+    0,
+    0.06,
+    -0.06
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "gobek",
+   "ad": "Ön göbekler ve rulmanlar",
+   "sistem": "ontakim",
+   "ref": "D2F550B03A",
+   "cagri": [
+    "03",
+    "04",
+    "05",
+    "29",
+    "30"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "3307 80",
+     "qty": "02",
+     "name": "WHEEL HUB, DIAM 83",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "3350 82",
+     "qty": "02",
+     "name": "FRONT HUB BEARING, ENS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "16077041 80",
+     "qty": "02",
+     "name": "EM:WHEEL BEARING KIT PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "3345 35",
+     "qty": "02",
+     "name": "STOP-RING, 85,4X77,2-2,5",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "29",
+     "pn": "3297 33",
+     "qty": "02",
+     "name": "WHEEL HUB FIXING NUT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "30",
+     "pn": "3297 02",
+     "qty": "02",
+     "name": "LOCKING NUT, Replaced by 3297 35",
+     "applicable": "Until OPR 11164",
+     "supplier": ""
+    },
+    {
+     "code": "30",
+     "pn": "3297 35",
+     "qty": "02",
+     "name": "LOCKING NUT",
+     "applicable": "Since OPR 11165",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Göbek Ø83 · segman 85,4 × 77,2 × 2,5",
+   "guven": "Y",
+   "not": "Ön aks çizimi OPR 10373/10374 arasında ikiye bölünüyor; araç bu aralıkta olabilir. Ana parçaların numaraları iki sürümde aynı; alt rotil (14) ve göbek somunu kodları farklı (D2F550B02A).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550B03A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "porya",
+   "ad": "Porya (aks taşıyıcı) ve salıncak pimi",
+   "sistem": "ontakim",
+   "ref": "D2F550B03A",
+   "cagri": [
+    "01",
+    "02",
+    "27"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3646 97",
+     "qty": "01",
+     "name": "FRONT SWIVEL PIN, LEFT, ASS, + UP TO O 10569 3817 65 (01) + 4022 C0 (01) + 6939 67 (01)",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "3647 97",
+     "qty": "01",
+     "name": "FRONT SWIVEL PIN, RIGHT, ASS, + UP TO O 10569 3817 66 (01) + 4022 C0 (01) + 6939 67 (01)",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "3656 04",
+     "qty": "01",
+     "name": "FRONT PIVOT SUPPORT, LEFT, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "3657 04",
+     "qty": "01",
+     "name": "FRONT PIVOT SUPPORT, RIGHT, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "27",
+     "pn": "3623 20",
+     "qty": "01",
+     "name": "SWIVEL BALL PIVOT PROTECTOR, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "27",
+     "pn": "3623 19",
+     "qty": "01",
+     "name": "SWIVEL BALL PIVOT PROTECTOR, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "407 önde \"salıncak pimi\" kullanır: amortisör pime sabit, tekerlek taşıyıcı pimin etrafında döner. Şekil temsili. Ön aks çizimi OPR 10373/10374 arasında ikiye bölünüyor; araç bu aralıkta olabilir. Ana parçaların numaraları iki sürümde aynı; alt rotil (14) ve göbek somunu kodları farklı (D2F550B02A).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550B03A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "altsalincak",
+   "ad": "Alt salıncaklar ve burçlar",
+   "sistem": "ontakim",
+   "ref": "D2F550B03A",
+   "cagri": [
+    "06",
+    "07",
+    "08",
+    "10",
+    "11",
+    "13"
+   ],
+   "satirlar": [
+    {
+     "code": "06",
+     "pn": "3520 N6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT, INF",
+     "applicable": "Until OPR 11801",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "3521 J6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT, INF",
+     "applicable": "Until OPR 11801",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "3520 N6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT, INF",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 11802",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "3520 X7",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 11802",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "3521 J6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT, INF",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 11802",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "3521 T8",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 11802",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "3520 N8",
+     "qty": "01",
+     "name": "FRONT AXLE TRIANGLE FRONT ARM, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "3521 J8",
+     "qty": "01",
+     "name": "FRONT AXLE TRIANGLE FRONT ARM, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "3523 AQ",
+     "qty": "02",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH, AV",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "3527 18",
+     "qty": "01",
+     "name": "AXLE ARM BEARING BRACKET, LEFT, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "3527 19",
+     "qty": "01",
+     "name": "AXLE ARM BEARING BRACKET, RIGHT, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "3523 CA",
+     "qty": "04",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "13",
+     "pn": "3523 AZ",
+     "qty": "04",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Cıvatalar 14×1,5 ve 12×1,25",
+   "guven": "T",
+   "not": "Arka salıncak (06) ve ön kol (07) bir üçgen oluşturur; iç uçları aks şasisine burçla bağlanır. Aks şasisinin katalog sayfası bu araç için yok.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550B03A",
+   "patlat": [
+    0,
+    -0.06,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "rotiller",
+   "ad": "Rotiller",
+   "sistem": "ontakim",
+   "ref": "D2F550B03A",
+   "cagri": [
+    "12",
+    "14"
+   ],
+   "satirlar": [
+    {
+     "code": "12",
+     "pn": "3640 74",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "16072986 80",
+     "qty": "02",
+     "name": "EM:SUSPENSION BALL JOINT PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "3640 72",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION",
+     "applicable": "Until OPR 10982",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "3640 69",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION, INF",
+     "applicable": "Since OPR 10983",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Alt rotil (14) salıncağı taşıyıcıya, üst mafsal (12) taşıyıcıyı salıncak pimine bağlar. Ön aks çizimi OPR 10373/10374 arasında ikiye bölünüyor; araç bu aralıkta olabilir. Ana parçaların numaraları iki sürümde aynı; alt rotil (14) ve göbek somunu kodları farklı (D2F550B02A).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550B03A",
+   "patlat": [
+    0,
+    -0.03,
+    0
+   ],
+   "adet": "4"
+  },
+  {
+   "id": "amortisor",
+   "ad": "Ön amortisörler",
+   "sistem": "ontakim",
+   "ref": "D2F552A30A",
+   "cagri": [
+    "01",
+    "02"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5202 PA",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SHOCK-ABSORB, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "E270606",
+     "qty": "01",
+     "name": "EM:2 FR DAMPERS ONLY PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5254 37",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Normal süspansiyon (değişken süspansiyon yok). Üst ucu kuleye takozla bağlı; boy temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F552A30A",
+   "patlat": [
+    0,
+    0.1,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "yay",
+   "ad": "Ön helezon yaylar",
+   "sistem": "ontakim",
+   "ref": "D2F550A30A",
+   "cagri": [
+    "01",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5002 FH",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 YELLOW",
+     "applicable": "BVM6 And W/O HEADLAMP WIPER And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5002 FJ",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+     "applicable": "BVM6 And HEADLAMP WASHWIPE And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5002 FJ",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+     "applicable": "BVM6 And W/O HEADLAMP WIPER And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5002 FP",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 GREEN",
+     "applicable": "HP AUTOMATIC GEARBOX",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5002 NC",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, ID MARK 1 RED + 2 BLUE",
+     "applicable": "BVA AM6",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5033 86",
+     "qty": "02",
+     "name": "FRONT SUSPENSION REBOUND STOP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5038 E5",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "205X60X16 V TYRE",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5038 E5",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "205X60X16 H TYRE",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5038 E6",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "215X55X17 W TYRE",
+     "supplier": ""
+    }
+   ],
+   "olcu": "İşaret: 1 kırmızı + 2 yeşil",
+   "guven": "Y",
+   "not": "Katalogda otomatik şanzımana (\"HP AUTOMATIC GEARBOX\") özel yay: senin aracın şanzımanını da doğruluyor. Sarım sayısı ve çap temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550A30A",
+   "patlat": [
+    0,
+    0.14,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "virajdemiri",
+   "ad": "Ön viraj demiri ve bağlantı çubukları",
+   "sistem": "ontakim",
+   "ref": "D2F550C01A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5081 J2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 23,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 23,5",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 J3",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Until OPR 11255",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 L2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Since OPR 11256 Until OPR 12021",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 L2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "96848244 80",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 J4",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And Until OPR 12021",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 J4",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "96848245 80",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 J5",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 25, Replaced by 5081 N8",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Until OPR 11535",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5081 N8",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Since OPR 11536",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5094 98",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 23,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 23,5",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5094 99",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5094 A0",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5094 A1",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 25",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "3527 14",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+     "applicable": "Until OPR 12021",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "3527 14",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "16066699 80",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "16066700 80",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5087 52",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR LINK, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5087 53",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR LINK, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073262 80",
+     "qty": "01",
+     "name": "EM:STAB ROD PSA, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073261 80",
+     "qty": "01",
+     "name": "EM:STAB ROD PSA, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Çap 23,5 / 24 / 24,5 / 25 mm (hangisi olduğu bilinmiyor; 24 çizildi)",
+   "guven": "T",
+   "not": "Virajda gövdenin yatmasını azaltır. Uçları bağlantı çubuklarıyla amortisörlere gider (temsili).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550C01A",
+   "patlat": [
+    0,
+    -0.08,
     -0.1
    ],
    "adet": ""
@@ -8617,6 +9476,859 @@
      "qty": "02",
      "name": "SCREW CZX RDL, 8X125-25",
      "applicable": ""
+    }
+   ]
+  },
+  "D2F550A30A": {
+   "baslik": "FRONT SPRING FRONT TORSION BAR",
+   "uygulama": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION",
+   "tarih": "15.09.2011",
+   "img": "img/D2F550A30A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5002 FH",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 YELLOW",
+     "applicable": "BVM6 And W/O HEADLAMP WIPER And FIXED ROOF"
+    },
+    {
+     "code": "01",
+     "pn": "5002 FJ",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+     "applicable": "BVM6 And HEADLAMP WASHWIPE And FIXED ROOF"
+    },
+    {
+     "code": "01",
+     "pn": "5002 FJ",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+     "applicable": "BVM6 And W/O HEADLAMP WIPER And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH"
+    },
+    {
+     "code": "01",
+     "pn": "5002 FP",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 GREEN",
+     "applicable": "HP AUTOMATIC GEARBOX"
+    },
+    {
+     "code": "01",
+     "pn": "5002 NC",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SPRING, ID MARK 1 RED + 2 BLUE",
+     "applicable": "BVA AM6"
+    },
+    {
+     "code": "02",
+     "pn": "5254 37",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5033 86",
+     "qty": "02",
+     "name": "FRONT SUSPENSION REBOUND STOP",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "5038 E5",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "205X60X16 V TYRE"
+    },
+    {
+     "code": "04",
+     "pn": "5038 E5",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "205X60X16 H TYRE"
+    },
+    {
+     "code": "04",
+     "pn": "5038 E6",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER BRACKET, ASS",
+     "applicable": "215X55X17 W TYRE"
+    },
+    {
+     "code": "70",
+     "pn": "6936 80",
+     "qty": "06",
+     "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F550B03A": {
+   "baslik": "FRONT PIVOTS AND HUBS-HUB BEARING",
+   "uygulama": "WITHOUT VARIABLE SUSPENSION And Since OPR 10374",
+   "tarih": "22.02.2012",
+   "img": "img/D2F550B03A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3646 97",
+     "qty": "01",
+     "name": "FRONT SWIVEL PIN, LEFT, ASS, + UP TO O 10569 3817 65 (01) + 4022 C0 (01) + 6939 67 (01)",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "3647 97",
+     "qty": "01",
+     "name": "FRONT SWIVEL PIN, RIGHT, ASS, + UP TO O 10569 3817 66 (01) + 4022 C0 (01) + 6939 67 (01)",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "3656 04",
+     "qty": "01",
+     "name": "FRONT PIVOT SUPPORT, LEFT, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "3657 04",
+     "qty": "01",
+     "name": "FRONT PIVOT SUPPORT, RIGHT, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "3307 80",
+     "qty": "02",
+     "name": "WHEEL HUB, DIAM 83",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "3350 82",
+     "qty": "02",
+     "name": "FRONT HUB BEARING, ENS",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "16077041 80",
+     "qty": "02",
+     "name": "EM:WHEEL BEARING KIT PSA",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "3345 35",
+     "qty": "02",
+     "name": "STOP-RING, 85,4X77,2-2,5",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "3520 N6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT, INF",
+     "applicable": "Until OPR 11801"
+    },
+    {
+     "code": "06",
+     "pn": "3521 J6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT, INF",
+     "applicable": "Until OPR 11801"
+    },
+    {
+     "code": "06",
+     "pn": "3520 N6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT, INF",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 11802"
+    },
+    {
+     "code": "06",
+     "pn": "3520 X7",
+     "qty": "01",
+     "name": "WISHBONE FRONT, LEFT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 11802"
+    },
+    {
+     "code": "06",
+     "pn": "3521 J6",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT, INF",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 11802"
+    },
+    {
+     "code": "06",
+     "pn": "3521 T8",
+     "qty": "01",
+     "name": "WISHBONE FRONT, RIGHT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 11802"
+    },
+    {
+     "code": "07",
+     "pn": "3520 N8",
+     "qty": "01",
+     "name": "FRONT AXLE TRIANGLE FRONT ARM, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "3521 J8",
+     "qty": "01",
+     "name": "FRONT AXLE TRIANGLE FRONT ARM, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "3523 AQ",
+     "qty": "02",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH, AV",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "3527 18",
+     "qty": "01",
+     "name": "AXLE ARM BEARING BRACKET, LEFT, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "3527 19",
+     "qty": "01",
+     "name": "AXLE ARM BEARING BRACKET, RIGHT, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "3523 CA",
+     "qty": "04",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "3640 74",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "16072986 80",
+     "qty": "02",
+     "name": "EM:SUSPENSION BALL JOINT PSA",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "3523 AZ",
+     "qty": "04",
+     "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "3640 72",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION",
+     "applicable": "Until OPR 10982"
+    },
+    {
+     "code": "14",
+     "pn": "3640 69",
+     "qty": "02",
+     "name": "BALL JOINT SUSPENSION, INF",
+     "applicable": "Since OPR 10983"
+    },
+    {
+     "code": "16",
+     "pn": "3648 16",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 14X200-90",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "3648 17",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X175-45",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "3648 18",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 14X150-85",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "3648 09",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X125-195",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "3648 10",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X125-82, Replaced by 96838665 80",
+     "applicable": ""
+    },
+    {
+     "code": "21",
+     "pn": "3648 11",
+     "qty": "04",
+     "name": "SCREW WITH BASE",
+     "applicable": ""
+    },
+    {
+     "code": "22",
+     "pn": "3648 12",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 10X150-33",
+     "applicable": ""
+    },
+    {
+     "code": "23",
+     "pn": "3648 13",
+     "qty": "04",
+     "name": "SCREW WITH BASE, 14X150-33",
+     "applicable": ""
+    },
+    {
+     "code": "24",
+     "pn": "3648 20",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 10X150-30",
+     "applicable": ""
+    },
+    {
+     "code": "25",
+     "pn": "3648 19",
+     "qty": "04",
+     "name": "GEAR-BOX HOUSING COLUMN SCREW, 10X150 - 8X125-20",
+     "applicable": ""
+    },
+    {
+     "code": "26",
+     "pn": "3633 11",
+     "qty": "04",
+     "name": "CAGED NUT, 10X125",
+     "applicable": "Until OPR 10677"
+    },
+    {
+     "code": "26",
+     "pn": "3633 12",
+     "qty": "04",
+     "name": "CAGED NUT, 10X125",
+     "applicable": "Since OPR 10678"
+    },
+    {
+     "code": "27",
+     "pn": "3623 20",
+     "qty": "01",
+     "name": "SWIVEL BALL PIVOT PROTECTOR, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "27",
+     "pn": "3623 19",
+     "qty": "01",
+     "name": "SWIVEL BALL PIVOT PROTECTOR, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "28",
+     "pn": "3297 03",
+     "qty": "02",
+     "name": "HOLDING PIN",
+     "applicable": ""
+    },
+    {
+     "code": "29",
+     "pn": "3297 33",
+     "qty": "02",
+     "name": "WHEEL HUB FIXING NUT",
+     "applicable": ""
+    },
+    {
+     "code": "30",
+     "pn": "3297 02",
+     "qty": "02",
+     "name": "LOCKING NUT, Replaced by 3297 35",
+     "applicable": "Until OPR 11164"
+    },
+    {
+     "code": "30",
+     "pn": "3297 35",
+     "qty": "02",
+     "name": "LOCKING NUT",
+     "applicable": "Since OPR 11165"
+    },
+    {
+     "code": "31",
+     "pn": "3623 26",
+     "qty": "02",
+     "name": "SWIVEL BALL PIVOT PROTECTOR, INF",
+     "applicable": "Since OPR 11071"
+    },
+    {
+     "code": "32",
+     "pn": "3622 67",
+     "qty": "02",
+     "name": "CAGED NUT, 14X150",
+     "applicable": "STEEL SUBFRAME WITH FRAME"
+    },
+    {
+     "code": "70",
+     "pn": "6924 C3",
+     "qty": "02",
+     "name": "SCREW RLX, DIAM 6X100-12",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6936 65",
+     "qty": "04",
+     "name": "NUT WITH BASE, 12X125-11,6-25",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6939 51",
+     "qty": "02",
+     "name": "SELF LOCKING NUT, 14X150-16,6-22, Replaced by 3622 55",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F550C01A": {
+   "baslik": "FRONT ANTI ROLL BAR",
+   "uygulama": "",
+   "tarih": "22.02.2012",
+   "img": "img/D2F550C01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5081 J2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 23,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 23,5"
+    },
+    {
+     "code": "01",
+     "pn": "5081 J3",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Until OPR 11255"
+    },
+    {
+     "code": "01",
+     "pn": "5081 L2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Since OPR 11256 Until OPR 12021"
+    },
+    {
+     "code": "01",
+     "pn": "5081 L2",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "01",
+     "pn": "96848244 80",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24 And STEEL SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "01",
+     "pn": "5081 J4",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And Until OPR 12021"
+    },
+    {
+     "code": "01",
+     "pn": "5081 J4",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "01",
+     "pn": "96848245 80",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And STEEL SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "01",
+     "pn": "5081 J5",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR, DIAM 25, Replaced by 5081 N8",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Until OPR 11535"
+    },
+    {
+     "code": "01",
+     "pn": "5081 N8",
+     "qty": "01",
+     "name": "FRONT ANTI-ROLL BAR",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Since OPR 11536"
+    },
+    {
+     "code": "02",
+     "pn": "5094 98",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 23,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 23,5"
+    },
+    {
+     "code": "02",
+     "pn": "5094 99",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 24",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24"
+    },
+    {
+     "code": "02",
+     "pn": "5094 A0",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 24,5",
+     "applicable": "FRONT ANTI ROLL BAR DIAM 24,5"
+    },
+    {
+     "code": "02",
+     "pn": "5094 A1",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING, DIAM 25",
+     "applicable": "FRONT ANTI-ROLL BAR DIAM 25"
+    },
+    {
+     "code": "03",
+     "pn": "3527 14",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+     "applicable": "Until OPR 12021"
+    },
+    {
+     "code": "03",
+     "pn": "3527 14",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+     "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "03",
+     "pn": "16066699 80",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "03",
+     "pn": "16066700 80",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT",
+     "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022"
+    },
+    {
+     "code": "04",
+     "pn": "5087 52",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR LINK, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "5087 53",
+     "qty": "01",
+     "name": "ANTI-ROLL BAR LINK, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073262 80",
+     "qty": "01",
+     "name": "EM:STAB ROD PSA, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073261 80",
+     "qty": "01",
+     "name": "EM:STAB ROD PSA, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "5091 08",
+     "qty": "04",
+     "name": "SCREW WITH BASE, 10X150-80",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "5089 15",
+     "qty": "02",
+     "name": "NUT WITH BASE, 16X150",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 84",
+     "qty": "02",
+     "name": "NUT WITH BASE, 12X175",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F552A30A": {
+   "baslik": "SHOCK ABSORBERS",
+   "uygulama": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION",
+   "tarih": "23.07.2011",
+   "img": "img/D2F552A30A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5202 PA",
+     "qty": "02",
+     "name": "FRONT SUSPENSION SHOCK-ABSORB, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "E270606",
+     "qty": "01",
+     "name": "EM:2 FR DAMPERS ONLY PSA",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "5254 37",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 C4",
+     "qty": "02",
+     "name": "SELF LOCKING NUT, 10X150",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F554A20A": {
+   "baslik": "WHEELS",
+   "uygulama": "16 INCH TYRE FITMENT Except RECOMMENDATION FOR FITTING OF WINTER TYRES",
+   "tarih": "22.02.2012",
+   "img": "img/D2F554A20A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5402 J2",
+     "qty": "05",
+     "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+     "applicable": "WHEEL UNIVERS 16 POUCES"
+    },
+    {
+     "code": "02",
+     "pn": "5402 S4",
+     "qty": "05",
+     "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+     "applicable": "16 INCH HORTAZ WHEEL"
+    },
+    {
+     "code": "10",
+     "pn": "5401 N9",
+     "qty": "01",
+     "name": "STEEL WHEEL, 6,50 J16 H2 5-44",
+     "applicable": "STEEL WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "11",
+     "pn": "5401 R4",
+     "qty": "01",
+     "name": "BARE SPARE WHEEL, 4,00 J17 CH 5-41",
+     "applicable": "EMERGENCY WHEEL"
+    },
+    {
+     "code": "15",
+     "pn": "5405 67",
+     "qty": "16",
+     "name": "WHEEL MOUNTING SCREW, 12X125",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "5406 02",
+     "qty": "01",
+     "name": "WHEEL ANTI-THEFT REMOV KEY",
+     "applicable": "COMBINATION SPECIFIED UPON ORDER And Until OPR 10919"
+    },
+    {
+     "code": "16",
+     "pn": "5406 09",
+     "qty": "01",
+     "name": "WHEEL ANTI-THEFT REMOV KEY, Replaced by 16071443 80",
+     "applicable": "COMBINATION SPECIFIED UPON ORDER And Since OPR 10920"
+    },
+    {
+     "code": "18",
+     "pn": "5408 12",
+     "qty": "20",
+     "name": "WHEEL NUT CAP, HAUT 18, Replaced by 96445770 80",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "5404 01",
+     "qty": "05",
+     "name": "WHEEL VALVE ASSEMBLY",
+     "applicable": "WITHOUT TYRE DEFLATION INDICATOR"
+    },
+    {
+     "code": "21",
+     "pn": "5404 02",
+     "qty": "05",
+     "name": "WHEEL VALVE PLUG",
+     "applicable": "WITHOUT TYRE DEFLATION INDICATOR"
+    }
+   ]
+  },
+  "D2F554D01A": {
+   "baslik": "TYRES",
+   "uygulama": "Since OPR 11481",
+   "tarih": "22.02.2012",
+   "img": "img/D2F554D01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5400 L0",
+     "qty": "04",
+     "name": "SUMMER TYRE GOODYEAR+PIRELLI, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 C9",
+     "qty": "04",
+     "name": "SUMMER TYRE MICHELIN, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G8",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 205/60 R16 92V",
+     "applicable": "205X60X16 V TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G9",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 94W",
+     "applicable": "215X55X17 W TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H2",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 98W",
+     "applicable": "TYRE 215X55X17 W REINFORCED"
+    },
+    {
+     "code": "01",
+     "pn": "5400 S7",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/40 R19 96Y",
+     "applicable": "235/40 R19 Y REINFORCED TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "235X45X18 W TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "TYRE 235X45X18 Y REINFORCED"
+    },
+    {
+     "code": "02",
+     "pn": "5400 G8",
+     "qty": "01",
+     "name": "SUMMER TYRE PIRELLI, 205/60 R16 92V",
+     "applicable": "205X60X16 V TYRE And STEEL WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 G8",
+     "qty": "01",
+     "name": "SUMMER TYRE PIRELLI, 205/60 R16 92V",
+     "applicable": "205X60X16 V TYRE And ALLOY WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 C9",
+     "qty": "01",
+     "name": "SUMMER TYRE MICHELIN, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE And ALLOY WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 C9",
+     "qty": "01",
+     "name": "SUMMER TYRE MICHELIN, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE And STEEL WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 L0",
+     "qty": "01",
+     "name": "SUMMER TYRE GOODYEAR+PIRELLI, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE And ALLOY WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 L0",
+     "qty": "01",
+     "name": "SUMMER TYRE GOODYEAR+PIRELLI, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE And STEEL WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 H2",
+     "qty": "01",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 98W",
+     "applicable": "TYRE 215X55X17 W REINFORCED And STEEL WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 H3",
+     "qty": "01",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "TYRE 235X45X18 Y REINFORCED And ALLOY WHEEL + STANDARD TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "5400 H3",
+     "qty": "01",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "235X45X18 W TYRE And ALLOY WHEEL + STANDARD TYRE"
     }
    ]
   },

@@ -1,0 +1,215 @@
+{
+ "info": {
+  "Code": "D2F550C01A",
+  "Name": "FRONT ANTI ROLL BAR",
+  "Date": "22.02.2012"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/82/00017582.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5081 J2",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 23,5",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 23,5",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 J3",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Until OPR 11255",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 L2",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24 And Since OPR 11256 Until OPR 12021",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 L2",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 24",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "96848244 80",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24 And STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 J4",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And Until OPR 12021",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 J4",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 24,5",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "96848245 80",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24,5 And STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 J5",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR, DIAM 25, Replaced by 5081 N8",
+   "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Until OPR 11535",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5081 N8",
+   "qty": "01",
+   "name": "FRONT ANTI-ROLL BAR",
+   "applicable": "FRONT ANTI-ROLL BAR DIAM 25 And Since OPR 11536",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5094 98",
+   "qty": "02",
+   "name": "ANTI ROLL BAR BEARING, DIAM 23,5",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 23,5",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5094 99",
+   "qty": "02",
+   "name": "ANTI ROLL BAR BEARING, DIAM 24",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5094 A0",
+   "qty": "02",
+   "name": "ANTI ROLL BAR BEARING, DIAM 24,5",
+   "applicable": "FRONT ANTI ROLL BAR DIAM 24,5",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5094 A1",
+   "qty": "02",
+   "name": "ANTI ROLL BAR BEARING, DIAM 25",
+   "applicable": "FRONT ANTI-ROLL BAR DIAM 25",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3527 14",
+   "qty": "02",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+   "applicable": "Until OPR 12021",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3527 14",
+   "qty": "02",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, ASS",
+   "applicable": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "16066699 80",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT",
+   "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "16066700 80",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT",
+   "applicable": "STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5087 52",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR LINK, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5087 53",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR LINK, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "16073262 80",
+   "qty": "01",
+   "name": "EM:STAB ROD PSA, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "16073261 80",
+   "qty": "01",
+   "name": "EM:STAB ROD PSA, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5091 08",
+   "qty": "04",
+   "name": "SCREW WITH BASE, 10X150-80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5089 15",
+   "qty": "02",
+   "name": "NUT WITH BASE, 16X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 84",
+   "qty": "02",
+   "name": "NUT WITH BASE, 12X175",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "front anti -roll bar",
+ "title": "FRONT ANTI ROLL BAR",
+ "refdoc": "D2F550C01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJmcm9udCBhbnRpIC1yb2xsIGJhciIsIjgwIjoiRlJPTlQgQU5USSBST0xMIEJBUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMjl8fHJlZmRvY3M9PUQyRjU1MEMwMUF8fHJlZmRvYz09RDJGNTUwQzAxQXx8c3ViR3JwTmFtZT09RlJPTlQgQU5USSBST0xMIEJBUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/front_anti_roll_bar/D2F550C01A_00017582.jpg"
+}

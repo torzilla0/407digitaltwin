@@ -1,0 +1,48 @@
+{
+ "info": {
+  "Code": "D2F552A30A",
+  "Name": "SHOCK ABSORBERS",
+  "Date": "23.07.2011",
+  "Application": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/77/00078377.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5202 PA",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SHOCK-ABSORB, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "E270606",
+   "qty": "01",
+   "name": "EM:2 FR DAMPERS ONLY PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5254 37",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 C4",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, 10X150",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "front shock absorbers",
+ "title": "SHOCK ABSORBERS",
+ "refdoc": "D2F552A30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJmcm9udCBzaG9jayBhYnNvcmJlcnMiLCI4MCI6IlNIT0NLIEFCU09SQkVSUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMjh8fHJlZmRvY3M9PUQyRjU1MkEzMEF8fHJlZmRvYz09RDJGNTUyQTMwQXx8c3ViR3JwTmFtZT09U0hPQ0sgQUJTT1JCRVJTfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/front_shock_absorbers/D2F552A30A_00078377.jpg"
+}

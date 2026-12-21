@@ -1,0 +1,32 @@
+{
+ "info": {
+  "Code": "D2F554A50A",
+  "Name": "WHEEL BADGE CAP",
+  "Date": "22.02.2012",
+  "Application": "STEEL WHEELS"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/60/00089660.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5416 G0",
+   "qty": "04",
+   "name": "WHEEL CAP",
+   "applicable": "NOVAE STYLE 7 HOLES 16 INCHES And Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5416 L6",
+   "qty": "01",
+   "name": "WHEEL CAP",
+   "applicable": "NOVAE STYLE 7 HOLES 16 INCHES And Since OPR 10920",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "WHEEL BADGE CAP",
+ "refdoc": "D2F554A50A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiV0hFRUwgQkFER0UgQ0FQIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNTU0QTUwQXx8cmVmZG9jPT1EMkY1NTRBNTBBfHxzdWJHcnBOYW1lPT1XSEVFTCBCQURHRSBDQVB8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F554A50A_00089660.jpg"
+}

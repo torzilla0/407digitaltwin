@@ -32,12 +32,12 @@ const grid = new THREE.GridHelper(8, 80, 0x2c323a, 0x1f242a); grid.position.z = 
 // araç çerçevesi: zemin, ön aks ortası. Motor krank ekseni zeminden ~42 cm, aksın ~16 cm önünde (tahmini)
 const arac = new THREE.Group(); scene.add(arac);
 const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.16); arac.add(motor);
-{ // tekerlek izleri (215/55 R16 ≈ Ø642), iz ≈ 1,56 m, aks mesafesi 2,725 m
+{ // arka tekerlek izleri (205/60 R16 ≈ Ø652), iz ≈ 1,56 m, aks mesafesi 2,725 m; ön tekerlekler artık parça
   const m = new THREE.LineBasicMaterial({ color: 0x3a414b });
-  for (const s of [-1, 1]) for (const az of [0, -2.725]) {
+  for (const s of [-1, 1]) for (const az of [-2.725]) {
     const c = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(
       Array.from({ length: 64 }, (_, i) => new THREE.Vector3(0, 0.321 * Math.sin(i / 64 * Math.PI * 2), 0.321 * Math.cos(i / 64 * Math.PI * 2)))), m);
-    c.position.set(s * 0.78, 0.321, az); arac.add(c);
+    c.position.set(s * 0.78, 0.326, az); arac.add(c);
   }
 }
 

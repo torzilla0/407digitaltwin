@@ -2,7 +2,7 @@
 
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
-Son güncelleme: 18 Aralık 2026 · Sürüm: **v3.1** (82 parça, araç videosuyla düzeltildi)
+Son güncelleme: 22 Aralık 2026 · Sürüm: **v3.2** (93 parça, ön takım ve fren eklendi)
 Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
@@ -68,7 +68,16 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [x] Doğrulanan parçaların bilgi panelinde "Araçta" satırı var.
 - Video kişisel olduğu için repoya eklenmedi.
 
-### 7. Yayın
+### 7. Ön takım, tekerlek ve fren (v3.2, +11 parça)
+- [x] Katalogdan indirildi: ön aks (porya, göbek, salıncaklar, rotiller), ön yay, amortisör, viraj demiri, jantlar, lastikler.
+- [x] Yeni sistem **"Ön takım ve fren"**: lastik (205/60 R16 varsayımı), jant (6,5J16 ET44), göbek ve rulman (Ø83), porya ve salıncak pimi, alt salıncaklar ve burçlar, rotiller, amortisör, helezon yay, viraj demiri, fren diski, kaliper.
+- [x] Yay katalogda otomatik şanzımana özel ("HP AUTOMATIC GEARBOX", 1 kırmızı + 2 yeşil işaret) çıktı; şanzıman bilgisini de doğruluyor.
+- [x] Ön tekerlek yarıçapı 326 mm'ye göre aks yüksekliği düzeltildi; ön tekerlek halkaları kaldırıldı (artık gerçek parça), arka halkalar duruyor.
+- [x] Amortisör kulesi hava kutusuna çarpmasın diye dikme aksın 5 cm arkasına, hava kutusu 2 cm öne alındı; viraj demiri egzoz iniş borusunun üstünden geçecek şekilde konumlandı.
+- Ön aks çizimi OPR 10373/10374'te ikiye bölünüyor; araç bu aralıkta olabilir (ana numaralar aynı, alt rotil farklı).
+- Bu motor-gövde için katalogda **ön fren** ve **aks şasisi** sayfaları boş: disk ve kaliper numarasız, temsili. Aks şasisi çizilmedi.
+
+### 8. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.
@@ -97,7 +106,10 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 - [ ] **Klima devresi:** kondenser, kurutucu, evaporatör, borular (çizimler indirildi).
 - [ ] **Kalorifer:** ısıtıcı peteği ve su hortumları (çizimler indirildi).
 - [ ] **Şanzımanın içi:** tork konvertörü, planet dişli takımı, valf gövdesi (HP20 çizimleri indirildi).
-- [ ] **Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler, direksiyon kutusu, elektro-hidrolik direksiyon pompası.
+- [x] ~~**Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler~~ (v3.2)
+- [ ] **Lastik ebadı:** lastik yanağı fotoğrafıyla doğrula (şu an 205/60 R16).
+- [ ] **Ön fren numaraları ve aks şasisi:** katalogda bu araç için boş; başka bir 407 varyantının sayfasından ya da diskin üstündeki yazıdan bulunacak.
+- [ ] **Direksiyon:** direksiyon kutusu, elektro-hidrolik direksiyon pompası, rot başları.
 - [ ] **Kablo demetleri ve sigorta kutusu** (elektrik grupları listelendi, indirilmedi).
 
 ### Öncelik 3 — Görüntüleyici

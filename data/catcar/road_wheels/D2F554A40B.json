@@ -1,0 +1,96 @@
+{
+ "info": {
+  "Code": "D2F554A40B",
+  "Name": "WHEELS",
+  "Date": "22.02.2012",
+  "Application": "18 INCH TYRE FITMENT And Since OPR 10647 Except RECOMMENDATION FOR FITTING OF WINTER TYRES"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/37/00060637.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5402 N0",
+   "qty": "05",
+   "name": "ALLOY WHEEL KIT, 8,00 J18 CH 5-41",
+   "applicable": "WHEEL GALAXIE 18 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5402 Q1",
+   "qty": "05",
+   "name": "ALLOY WHEEL KIT, 7,50 J18 CH 5-46",
+   "applicable": "18 INCH SOLEIL WHEEL Except 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5402 X3",
+   "qty": "05",
+   "name": "ALLOY WHEEL KIT, 7,50 J18 CH5-46, LION GREY",
+   "applicable": "18 INCH SOLEIL WHEEL And 2ND WINDOW 2008",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5401 R4",
+   "qty": "01",
+   "name": "BARE SPARE WHEEL, 4,00 J17 CH 5-41",
+   "applicable": "EMERGENCY WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5405 67",
+   "qty": "16",
+   "name": "WHEEL MOUNTING SCREW, 12X125",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "5406 02",
+   "qty": "01",
+   "name": "WHEEL ANTI-THEFT REMOV KEY",
+   "applicable": "COMBINATION SPECIFIED UPON ORDER And Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "5406 09",
+   "qty": "01",
+   "name": "WHEEL ANTI-THEFT REMOV KEY, Replaced by 16071443 80",
+   "applicable": "COMBINATION SPECIFIED UPON ORDER And Since OPR 10920",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "5408 12",
+   "qty": "20",
+   "name": "WHEEL NUT CAP, HAUT 18, Replaced by 96445770 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "5404 01",
+   "qty": "05",
+   "name": "WHEEL VALVE ASSEMBLY",
+   "applicable": "WITHOUT TYRE DEFLATION INDICATOR",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "5404 02",
+   "qty": "05",
+   "name": "WHEEL VALVE PLUG",
+   "applicable": "WITHOUT TYRE DEFLATION INDICATOR",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "WHEELS",
+ "refdoc": "D2F554A40B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiV0hFRUxTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNTU0QTQwQnx8cmVmZG9jPT1EMkY1NTRBNDBCfHxzdWJHcnBOYW1lPT1XSEVFTFN8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F554A40B_00060637.jpg"
+}

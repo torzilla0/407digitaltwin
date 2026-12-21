@@ -1,0 +1,144 @@
+{
+ "info": {
+  "Code": "D2F554C45B",
+  "Name": "LOSS TIRE PRESSURE DETECTOR",
+  "Date": "23.07.2011",
+  "Application": "TYRE DEFLECTION INDICATOR And Since OPR 10339 Until OPR 10702"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/28/00017628.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5430 93",
+   "qty": "04",
+   "name": "UNDER INFLATION EMITTER MODULE, UP TO O 10361 + 5430 66 (1), Replaced by 5430 T4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5430 66",
+   "qty": "04",
+   "name": "PRESSURE EMITTER MOUNTING NUT, Replaced by 5430 T3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5404 17",
+   "qty": "04",
+   "name": "WHEEL VALVE PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5412 03",
+   "qty": "04",
+   "name": "VALVE REPAIR KIT, Replaced by 5412 05",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5430 G4",
+   "qty": "01",
+   "name": "UNDER INFLATION RECEIVER",
+   "applicable": "205X60X16 H TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5430 G0",
+   "qty": "01",
+   "name": "UNDER INFLATION RECEIVER",
+   "applicable": "215X55X17 W TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5430 23",
+   "qty": "01",
+   "name": "DSG RECEIVER PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5920 49",
+   "qty": "01",
+   "name": "PLASTIC NUT, 5X1,6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5430 40",
+   "qty": "02",
+   "name": "ADHESIVE FOAM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5430 22",
+   "qty": "02",
+   "name": "LOW TYRE PRESS FREQ AERIAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "5430 07",
+   "qty": "02",
+   "name": "AERIAL BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "5430 N1",
+   "qty": "01",
+   "name": "DSG HIGH FREQUENCY AERIAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 C9",
+   "qty": "04",
+   "name": "NUT WITH BASE, 6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6555 N7",
+   "qty": "02",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6991 G7",
+   "qty": "02",
+   "name": "SUPPORT CLIP, 40X21,4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6924 K4",
+   "qty": "01",
+   "name": "SCREW WITH BASE, 6X100-22, Replaced by 6925 45",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "LOSS TIRE PRESSURE DETECTOR",
+ "refdoc": "D2F554C45B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiTE9TUyBUSVJFIFBSRVNTVVJFIERFVEVDVE9SIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNTU0QzQ1Qnx8cmVmZG9jPT1EMkY1NTRDNDVCfHxzdWJHcnBOYW1lPT1MT1NTIFRJUkUgUFJFU1NVUkUgREVURUNUT1J8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F554C45B_00017628.jpg"
+}

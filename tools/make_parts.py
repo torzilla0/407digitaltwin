@@ -39,6 +39,7 @@ SYSTEMS = [
     {'id': 'aksesuar','ad': 'Aksesuar kayışı',    'renk': '#2ec4a0'},
     {'id': 'elektrik','ad': 'Elektrik',           'renk': '#f2e24f'},
     {'id': 'aktarma','ad': 'Şanzıman ve aktarma', 'renk': '#7a8cff'},
+    {'id': 'ontakim','ad': 'Ön takım ve fren',    'renk': '#ff9f5a'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
 ]
 
@@ -277,6 +278,44 @@ part('takozsol', 'Sol takoz (şanzıman)', 'aktarma', 'D2F118A66L', ['12', '13',
 part('torkkolu', 'Tork kolu (alt bağlantı)', 'aktarma', 'D2F118A66L', ['03', '17', '01'],
      'Üst kol boyu 163,5 mm · Ø52', 'T', 'Motorun ileri-geri sallanmasını sınırlar.', '', (0, -0.10, -0.10))
 
+# --- ön takım, tekerlek ve fren (4. dalga · B1) ---
+ONT = ('Ön aks çizimi OPR 10373/10374 arasında ikiye bölünüyor; araç bu aralıkta olabilir. '
+       'Ana parçaların numaraları iki sürümde aynı; alt rotil (14) ve göbek somunu kodları farklı (D2F550B02A).')
+part('lastik', 'Ön lastikler (205/60 R16)', 'ontakim', 'D2F554D01A', ['01'],
+     '205/60 R16 · Ø ≈ 652 mm · genişlik 205 mm', 'Y',
+     'Ebat varsayım: 16 inç jantın katalogdaki lastiği. Katalog çizimi OPR 11481 sonrası için; ebat aynı. Lastik yanağındaki yazıyla doğrulanacak.',
+     '', (0, 0, 0), '2')
+part('jant', 'Ön jantlar (6,5J16)', 'ontakim', 'D2F554A20A', ['01', '02', '10', '15'],
+     '6,5J × 16 · ET44 · 5 bijon (12×1,25)', 'Y',
+     'Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili.', '', (0, 0, 0), '2')
+part('frendiski', 'Ön fren diskleri', 'ontakim', '', [],
+     'Ø ≈ 290 mm, havalandırmalı (temsili)', 'T',
+     'Bu motor-gövde için katalogda ön fren sayfası boş ("not found"); numara verilmedi, ölçü temsili.', 'Katalogda sayfa yok', (0, 0, 0), '2')
+part('kaliper', 'Ön fren kaliperleri ve balatalar', 'ontakim', '', [],
+     'Tek pistonlu kayar kaliper (temsili)', 'T',
+     'Disk gibi katalogda sayfası yok. Aksın arkasında, üstte varsayıldı.', 'Katalogda sayfa yok', (0, 0.06, -0.06), '2')
+part('gobek', 'Ön göbekler ve rulmanlar', 'ontakim', 'D2F550B03A', ['03', '04', '05', '29', '30'],
+     'Göbek Ø83 · segman 85,4 × 77,2 × 2,5', 'Y', ONT, '', (0, 0, 0), '2')
+part('porya', 'Porya (aks taşıyıcı) ve salıncak pimi', 'ontakim', 'D2F550B03A', ['01', '02', '27'],
+     '—', 'T',
+     '407 önde "salıncak pimi" kullanır: amortisör pime sabit, tekerlek taşıyıcı pimin etrafında döner. Şekil temsili. ' + ONT,
+     '', (0, 0, 0), '2')
+part('altsalincak', 'Alt salıncaklar ve burçlar', 'ontakim', 'D2F550B03A', ['06', '07', '08', '10', '11', '13'],
+     'Cıvatalar 14×1,5 ve 12×1,25', 'T',
+     'Arka salıncak (06) ve ön kol (07) bir üçgen oluşturur; iç uçları aks şasisine burçla bağlanır. Aks şasisinin katalog sayfası bu araç için yok.',
+     '', (0, -0.06, 0), '2')
+part('rotiller', 'Rotiller', 'ontakim', 'D2F550B03A', ['12', '14'],
+     '—', 'T', 'Alt rotil (14) salıncağı taşıyıcıya, üst mafsal (12) taşıyıcıyı salıncak pimine bağlar. ' + ONT, '', (0, -0.03, 0), '4')
+part('amortisor', 'Ön amortisörler', 'ontakim', 'D2F552A30A', ['01', '02'],
+     '—', 'T', 'Normal süspansiyon (değişken süspansiyon yok). Üst ucu kuleye takozla bağlı; boy temsili.', '', (0, 0.10, 0), '2')
+part('yay', 'Ön helezon yaylar', 'ontakim', 'D2F550A30A', ['01', '03', '04'],
+     'İşaret: 1 kırmızı + 2 yeşil', 'Y',
+     'Katalogda otomatik şanzımana ("HP AUTOMATIC GEARBOX") özel yay: senin aracın şanzımanını da doğruluyor. Sarım sayısı ve çap temsili.',
+     '', (0, 0.14, 0), '2')
+part('virajdemiri', 'Ön viraj demiri ve bağlantı çubukları', 'ontakim', 'D2F550C01A', ['01', '02', '03', '04'],
+     'Çap 23,5 / 24 / 24,5 / 25 mm (hangisi olduğu bilinmiyor; 24 çizildi)', 'T',
+     'Virajda gövdenin yatmasını azaltır. Uçları bağlantı çubuklarıyla amortisörlere gider (temsili).', '', (0, -0.08, -0.1))
+
 # --- cıvatalar ---
 part('kafacivata', 'Silindir kapağı cıvataları (10)', 'civata', 'D2F002A72A', ['10'],
      'M12×1,5 · boy 126 mm', 'D', 'Tek kullanımlık; sökülünce yenisi takılır.', '', (0, 0.46, 0), '10')
@@ -326,7 +365,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3.1 · araç videosuyla düzeltmeler',
+    'surum': 'v3.2 · ön takım, tekerlek ve fren',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

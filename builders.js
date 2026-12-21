@@ -65,6 +65,7 @@ function cylX(r, x0, x1, seg = 32) {
   const g = new THREE.CylinderGeometry(r, r, Math.abs(x1 - x0), seg); g.rotateZ(-PI / 2);
   g.translate((x0 + x1) / 2, 0, 0); return g;
 }
+function cylZ(r, z0, z1, seg = 24) { const g = new THREE.CylinderGeometry(r, r, z1 - z0, seg); g.rotateX(PI / 2); g.translate(0, 0, (z0 + z1) / 2); return g; }
 function cylY(r, y0, y1, seg = 24) {
   const g = new THREE.CylinderGeometry(r, r, Math.abs(y1 - y0), seg); g.translate(0, (y0 + y1) / 2, 0); return g;
 }
@@ -673,7 +674,7 @@ const TB = { x: 0.06, y: 0.185, z: -0.245 };     // turbo yatak gövdesi ortası
 const COMP_IN = [0.178, TB.y, TB.z], COMP_OUT = [0.113, TB.y - 0.062, TB.z + 0.056];
 const DOSER = [0.235, C.carTop + 0.05, 0.24];
 const ICP = { x: 0.58, y: -0.02, z: 0.54 };      // intercooler merkezi (temsili)
-const AB = { x: 0.52, y: 0.34, z: -0.02 };       // hava kutusu merkezi (temsili)
+const AB = { x: 0.52, y: 0.34, z: 0.0 };         // hava kutusu merkezi (temsili)
 const FLOOR = -0.22;                              // araç tabanı (motor çerçevesinde, temsili)
 
 BUILD.turbo = ({ mat }) => {
@@ -903,7 +904,7 @@ BUILD.beyin = ({ mat }) => {
 // =====================================================================
 // Üçüncü dalga: soğutma, yağlama, aksesuar kayışı, elektrik, şanzıman ve aktarma (konumlar temsili)
 // =====================================================================
-const AXLE = { y: 0.321 - 0.42, z: -0.16 };       // ön aks (tekerlek merkezi) motor çerçevesinde
+const AXLE = { y: 0.326 - 0.42, z: -0.16 };   // 205/60 R16 yarıçapı 326 mm       // ön aks (tekerlek merkezi) motor çerçevesinde
 const DIFF = { y: -0.10, z: -0.16 };
 const HUB = { L: 0.86, R: -0.70 };
 const RAD = { x: -0.05, y: -0.02, z: 0.56 };
@@ -1113,3 +1114,153 @@ BUILD.torkkolu = ({ mat }) => {
 };
 
 export { slider };
+
+// ================= 4. dalga · B1: ön takım, tekerlek ve fren =================
+// Tekerlek: 205/60 R16 (Ø 652 mm), jant 6,5J16 ET44 (katalog D2F554A20A / A01A). Ön iz ≈ 1,56 m (HUB).
+// Konum ve şekiller temsili; numaralar D2F550B03A, D2F550A30A, D2F552A30A, D2F550C01A çizimlerinden.
+const TYRE = { r: 0.326, rim: 0.2032, w: 0.205, rimW: 0.165, et: 0.044 };
+const SIDES = [[HUB.L, 1], [HUB.R, -1]];            // [tekerlek merkezi x, dışa doğru işaret]
+const WY = AXLE.y, WZ = AXLE.z;
+const SUS = { top: 0.40, kx: 0.065, sx: 0.20, sz: -0.05 }; // sz: dikme aksın biraz arkasında (hava kutusuna yer)
+const SZ = AXLE.z + SUS.sz; // dikme üstü (y), porya ve dikme içe kaçıklıkları
+const sideMesh = (geo, mat, g, s) => { const m = mesh(geo, mat, g); if (s < 0) m.scale.x = -1; return m; };
+
+BUILD.lastik = ({ mat }) => {
+  const g = new THREE.Group(), t = mat('#1b1d20', { roughness: 0.95, metalness: 0 });
+  const h = TYRE.w / 2, r0 = TYRE.rim + 0.008, r1 = TYRE.r;
+  const prof = [[r0, -h + 0.012], [r0 + 0.04, -h], [r1 - 0.03, -h + 0.006], [r1 - 0.006, -h + 0.03], [r1, -h + 0.05],
+    [r1, h - 0.05], [r1 - 0.006, h - 0.03], [r1 - 0.03, h - 0.006], [r0 + 0.04, h], [r0, h - 0.012]];
+  for (const [xc] of SIDES) mesh(latheX(prof, 64).translate(xc, WY, WZ), t, g);
+  for (const [xc] of SIDES) for (const dx of [-0.055, -0.018, 0.018, 0.055])               // diş kanalları
+    mesh(latheX([[r1 - 0.004, -0.004], [r1 + 0.0005, -0.004], [r1 + 0.0005, 0.004], [r1 - 0.004, 0.004]], 64).translate(xc + dx, WY, WZ),
+      mat('#0d0e10', { roughness: 1 }), g);
+  return g;
+};
+BUILD.jant = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#b9bec4', { roughness: 0.35, metalness: 0.8 }), d = mat('#5c6268', { roughness: 0.5, metalness: 0.6 });
+  for (const [xc, s] of SIDES) {
+    const h = TYRE.rimW / 2, R = TYRE.rim, f = xc + s * TYRE.et;        // f: göbeğe oturan yüzey
+    const barrel = [[R + 0.012, -h], [R, -h + 0.012], [R - 0.012, -h + 0.03], [R - 0.012, h - 0.03], [R, h - 0.012], [R + 0.012, h]];
+    mesh(latheX(barrel, 64).translate(xc, WY, WZ), m, g);
+    mesh(cylX(0.075, f - s * 0.004, f + s * 0.012, 40).translate(0, WY, WZ), m, g);                 // orta disk
+    mesh(cylX(0.034, f + s * 0.012, f + s * 0.022, 24).translate(0, WY, WZ), d, g);                 // göbek kapağı
+    for (let i = 0; i < 5; i++) {                                                                    // 5 kol
+      const a = i * TAU / 5 + 0.3, sp = box(0.014, R - 0.08, 0.05, 0, (R + 0.07) / 2, 0);
+      sp.rotateX(a); sp.translate(f + s * 0.004 - s * 0.018 * 0.5, WY, WZ); mesh(sp, m, g);
+      const bx = mesh(cylX(0.009, f + s * 0.012, f + s * 0.02, 12), d, g);                           // bijon (5 × 108)
+      bx.position.set(0, WY + 0.054 * Math.cos(a + 0.63), WZ + 0.054 * Math.sin(a + 0.63));
+    }
+  }
+  return g;
+};
+BUILD.frendiski = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8d9196', { roughness: 0.5, metalness: 0.75 }), r = mat('#6a5a4c', { roughness: 0.8, metalness: 0.3 });
+  for (const [xc, s] of SIDES) {
+    const f = xc + s * TYRE.et, xd = f - s * 0.058, h = 0.013;               // sürtünme halkası (havalandırmalı, temsili Ø290)
+    mesh(latheX([[0.085, -h], [0.145, -h], [0.145, h], [0.085, h]], 64).translate(xd, WY, WZ), m, g);
+    mesh(latheX([[0.034, 0], [0.085, 0], [0.085, 0.004], [0.034, 0.004]], 40).translate(Math.min(f, f - s * 0.004), WY, WZ), r, g);  // şapka yüzü
+    mesh(latheX([[0.082, 0], [0.086, 0], [0.086, 0.045], [0.082, 0.045]], 40).translate(Math.min(f, xd + s * h) , WY, WZ), r, g);   // şapka duvarı
+  }
+  return g;
+};
+BUILD.kaliper = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#3c4248', { roughness: 0.6, metalness: 0.5 }), p = mat('#8a6d4a', { roughness: 0.8 });
+  for (const [xc, s] of SIDES) {
+    const xd = xc + s * TYRE.et - s * 0.058;                                 // disk ortası
+    const a = 0.9;                                                            // arka-üst (açı, +Y'den -Z'ye)
+    const k = new THREE.Group(); g.add(k);
+    mesh(rbox(0.07, 0.05, 0.11, 0.01, xd - s * 0.03, 0, 0), m, k);           // piston gövdesi (iç)
+    mesh(rbox(0.022, 0.035, 0.1, 0.006, xd + s * 0.022, 0, 0), m, k);        // dış pabuç
+    mesh(box(0.06, 0.012, 0.1, xd - s * 0.004, 0.032, 0), m, k);            // köprü
+    for (const dx of [-0.017, 0.017]) mesh(box(0.008, 0.032, 0.09, xd + s * dx, 0.004, 0), p, k);  // balatalar
+    k.position.set(0, WY + 0.12 * Math.cos(a), WZ - 0.12 * Math.sin(a)); k.rotation.x = -a;
+  }
+  return g;
+};
+BUILD.gobek = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#7f858b', { roughness: 0.45, metalness: 0.7 }), d = mat('#4d5258', { roughness: 0.6, metalness: 0.6 });
+  for (const [xc, s] of SIDES) {
+    const f = xc + s * TYRE.et;
+    mesh(cylX(0.068, Math.min(f, f - s * 0.012), Math.max(f, f - s * 0.012), 40).translate(0, WY, WZ), m, g);  // göbek flanşı
+    mesh(cylX(0.0415, Math.min(f - s * 0.012, f - s * 0.075), Math.max(f - s * 0.012, f - s * 0.075), 32).translate(0, WY, WZ), d, g); // rulman (Ø83)
+    mesh(cylX(0.016, Math.min(f, f + s * 0.012), Math.max(f, f + s * 0.012), 6).translate(0, WY, WZ), d, g);    // göbek somunu
+  }
+  return g;
+};
+BUILD.porya = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#6c7278', { roughness: 0.7, metalness: 0.45 });
+  for (const [xc, s] of SIDES) {
+    const xk = xc + s * TYRE.et - s * SUS.kx;                                 // aks taşıyıcı (pivot support)
+    mesh(rbox(0.05, 0.2, 0.12, 0.015, xk, WY - 0.01, WZ), m, g);
+    mesh(rbox(0.035, 0.05, 0.13, 0.01, xk - s * 0.02, WY + 0.02, WZ - 0.12), m, g);          // rot kolu (arkaya)
+    mesh(rbox(0.04, 0.06, 0.05, 0.01, xk - s * 0.01, WY - 0.06, WZ + 0.07), m, g);           // kaliper kulağı
+    // salıncak pimi (swivel pin): taşıyıcının üstünden dikmeye yükselen kol
+    mesh(tube([[xk, WY + 0.09, WZ], [xk - s * 0.06, WY + 0.2, (WZ + SZ) / 2], [xc - s * SUS.sx, WY + 0.22, SZ]], 0.02, 10), m, g);
+    mesh(cylY(0.04, WY + 0.20, WY + 0.27, 24).translate(xc - s * SUS.sx, 0, SZ), m, g);      // amortisör kelepçesi
+  }
+  return g;
+};
+const SPR = { y0: WY + 0.30, y1: SUS.top - 0.03 };
+BUILD.amortisor = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#2c3035', { roughness: 0.55, metalness: 0.5 }), c = mat('#c7ccd2', { roughness: 0.2, metalness: 0.95 }),
+    r = mat('#25282c', { roughness: 0.85 });
+  for (const [xc, s] of SIDES) {
+    const x = xc - s * SUS.sx;
+    mesh(cylY(0.026, WY + 0.20, SPR.y0 + 0.08, 24).translate(x, 0, SZ), m, g);              // gövde
+    mesh(cylY(0.011, SPR.y0 + 0.08, SUS.top, 16).translate(x, 0, SZ), c, g);                // mil
+    mesh(cylY(0.05, SPR.y0 - 0.004, SPR.y0 + 0.006, 32).translate(x, 0, SZ), m, g);         // alt tabla
+    mesh(latheY([[0.012, SUS.top - 0.11], [0.03, SUS.top - 0.1], [0.03, SUS.top - 0.03], [0.012, SUS.top - 0.02]], 24).translate(x, 0, SZ), r, g); // körük/takoz
+    mesh(cylY(0.06, SUS.top - 0.012, SUS.top + 0.012, 32).translate(x, 0, SZ), r, g);       // üst takoz (kule)
+  }
+  return g;
+};
+BUILD.yay = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#3a6f3e', { roughness: 0.5, metalness: 0.4 });
+  for (const [xc, s] of SIDES) {
+    const x = xc - s * SUS.sx, n = 6.5, R = 0.072, pts = [];
+    for (let i = 0; i <= 160; i++) {
+      const t = i / 160, a = t * n * TAU;
+      pts.push([x + R * Math.cos(a), SPR.y0 + 0.012 + t * (SPR.y1 - SPR.y0 - 0.02), SZ + R * Math.sin(a)]);
+    }
+    mesh(tube(pts, 0.0065, 8), m, g);
+    mesh(cylY(0.08, SPR.y1 - 0.008, SPR.y1 + 0.004, 32).translate(x, 0, SZ), m, g);         // üst yay tablası
+  }
+  return g;
+};
+BUILD.altsalincak = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#5d636a', { roughness: 0.7, metalness: 0.45 }), r = mat('#25282c', { roughness: 0.85 });
+  for (const [xc, s] of SIDES) {
+    const bj = [xc + s * TYRE.et - s * SUS.kx, WY - 0.125, WZ];               // rotil (taşıyıcının altı)
+    const pf = [xc - s * 0.40, WY - 0.14, WZ + 0.16], pr = [xc - s * 0.36, WY - 0.135, WZ - 0.20];   // iç uçlar şanzımanın altında
+    mesh(tube([bj, [(bj[0] + pf[0]) / 2, bj[1] + 0.008, (bj[2] + pf[2]) / 2], pf], 0.016, 8), m, g);     // ön kol (07)
+    mesh(tube([bj, [(bj[0] + pr[0]) / 2, bj[1] + 0.01, (bj[2] + pr[2]) / 2], pr], 0.02, 8), m, g);       // salıncak (06)
+    mesh(tube([[bj[0] - s * 0.06, bj[1] + 0.004, bj[2] + 0.02], [pf[0] + s * 0.06, pf[1], pf[2] - 0.06], [pr[0] + s * 0.05, pr[1], pr[2] + 0.08]], 0.008, 6), m, g);
+    mesh(cylZ(0.024, pf[2] - 0.03, pf[2] + 0.03).translate(pf[0], pf[1], 0), r, g);                       // burç (08)
+    mesh(cylY(0.028, pr[1] - 0.02, pr[1] + 0.025).translate(pr[0], 0, pr[2]), r, g);                       // burç (13)
+  }
+  return g;
+};
+BUILD.rotiller = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8a9096', { roughness: 0.4, metalness: 0.7 }), r = mat('#25282c', { roughness: 0.85 });
+  for (const [xc, s] of SIDES) {
+    const x = xc + s * TYRE.et - s * SUS.kx;
+    mesh(new THREE.SphereGeometry(0.018, 16, 12).translate(x, WY - 0.115, WZ), m, g);        // alt rotil (14)
+    mesh(latheY([[0.004, 0], [0.024, 0.004], [0.02, 0.022], [0.012, 0.026]], 16).translate(x, WY - 0.12, WZ), r, g);  // toz körüğü (27)
+    mesh(new THREE.SphereGeometry(0.016, 16, 12).translate(x - s * 0.02, WY + 0.09, WZ), m, g);  // pim mafsalı (12)
+  }
+  return g;
+};
+const ARB = { y: WY - 0.06, z: WZ - 0.20 };   // egzoz iniş borusunun üstünden geçer
+BUILD.virajdemiri = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#383d42', { roughness: 0.55, metalness: 0.55 }), r = mat('#25282c', { roughness: 0.85 });
+  const xl = HUB.L - 0.24, xr = HUB.R + 0.24;
+  mesh(tube([[xr, ARB.y + 0.02, WZ - 0.07], [xr + 0.02, ARB.y, ARB.z + 0.04], [xr + 0.12, ARB.y, ARB.z], [xl - 0.12, ARB.y, ARB.z],
+    [xl - 0.02, ARB.y, ARB.z + 0.04], [xl, ARB.y + 0.02, WZ - 0.07]], 0.012, 10), m, g);                     // Ø24
+  for (const x of [xr + 0.2, xl - 0.2]) mesh(rbox(0.04, 0.04, 0.04, 0.008, x, ARB.y, ARB.z), r, g);           // yataklar (02)
+  for (const [xc, s] of SIDES) {                                                                               // bağlantı çubukları (04)
+    const xe = s > 0 ? xl : xr, top = [xc - s * SUS.sx + s * 0.035, WY + 0.24, SZ - 0.035];
+    mesh(tube([[xe, ARB.y + 0.02, WZ - 0.07], [(xe + top[0]) / 2, (ARB.y + top[1]) / 2, WZ - 0.05], top], 0.007, 6), m, g);
+    for (const p of [[xe, ARB.y + 0.02, WZ - 0.07], top]) mesh(new THREE.SphereGeometry(0.013, 12, 10).translate(...p), r, g);
+  }
+  return g;
+};

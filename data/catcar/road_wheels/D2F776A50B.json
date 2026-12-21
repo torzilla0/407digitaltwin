@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F776A50B",
+  "Name": "LIFTING JACK",
+  "Date": "23.07.2011",
+  "Application": "Since OPR 10948"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/16/00064116.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6736 C1",
+   "qty": "01",
+   "name": "LIFTING JACK BOX",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6725 99",
+   "qty": "01",
+   "name": "LIFTING JACK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "7568 EY",
+   "qty": "01",
+   "name": "SPARE WHEEL FIXING STRAP",
+   "applicable": "Until OPR 12061",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6717 51",
+   "qty": "01",
+   "name": "WHEEL BRACE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6763 05",
+   "qty": "01",
+   "name": "DISASSEMBLY TOOL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6744 14",
+   "qty": "01",
+   "name": "RING",
+   "applicable": "Until OPR 11556",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6744 21",
+   "qty": "01",
+   "name": "RING",
+   "applicable": "Since OPR 11557",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "LIFTING JACK",
+ "refdoc": "D2F776A50B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiTElGVElORyBKQUNLIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNzc2QTUwQnx8cmVmZG9jPT1EMkY3NzZBNTBCfHxzdWJHcnBOYW1lPT1MSUZUSU5HIEpBQ0t8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F776A50B_00064116.jpg"
+}

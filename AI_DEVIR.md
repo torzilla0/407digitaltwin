@@ -32,7 +32,7 @@ parmakla 360° gezinme; parçaya dokununca bilgi; gerçek ölçek; motordan baş
 
 ## 3. Mevcut durum
 
-v3.1 · **82 parça · 15 sistem** (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
+v3.2 · **93 parça · 16 sistem** (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
 yağlama, aksesuar kayışı, elektrik, şanzıman/aktarma, cıvatalar). Ayrıntı: `YAPILANLAR_VE_YAPILACAKLAR.md`.
 Canlı: https://torzilla0.github.io/407digitaltwin/
 
@@ -160,7 +160,7 @@ Konsolda hata olmamalı; `portrait` (820×1180) görüntüsü tablet için kontr
 
 ## 8. Kalan işler
 
-Kodlar kullanıcıyla konuşurken kullanılsın ("B1'i yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F.
+Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F. **Bitenler:** B1.
 
 ### A — Doğrulama (kullanıcı fotoğrafı gerekir)
 - **Girdi:** gündüz fotoğrafları (motor üstten, sağdan, soldan, torpido tarafından), kapı direği/bagaj etiketi (OPR),
@@ -170,7 +170,7 @@ Kodlar kullanıcıyla konuşurken kullanılsın ("B1'i yap" gibi). **Kullanıcı
 - **Kabul:** fotoğrafla aynı açıdan ekran görüntüsü karşılaştırması; `docs/yerlesim.md` güncel.
 
 ### B — Dördüncü dalga parçalar
-- **B1 Ön takım ve frenler** — mech 23–27, 36, 21–22 indir. Salıncaklar, aks taşıyıcı (porya), amortisör+yay,
+- ~~**B1 Ön takım ve frenler**~~ — **v3.2'de yapıldı** (sistem `ontakim`, 11 parça; dikme `SZ = AXLE.z − 0.05`). Kalan: ön fren numaraları ve aks şasisi (katalogda bu araç için boş), lastik ebadının fotoğrafla doğrulanması. Eski tanım: mech 23–27, 36, 21–22 indir. Salıncaklar, aks taşıyıcı (porya), amortisör+yay,
   viraj demiri, porya/rot başları, fren diski + kaliper, jant + lastik (215/55 R16 varsayımı; kullanıcıdan
   lastik yanağı fotoğrafı istenebilir). Göbekler: motor çerçevesinde x 0.86 / −0.70, y −0.099, z −0.16.
   Yeni sistem: "Ön takım ve fren". **Kabul:** aks milleri göbeklere oturur; tekerlek izleri lastikle örtüşür.

@@ -1,0 +1,384 @@
+{
+ "info": {
+  "Code": "D2F550B07A",
+  "Name": "FRONT PIVOTS AND HUBS-HUB BEARING",
+  "Date": "24.06.2013",
+  "Application": "VARIABLE SUSPENSION And Since OPR 10061 Until OPR 10373"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/81/00017581.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "3646 97",
+   "qty": "01",
+   "name": "FRONT SWIVEL PIN, LEFT, ASS, + 3817 65 (1) 4022 C0 (1) 6939 67 (1)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "3647 97",
+   "qty": "01",
+   "name": "FRONT SWIVEL PIN, RIGHT, ASS, + 3817 66 (1) 4022 C0 (1) 6939 67 (1)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3656 04",
+   "qty": "01",
+   "name": "FRONT PIVOT SUPPORT, LEFT, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3657 04",
+   "qty": "01",
+   "name": "FRONT PIVOT SUPPORT, RIGHT, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3307 80",
+   "qty": "02",
+   "name": "WHEEL HUB, DIAM 83",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3350 82",
+   "qty": "02",
+   "name": "FRONT HUB BEARING, ENS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "16077041 80",
+   "qty": "02",
+   "name": "EM:WHEEL BEARING KIT PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3345 35",
+   "qty": "02",
+   "name": "STOP-RING, 85,4X77,2-2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "3520 S8",
+   "qty": "01",
+   "name": "WISHBONE FRONT, LEFT, INF, + 3525 11 (01) + 3525 12 (01) DO NOT REFIT THE WASHER MARK 74",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "3521 P9",
+   "qty": "01",
+   "name": "WISHBONE FRONT, RIGHT, INF, + 3525 11 (01) + 3525 12 (01) DO NOT REFIT THE WASHER MARK 74",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "16073053 80",
+   "qty": "01",
+   "name": "EM:SUSPENSION ARM PSA, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "16073052 80",
+   "qty": "01",
+   "name": "EM:SUSPENSION ARM PSA, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "3520 N8",
+   "qty": "01",
+   "name": "FRONT AXLE TRIANGLE FRONT ARM, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "3521 J8",
+   "qty": "01",
+   "name": "FRONT AXLE TRIANGLE FRONT ARM, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "3523 AQ",
+   "qty": "02",
+   "name": "FRONT TRIANGLE-ARM WISHBN BUSH, AV",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3525 11",
+   "qty": "01",
+   "name": "BALLJOINT SUPPORT, LEFT, ASS, DO NOT REFIT THE WASHER MARK 74",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3525 12",
+   "qty": "01",
+   "name": "BALLJOINT SUPPORT, RIGHT, ASS, DO NOT REFIT THE WASHER MARK 74",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3527 18",
+   "qty": "01",
+   "name": "AXLE ARM BEARING BRACKET, LEFT, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "3527 19",
+   "qty": "01",
+   "name": "AXLE ARM BEARING BRACKET, RIGHT, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "3523 CA",
+   "qty": "04",
+   "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "3640 74",
+   "qty": "02",
+   "name": "BALL JOINT SUSPENSION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "16072986 80",
+   "qty": "02",
+   "name": "EM:SUSPENSION BALL JOINT PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "3523 AZ",
+   "qty": "04",
+   "name": "FRONT TRIANGLE-ARM WISHBN BUSH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "3640 72",
+   "qty": "02",
+   "name": "BALL JOINT SUSPENSION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "3648 16",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 14X200-90",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "3648 17",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X175-45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "3648 18",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 14X150-85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "3648 09",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X125-195",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "3648 10",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X125-82, Replaced by 96838665 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "3648 11",
+   "qty": "04",
+   "name": "SCREW WITH BASE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "3648 12",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 10X150-33",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "23",
+   "pn": "3648 13",
+   "qty": "04",
+   "name": "SCREW WITH BASE, 14X150-33",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "24",
+   "pn": "3648 20",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 10X150-30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "3648 14",
+   "qty": "04",
+   "name": "GEAR-BOX HOUSING COLUMN SCREW, 8X125-10X150-30",
+   "applicable": "Until OPR 10100",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "3648 19",
+   "qty": "04",
+   "name": "GEAR-BOX HOUSING COLUMN SCREW, 10X150 - 8X125-20",
+   "applicable": "Since OPR 10101",
+   "supplier": ""
+  },
+  {
+   "code": "26",
+   "pn": "3633 11",
+   "qty": "04",
+   "name": "CAGED NUT, 10X125",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "27",
+   "pn": "3623 19",
+   "qty": "01",
+   "name": "SWIVEL BALL PIVOT PROTECTOR, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "27",
+   "pn": "3623 20",
+   "qty": "01",
+   "name": "SWIVEL BALL PIVOT PROTECTOR, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "30",
+   "pn": "3297 03",
+   "qty": "02",
+   "name": "HOLDING PIN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "31",
+   "pn": "3297 33",
+   "qty": "02",
+   "name": "WHEEL HUB FIXING NUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "32",
+   "pn": "3297 35",
+   "qty": "02",
+   "name": "LOCKING NUT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6924 C3",
+   "qty": "02",
+   "name": "SCREW RLX, DIAM 6X100-12",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6923 78",
+   "qty": "04",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6936 65",
+   "qty": "04",
+   "name": "NUT WITH BASE, 12X125-11,6-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6939 51",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, 14X150-16,6-22, Replaced by 3622 55",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6947 G6",
+   "qty": "02",
+   "name": "PLAIN WASHER, DIAM 6X18-2",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "front axle",
+ "title": "FRONT PIVOTS AND HUBS-HUB BEARING",
+ "refdoc": "D2F550B07A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJmcm9udCBheGxlIiwiODAiOiJGUk9OVCBQSVZPVFMgQU5EIEhVQlMtSFVCIEJFQVJJTkcifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDI2fHxyZWZkb2NzPT1EMkY1NTBCMDdBfHxyZWZkb2M9PUQyRjU1MEIwN0F8fHN1YkdycE5hbWU9PUZST05UIFBJVk9UUyBBTkQgSFVCUy1IVUIgQkVBUklOR3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/front_axle/D2F550B07A_00017581.jpg"
+}

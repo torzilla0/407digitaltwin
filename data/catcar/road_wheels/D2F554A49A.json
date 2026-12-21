@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F554A49A",
+  "Name": "WHEELS",
+  "Date": "22.02.2012",
+  "Application": "RECOMMENDATION FOR FITTING OF WINTER TYRES And ALLOY WHEEL"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/73/00082773.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5402 J2",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+   "applicable": "16 INCH HORTAZ WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5402 S4",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+   "applicable": "16 INCH HORTAZ WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5402 J3",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 7,00 J17 CH 5-48",
+   "applicable": "WHEEL QUAZAR 17 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5402 J4",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 7,00 J17 CH 5-48",
+   "applicable": "WHEEL COSMOS 17 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5402 L9",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 7,50 J17 CH 5-37",
+   "applicable": "WHEEL ETOILE 17 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5402 N0",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 8,00 J18 CH 5-41",
+   "applicable": "WHEEL GALAXIE 18 POUCES",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "5402 X3",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 7,50 J18 CH5-46",
+   "applicable": "18 INCH SOLEIL WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "5402 CJ",
+   "qty": "04",
+   "name": "ALLOY WHEEL KIT, 8J19 CH5-41",
+   "applicable": "NINETEEN 19 INCH ALLOY WHEEL",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5405 67",
+   "qty": "20",
+   "name": "WHEEL MOUNTING SCREW, 12X125",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "5404 01",
+   "qty": "04",
+   "name": "WHEEL VALVE ASSEMBLY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "5404 02",
+   "qty": "04",
+   "name": "WHEEL VALVE PLUG",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "road wheels",
+ "title": "WHEELS",
+ "refdoc": "D2F554A49A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyb2FkIHdoZWVscyIsIjgwIjoiV0hFRUxTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAyM3x8cmVmZG9jcz09RDJGNTU0QTQ5QXx8cmVmZG9jPT1EMkY1NTRBNDlBfHxzdWJHcnBOYW1lPT1XSEVFTFN8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/road_wheels/D2F554A49A_00082773.jpg"
+}

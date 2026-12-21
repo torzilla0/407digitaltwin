@@ -1,0 +1,104 @@
+{
+ "info": {
+  "Code": "D2F550A30A",
+  "Name": "FRONT SPRING FRONT TORSION BAR",
+  "Date": "15.09.2011",
+  "Application": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/39/00089639.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5002 FH",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 YELLOW",
+   "applicable": "BVM6 And W/O HEADLAMP WIPER And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 FJ",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+   "applicable": "BVM6 And HEADLAMP WASHWIPE And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 FJ",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 3 RED",
+   "applicable": "BVM6 And W/O HEADLAMP WIPER And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 FP",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 1 RED + 2 GREEN",
+   "applicable": "HP AUTOMATIC GEARBOX",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 NC",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, ID MARK 1 RED + 2 BLUE",
+   "applicable": "BVA AM6",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5254 37",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5033 86",
+   "qty": "02",
+   "name": "FRONT SUSPENSION REBOUND STOP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E5",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "205X60X16 V TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E5",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "205X60X16 H TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E6",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "215X55X17 W TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 80",
+   "qty": "06",
+   "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "front springs",
+ "title": "FRONT SPRING FRONT TORSION BAR",
+ "refdoc": "D2F550A30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJmcm9udCBzcHJpbmdzIiwiODAiOiJGUk9OVCBTUFJJTkcgRlJPTlQgVE9SU0lPTiBCQVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDI3fHxyZWZkb2NzPT1EMkY1NTBBMzBBfHxyZWZkb2M9PUQyRjU1MEEzMEF8fHN1YkdycE5hbWU9PUZST05UIFNQUklORyBGUk9OVCBUT1JTSU9OIEJBUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/front_springs/D2F550A30A_00089639.jpg"
+}

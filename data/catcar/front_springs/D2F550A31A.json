@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F550A31A",
+  "Name": "FRONT SPRING FRONT TORSION BAR",
+  "Date": "23.07.2011",
+  "Application": "FR/RR HEAVY DUTY SUSPENSION And WITHOUT VARIABLE SUSPENSION"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/39/00089639.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5002 JJ",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 1 ORANGE + 2 GREEN",
+   "applicable": "W/O HEADLAMP WIPER And FIXED ROOF And ML6C",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JJ",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, MARK 1 ORANGE + 2 GREEN",
+   "applicable": "W/O HEADLAMP WIPER And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And ML6C",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JK",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, LOCATION 1 ORANGE + 2 BLUES",
+   "applicable": "HEADLAMP WASHWIPE And FIXED ROOF And ML6C",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JK",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, LOCATION 1 ORANGE + 2 BLUES",
+   "applicable": "HEADLAMP WASHWIPE And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And ML6C",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JK",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, LOCATION 1 ORANGE + 2 BLUES",
+   "applicable": "W/O HEADLAMP WIPER And HP AUTOMATIC GEARBOX",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JK",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, LOCATION 1 ORANGE + 2 BLUES",
+   "applicable": "FIXED ROOF And HP AUTOMATIC GEARBOX",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JL",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, REP 3 ORANGE",
+   "applicable": "HEADLAMP WASHWIPE And HP AUTOMATIC GEARBOX",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5002 JL",
+   "qty": "02",
+   "name": "FRONT SUSPENSION SPRING, REP 3 ORANGE",
+   "applicable": "SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And HP AUTOMATIC GEARBOX",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5254 37",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5033 98",
+   "qty": "02",
+   "name": "FRONT SUSPENSION REBOUND STOP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E5",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "205X60X16 V TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E5",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "205X60X16 H TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5038 E6",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER BRACKET, ASS",
+   "applicable": "215X55X17 W TYRE",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 80",
+   "qty": "06",
+   "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "front springs",
+ "title": "FRONT SPRING FRONT TORSION BAR",
+ "refdoc": "D2F550A31A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJmcm9udCBzcHJpbmdzIiwiODAiOiJGUk9OVCBTUFJJTkcgRlJPTlQgVE9SU0lPTiBCQVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDI3fHxyZWZkb2NzPT1EMkY1NTBBMzFBfHxyZWZkb2M9PUQyRjU1MEEzMUF8fHN1YkdycE5hbWU9PUZST05UIFNQUklORyBGUk9OVCBUT1JTSU9OIEJBUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/front_springs/D2F550A31A_00089639.jpg"
+}

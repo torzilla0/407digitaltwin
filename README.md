@@ -13,7 +13,7 @@ dokunursun: o parça öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orij
 
 Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md)
 
-## Neler var (v3 · 82 parça)
+## Neler var (v3.2 · 93 parça)
 
 | Sistem | Parçalar |
 |---|---|
@@ -30,6 +30,7 @@ Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPI
 | Aksesuar kayışı | alternatör, klima kompresörü, 6PK kayış, gergi |
 | Elektrik | marş motoru, akü, kızdırma bujileri |
 | Şanzıman ve aktarma | ZF 4HP20 otomatik şanzıman, şanzıman beyni, yağ soğutucusu, aks milleri, motor takozları, tork kolu |
+| Ön takım ve fren | lastik ve jant (16″), göbek ve rulman, porya ve salıncak pimi, alt salıncaklar, rotiller, amortisör, yay, viraj demiri, fren diski, kaliper |
 | Cıvatalar | silindir kapağı, ana yatak ve biyel cıvataları |
 
 Düğmeler: **X-ray** (odak dışını saydamlaştır), **Patlat** (sök), **Çalıştır** (pistonlar, biyeller,
