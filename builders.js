@@ -1527,10 +1527,10 @@ BUILD.depo = ({ mat }) => {
   mesh(b_merge(tab), st, g);
   mesh(rbox(0.024, 0.016, 0.02, 0.003, x + 0.25, y0 + 0.233, TANK.z - 0.02), mat('#1d1f22'), g);           // konnektör
   for (const dz of [0.015, 0.03]) mesh(cylY(0.004, y0 + 0.225, y0 + 0.24).translate(x + 0.27, 0, TANK.z + dz), mat('#8a6e3a'), g);  // gidiş/dönüş
-  const FN = [[x - 0.35, y0 + 0.15, TANK.z - 0.12], [x - 0.5, y0 + 0.3, TANK.z - 0.45], [x - 0.78, y0 + 0.5, TANK.z - 0.75]];
+  const FN = [[x - 0.35, y0 + 0.15, TANK.z - 0.12], [x - 0.48, y0 + 0.42, TANK.z - 0.4], [x - 0.8, y0 + 0.64, TANK.z - 0.75]];   // arka sağ çamurluğun üstünden
   mesh(tube(FN, 0.022), m, g);                                                                               // dolum borusu
   mesh(latheY([[0.022, 0], [0.034, 0.004], [0.034, 0.03], [0.028, 0.034], [0, 0.034]], 24).applyQuaternion(new THREE.Quaternion().setFromUnitVectors(b_Y, V(-0.28, 0.2, -0.3).normalize())).translate(...FN[2]), m, g); // kapak boynu
-  mesh(tube([[x - 0.3, y0 + 0.17, TANK.z - 0.1], [x - 0.45, y0 + 0.32, TANK.z - 0.4], [x - 0.74, y0 + 0.52, TANK.z - 0.72]], 0.005, 6), m, g); // havalandırma
+  mesh(tube([[x - 0.3, y0 + 0.17, TANK.z - 0.1], [x - 0.44, y0 + 0.44, TANK.z - 0.36], [x - 0.76, y0 + 0.66, TANK.z - 0.72]], 0.005, 6), m, g); // havalandırma
   for (const z of [-0.16, 0.16]) mesh(tube([[x - 0.42, y0 + 0.16, TANK.z + z], [x - 0.41, y0 - 0.035, TANK.z + z], [x + 0.41, y0 - 0.035, TANK.z + z], [x + 0.42, y0 + 0.16, TANK.z + z]].map(p => p), 0.004, 4), st, g); // kayışlar
   mesh(rbox(0.13, 0.15, 0.2, 0.02, x + 0.5, y0 + 0.1, TANK.z + 0.05), mat('#3b5f8a', { roughness: 0.7, metalness: 0.05 }), g); // katkı deposu
   return g;
@@ -2383,15 +2383,689 @@ BUILD.virajdemiri = ({ mat }) => {
 };
 
 // ================= 5. dalga · DİREKSİYON (B2) =================
-// (direksiyon parçaları bu bölüme)
+// Elektro-hidrolik direksiyon (sol direksiyon, OPR 10597 öncesi): kremayer kutusu D2F440A65A, bileşenler D2F440D01A,
+// elektrikli pompa (GEP) D2F440G05A, yüksek/alçak basınç boruları + direksiyon yağı soğutucusu D2F440H51A,
+// ara mil ve kardan D2F441C01A. Konumlar temsili: kremayer ön aksın arkasında, aks şasisi yüksekliğinde;
+// pinyon sürücü (sol, +X) tarafında; GEP sol önde, akünün altında.
+const D_RK = { y: -0.14, z: -0.296, x0: -0.22, x1: 0.38 };         // kremayer ekseni: önde şanzıman/intercooler hortumu, arkada viraj demiri yatakları arasında
+const D_IN = { L: 0.47, R: -0.31 };                                 // iç rotiller (körük uçları)
+const D_PIN = { x: 0.29, dir: new THREE.Vector3(0, 0.75, -0.66).normalize() };   // pinyon ekseni: yukarı-arkaya
+const D_GEP = [0.66, -0.05, 0.33];                                  // pompa motoru merkezi
+const d_eye = (xc, s) => [xc - s * 0.065, WY - 0.03, WZ - 0.165];   // poryadaki rot kolu gözü (BUILD.porya ile aynı)
+function d_bellowX(x0, x1, rS, rL, n, y, z) {                       // X ekseninde katlantılı körük
+  const L = x1 - x0, pts = [[rS, 0], [rS, 0.008]];
+  for (let i = 0; i <= 2 * n; i++) { const t = 0.008 + (L - 0.016) * i / (2 * n); pts.push([i % 2 ? rL * 0.78 : rL, t]); }
+  pts.push([rS, L - 0.008], [rS, L]);
+  return latheX(pts, 24).translate(x0, y, z);
+}
+function d_along(p0, dir, t) { return [p0[0] + dir.x * t, p0[1] + dir.y * t, p0[2] + dir.z * t]; }
+function d_cylAlong(r, p0, dir, len, seg = 20) {                    // p0'dan dir yönünde silindir
+  const g = new THREE.CylinderGeometry(r, r, len, seg);
+  g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir));
+  const c = d_along(p0, dir, len / 2); g.translate(c[0], c[1], c[2]); return g;
+}
+function d_hex(r, h, x, y, z) { const g = new THREE.CylinderGeometry(r, r, h, 6); g.translate(x, y, z); return g; }
+
+BUILD.direksiyonkutusu = ({ mat }) => {
+  const g = new THREE.Group(), alu = mat('#a9afb5', { roughness: 0.5, metalness: 0.6 }), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }),
+    dk = mat('#2a2d31', { roughness: 0.7, metalness: 0.3 });
+  const { y, z, x0, x1 } = D_RK, L = x1 - x0;
+  // gövde: sol (pinyon/valf) tarafı döküm blok, sağ tarafı hidrolik silindir borusu
+  mesh(latheX([[0.0, 0], [0.028, 0], [0.028, 0.012], [0.025, 0.016], [0.025, 0.03], [0.030, 0.034], [0.030, 0.315], [0.026, 0.32],
+    [0.025, 0.325], [0.025, L - 0.016], [0.028, L - 0.012], [0.028, L], [0.0, L]], 40).translate(x0, y, z), alu, g);
+  for (const x of [x0 + 0.04, x0 + 0.31]) mesh(latheX([[0.030, 0], [0.032, 0.003], [0.032, 0.009], [0.030, 0.012]], 40).translate(x - 0.006, y, z), alu, g); // silindir uç bilezikleri
+  // pinyon / döner valf gövdesi
+  const vb = [D_PIN.x, y + 0.035, z - 0.012];
+  mesh(rbox(0.075, 0.06, 0.07, 0.012, vb[0], vb[1], vb[2]), alu, g);
+  mesh(rbox(0.032, 0.04, 0.036, 0.008, vb[0] + 0.03, y - 0.022, z - 0.012), alu, g);                   // basma (ayar) gövdesi, altta
+  mesh(cylY(0.015, y - 0.055, y - 0.04, 20).translate(vb[0] + 0.03, 0, z - 0.012), alu, g);              // ayar kapağı
+  const p0 = [D_PIN.x, vb[1] + 0.02, vb[2] - 0.02];
+  mesh(d_cylAlong(0.024, p0, D_PIN.dir, 0.055, 28), alu, g);                                              // valf kulesi
+  mesh(d_cylAlong(0.027, d_along(p0, D_PIN.dir, 0.05), D_PIN.dir, 0.008, 28), dk, g);                     // toz keçesi
+  mesh(d_cylAlong(0.011, d_along(p0, D_PIN.dir, 0.058), D_PIN.dir, 0.03, 16), st, g);                     // giriş mili
+  for (let i = 0; i < 12; i++) {                                                                          // yiv
+    const a = i * TAU / 12, ax = new THREE.Vector3(1, 0, 0), side = ax.clone().cross(D_PIN.dir).normalize();
+    const q = d_along(d_along(p0, D_PIN.dir, 0.074), new THREE.Vector3().addScaledVector(ax, Math.cos(a) * 0.0115).addScaledVector(side, Math.sin(a) * 0.0115), 1);
+    mesh(d_cylAlong(0.0018, d_along(q, D_PIN.dir, -0.012), D_PIN.dir, 0.024, 4), st, g);
+  }
+  // valfe giden basınç rakorları (HP / LP) ve silindir hatları
+  for (const [dx, r] of [[-0.022, 0.008], [0.004, 0.009]]) {
+    mesh(cylY(r, vb[1] + 0.03, vb[1] + 0.045, 6).translate(vb[0] + dx, 0, vb[2] - 0.02), st, g);
+  }
+  for (const [dz, xe] of [[0.012, x0 + 0.045], [0.02, x0 + 0.30]]) {                                    // valften silindirin iki ucuna
+    mesh(tube([[vb[0] - 0.035, vb[1] + 0.012, vb[2] + 0.02], [vb[0] - 0.07, y + 0.045, z + dz], [xe + 0.06, y + 0.042, z + dz], [xe, y + 0.035, z + dz],
+      [xe, y + 0.028, z + dz * 0.6]], 0.0035, 6), st, g);
+    mesh(d_hex(0.007, 0.01, xe, y + 0.03, z + dz * 0.6), st, g);
+  }
+  // bağlantı kulakları + aşağı inen saplamalar, pul (03, 3 mm), kendinden kilitli somun (02)
+  for (const x of [x0 + 0.07, x1 - 0.022]) {
+    mesh(rbox(0.036, 0.03, 0.06, 0.008, x, y - 0.025, z), alu, g);
+    mesh(cylY(0.007, y - 0.085, y - 0.03, 10).translate(x, 0, z), st, g);
+    mesh(cylY(0.013, y - 0.046, y - 0.043, 20).translate(x, 0, z), st, g);
+    mesh(d_hex(0.012, 0.012, x, y - 0.058, z), st, g);
+  }
+  return g;
+};
+
+BUILD.rotkollari = ({ mat }) => {
+  const g = new THREE.Group(), st = mat('#8e949a', { roughness: 0.4, metalness: 0.8 }), fg = mat('#5b6067', { roughness: 0.6, metalness: 0.55 }),
+    rb = mat('#1f2226', { roughness: 0.9 });
+  const { y, z, x0, x1 } = D_RK;
+  for (const [xc, s] of SIDES) {
+    const xa = s > 0 ? x1 : x0, xi = s > 0 ? D_IN.L : D_IN.R, e = d_eye(xc, s);
+    // körük (04) ve kelepçeleri
+    mesh(d_bellowX(Math.min(xa, xi), Math.max(xa, xi), 0.018, 0.022, 7, y, z), rb, g);
+    for (const [x, r] of [[xa + s * 0.004, 0.027], [xi - s * 0.004, 0.019]]) mesh(new THREE.TorusGeometry(r, 0.0022, 6, 28).rotateY(PI / 2).translate(x, y, z), st, g);
+    // iç rot (03): bilya yuvası + rot
+    const top = e[1] + 0.034, Q = [e[0] - s * 0.085, top, e[2] + 0.004];
+    mesh(new THREE.SphereGeometry(0.017, 16, 12).translate(xi - s * 0.005, y, z), st, g);
+    mesh(tube([[xi, y, z], [Q[0] - s * 0.04, (y + top) / 2 + 0.006, (z + Q[2]) / 2], [Q[0] - s * 0.012, top, Q[2]]], 0.0075, 10), st, g);
+    mesh(d_hex(0.0115, 0.012, 0, 0, 0).rotateZ(PI / 2).translate(Q[0] - s * 0.014, top, Q[2]), st, g);      // kontra somun
+    // rot başı (05): dövme gövde, S kıvrımlı, ucunda bilya yuvası
+    mesh(tube([[Q[0] - s * 0.006, top, Q[2]], [Q[0] + s * 0.03, top + 0.003, Q[2] - 0.002], [e[0] - s * 0.028, top + 0.006, e[2] + 0.01], [e[0], top, e[2]]], 0.011, 10), fg, g);
+    mesh(cylY(0.019, e[1] + 0.025, e[1] + 0.046, 24).translate(e[0], 0, e[2]), fg, g);                          // bilya yuvası
+    mesh(latheY([[0.006, 0], [0.016, 0], [0.017, 0.003], [0.015, 0.007], [0.006, 0.008]], 20).translate(e[0], e[1] + 0.0175, e[2]), rb, g); // toz körüğü (A65A·04)
+    mesh(cylY(0.0065, e[1] - 0.03, e[1] + 0.005, 10).translate(e[0], 0, e[2]), st, g);                         // bilyalı saplama
+    mesh(d_hex(0.011, 0.011, e[0], e[1] - 0.023, e[2]), st, g);                                                  // somun (70)
+  }
+  return g;
+};
+
+BUILD.gep = ({ mat }) => {
+  const g = new THREE.Group(), mt = mat('#8f959b', { roughness: 0.45, metalness: 0.6 }), dk = mat('#26292d', { roughness: 0.7, metalness: 0.2 }),
+    pl = mat('#d9dccf', { roughness: 0.6, metalness: 0.0 }), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), bk = mat('#3a3f45', { roughness: 0.6, metalness: 0.5 });
+  const [cx, cy, cz] = D_GEP;
+  // elektrik motoru (gövde, ön kapak, birleşim bandı, cıvatalar)
+  mesh(latheX([[0.0, 0], [0.048, 0], [0.054, 0.006], [0.054, 0.11], [0.057, 0.112], [0.057, 0.118], [0.05, 0.12], [0.0, 0.12]], 44).translate(cx - 0.10, cy, cz), mt, g);
+  for (let i = 0; i < 4; i++) { const a = i * TAU / 4 + 0.6; mesh(cylX(0.004, cx - 0.105, cx + 0.025, 6).translate(0, cy + 0.058 * Math.cos(a), cz + 0.058 * Math.sin(a)), st, g); }
+  // pompa / dağıtım bloğu
+  mesh(rbox(0.05, 0.11, 0.105, 0.01, cx + 0.045, cy, cz), mt, g);
+  for (let i = 0; i < 4; i++) mesh(box(0.042, 0.004, 0.098, cx + 0.045, cy - 0.04 + i * 0.026, cz), mt, g);   // döküm kaburgaları
+  // elektronik kutu + kanatlı kapak + konnektör
+  mesh(rbox(0.05, 0.09, 0.09, 0.012, cx + 0.095, cy - 0.005, cz), dk, g);
+  mesh(box(0.004, 0.08, 0.07, cx + 0.122, cy - 0.005, cz), dk, g);                                       // kapak tabanı
+  for (let i = 0; i < 6; i++) mesh(box(0.012, 0.006, 0.07, cx + 0.126, cy - 0.04 + i * 0.014, cz), dk, g);
+  mesh(rbox(0.03, 0.025, 0.035, 0.005, cx + 0.095, cy + 0.055, cz - 0.03), dk, g);
+  mesh(tube([[cx + 0.095, cy + 0.068, cz - 0.03], [cx + 0.09, cy + 0.09, cz - 0.07], [cx + 0.05, cy + 0.1, cz - 0.12], [cx - 0.02, cy + 0.11, cz - 0.15]], 0.006, 8), dk, g);
+  // depo (plastik, şeffaf beyaz) + kapak (02) + seviye çubuğu
+  const rx = cx + 0.025, rz = cz + 0.035;
+  mesh(latheY([[0.0, 0], [0.026, 0], [0.028, 0.01], [0.028, 0.085], [0.034, 0.092], [0.034, 0.12], [0.0, 0.12]], 32).translate(rx, cy + 0.04, rz), pl, g);
+  mesh(latheY([[0.0, 0], [0.037, 0], [0.037, 0.022], [0.033, 0.026], [0.0, 0.026]], 32).translate(rx, cy + 0.16, rz), dk, g);
+  for (let i = 0; i < 16; i++) { const a = i * TAU / 16; mesh(box(0.004, 0.02, 0.004, rx + 0.037 * Math.cos(a), cy + 0.171, rz + 0.037 * Math.sin(a)), dk, g); }
+  mesh(cylY(0.0055, cy + 0.06, cy + 0.075, 10).rotateZ(PI / 2).translate(rx - 0.03, 0, rz), pl, g);        // dönüş memesi
+  // çıkış rakoru (yüksek basınç)
+  mesh(d_hex(0.009, 0.012, 0, 0, 0).rotateX(PI / 2).translate(cx + 0.04, cy - 0.005, cz - 0.06), st, g);
+  // braket (05) + kauçuk takozlar + somunlar (70)
+  mesh(tube([[cx - 0.07, cy - 0.055, cz - 0.03], [cx - 0.07, cy - 0.10, cz - 0.03], [cx - 0.02, cy - 0.12, cz + 0.0], [cx + 0.06, cy - 0.12, cz + 0.02]], 0.006, 6), bk, g);
+  mesh(rbox(0.16, 0.006, 0.06, 0.003, cx, cy - 0.063, cz), bk, g);
+  mesh(rbox(0.02, 0.07, 0.05, 0.004, cx + 0.07, cy - 0.10, cz + 0.02), bk, g);
+  for (const x of [cx - 0.06, cx + 0.05]) { mesh(cylY(0.012, cy - 0.06, cy - 0.052, 16).translate(x, 0, cz - 0.02), dk, g); mesh(d_hex(0.007, 0.006, x, cy - 0.069, cz - 0.02), st, g); }
+  return g;
+};
+
+BUILD.direksiyonboru = ({ mat }) => {
+  const g = new THREE.Group(), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), rb = mat('#202326', { roughness: 0.85 }),
+    al = mat('#b3b8bd', { roughness: 0.45, metalness: 0.6 });
+  const { y, z } = D_RK, vb = [D_PIN.x, y + 0.035, z - 0.012], [cx, cy, cz] = D_GEP;
+  // yüksek basınç borusu (01): pompa çıkışından sol yandan arkaya, kremayer valfine
+  const hp = [[cx + 0.04, cy - 0.005, cz - 0.068], [cx + 0.03, cy + 0.005, cz - 0.11], [0.69, 0.0, 0.16], [0.69, 0.0, -0.08], [0.69, -0.01, -0.28],
+    [0.6, -0.04, -0.34], [0.48, -0.06, -0.345], [vb[0] - 0.022, vb[1] + 0.05, vb[2] - 0.02]];
+  mesh(tube(hp, 0.0045, 8), st, g);
+  mesh(canBetween([0.69, 0.0, 0.10], [0.69, 0.0, -0.02], 0.009, 0.0045), rb, g);                            // titreşim söndürücü hortum kısmı
+  // alçak basınç dönüşü (02): valften soğutucuya, oradan depoya
+  const lp = [[vb[0] + 0.004, vb[1] + 0.05, vb[2] - 0.02], [0.5, -0.05, -0.36], [0.62, -0.03, -0.35], [0.715, -0.02, -0.29], [0.715, -0.02, -0.06],
+    [0.715, -0.04, 0.17], [0.70, -0.16, 0.30], [0.70, -0.225, 0.40]];
+  mesh(tube(lp, 0.0065, 8), rb, g);
+  // direksiyon yağı soğutucusu (04): ön altta kıvrımlı boru
+  const pts = [], x0 = 0.70, x1 = 0.50;
+  for (let i = 0; i <= 4; i++) { const zz = 0.40 + i * 0.015; pts.push([i % 2 ? x1 : x0, -0.225, zz]); pts.push([i % 2 ? x0 : x1, -0.225, zz + 0.0075]); }
+  const coil = []; for (let i = 0; i < pts.length; i++) coil.push(pts[i]);
+  mesh(tube(coil, 0.0055, 8), al, g);
+  for (const x of [0.54, 0.66]) mesh(rbox(0.012, 0.016, 0.085, 0.003, x, -0.225, 0.43), al, g);           // kanat bağlantıları
+  // soğutucudan depoya dönüş hortumu + kelepçe (80)
+  const back = [[0.50, -0.225, 0.47], [0.53, -0.15, 0.45], [0.60, -0.03, 0.40], [D_GEP[0] + 0.025 - 0.035, D_GEP[1] + 0.105, D_GEP[2] + 0.035]];
+  mesh(tube(back, 0.0075, 8), rb, g);
+  for (const p of [back[0], back[3]]) mesh(new THREE.TorusGeometry(0.009, 0.0022, 6, 18).rotateY(PI / 2).translate(...p), st, g);
+  // boru kelepçeleri (07) ve plastik tutucular (10)
+  for (const zz of [0.08, -0.12]) mesh(rbox(0.04, 0.018, 0.014, 0.004, 0.702, -0.01, zz), rb, g);
+  return g;
+};
+
+BUILD.direksiyonmili = ({ mat }) => {
+  const g = new THREE.Group(), st = mat('#8e949a', { roughness: 0.4, metalness: 0.8 }), dk = mat('#2b2e32', { roughness: 0.6, metalness: 0.4 }),
+    rb = mat('#1e2125', { roughness: 0.9 });
+  const { y, z } = D_RK, p0 = [D_PIN.x, y + 0.055, z - 0.032];
+  const U1 = d_along(p0, D_PIN.dir, 0.095), U2 = [0.43, 0.19, -0.60], W = [0.45, 0.33, -0.74];
+  // alt kardan (çatallı, sıkma cıvatası 05 + emniyet klipsi 06)
+  mesh(d_cylAlong(0.017, d_along(p0, D_PIN.dir, 0.062), D_PIN.dir, 0.028, 20), st, g);
+  mesh(rbox(0.012, 0.016, 0.03, 0.003, U1[0] + 0.02, U1[1], U1[2]), st, g);
+  mesh(cylX(0.0045, U1[0] - 0.02, U1[0] + 0.03, 8).translate(0, d_along(p0, D_PIN.dir, 0.076)[1], d_along(p0, D_PIN.dir, 0.076)[2]), st, g);
+  mesh(new THREE.SphereGeometry(0.014, 14, 10).translate(...U1), st, g);
+  for (const d of [-1, 1]) mesh(box(0.006, 0.03, 0.018, U1[0] + d * 0.014, U1[1], U1[2]), st, g);
+  // ara mil: teleskopik iki boru
+  const dir = new THREE.Vector3(U2[0] - U1[0], U2[1] - U1[1], U2[2] - U1[2]); const len = dir.length(); dir.normalize();
+  mesh(d_cylAlong(0.011, U1, dir, len * 0.55, 16), st, g);
+  mesh(d_cylAlong(0.0145, d_along(U1, dir, len * 0.45), dir, len * 0.55, 16), st, g);
+  // üst kardan
+  mesh(new THREE.SphereGeometry(0.016, 14, 10).translate(...U2), st, g);
+  const dir2 = new THREE.Vector3(W[0] - U2[0], W[1] - U2[1], W[2] - U2[2]); const l2 = dir2.length(); dir2.normalize();
+  mesh(d_cylAlong(0.017, U2, dir2, l2, 20), dk, g);                                                         // kolon alt borusu
+  // torpido geçiş contası (04): kauçuk körüklü flanş
+  const gp = d_along(U2, dir2, 0.06);
+  const seal = latheY([[0.017, 0], [0.05, 0], [0.055, 0.006], [0.05, 0.012], [0.03, 0.02], [0.024, 0.035], [0.018, 0.04]], 28);
+  seal.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir2)); seal.translate(...gp); mesh(seal, rb, g);
+  return g;
+};
 // ================= /DİREKSİYON =================
 
 
 // ================= 5. dalga · FREN HİDROLİĞİ (B5) =================
-// (fren hidroliği parçaları bu bölüme)
+// Konumlar temsili (sol direksiyon: sürücü tarafı = +X). Torpido duvarı z = F_FW varsayıldı.
+const F_FW = -0.56;                                        // torpido duvarı (motorun arkası)
+const F_SV = { x: 0.45, y: 0.36, z0: -0.53, z1: -0.37 };   // servo ekseni, arka/ön yüz
+const F_AB = { x: 0.40, y: 0.13, z: -0.39 };               // ABS hidrolik blok merkezi
+const F_VP = { x: 0.2185, y: C.camY, z: C.camZex };        // vakum pompası (egzoz eksantriği ucu)
+const f_latheZ = (pts, seg = 48) => latheY(pts, seg).rotateX(PI / 2);   // profil (r, z) → Z eksenli
+function f_hex(r, h, axis = 'y') {                         // altıgen somun (eksen y / x / z)
+  const g = new THREE.CylinderGeometry(r, r, h, 6);
+  if (axis === 'x') g.rotateZ(PI / 2); else if (axis === 'z') g.rotateX(PI / 2);
+  return g;
+}
+function f_hoseEnd(s) {                                    // ön kaliper hortumunun ucu (BUILD.kaliper ile aynı hesap)
+  const xc = s > 0 ? HUB.L : HUB.R, a = 0.9, ca = Math.cos(-a), sa = Math.sin(-a);
+  const ly = 0.07, lz = -0.03;
+  return [xc + s * TYRE.et - s * 0.058 - s * 0.135, WY + 0.12 * Math.cos(a) + (ly * ca - lz * sa), WZ - 0.12 * Math.sin(a) + (ly * sa + lz * ca)];
+}
+
+// Fren servosu (D2F445C25H, 1: Ø250, sol direksiyon, OPR 11192 öncesi): iki sac kabuk + kıvrık kenar, çek valf
+// ve dirsek meme, ön kabukta iki kabartma, arka döküm ara braket (2) ve 4 saplama, ön yüzde ana merkez saplamaları.
+BUILD.frenservosu = ({ mat }) => {
+  const g = new THREE.Group(), sh = mat('#2b2f33', { roughness: 0.45, metalness: 0.55 }), al = mat('#8f959b', { roughness: 0.55, metalness: 0.6 }),
+    st = mat('#a2a8ae', { roughness: 0.35, metalness: 0.85 }), rb = mat('#1b1d20', { roughness: 0.85 });
+  const { x, y, z0, z1 } = F_SV, L = z1 - z0, R = 0.125;
+  const prof = [[0.0, 0], [0.06, 0], [0.095, 0.006], [0.115, 0.02], [0.123, 0.045], [R, 0.068], [R + 0.004, 0.072], [R + 0.004, 0.08],
+    [R, 0.084], [0.123, 0.105], [0.115, 0.13], [0.1, 0.145], [0.075, 0.155], [0.055, L], [0.0, L]];
+  mesh(f_latheZ(prof, 64).translate(x, y, z0), sh, g);
+  mesh(f_latheZ([[0.096, 0.145], [0.1, 0.145], [0.1, 0.1485], [0.096, 0.1485]], 48).translate(x, y, z0), sh, g); // ön kabuk takviye halkası
+  for (const a of [-0.5, PI - 0.5]) {                                                                           // ön kabuk kabartmaları
+    const b = rbox(0.045, 0.014, 0.008, 0.004, 0, 0, 0); b.rotateZ(a);
+    b.translate(x + 0.085 * Math.cos(a + PI / 2), y + 0.085 * Math.sin(a + PI / 2), z0 + 0.14); mesh(b, sh, g);
+  }
+  // çek valf lastiği + dirsek meme (üst-iç, motor tarafı)
+  const va = 3 * PI / 4, vx = x + 0.09 * Math.cos(va), vy = y + 0.09 * Math.sin(va), vz = z0 + 0.128;
+  mesh(cylZ(0.013, vz, vz + 0.012, 24).translate(vx, vy, 0), rb, g);
+  mesh(cylZ(0.009, vz + 0.012, vz + 0.03, 16).translate(vx, vy, 0), mat('#3a3f45', { roughness: 0.6 }), g);
+  mesh(tube([[vx, vy, vz + 0.028], [vx, vy + 0.004, vz + 0.04], [vx - 0.004, vy + 0.016, vz + 0.044]], 0.005, 10), mat('#3a3f45', { roughness: 0.6 }), g);
+  // arka döküm ara braket (2) + torpidoya 4 saplama
+  mesh(f_latheZ([[0, 0], [0.065, 0], [0.065, 0.006], [0.05, 0.03 - 0.0]], 6).translate(x, y, F_FW), al, g);
+  mesh(rbox(0.14, 0.14, 0.01, 0.01, x, y, F_FW + 0.004), al, g);
+  for (const [dx, dy] of [[-0.05, -0.05], [0.05, -0.05], [-0.05, 0.05], [0.05, 0.05]]) {
+    mesh(cylZ(0.004, F_FW - 0.01, F_FW + 0.02, 8).translate(x + dx, y + dy, 0), st, g);
+    mesh(f_hex(0.0075, 0.007, 'z').translate(x + dx, y + dy, F_FW + 0.012), st, g);
+  }
+  for (const k of [0, 1, 2, 3]) {                                                                                // braket kaburgaları
+    const a = k * PI / 2 + PI / 4, b = box(0.006, 0.04, 0.026, 0, 0.065, 0); b.rotateZ(a); b.translate(x, y, F_FW + 0.018); mesh(b, al, g);
+  }
+  // ön yüz: ana merkez için 2 saplama
+  for (const s of [-1, 1]) mesh(cylZ(0.004, z1 - 0.004, z1 + 0.018, 8).translate(x + s * 0.045, y, 0), st, g);
+  return g;
+};
+
+// Ana merkez (D2F446A01A, A + 5 + 7): tandem silindir, 2 kulaklı flanş + somunlar (70), 2 çıkış rakoru (alt),
+// depo oturma burçları (5), servo contası (7).
+BUILD.anamerkez = ({ mat }) => {
+  const g = new THREE.Group(), al = mat('#b4b9be', { roughness: 0.45, metalness: 0.6 }), st = mat('#a2a8ae', { roughness: 0.35, metalness: 0.85 }),
+    rb = mat('#1b1d20', { roughness: 0.85 });
+  const { x, y, z1 } = F_SV, zf = z1 + 0.004, ze = z1 + 0.17;
+  mesh(cylZ(0.033, z1 - 0.002, z1 + 0.004, 32).translate(x, y, 0), rb, g);                                        // conta (7)
+  const fl = new THREE.Shape(); fl.moveTo(-0.06, -0.012);
+  fl.absarc(-0.045, 0, 0.014, -PI / 2, PI / 2, true); fl.lineTo(0.045, 0.014); fl.absarc(0.045, 0, 0.014, PI / 2, -PI / 2, true); fl.lineTo(-0.045, -0.014);
+  const fg = new THREE.ExtrudeGeometry(fl, { depth: 0.01, bevelEnabled: false }); fg.translate(x, y, zf); mesh(fg, al, g);  // flanş
+  for (const s of [-1, 1]) mesh(f_hex(0.0075, 0.008, 'z').translate(x + s * 0.045, y, zf + 0.014), st, g);       // somunlar (70)
+  mesh(f_latheZ([[0, 0], [0.026, 0], [0.026, 0.02], [0.021, 0.026], [0.021, ze - zf - 0.012], [0.017, ze - zf], [0, ze - zf]], 36).translate(x, y, zf + 0.01), al, g); // gövde
+  for (const z of [-0.33, -0.25]) {
+    mesh(cylY(0.011, y + 0.012, y + 0.03, 20).translate(x, 0, z), al, g);                                         // depo bağlantı boynu
+    mesh(cylY(0.012, y + 0.028, y + 0.036, 20).translate(x, 0, z), rb, g);                                        // burç (5)
+    mesh(cylY(0.008, y - 0.03, y - 0.012, 16).translate(x, 0, z + 0.012), al, g);                                 // çıkış göbeği
+    mesh(f_hex(0.0065, 0.009).translate(x, y - 0.034, z + 0.012), st, g);                                         // rakor somunu
+  }
+  mesh(cylX(0.003, x - 0.03, x + 0.03, 8).translate(0, y + 0.03, -0.29), st, g);                                  // depo pimi (6)
+  return g;
+};
+
+// Hidrolik deposu (D2F446A01A, 2–4): yarı saydam basamaklı hazne, MIN/MAX çizgileri, dolum boynu, tırtıllı kapak (3),
+// seviye anahtarı konnektörü, alt oturma memeleri.
+BUILD.hidrolikdeposu = ({ mat }) => {
+  const g = new THREE.Group(), p = mat('#e6e0cc', { roughness: 0.55, metalness: 0.0 }), c = mat('#1f2226', { roughness: 0.6 }),
+    k = mat('#2c3036', { roughness: 0.6 }), ln = mat('#5d5a50', { roughness: 0.7 });
+  const { x, y } = F_SV, yb = y + 0.036;
+  for (const z of [-0.33, -0.25]) mesh(cylY(0.01, yb, yb + 0.012, 16).translate(x, 0, z), p, g);                  // memeler
+  mesh(rbox(0.07, 0.05, 0.13, 0.012, x, yb + 0.037, -0.29), p, g);                                                // alt hazne
+  mesh(rbox(0.1, 0.06, 0.11, 0.016, x + 0.012, yb + 0.085, -0.295), p, g);                                        // üst hazne
+  for (const dy of [0.065, 0.095]) mesh(box(0.003, 0.0025, 0.08, x + 0.0635, yb + dy, -0.295), ln, g);            // MIN / MAX
+  mesh(cylY(0.024, yb + 0.112, yb + 0.13, 32).translate(x + 0.01, 0, -0.27), p, g);                               // dolum boynu
+  mesh(cylY(0.03, yb + 0.13, yb + 0.152, 40).translate(x + 0.01, 0, -0.27), c, g);                                // kapak (3)
+  for (let i = 0; i < 18; i++) { const a = i * TAU / 18; mesh(box(0.004, 0.018, 0.006, x + 0.01 + 0.031 * Math.cos(a), yb + 0.141, -0.27 + 0.031 * Math.sin(a)).rotateY(0), c, g); }
+  mesh(rbox(0.028, 0.022, 0.03, 0.004, x - 0.05, yb + 0.07, -0.33), k, g);                                        // seviye anahtarı konnektörü
+  mesh(box(0.012, 0.008, 0.016, x - 0.066, yb + 0.07, -0.33), mat('#3d5f86', { roughness: 0.5 }), g);
+  return g;
+};
+
+// Vakum pompası (D2F445E12A, 1–3, 70): silindir kapağının şanzıman ucunda, eksantrikten tahrikli; 3 kulak + cıvata,
+// O-ringler (2), çıkış memesi; çek valf (3) hortumda.
+BUILD.vakumpompasi = ({ mat }) => {
+  const g = new THREE.Group(), al = mat('#a9aeb3', { roughness: 0.55, metalness: 0.55 }), st = mat('#a2a8ae', { roughness: 0.35, metalness: 0.85 }),
+    rb = mat('#1b1d20', { roughness: 0.85 });
+  const { x, y, z } = F_VP, x1 = x + 0.016;
+  mesh(latheX([[0, 0], [0.028, 0], [0.031, 0.003], [0.031, 0.011], [0.026, 0.016], [0, 0.016]], 40).translate(x, y, z), al, g);   // gövde
+  mesh(latheX([[0.0, 0.0], [0.016, 0.0], [0.016, 0.003], [0.0, 0.003]], 24).translate(x1, y, z), al, g);                         // dış kubbe
+  for (let k = 0; k < 4; k++) { const a = k * PI / 2 + PI / 4, b = box(0.005, 0.0035, 0.004, 0, 0, 0); b.rotateX(a); b.translate(x1 + 0.001, y + 0.022 * Math.sin(a), z + 0.022 * Math.cos(a)); mesh(b, al, g); }
+  for (const a of [PI / 2 + 0.4, -PI / 2 + 0.2, PI + 0.3]) {                                                                         // 3 kulak + cıvata (70)
+    const ey = y + 0.036 * Math.sin(a), ez = z + 0.036 * Math.cos(a);
+    mesh(cylX(0.008, x, x + 0.008, 16).translate(0, ey, ez), al, g);
+    mesh(f_hex(0.0055, 0.005, 'x').translate(x + 0.0105, ey, ez), st, g);
+  }
+  mesh(cylX(0.0315, x - 0.002, x, 40).translate(0, y, z), rb, g);                                                                    // O-ring (2)
+  mesh(cylY(0.0055, y + 0.028, y + 0.05, 16).translate(x + 0.010, 0, z - 0.012), al, g);                                             // çıkış memesi
+  mesh(cylY(0.0042, y + 0.05, y + 0.058, 12).translate(x + 0.010, 0, z - 0.012), al, g);
+  mesh(cylY(0.0048, y + 0.026, y + 0.034, 12).translate(x + 0.010, 0, z + 0.016), al, g);                                            // yağ geri dönüş tapası
+  return g;
+};
+const F_VAC_START = () => [F_VP.x + 0.010, F_VP.y + 0.056, F_VP.z - 0.012];
+
+// Vakum hortumu (D2F445C25H, 3; OPR 11192 öncesi): pompadan servonun çek valfine; arada çek valf (D2F445E12A, 3), kelepçeler.
+BUILD.vakumhortumu = ({ mat }) => {
+  const g = new THREE.Group(), h = mat('#202326', { roughness: 0.85 }), v = mat('#3b4148', { roughness: 0.6 }), cl = mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 });
+  const s = F_VAC_START(), { x, y, z0 } = F_SV, va = 3 * PI / 4;
+  const e = [x + 0.09 * Math.cos(va) - 0.004, y + 0.09 * Math.sin(va) + 0.016, z0 + 0.128 + 0.044];
+  const pts = [s, [s[0], s[1] + 0.02, s[2] - 0.006], [s[0] + 0.02, s[1] + 0.04, s[2] - 0.05], [0.29, 0.452, -0.19], [0.34, 0.452, -0.28], [e[0] - 0.004, e[1] + 0.012, e[2] + 0.03], [e[0], e[1] + 0.002, e[2] + 0.004]];
+  mesh(tube(pts, 0.0065, 10), h, g);
+  const cur = new THREE.CatmullRomCurve3(pts.map(p => V(...p)), false, 'centripetal');
+  for (const t of [0.02, 0.98]) {                                                                                 // uç kelepçeleri
+    const p = cur.getPointAt(t), d = cur.getTangentAt(t), r = new THREE.TorusGeometry(0.0072, 0.0016, 6, 18);
+    r.lookAt(d); r.translate(p.x, p.y, p.z); mesh(r, cl, g);
+  }
+  { const p = cur.getPointAt(0.55), d = cur.getTangentAt(0.55);                                                  // çek valf gövdesi
+    const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+    const cg = new THREE.CylinderGeometry(0.0105, 0.0105, 0.03, 16); cg.applyQuaternion(q); cg.translate(p.x, p.y, p.z); mesh(cg, v, g);
+    const ag = new THREE.ConeGeometry(0.004, 0.01, 3); ag.applyQuaternion(q); ag.translate(p.x, p.y + 0.012, p.z); mesh(ag, mat('#e0e3e6', { roughness: 0.5 }), g); }  // akış oku
+  return g;
+};
+
+// ABS/ESP hidrolik bloğu (D2F445J30A'ya benzer; bu araç için katalog sayfası yok → numarasız): alüminyum blok, pompa motoru,
+// plastik beyin kapağı + konnektör, üstte 2 giriş + 4 çıkış ağzı, elastik tampon (4), taşıyıcı braket (3) ve cıvatalar (70).
+const F_ABS_PORTS = { in: [[0.37, -0.405], [0.43, -0.405]], out: { FL: [0.435, -0.375], RL: [0.385, -0.375], RR: [0.41, -0.375], FR: [0.36, -0.375] } };
+BUILD.absblogu = ({ mat }) => {
+  const g = new THREE.Group(), al = mat('#b9bec3', { roughness: 0.45, metalness: 0.6 }), mt = mat('#3a3f45', { roughness: 0.45, metalness: 0.6 }),
+    pl = mat('#2a2d31', { roughness: 0.7 }), st = mat('#a2a8ae', { roughness: 0.35, metalness: 0.85 }), rb = mat('#1b1d20', { roughness: 0.85 }),
+    br = mat('#4a4f55', { roughness: 0.6, metalness: 0.5 });
+  const { x, y, z } = F_AB, top = y + 0.04;
+  mesh(rbox(0.09, 0.08, 0.07, 0.006, x, y, z), al, g);                                                           // blok
+  for (const [px, pz] of [...F_ABS_PORTS.in, ...Object.values(F_ABS_PORTS.out)]) {                               // ağızlar
+    mesh(cylY(0.0075, top - 0.002, top + 0.003, 16).translate(px, 0, pz), al, g);
+    mesh(f_hex(0.0062, 0.008).translate(px, top + 0.007, pz), st, g);
+  }
+  mesh(latheX([[0, 0], [0.03, 0], [0.032, 0.004], [0.032, 0.05], [0.026, 0.058], [0, 0.058]], 36).translate(x - 0.045 - 0.058, y - 0.006, z), mt, g); // pompa motoru
+  mesh(rbox(0.035, 0.085, 0.078, 0.008, x + 0.062, y - 0.002, z), pl, g);                                         // beyin kapağı
+  for (let i = 0; i < 4; i++) mesh(box(0.003, 0.06, 0.004, x + 0.0805, y, z - 0.024 + i * 0.016), pl, g);
+  mesh(rbox(0.022, 0.03, 0.05, 0.004, x + 0.09, y - 0.018, z), pl, g);                                            // konnektör
+  mesh(box(0.008, 0.012, 0.046, x + 0.103, y - 0.012, z), mat('#3d5f86', { roughness: 0.5 }), g);
+  mesh(tube([[x + 0.1, y - 0.035, z], [x + 0.11, y - 0.07, z - 0.04], [x + 0.08, y - 0.06, z - 0.15]], 0.006, 8), rb, g);  // demet
+  // braket (3): altında plaka + torpidoya giden ayak, elastik tamponlar (4)
+  mesh(box(0.12, 0.006, 0.09, x, y - 0.052, z), br, g);
+  for (const dx of [-0.05, 0.05]) mesh(box(0.012, 0.006, z - F_FW - 0.03, x + dx, y - 0.052, (z + F_FW) / 2 - 0.01), br, g);
+  mesh(box(0.12, 0.08, 0.006, x, y - 0.02, F_FW + 0.003), br, g);
+  for (const [dx, dz] of [[-0.035, -0.022], [0.035, -0.022], [0, 0.026]]) mesh(cylY(0.009, y - 0.049, y - 0.04, 14).translate(x + dx, 0, z + dz), rb, g);
+  for (const dx of [-0.04, 0.04]) mesh(f_hex(0.006, 0.006, 'z').translate(x + dx, y - 0.04, F_FW + 0.009), st, g);   // cıvatalar (70)
+  return g;
+};
+
+// Fren boruları (D2F448A75A: klipsler 01/06, kılıf 08): ana merkez → ABS (2), ABS → ön kaliper hortumları (2),
+// ABS → arka aks hizası (2; arka kaliperler henüz yok). Güzergâh temsili; boru Ø4,75.
+BUILD.frenborulari = ({ mat }) => {
+  const g = new THREE.Group(), p = mat('#a89f74', { roughness: 0.35, metalness: 0.75 }), st = mat('#a2a8ae', { roughness: 0.35, metalness: 0.85 }),
+    cl = mat('#24272b', { roughness: 0.8 }), sv = mat('#2e3135', { roughness: 0.9 });
+  const r = 0.0024, top = F_AB.y + 0.04 + 0.012, { x, y } = F_SV, P = F_ABS_PORTS;
+  const run = (pts) => { mesh(tube(pts, r, 6), p, g); return pts; };
+  const nut = (q) => mesh(f_hex(0.0055, 0.008).translate(q[0], q[1], q[2]), st, g);
+  // ana merkez → ABS girişleri
+  [[-0.33, P.in[0]], [-0.25, P.in[1]]].forEach(([zm, [px, pz]], i) => {
+    const s = [x, y - 0.04, zm + 0.012];
+    run([s, [x, y - 0.07, zm + 0.01], [x - 0.012 + i * 0.012, 0.25, -0.33 - i * 0.01], [px, 0.205, pz + 0.01], [px, top + 0.004, pz]]);
+  });
+  const up = ([px, pz]) => [[px, top + 0.004, pz], [px, top + 0.03, pz]];
+  // ön sol / ön sağ
+  const fl = f_hoseEnd(1), fr = f_hoseEnd(-1);
+  run([...up(P.out.FL), [0.52, 0.16, -0.37], [0.62, 0.06, -0.40], [0.68, 0.02, -0.37], fl]);
+  run([...up(P.out.FR), [0.30, 0.15, -0.445], [0.20, 0.05, -0.47], [0.0, 0.035, -0.475], [-0.40, 0.03, -0.47], [-0.50, 0.02, -0.40], fr]);
+  for (const e of [fl, fr]) { nut(e); mesh(rbox(0.02, 0.006, 0.03, 0.002, e[0], e[1] - 0.008, e[2] - 0.006), st, g); }  // hortum bağlantı braketi
+  // arka sol / arka sağ (tabandan arkaya)
+  const RZ = AXLE.z - 2.725, f = FLOOR - 0.02;
+  const rl = run([...up(P.out.RL), [0.385, top + 0.03, -0.44], [0.50, 0.10, -0.50], [0.56, -0.10, -0.54], [0.56, f, -0.64], [0.56, f, -1.5], [0.56, f, -2.45],
+    [0.62, -0.22, -2.70], [0.68, -0.16, RZ]]);
+  const rr = run([...up(P.out.RR), [0.41, top + 0.03, -0.445], [0.52, 0.10, -0.505], [0.58, -0.10, -0.545], [0.58, f, -0.65], [0.58, f, -1.5], [0.58, f, -2.45],
+    [0.50, -0.20, -2.58], [0.30, -0.15, -2.61], [-0.30, -0.14, -2.62], [-0.48, -0.14, -2.68], [-0.52, -0.14, RZ]]);
+  for (const e of [rl.at(-1), rr.at(-1)]) { mesh(f_hex(0.006, 0.012, 'z').translate(e[0], e[1], e[2]), st, g); }   // arka uç rakorları
+  // taban klipsleri (01: çift boru), tek klipsler (06)
+  for (const z of [-0.8, -1.2, -1.6, -2.0, -2.35]) {
+    mesh(rbox(0.04, 0.012, 0.014, 0.003, 0.57, f + 0.002, z), cl, g);
+    mesh(cylY(0.003, f + 0.008, FLOOR + 0.002, 6).translate(0.57, 0, z), st, g);
+  }
+  for (const [cx, cy, cz] of [[0.1, -0.142, -2.612], [-0.2, -0.14, -2.618], [0.06, 0.035, -0.475], [-0.25, 0.032, -0.472]])
+    mesh(rbox(0.012, 0.014, 0.016, 0.003, cx, cy + 0.006, cz), cl, g);
+  // koruma kılıfı (08) ön borularda tekerlek yakınında
+  mesh(tube([[0.62, 0.06, -0.40], [0.68, 0.02, -0.37], [fl[0] - 0.012, fl[1] + 0.004, fl[2] - 0.012]], 0.0045, 8), sv, g);
+  mesh(tube([[-0.40, 0.03, -0.47], [-0.50, 0.02, -0.40], [fr[0] + 0.012, fr[1] + 0.004, fr[2] - 0.012]], 0.0045, 8), sv, g);
+  return g;
+};
 // ================= /FREN HİDROLİĞİ =================
 
 
 // ================= 5. dalga · ARKA TAKIM =================
-// (arka takım parçaları bu bölüme)
+// Arka takım (çok kollu): travers + arka viraj demiri (D2F551A26A, OPR 10940 öncesi), kollar (D2F551A60A),
+// arka porya ve göbek (D2F551G01A), helezon yay (D2F551A26A/12), amortisör (D2F552C01A), arka disk-kaliper (D2F442E01A),
+// el freni (D2F447A01A). Arka aks: araçta z −2,725 → motor çerçevesinde −2,885; arka iz ≈ 1,51 m. Konum ve şekiller temsili.
+const R_CX = 0.08, R_TR = 0.755;                                   // araç ekseni (motor çerçevesinde x), yarım iz
+const RZ = AXLE.z - 2.725, RY = AXLE.y;
+const R_SIDES = [[R_CX + R_TR, 1], [R_CX - R_TR, -1]];             // [tekerlek merkezi x, dışa doğru işaret]
+const R_ET = TYRE.et;
+const r_face = (xc, s) => xc + s * R_ET;                           // göbek (jant oturma) yüzeyi
+const r_kf = (xc, s) => r_face(xc, s) - s * 0.068;                 // porya ön yüzü (rulman flanşının arkası)
+const r_xd = (xc, s) => r_face(xc, s) - s * 0.03;                  // disk sürtünme halkası ortası
+const R_RAIL = 0.28;                                                // travers yan kirişleri: x = R_CX ± R_RAIL
+const r_xi = s => R_CX + s * (R_RAIL + 0.025);                      // kolların iç bağlantı ekseni
+const R_SPR = 0.35;                                                 // yay ekseni: xc − s·0,35
+const R_CAL = 0.95;                                                 // kaliper açısı (+Y'den arkaya, rad)
+// kaliper yerel çerçevesi: (x, radyal, teğet) → motor çerçevesi
+const r_cal = (p) => [p[0], RY + p[1] * Math.cos(R_CAL) + p[2] * Math.sin(R_CAL), RZ - p[1] * Math.sin(R_CAL) + p[2] * Math.cos(R_CAL)];
+const r_merge = list => { const l = list.filter(Boolean); return l.length === 1 ? l[0] : c_merge(l); };
+function r_ring(r0, r1, x0, x1, seg = 48) { return latheX([[r0, x0], [r1, x0], [r1, x1], [r0, x1]], seg); }   // X eksenli halka (x0 < x1)
+const r_span = (a, b) => [Math.min(a, b), Math.max(a, b)];
+function r_hex(r, x0, x1) { const [a, b] = r_span(x0, x1); return cylX(r, a, b, 6); }
+// Ön lastik/jant üreticisinin çıktısını arka aksa taşı: sol/sağ tekerlek ayrı ayrı (iz farkı), z aks mesafesi kadar geri.
+function r_fromFront(build, ctx) {
+  const src = build(ctx); src.updateMatrixWorld(true);
+  const g = new THREE.Group(), dxL = (R_CX + R_TR) - HUB.L, dxR = (R_CX - R_TR) - HUB.R, dz = RZ - AXLE.z, mid = (HUB.L + HUB.R) / 2;
+  src.traverse(o => {
+    if (!o.isMesh) return;
+    const geo = o.geometry.clone().applyMatrix4(o.matrixWorld), p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i); p.setXYZ(i, x + (x > mid ? dxL : dxR), p.getY(i), p.getZ(i) + dz); }
+    p.needsUpdate = true; geo.computeBoundingBox(); geo.computeBoundingSphere();
+    g.add(new THREE.Mesh(geo, o.material));
+  });
+  return g;
+}
+BUILD.arkalastik = (ctx) => r_fromFront(BUILD.lastik, ctx);
+BUILD.arkajant = (ctx) => r_fromFront(BUILD.jant, ctx);
+
+// Arka göbek rulmanı ünitesi (2), M30 somun (3), göbek tapası (4), ABS çarkı (5)
+BUILD.arkagobek = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#7f858b', { roughness: 0.45, metalness: 0.7 }), d = mat('#4d5258', { roughness: 0.6, metalness: 0.6 }),
+    k = mat('#2a2d31', { roughness: 0.7, metalness: 0.4 });
+  const fl = [], br = [], dk = [];
+  for (const [xc, s] of R_SIDES) {
+    const f = r_face(xc, s), x = t => f + s * t;   // t>0 dışa
+    fl.push(latheX([[0.0, 0], [0.066, 0], [0.066, 0.009], [0.05, 0.013], [0.0, 0.013]], 40).translate(0, 0, 0));
+    fl[fl.length - 1].applyMatrix4(new THREE.Matrix4().makeScale(-s, 1, 1)).translate(x(-0.0052), RY, RZ);   // flanş: disk şapkasının arkasında
+    fl.push(r_ring(0.028, 0.0335, ...r_span(x(0), x(0.008)), 32).translate(0, RY, RZ));              // merkezleme omzu
+    br.push(latheX([[0.04, 0], [0.046, 0.004], [0.046, 0.045], [0.04, 0.05], [0.03, 0.05], [0.03, 0]], 36).applyMatrix4(new THREE.Matrix4().makeScale(-s, 1, 1)).translate(x(-0.0175), RY, RZ)); // rulman gövdesi
+    dk.push(r_ring(0.047, 0.052, ...r_span(x(-0.058), x(-0.064)), 48).translate(0, RY, RZ));         // ABS çarkı (5)
+    for (let i = 0; i < 48; i += 2) { const a = i * TAU / 48; const b = box(0.006, 0.006, 0.0045, 0, 0.054, 0); b.rotateX(a); b.translate(x(-0.061), RY, RZ); dk.push(b); }
+    for (let i = 0; i < 5; i++) { const a = i * TAU / 5 + 0.3; dk.push(cylX(0.0065, ...r_span(x(0.0005), x(0.0015)), 12).translate(0, RY + 0.054 * Math.cos(a), RZ + 0.054 * Math.sin(a))); } // bijon delikleri
+    br.push(r_hex(0.022, x(0.001), x(0.008)).translate(0, RY, RZ));                                   // M30 somun (3) — jant göbek kapağının altında
+    br.push(latheX([[0.0, 0], [0.026, 0], [0.026, 0.003], [0.0, 0.004]], 24).applyMatrix4(new THREE.Matrix4().makeScale(s, 1, 1)).translate(x(0.008), RY, RZ)); // tapa (4)
+  }
+  mesh(r_merge(fl), m, g); mesh(r_merge(br), d, g); mesh(r_merge(dk), k, g);
+  return g;
+};
+// Arka fren diski (dolu, temsili Ø290 × 12) + toz sacı (3)
+BUILD.arkadisk = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8d9196', { roughness: 0.5, metalness: 0.75 }), h = mat('#6a5a4c', { roughness: 0.8, metalness: 0.3 }),
+    sh = mat('#5d6268', { roughness: 0.6, metalness: 0.55 });
+  const disc = [], hat = [], shield = [];
+  for (const [xc, s] of R_SIDES) {
+    const f = r_face(xc, s), xd = r_xd(xc, s);
+    disc.push(r_ring(0.088, 0.145, xd - 0.006, xd + 0.006, 72).translate(0, RY, RZ));
+    for (let i = 0; i < 2; i++) disc.push(r_ring(0.1 + i * 0.03, 0.1015 + i * 0.03, ...r_span(xd + s * 0.0061, xd + s * 0.0066), 72).translate(0, RY, RZ)); // taşlama izi halkaları
+    hat.push(r_ring(0.035, 0.088, ...r_span(f, f - s * 0.004), 48).translate(0, RY, RZ));                 // şapka yüzü
+    hat.push(r_ring(0.084, 0.088, ...r_span(f, xd), 48).translate(0, RY, RZ));                              // şapka duvarı
+    for (let i = 0; i < 5; i++) { const a = i * TAU / 5 + 0.3; hat.push(cylX(0.0068, ...r_span(f - s * 0.0045, f + s * 0.0005), 10).translate(0, RY + 0.054 * Math.cos(a), RZ + 0.054 * Math.sin(a))); }
+    // toz sacı: kaliper bölgesinde açık halka (y = r sinθ, z = −r cosθ; kaliper θ = π/2 − R_CAL)
+    const th0 = PI / 2 - R_CAL + 0.62, ring = new THREE.RingGeometry(0.06, 0.152, 56, 1, th0, TAU - 1.24);
+    ring.rotateY(PI / 2); ring.translate(xd - s * 0.022, RY, RZ); shield.push(ring);
+    const lip = new THREE.CylinderGeometry(0.152, 0.152, 0.012, 56, 1, true, PI / 2 + R_CAL + 0.62, TAU - 1.24);   // (y = r sinθ, z = r cosθ)
+    lip.rotateZ(PI / 2); lip.translate(xd - s * 0.016, RY, RZ); shield.push(lip);
+  }
+  mesh(r_merge(disc), m, g); mesh(r_merge(hat), h, g); mesh(r_merge(shield), sh, g);
+  return g;
+};
+// Arka kaliper: silindir gövdesi + el freni kolu (4), taşıyıcı (5), balatalar (2), kızak pimleri (6), hava alma (7, 8)
+BUILD.arkakaliper = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#3c4248', { roughness: 0.6, metalness: 0.5 }), y = mat('#55595e', { roughness: 0.65, metalness: 0.5 }),
+    p = mat('#8a6d4a', { roughness: 0.85 }), st = mat('#a2a7ac', { roughness: 0.4, metalness: 0.85 }), r = mat('#1f2226', { roughness: 0.9 });
+  const body = [], yoke = [], pads = [], bolts = [], rub = [];
+  const Mc = new THREE.Matrix4().makeRotationX(-R_CAL).premultiply(new THREE.Matrix4().makeTranslation(0, RY, RZ));
+  const L = (geo) => geo.applyMatrix4(Mc);
+  for (const [xc, s] of R_SIDES) {
+    const xd = r_xd(xc, s), xi = xd - s * 0.036, xo = xd + s * 0.022;
+    body.push(L(rbox(0.04, 0.055, 0.078, 0.008, xi, 0.124, 0)));                                // silindir gövdesi (iç)
+    body.push(L(r_ring(0.0, 0.027, ...r_span(xi - s * 0.02, xi - s * 0.042), 28).translate(0, 0.122, 0)));   // el freni mekanizması kubbesi
+    body.push(L(rbox(0.014, 0.04, 0.07, 0.005, xo, 0.13, 0)));                                  // dış pabuç
+    body.push(L(box(Math.abs(xo - xi) + 0.012, 0.012, 0.06, (xo + xi) / 2, 0.158, 0)));          // köprü
+    for (const dz of [-0.02, 0.02]) body.push(L(box(0.006, 0.02, 0.012, xo + s * 0.009, 0.13, dz)));   // pabuç parmakları
+    // el freni kolu: kubbeden aşağı-arkaya
+    const k0 = [xi - s * 0.042, 0.122, 0], k1 = [xi - s * 0.05, 0.11, -0.075];
+    body.push(L(tube([k0, [xi - s * 0.047, 0.118, -0.04], k1], 0.006, 8)));
+    body.push(L(rbox(0.012, 0.014, 0.014, 0.003, ...k1)));
+    // taşıyıcı (5): diski saran iki kol + iç taban
+    for (const dz of [-0.052, 0.052]) { yoke.push(L(rbox(0.016, 0.06, 0.014, 0.003, xi + s * 0.008, 0.122, dz))); yoke.push(L(rbox(Math.abs(xo - xi) + 0.02, 0.014, 0.014, 0.003, (xo + xi) / 2, 0.157, dz))); }
+    yoke.push(L(rbox(0.012, 0.022, 0.12, 0.004, xi - s * 0.014, 0.092, 0)));
+    for (const dz of [-0.045, 0.045]) bolts.push(L(r_hex(0.0075, xi - s * 0.02, xi - s * 0.03).translate(0, 0.092, dz)));  // bağlama cıvataları (9)
+    // balatalar
+    for (const xx of [xd - s * 0.0115, xd + s * 0.0115]) pads.push(L(box(0.007, 0.045, 0.072, xx, 0.124, 0)));
+    // kızak pimleri (6) + körükler
+    for (const dz of [-0.044, 0.044]) { bolts.push(L(r_hex(0.0065, xi - s * 0.02, xi - s * 0.032).translate(0, 0.14, dz))); rub.push(L(cylX(0.009, ...r_span(xi - s * 0.012, xi - s * 0.02), 12).translate(0, 0.14, dz))); }
+    // hava alma vidası (7) + kapağı (8)
+    bolts.push(L(cylY(0.004, 0.15, 0.164, 8).translate(xi - s * 0.008, 0, -0.026)));
+    rub.push(L(cylY(0.0055, 0.162, 0.171, 10).translate(xi - s * 0.008, 0, -0.026)));
+    // fren hortumu girişi (banjo)
+    bolts.push(L(r_hex(0.0075, xi - s * 0.02, xi - s * 0.03).translate(0, 0.13, 0.03)));
+  }
+  mesh(r_merge(body), m, g); mesh(r_merge(yoke), y, g); mesh(r_merge(pads), p, g); mesh(r_merge(bolts), st, g); mesh(r_merge(rub), r, g);
+  return g;
+};
+const r_kalTip = (xc, s) => { const xi = r_xd(xc, s) - s * 0.036; return r_cal([xi - s * 0.05, 0.11, -0.075]); };   // el freni kolu ucu
+// Arka porya (salıncak pimi, 1): rulman yuvası, üst kol kulesi, alt kol kulakları, ayar (toe) kolu kulağı, amortisör kulağı
+BUILD.arkaporya = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#6c7278', { roughness: 0.75, metalness: 0.45 }), b = mat('#8a9096', { roughness: 0.4, metalness: 0.75 });
+  const cast = [], hw = [];
+  for (const [xc, s] of R_SIDES) {
+    const kf = r_kf(xc, s), x = t => kf - s * t;     // t>0 içe
+    cast.push(latheX([[0.03, 0], [0.058, 0], [0.062, 0.006], [0.062, 0.03], [0.05, 0.04], [0.03, 0.04]], 36).applyMatrix4(new THREE.Matrix4().makeScale(-s, 1, 1)).translate(kf, RY, RZ)); // rulman yuvası
+    for (let i = 0; i < 4; i++) { const a = i * TAU / 4 + PI / 4; hw.push(r_hex(0.0075, x(0.04), x(0.052)).translate(0, RY + 0.05 * Math.cos(a), RZ + 0.05 * Math.sin(a))); } // göbek cıvataları
+    cast.push(tube([[x(0.02), RY + 0.04, RZ], [x(0.03), RY + 0.1, RZ - 0.008], [x(0.035), RY + 0.155, RZ - 0.012]], 0.019, 10));      // üst kule
+    cast.push(rbox(0.03, 0.03, 0.05, 0.008, x(0.035), RY + 0.158, RZ - 0.012));
+    cast.push(tube([[x(0.02), RY - 0.04, RZ], [x(0.025), RY - 0.1, RZ - 0.005], [x(0.03), RY - 0.135, RZ - 0.01]], 0.019, 10));        // alt kulak (02)
+    cast.push(tube([[x(0.02), RY - 0.03, RZ + 0.03], [x(0.028), RY - 0.09, RZ + 0.06], [x(0.032), RY - 0.12, RZ + 0.08]], 0.015, 10));   // ön alt kulak (03)
+    cast.push(tube([[x(0.02), RY + 0.01, RZ + 0.04], [x(0.026), RY + 0.02, RZ + 0.1], [x(0.03), RY + 0.02, RZ + 0.125]], 0.013, 10));    // toe kolu kulağı (08)
+    cast.push(tube([[x(0.03), RY - 0.04, RZ - 0.03], [x(0.06), RY - 0.08, RZ - 0.11], [xc - s * 0.13, RY - 0.1, RZ - 0.17]], 0.016, 10)); // amortisör kulağı
+    for (const p of [[x(0.035), RY + 0.158, RZ - 0.012], [x(0.03), RY - 0.135, RZ - 0.01], [x(0.032), RY - 0.12, RZ + 0.08], [x(0.03), RY + 0.02, RZ + 0.125], [xc - s * 0.13, RY - 0.1, RZ - 0.17]])
+      cast.push(cylZ(0.017, p[2] - 0.018, p[2] + 0.018, 16).translate(p[0], p[1], 0));                                                   // göz yuvaları
+    // kaliper bağlama kulakları
+    for (const dz of [-0.045, 0.045]) { const q = r_cal([x(0.0) + s * 0.0, 0.092, dz]); cast.push(tube([[x(0.01), RY + 0.03 * Math.cos(R_CAL), RZ - 0.03 * Math.sin(R_CAL) + dz * 0.3], [x(0.004), q[1], q[2]]], 0.011, 8)); }
+    // ABS sensörü
+    hw.push(cylX(0.009, ...r_span(x(-0.005), x(0.04)), 12).translate(0, RY + 0.054, RZ + 0.03));
+    hw.push(tube([[x(0.04), RY + 0.054, RZ + 0.03], [x(0.08), RY + 0.08, RZ + 0.05], [xc - s * 0.2, RY + 0.12, RZ + 0.08]], 0.003, 6));
+  }
+  mesh(r_merge(cast), m, g); mesh(r_merge(hw), b, g);
+  return g;
+};
+// Kollar (D2F551A60A): üst salıncak (01), alt enine kol (02, yay tablası), boyuna alt kol (03), toe ayar kolu (08), burçlar (09–11), darbe takozu (19)
+BUILD.arkakollar = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#5d636a', { roughness: 0.7, metalness: 0.45 }), r = mat('#24272b', { roughness: 0.9 }),
+    st = mat('#a2a7ac', { roughness: 0.4, metalness: 0.85 }), bf = mat('#3a3e43', { roughness: 0.85 });
+  const arm = [], rub = [], hw = [], buf = [];
+  const bush = (p, len, ro, axis = 'z') => {           // kauçuk burç + metal kovan + cıvata
+    const mk = (rr, l) => axis === 'z' ? cylZ(rr, p[2] - l, p[2] + l, 16).translate(p[0], p[1], 0) : cylX(rr, p[0] - l, p[0] + l, 16).translate(0, p[1], p[2]);
+    arm.push(mk(ro + 0.004, len * 0.85)); rub.push(mk(ro, len)); hw.push(mk(ro * 0.45, len + 0.008));
+  };
+  for (const [xc, s] of R_SIDES) {
+    const kf = r_kf(xc, s), x = t => kf - s * t, xi = r_xi(s), xs = xc - s * R_SPR;
+    // 01 üst salıncak (A kol): porya tepesinden gövdeye iki göz
+    const top = [x(0.035), RY + 0.158, RZ - 0.012], P1 = [xc - s * 0.36, RY + 0.2, RZ + 0.1], P2 = [xc - s * 0.34, RY + 0.19, RZ - 0.2];
+    arm.push(tube([top, [(top[0] + P1[0]) / 2, RY + 0.19, (top[2] + P1[2]) / 2], P1], 0.013, 10));
+    arm.push(tube([top, [(top[0] + P2[0]) / 2, RY + 0.185, (top[2] + P2[2]) / 2], P2], 0.013, 10));
+    arm.push(tube([[top[0] - s * 0.09, RY + 0.18, RZ + 0.02], [top[0] - s * 0.12, RY + 0.185, RZ - 0.07]], 0.009, 8));   // ara kemer
+    arm.push(new THREE.SphereGeometry(0.02, 14, 10).translate(...top));
+    for (const P of [P1, P2]) { bush(P, 0.022, 0.017); arm.push(rbox(0.05, 0.012, 0.06, 0.003, P[0], P[1] + 0.03, P[2])); hw.push(cylY(0.005, P[1] + 0.02, P[1] + 0.036, 8).translate(P[0], 0, P[2])); } // 09 + gövde braketleri
+    // 02 alt enine kol: preslenmiş sac, ortada yay tablası
+    const o2 = [x(0.03), RY - 0.135, RZ - 0.01], i2 = [xi, RY - 0.13, RZ - 0.01];
+    const shp = new THREE.Shape(); const w0 = 0.022, w1 = 0.065, w2 = 0.03;
+    const xs0 = Math.min(o2[0], i2[0]), len = Math.abs(o2[0] - i2[0]);
+    const u = t => t;     // x boyunca 0..len (iç uçtan dışa)
+    const sp = Math.abs(xs - i2[0]);
+    shp.moveTo(0.026, -w2); shp.lineTo(sp - 0.07, -w1); shp.lineTo(sp + 0.07, -w1); shp.lineTo(len, -w0); shp.lineTo(len, w0); shp.lineTo(sp + 0.07, w1); shp.lineTo(sp - 0.07, w1); shp.lineTo(0.026, w2);
+    const plate = new THREE.ExtrudeGeometry(shp, { depth: 0.008, bevelEnabled: true, bevelThickness: 0.004, bevelSize: 0.004, bevelSegments: 1 });
+    plate.rotateX(PI / 2);   // (x, z) düzlemi, y kalınlık
+    if (s < 0) plate.scale(-1, 1, 1);
+    plate.translate(i2[0], RY - 0.128, RZ - 0.01); arm.push(plate);
+    for (const dz of [-1, 1]) { const lip = box(len - 0.02, 0.022, 0.004, (o2[0] + i2[0]) / 2, RY - 0.137, RZ - 0.01 + dz * 0.03); arm.push(lip); }  // kenar dudakları
+    arm.push(latheY([[0.0, 0], [0.068, 0], [0.068, 0.012], [0.062, 0.012], [0.062, 0.004], [0.0, 0.004]], 32).translate(xs, RY - 0.13, RZ));   // yay tablası
+    bush(o2, 0.02, 0.016); bush(i2, 0.024, 0.02);
+    // ARB bağlantı kulağı
+    arm.push(rbox(0.022, 0.018, 0.03, 0.004, xc - s * 0.4, RY - 0.128, RZ - 0.083));
+    // 03 boyuna alt kol (kavisli)
+    const o3 = [x(0.032), RY - 0.12, RZ + 0.08], i3 = [xi, RY - 0.11, RZ + 0.2];
+    arm.push(tube([o3, [(o3[0] + i3[0]) / 2 + s * 0.02, RY - 0.13, (o3[2] + i3[2]) / 2 + 0.03], i3], 0.014, 10));
+    arm.push(tube([o3, [(o3[0] + i3[0]) / 2 + s * 0.02, RY - 0.118, (o3[2] + i3[2]) / 2 + 0.03], i3], 0.01, 8));
+    bush(o3, 0.016, 0.014); bush(i3, 0.028, 0.026, 'x');     // 11 (küçük), 10 (büyük)
+    // 08 toe ayar kolu
+    const o8 = [x(0.03), RY + 0.02, RZ + 0.125], i8 = [xi, RY + 0.025, RZ + 0.15];
+    arm.push(tube([o8, i8], 0.009, 10));
+    arm.push(r_hex(0.011, ...r_span(o8[0] - s * 0.05, o8[0] - s * 0.075)).translate(0, (o8[1] + i8[1]) / 2 - 0.002, o8[2] + 0.008));  // ayar somunu
+    bush(o8, 0.013, 0.012); bush(i8, 0.015, 0.013);
+    // 19 darbe takozu (yay içinde, gövdeye asılı)
+    buf.push(latheY([[0.0, 0], [0.018, 0], [0.024, 0.012], [0.02, 0.024], [0.026, 0.036], [0.022, 0.05], [0.03, 0.056], [0.03, 0.062], [0.0, 0.062]], 20).translate(xs, RY + 0.08, RZ));
+  }
+  mesh(r_merge(arm), m, g); mesh(r_merge(rub), r, g); mesh(r_merge(hw), st, g); mesh(r_merge(buf), bf, g);
+  return g;
+};
+// Arka travers (01) + esnek takozlar (05), tutucular (06), cıvatalar (07), tapa (20)
+BUILD.arkatravers = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#4a4f55', { roughness: 0.75, metalness: 0.45 }), r = mat('#24272b', { roughness: 0.9 }),
+    st = mat('#a2a7ac', { roughness: 0.4, metalness: 0.85 });
+  const fr = [], rub = [], hw = [];
+  const yb = RY - 0.07;
+  fr.push(rbox(2 * R_RAIL, 0.07, 0.08, 0.012, R_CX, yb, RZ - 0.03));                                   // orta kutu kiriş
+  for (let i = -3; i <= 3; i++) fr.push(box(0.006, 0.072, 0.082, R_CX + i * 0.07, yb, RZ - 0.03));        // presleme kaburgaları
+  for (const s of [-1, 1]) {
+    const xr = R_CX + s * R_RAIL;
+    fr.push(tube([[xr, yb + 0.03, RZ + 0.23], [xr, yb + 0.005, RZ + 0.1], [xr, yb, RZ - 0.03], [xr, yb + 0.005, RZ - 0.16], [xr, yb + 0.03, RZ - 0.23]], 0.028, 12));  // yan kiriş
+    for (const dz of [0.23, -0.23]) {
+      const p = [xr, yb + 0.03, RZ + dz];
+      fr.push(cylY(0.036, p[1] - 0.012, p[1] + 0.012, 20).translate(p[0], 0, p[2]));                    // takoz yuvası
+      rub.push(cylY(0.03, p[1] + 0.012, p[1] + 0.05, 20).translate(p[0], 0, p[2]));                       // esnek takoz (05)
+      hw.push(cylY(0.022, p[1] - 0.02, p[1] - 0.012, 20).translate(p[0], 0, p[2]));                       // tutucu (06)
+      hw.push(cylY(0.007, p[1] - 0.03, p[1] + 0.08, 8).translate(p[0], 0, p[2]));                         // cıvata (07)
+      hw.push(cylY(0.011, p[1] - 0.042, p[1] - 0.03, 6).translate(p[0], 0, p[2]));                     // somun
+    }
+    // kol bağlantı kulakları: 02 (alt, aks hizası), 03 (ön), 08 (toe, üst ön)
+    const xi = r_xi(s);
+    for (const dz of [-0.035, 0.035]) fr.push(rbox(0.06, 0.07, 0.01, 0.003, xi - s * 0.005, RY - 0.115, RZ - 0.01 + dz));
+    for (const dx of [-0.036, 0.036]) fr.push(rbox(0.008, 0.07, 0.06, 0.003, xi + dx, RY - 0.1, RZ + 0.2));   // 03 burcu kulakları
+    fr.push(rbox(0.08, 0.012, 0.06, 0.003, xi, RY - 0.068, RZ + 0.2));
+    fr.push(rbox(0.012, 0.07, 0.05, 0.004, xi - s * 0.018, RY - 0.0, RZ + 0.15));
+    fr.push(rbox(0.012, 0.07, 0.05, 0.004, xi + s * 0.018, RY - 0.0, RZ + 0.15));
+  }
+  hw.push(latheY([[0, 0], [0.018, 0], [0.018, 0.004], [0, 0.006]], 16).translate(R_CX + 0.1, yb + 0.035, RZ - 0.03));   // tapa (20)
+  mesh(r_merge(fr), m, g); mesh(r_merge(rub), r, g); mesh(r_merge(hw), st, g);
+  return g;
+};
+// Arka viraj demiri (02, 15100 N/mm), yataklar (03), bağlantı çubukları (04)
+BUILD.arkavirajdemiri = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#383d42', { roughness: 0.55, metalness: 0.55 }), r = mat('#24272b', { roughness: 0.9 }),
+    st = mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 });
+  const y = RY - 0.118, z = RZ - 0.135, xl = R_CX + R_TR - 0.4, xr = R_CX - R_TR + 0.4;
+  mesh(tube([[xr, y + 0.004, z + 0.035], [xr + 0.02, y, z + 0.005], [xr + 0.07, y, z], [xl - 0.07, y, z], [xl - 0.02, y, z + 0.005], [xl, y + 0.004, z + 0.035]], 0.0095, 10), m, g);
+  const rb = [], hw = [];
+  for (const x of [R_CX - 0.2, R_CX + 0.2]) { rb.push(rbox(0.03, 0.026, 0.028, 0.006, x, y, z)); hw.push(rbox(0.036, 0.012, 0.036, 0.003, x, y + 0.016, z)); }  // yataklar (03)
+  for (const x of [xl, xr]) {                                                                         // bağlantı çubukları (04)
+    const a = [x, y + 0.004, z + 0.035], b = [x, RY - 0.112, RZ - 0.083];
+    hw.push(tube([[a[0], a[1] - 0.008, a[2]], [b[0], b[1] + 0.012, b[2]]], 0.0045, 6));
+    for (const p of [a, b]) rb.push(new THREE.SphereGeometry(0.009, 10, 8).translate(...p));
+  }
+  mesh(r_merge(rb), r, g); mesh(r_merge(hw), st, g);
+  return g;
+};
+// Arka helezon yay (12) + üst tabla (14)
+BUILD.arkayay = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#2f3236', { roughness: 0.5, metalness: 0.4 }), cup = mat('#24272b', { roughness: 0.9 }), pt = mat('#d9d9d9', { roughness: 0.7 });
+  const coils = [], cups = [], mk = [];
+  for (const [xc, s] of R_SIDES) {
+    const x0 = xc - s * R_SPR, y0 = RY - 0.118, y1 = RY + 0.148, R = 0.058, n = 5.5, pts = [];
+    for (let i = 0; i <= 110; i++) {
+      const t = i / 110, a = t * n * TAU;
+      let h = t; const e = 0.75 / n;                             // uçlarda kapalı sarım (adım küçük)
+      if (t < e) h = t * 0.35; else if (t > 1 - e) h = 1 - (1 - t) * 0.35; else h = e * 0.35 + (t - e) * (1 - 2 * e * 0.35) / (1 - 2 * e);
+      pts.push(V(x0 + R * Math.cos(a), y0 + 0.007 + h * (y1 - y0 - 0.014), RZ + R * Math.sin(a)));
+    }
+    coils.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 220, 0.0062, 7, false));
+    cups.push(latheY([[0.0, 0], [0.072, 0], [0.072, 0.006], [0.05, 0.012], [0.0, 0.012]], 28).translate(x0, y1 - 0.004, RZ));   // üst tabla (14)
+    mk.push(box(0.003, 0.012, 0.01, x0 + R + 0.004, y0 + 0.11, RZ));                               // boya işareti
+  }
+  mesh(r_merge(coils), m, g); mesh(r_merge(cups), cup, g); mesh(r_merge(mk), pt, g);
+  return g;
+};
+// Arka amortisör (1): gövde, mil, toz körüğü (6), üst göz (2), cıvatalar (3) ve pullar (4)
+BUILD.arkaamortisor = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#2c3035', { roughness: 0.55, metalness: 0.5 }), c = mat('#c7ccd2', { roughness: 0.2, metalness: 0.95 }),
+    r = mat('#25282c', { roughness: 0.85 }), st = mat('#a2a7ac', { roughness: 0.4, metalness: 0.85 });
+  const Y = V(0, 1, 0), A = { m: [], c: [], r: [], st: [] };
+  for (const [xc, s] of R_SIDES) {
+    const a = V(xc - s * 0.13, RY - 0.1, RZ - 0.17), b = V(xc - s * 0.165, RY + 0.31, RZ - 0.205), d = b.clone().sub(a), L = d.length();
+    const q = new THREE.Quaternion().setFromUnitVectors(Y, d.clone().normalize());
+    const place = geo => geo.applyQuaternion(q).translate(a.x, a.y, a.z);
+    const body = [], rod = [], rub = [], hw = [];
+    body.push(cylY(0.024, 0.02, 0.26, 24)); body.push(cylY(0.027, 0.03, 0.045, 24)); body.push(cylY(0.026, 0.255, 0.265, 24));   // gövde, kaynak bandı, keçe
+    body.push(cylZ(0.016, -0.02, 0.02, 16));                                                          // alt göz
+    rod.push(cylY(0.0085, 0.265, L - 0.02, 12));
+    rub.push(latheY(Array.from({ length: 13 }, (_, i) => [i % 2 ? 0.02 : 0.025, 0.27 + i * 0.008]).concat([[0.012, 0.27 + 12 * 0.008 + 0.004]]), 18));  // toz körüğü (6)
+    body.push(cylZ(0.018, L - 0.022, L + 0.022, 16).rotateX(PI / 2).translate(0, L, 0));              // üst göz (2) (ekseni yatay)
+    rub.push(cylZ(0.012, L - 0.024, L + 0.024, 14).rotateX(PI / 2).translate(0, L, 0));
+    for (const pp of [0, L]) hw.push(r_hex(0.009, -0.03, 0.03).translate(0, pp, 0));                 // cıvatalar (3) + pullar (4)
+    for (const geo of body) A.m.push(place(geo)); for (const geo of rod) A.c.push(place(geo));
+    for (const geo of rub) A.r.push(place(geo)); for (const geo of hw) A.st.push(place(geo));
+    A.st.push(rbox(0.05, 0.012, 0.06, 0.003, b.x, b.y + 0.03, b.z));                                  // gövde braketi
+  }
+  mesh(r_merge(A.m), m, g); mesh(r_merge(A.c), c, g); mesh(r_merge(A.r), r, g); mesh(r_merge(A.st), st, g);
+  return g;
+};
+// El freni (D2F447A01A): kol (1) + anahtar (2), dengeleyici ve kablo (3), kılavuzlar (4, 5, 9), lastik takozlar (12)
+BUILD.elfreni = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#2b2e32', { roughness: 0.6, metalness: 0.4 }), h = mat('#1a1c1f', { roughness: 0.9 }),
+    cb = mat('#1f2226', { roughness: 0.85 }), st = mat('#a2a7ac', { roughness: 0.4, metalness: 0.85 });
+  const piv = [R_CX, -0.03, -1.45], grip = [R_CX, 0.07, -1.18];
+  mesh(rbox(0.06, 0.02, 0.16, 0.004, R_CX, piv[1] - 0.025, piv[2] - 0.02), m, g);                    // taban plakası
+  mesh(tube([piv, [R_CX, 0.0, -1.32], grip], 0.012, 10), m, g);                                       // kol
+  mesh(tube([[R_CX, 0.02, -1.28], [R_CX, 0.055, -1.2], [R_CX, 0.075, -1.13]], 0.018, 12), h, g);    // tutamak
+  mesh(cylY(0.006, 0.05, 0.075, 8).translate(R_CX, 0, -1.11), st, g);                                // kilit düğmesi
+  mesh(cylX(0.01, R_CX - 0.03, R_CX + 0.03, 12).translate(0, piv[1], piv[2]), st, g);                // pim
+  mesh(rbox(0.016, 0.02, 0.014, 0.003, R_CX + 0.02, piv[1], piv[2] + 0.04), cb, g);                  // anahtar (2)
+  // birincil çubuk + dengeleyici
+  const eq = [R_CX, FLOOR - 0.035, -1.68];
+  mesh(tube([[R_CX, piv[1] - 0.01, piv[2] - 0.05], [R_CX, -0.15, -1.58], eq], 0.004, 6), st, g);
+  mesh(rbox(0.06, 0.012, 0.02, 0.003, ...eq), st, g);
+  // ikincil kablolar (3): dengeleyiciden iki arka kalipere
+  const cab = [], cl = [];
+  for (const [xc, s] of R_SIDES) {
+    const tip = r_kalTip(xc, s), xo = xc - s * 0.3;
+    const P = [[eq[0] + s * 0.03, eq[1], eq[2]], [R_CX + s * 0.3, FLOOR - 0.035, -1.9], [R_CX + s * (s > 0 ? 0.43 : 0.45), FLOOR - 0.035, -2.0],
+      [xo, FLOOR - 0.035, RZ + 0.55], [xc - s * 0.25, RY + 0.0, RZ + 0.32], [xc - s * 0.2, RY + 0.08, RZ + 0.12], [xc - s * 0.14, RY + 0.06, RZ - 0.05],
+      [xc - s * 0.09, RY + 0.012, RZ - 0.12], tip];
+    cab.push(tube(P, 0.0048, 6));
+    for (const p of [P[1], P[3], P[5]]) cl.push(rbox(0.016, 0.012, 0.022, 0.003, p[0], p[1] + 0.012, p[2]));   // kılavuzlar (4, 5, 9)
+  }
+  mesh(r_merge(cab), cb, g); mesh(r_merge(cl), m, g);
+  return g;
+};
 // ================= /ARKA TAKIM =================

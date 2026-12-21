@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F441C01D",
+  "Name": "STEERING COLUMN SUPPORT",
+  "Date": "23.07.2011",
+  "Application": "MANUALLY ADJUSTED STEERING COLUMN And LEFT HAND DRIVE And Since OPR 11165 Until OPR 11290"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/44/00017544.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4123 ES",
+   "qty": "01",
+   "name": "STEERING COLUMN, ENS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4152 99",
+   "qty": "01",
+   "name": "STEERING COLUMN GASKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4105 63",
+   "qty": "01",
+   "name": "STEERING UNIVERSAL JOINT SCREW, DIAM 8X125-35",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "4105 49",
+   "qty": "01",
+   "name": "COLUMN FIXING SAFETY CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 C9",
+   "qty": "02",
+   "name": "NUT WITH BASE, 6X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6939 83",
+   "qty": "01",
+   "name": "SELF LOCKING NUT, DIAM 8X125-7-13, Replaced by 6939 C2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6936 80",
+   "qty": "04",
+   "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "steering column",
+ "title": "STEERING COLUMN SUPPORT",
+ "refdoc": "D2F441C01D",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJzdGVlcmluZyBjb2x1bW4iLCI4MCI6IlNURUVSSU5HIENPTFVNTiBTVVBQT1JUIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAzNXx8cmVmZG9jcz09RDJGNDQxQzAxRHx8cmVmZG9jPT1EMkY0NDFDMDFEfHxzdWJHcnBOYW1lPT1TVEVFUklORyBDT0xVTU4gU1VQUE9SVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/wt_A/data/catcar/steering_column/D2F441C01D_00017544.jpg"
+}

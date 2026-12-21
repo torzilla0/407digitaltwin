@@ -320,17 +320,90 @@ part('virajdemiri', 'Ön viraj demiri ve bağlantı çubukları', 'ontakim', 'D2
      'Virajda gövdenin yatmasını azaltır. Uçları bağlantı çubuklarıyla amortisörlere gider (temsili).', '', (0, -0.08, -0.1))
 
 # --- direksiyon (5. dalga · B2) ---
-# (direksiyon part() satırları buraya)
+DIR_NOT = ('Elektro-hidrolik direksiyon: direksiyon motor kayışından değil, kendi elektrik motorlu pompasından (GEP) güç alır. '
+           'Sol direksiyon, OPR 10597 öncesi sürüm.')
+part('direksiyonkutusu', 'Direksiyon kutusu (kremayer)', 'direksiyon', 'D2F440A65A', ['01', '02', '03'],
+     'Kremayer stroku 174 ya da 184 mm (iki sürüm var) · 2 bağlantı saplaması M14', 'T',
+     DIR_NOT + ' Pinyon ve döner valf sürücü tarafında (sol). Hidrolik silindir sağ (boru) tarafında. 16 inç tekerlekte 3 mm ayar pulu (03). '
+     'Ön aksın arkasında, aks şasisi üstünde varsayıldı; aks şasisi katalogda olmadığı için çizilmedi.', '', (0, -0.10, -0.06))
+part('rotkollari', 'Rot kolları, rot başları ve körükler', 'direksiyon', 'D2F440D01A', ['03', '04', '05', '70'],
+     'Rot başı somunu M10×1,25', 'T',
+     'İç rot (03) kremayerin ucuna bilyayla bağlanır; körük (04) bu mafsalı korur. Rot başı (05) poryadaki rot kolu gözüne aşağıdan somunla (70) bağlanır. '
+     'Rot ayarı kontra somunla yapılır (ön düzen).', '', (0, -0.05, -0.08), '2')
+part('gep', 'Elektro-hidrolik direksiyon pompası (GEP)', 'direksiyon', 'D2F440G05A', ['01', '02', '05', '70', '71'],
+     'Elektrik motoru + pompa + elektronik + yağ deposu tek ünite', 'T',
+     'Direksiyon yağı basıncını elektrik motoru üretir; araç hızına ve direksiyon hareketine göre devir ayarlanır. '
+     'Yeri temsili: sol önde, akünün altında, tampon arkasında varsayıldı. Depo kapağı (02) seviye çubukludur.', '', (0.10, -0.04, 0.10))
+part('direksiyonboru', 'Direksiyon boruları ve yağ soğutucusu', 'direksiyon', 'D2F440H51A', ['01', '02', '04', '07', '10', '80'],
+     '—', 'T',
+     'Yüksek basınç borusu (01) pompadan valfe, alçak basınç dönüşü (02) valften ön alttaki soğutucuya (04) ve oradan depoya gider. '
+     'OPR 10555 öncesi sürüm. Güzergâh temsili.', '', (0.04, -0.06, 0))
+part('direksiyonmili', 'Direksiyon ara mili ve kardan', 'direksiyon', 'D2F441C01A', ['01', '04', '05', '06'],
+     'Kardan sıkma cıvatası M8×1,25 × 35', 'T',
+     'Direksiyon kolonu (01, otomatik şanzımanlı sürüm 4123 ES) tek parça gelir; burada sadece motor bölmesindeki ara mil, kardanlar ve torpido geçiş contası (04) çizildi. '
+     'Alt kardan pinyona sıkma cıvatası (05) ve emniyet klipsiyle (06) bağlanır.', '', (0, 0.06, -0.08))
 # --- /direksiyon ---
 
 
 # --- fren hidroliği (5. dalga · B5) ---
-# (fren part() satırları buraya)
+FRK = 'Konum temsili: sol direksiyon, sürücü tarafı (+X, şanzıman tarafı), torpido duvarı motorun ~40 cm arkasında varsayıldı.'
+part('frenservosu', 'Fren servosu (Ø250)', 'fren', 'D2F445C25H', ['01', '02', '05', '06', '70'],
+     'Ø250 mm · tek diyaframlı', 'Y',
+     'Pedal kuvvetini motor vakumuyla büyütür. Sol direksiyon, OPR 11192 öncesi sürüm 4535 V7 (OPR 11193–12046 arası 4535 Z5). '
+     'Arkasında döküm ara braket (2) ile torpidoya bağlanır. ' + FRK, '', (0, 0.12, -0.14))
+part('anamerkez', 'Fren ana merkezi', 'fren', 'D2F446A01A', ['01', '05', '07', '70'],
+     'Tandem · Ø22,2 mm (katalogdaki satır)', 'T',
+     'Pedal basıncını iki ayrı devreye dağıtır. Dikkat: bu çizimdeki ana merkez satırı OPR 11683 sonrası (283×26 disk) içindir; '
+     'bu aracın ana merkez numarası katalogda bulunamadı, çap doğrulanmalı. Şekil ve konum temsili.', '', (0, 0.06, 0.12))
+part('hidrolikdeposu', 'Fren hidroliği deposu', 'fren', 'D2F446A01A', ['02', '03', '04'],
+     '—', 'Y',
+     'Ana merkezin üstüne oturur; MIN/MAX çizgileri ve seviye anahtarı var. Videoda torpidoda sol tarafta görülen hazne büyük olasılıkla bu.',
+     '', (0, 0.22, 0.06))
+part('vakumpompasi', 'Vakum pompası', 'fren', 'D2F445E12A', ['01', '02', '03', '70'],
+     '3 cıvata M6', 'T',
+     'Dizelde emme vakumu olmadığı için servo vakumunu bu pompa üretir. Katalog çiziminde silindir kapağının ucuna bağlı ve eksantrikten tahrikli; '
+     'şanzıman tarafındaki uçta, egzoz eksantriği ekseninde varsayıldı.', '', (0.12, 0.04, 0))
+part('vakumhortumu', 'Servo vakum hortumu ve çek valf', 'fren', 'D2F445C25H', ['03'],
+     '—', 'T', 'Vakum pompasından servonun çek valfine gider (OPR 11192 öncesi sürüm). Güzergâh temsili.', '', (0.04, 0.14, -0.04))
+part('absblogu', 'ABS hidrolik bloğu ve beyni', 'fren', 'D2F445J30A', [],
+     '2 giriş · 4 çıkış (temsili)', 'T',
+     'Tekerlek kilitlenmesini önler. Katalogdaki blok sayfası yalnız OPR 11074 sonrası ESP (Bosch 8.1) içindir; bu aracın (OPR ≈ 10311–10555) '
+     'ABS bloğunun sayfası yok, numara verilmedi. Şekil Bosch 8.x benzeri, konum (servo altında) temsili.', '', (0, -0.04, -0.14))
+part('frenborulari', 'Fren boruları ve klipsleri', 'fren', 'D2F448A75A', ['01', '06', '08'],
+     'Boru Ø4,75 mm (temsili)', 'T',
+     'Ana merkez → ABS (2), ABS → ön kaliper hortumları (2) ve tabandan arka aksa (2). Arka borular arka takım eklenince kaliperlere bağlanacak; '
+     'şimdilik arka aks hizasında bitiyor. Güzergâh temsili.', '', (0, -0.06, 0))
 # --- /fren ---
 
 
 # --- arka takım (5. dalga) ---
-# (arka takım part() satırları buraya)
+ARK = 'Arka aks: araçta aks mesafesi 2725 mm, iz ≈ 1,51 m (temsili). '
+part('arkalastik', 'Arka lastikler (205/60 R16)', 'arkatakim', 'D2F554D01A', ['01'],
+     '205/60 R16 · Ø ≈ 652 mm', 'Y', 'Ön lastiklerle aynı ebat varsayıldı (ön lastik modeli arka aksa taşındı). ' + ARK, '', (0, 0, 0), '2')
+part('arkajant', 'Arka jantlar (6,5J16)', 'arkatakim', 'D2F554A20A', ['01', '15'],
+     '6,5J × 16 · ET44 · 5 bijon', 'Y', 'Ön jantlarla aynı ("Univers" deseni varsayımı).', '', (0, 0, 0), '2')
+part('arkagobek', 'Arka göbek rulmanları ve ABS çarkı', 'arkatakim', 'D2F551G01A', ['02', '03', '04', '05'],
+     'Göbek somunu M30 × 1,5', 'Y', 'Rulman flanşlı göbekle tek parça (2). Somun (3) ve tapa (4) jant göbek kapağının altında. ABS çarkı (5) sensörün okuduğu dişli halka.', '', (0, 0, 0), '2')
+part('arkaporya', 'Arka porya (salıncak pimi)', 'arkatakim', 'D2F551G01A', ['01'],
+     '—', 'T', 'Göbeği taşır; üst salıncak, iki alt kol, toe ayar kolu ve amortisör buna bağlanır. Döküm şekli temsili.', '', (0, 0, 0), '2')
+part('arkadisk', 'Arka fren diskleri ve toz sacları', 'arkatakim', 'D2F442E01A', ['03', '70', '71'],
+     'Dolu disk · Ø ≈ 290 × 12 mm (temsili)', 'T', 'Diskin kendi satırı bu katalog sayfasında listelenmiyor; numara verilmedi. Toz sacı (3) 31.12.2011 öncesi araçlarda var.', '', (0, 0, 0), '2')
+part('arkakaliper', 'Arka kaliperler (el frenli) ve balatalar', 'arkatakim', 'D2F442E01A', ['02', '04', '05', '06', '07', '08', '09'],
+     'Kaliper cıvatası 12 × 1,5 – 30', 'Y', 'Kaliper silindirinde el freni mekanizması ve kolu var; el freni teli bu kola bağlanır. Balata seti OPR 11633 öncesi sürüm.', '', (0, 0.06, -0.06), '2')
+part('arkakollar', 'Arka kollar ve burçlar', 'arkatakim', 'D2F551A60A', ['01', '02', '03', '08', '09', '10', '11', '19'],
+     'Cıvatalar 12 × 1,25 ve 12 × 1,75', 'T',
+     'Çok kollu arka süspansiyon: üst salıncak (01), yay tablalı alt enine kol (02), boyuna alt kol (03), toe ayar kolu (08), burçlar (09–11), darbe takozu (19). Kol geometrisi temsili.',
+     '', (0, -0.05, 0))
+part('arkatravers', 'Arka travers (aks şasisi)', 'arkatakim', 'D2F551A26A', ['01', '05', '06', '07', '20'],
+     'Travers cıvatası 12 × 1,75 – 115', 'T', 'Kolları taşır, gövdeye 4 esnek takozla (05) bağlanır. OPR 10940 öncesi sürüm. Şekil temsili.', '', (0, -0.12, 0))
+part('arkavirajdemiri', 'Arka viraj demiri ve bağlantı çubukları', 'arkatakim', 'D2F551A26A', ['02', '03', '04'],
+     'Sertlik 15 100 N/mm', 'T', 'Traverse yataklarla (03) bağlı; uçları bağlantı çubuklarıyla (04) alt kollara gider.', '', (0, -0.1, -0.08))
+part('arkayay', 'Arka helezon yaylar', 'arkatakim', 'D2F551A26A', ['12', '14'],
+     '—', 'T', 'Yay alt enine kolun tablasıyla gövde arasında, amortisörden ayrı. Numara donanıma göre 5102 K7 ya da K6 (CD çalar / sunroof); senin araçta hangisi olduğu bilinmiyor.', '', (0, 0.12, 0), '2')
+part('arkaamortisor', 'Arka amortisörler', 'arkatakim', 'D2F552C01A', ['01', '02', '03', '04', '06'],
+     '—', 'T', 'Normal süspansiyon. Numara üretim tarihine göre değişiyor (OPR 10339 öncesi 5206 AY, sonrası 5206 FG). Alt göz poryada, üst göz gövdede.', '', (0, 0.1, -0.05), '2')
+part('elfreni', 'El freni kolu ve telleri', 'arkatakim', 'D2F447A01A', ['01', '02', '03', '04', '05', '09'],
+     '—', 'T', 'Kol (1) ön koltuklar arasında; dengeleyiciden iki tel (3) arka kaliperlerin kollarına gider. Güzergâh temsili (depo ve egzozun yanından).', '', (0, 0.1, 0))
 # --- /arka takım ---
 
 
@@ -383,7 +456,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3.5 · tüm parçalar katalog çizimlerinden detaylandırıldı',
+    'surum': 'v4.0 · direksiyon, fren hidroliği ve arka takım eklendi (117 parça)',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

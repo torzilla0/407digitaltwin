@@ -2,7 +2,7 @@
 
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
-Son güncelleme: 22 Aralık 2026 · Sürüm: **v3.2** (93 parça, ön takım ve fren eklendi)
+Son güncelleme: 22 Aralık 2026 · Sürüm: **v4.0** (117 parça, 19 sistem)
 Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
@@ -91,7 +91,17 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [ ] **Performans (C4) artık önemli:** aynı malzemeli küçük parçalar birleştirilmeli; tablette akıcılık kontrol edilmeli.
 - [ ] Üst salıncak (07) çizilecek.
 
-### 10. Yayın
+### 10. Performans
+- [x] Hareketsiz parçalarda aynı görünümlü meshler yüklemede birleştiriliyor (`mergeStatic`, app.js): çizim çağrısı 1858 → 707 (v4.0'da 117 parçayla 792), yazılım GPU'sunda kare süresi 26 → 7 ms.
+
+### 11. Beşinci dalga: direksiyon, fren hidroliği, arka takım (v4.0, +24 parça)
+- [x] **Direksiyon** (5): elektro-hidrolik direksiyon kutusu (D2F440A65A, sol direksiyon, OPR 10597 öncesi), rot kolları ve rot başları (poryaya bağlı), elektro-hidrolik pompa (GEP), basınç boruları ve soğutucu, direksiyon ara mili ve kardanlar.
+- [x] **Fren hidroliği** (7): servo Ø250, ana merkez, hidrolik deposu, vakum pompası (silindir kapağının ucunda, eksantrikten), vakum hortumu, ABS bloğu (katalogda eski sürüm yok → numarasız), fren boruları (ön kaliperlere bağlı, arkaya tabandan).
+- [x] **Arka takım** (12): arka jant ve lastikler, göbek rulmanı ve ABS çarkı, porya, fren diski ve el frenli kaliper, çok kollu süspansiyon kolları, travers, viraj demiri, yay, amortisör, el freni kolu ve telleri.
+- [x] Arka tekerlek çizgi halkaları kaldırıldı; yakıt dolum borusu arka sağ lastikten kaçacak şekilde çamurluğun üstünden geçirildi.
+- Bilinen: kremayer stroku 174/184 belirsiz; direksiyon dönüşü canlandırılmadı; ana merkez numarası ve ABS'nin yeri doğrulanmadı; arka fren boruları arka kaliperlere henüz bağlanmadı; aks şasisi çizilmedi.
+
+### 12. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.
@@ -123,7 +133,8 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 - [x] ~~**Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler~~ (v3.2)
 - [ ] **Lastik ebadı:** lastik yanağı fotoğrafıyla doğrula (şu an 205/60 R16).
 - [ ] **Ön fren numaraları ve aks şasisi:** katalogda bu araç için boş; başka bir 407 varyantının sayfasından ya da diskin üstündeki yazıdan bulunacak.
-- [ ] **Direksiyon:** direksiyon kutusu, elektro-hidrolik direksiyon pompası, rot başları.
+- [x] ~~**Direksiyon**~~ (v4.0)
+- [ ] **Arka fren borularını** arka kaliperlere bağla; **direksiyon dönüşünü** canlandır (kremayer + rotlar + porya).
 - [ ] **Kablo demetleri ve sigorta kutusu** (elektrik grupları listelendi, indirilmedi).
 
 ### Öncelik 3 — Görüntüleyici

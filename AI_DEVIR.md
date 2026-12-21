@@ -32,7 +32,7 @@ parmakla 360° gezinme; parçaya dokununca bilgi; gerçek ölçek; motordan baş
 
 ## 3. Mevcut durum
 
-v3.5 · **93 parça · 16 sistem**, hepsi katalog çizimlerinden detaylandırıldı (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
+v4.0 · **117 parça · 19 sistem**, hepsi katalog çizimlerinden detaylandırıldı (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
 yağlama, aksesuar kayışı, elektrik, şanzıman/aktarma, cıvatalar). Ayrıntı: `YAPILANLAR_VE_YAPILACAKLAR.md`.
 Canlı: https://torzilla0.github.io/407digitaltwin/
 
@@ -160,7 +160,7 @@ Konsolda hata olmamalı; `portrait` (820×1180) görüntüsü tablet için kontr
 
 ## 8. Kalan işler
 
-Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F. **Bitenler:** B1.
+Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F. **Bitenler:** B1, B2 (direksiyon), B5 (fren hidroliği), arka takım (v4.0).
 
 ### A — Doğrulama (kullanıcı fotoğrafı gerekir)
 - **Girdi:** gündüz fotoğrafları (motor üstten, sağdan, soldan, torpido tarafından), kapı direği/bagaj etiketi (OPR),
@@ -223,6 +223,13 @@ bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ek
 - **F2** Temsili konumları tek dosyada topla (`yerlesim.json`), fotoğraf düzeltmeleri oradan yapılsın.
 - **F3** `tools/check.py`: tüm parçalar oluşuyor mu, konsol hatası var mı, beklenmeyen kutu çakışmaları
   (ebeveyn-çocuk ilişkili olanlar hariç) — rapor üretir.
+
+## 8b. Paralel çalışma düzeni
+Büyük işler 3 kopyada (`wt_A/B/C`) paralel yapılıp `diff -u taban yeni | patch` ile birleştirildi. Her grubun yardımcıları
+önekli (`a_ b_ c_ d_ f_ r_`); yeni sistemler builders.js ve make_parts.py'de işaretli bölümlere yazılır. Görüntü aracı
+paralel çalışsın diye `PORT` ortam değişkenini okur. Yüklemede `mergeStatic` hareketsiz parçaları birleştirir:
+parçanın kendisinde ya da alt nesnelerinde `userData.anim` varsa birleştirilmez — hareketli bir parça eklerken anim'i
+`userData`'ya koymayı unutma.
 
 ## 9. Bilinen tuzaklar
 - catcar.info derin sayfaları curl ile boş döner; tarayıcı (Playwright) şart. Nazik ol (bekleme).

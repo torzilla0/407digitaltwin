@@ -58,7 +58,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Enjektör dönüş hattı | `donus` | yakit | T | -0.273 / +0.200 / -0.025 | +0.148 / +0.488 / +0.003 |
 | Yakıt filtresi (su sensörlü) | `yakitfiltre` | yakit | Y | -0.221 / +0.184 / +0.161 | -0.120 / +0.370 / +0.291 |
 | Yakıt gidiş-dönüş hatları ve yakıt soğutucu | `yakithatti` | yakit | T | -0.173 / -0.316 / -2.052 | +0.172 / +0.197 / +0.244 |
-| Yakıt deposu ve FAP katkı deposu | `depo` | yakit | T | -0.745 / -0.326 / -3.075 | +0.645 / +0.324 / -2.040 |
+| Yakıt deposu ve FAP katkı deposu | `depo` | yakit | T | -0.765 / -0.326 / -3.075 | +0.645 / +0.464 / -2.040 |
 | Motor beyni (enjeksiyon kontrol ünitesi) | `beyin` | yakit | T | +0.408 / +0.380 / +0.205 | +0.632 / +0.509 / +0.467 |
 | Radyatör | `radyator` | sogutma | Y | -0.373 / -0.242 / +0.520 | +0.280 / +0.202 / +0.586 |
 | Elektrikli soğutma fanı | `fan` | sogutma | T | -0.320 / -0.257 / +0.441 | +0.220 / +0.217 / +0.542 |
@@ -86,7 +86,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Ön lastikler (205/60 R16) | `lastik` | ontakim | Y | -0.804 / -0.421 / -0.487 | +0.965 / +0.233 / +0.167 |
 | Ön jantlar (6,5J16) | `jant` | ontakim | Y | -0.786 / -0.315 / -0.381 | +0.946 / +0.127 / +0.061 |
 | Ön fren diskleri | `frendiski` | ontakim | T | -0.746 / -0.239 / -0.305 | +0.905 / +0.051 / -0.015 |
-| Ön fren kaliperleri ve balatalar | `kaliper` | ontakim | T | -0.726 / -0.112 / -0.345 | +0.886 / +0.043 / -0.165 |
+| Ön fren kaliperleri ve balatalar | `kaliper` | ontakim | T | -0.726 / -0.109 / -0.332 | +0.886 / +0.043 / -0.168 |
 | Ön göbekler ve rulmanlar | `gobek` | ontakim | Y | -0.756 / -0.162 / -0.228 | +0.916 / -0.026 / -0.092 |
 | Porya (aks taşıyıcı) ve salıncak pimi | `porya` | ontakim | T | -0.670 / -0.216 / -0.341 | +0.830 / +0.176 / -0.096 |
 | Alt salıncaklar ve burçlar | `altsalincak` | ontakim | T | -0.678 / -0.260 / -0.409 | +0.838 / -0.187 / +0.056 |
@@ -94,6 +94,30 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Ön amortisörler | `amortisor` | ontakim | T | -0.566 / +0.106 / -0.276 | +0.726 / +0.432 / -0.144 |
 | Ön helezon yaylar | `yay` | ontakim | Y | -0.585 / +0.212 / -0.295 | +0.745 / +0.376 / -0.125 |
 | Ön viraj demiri ve bağlantı çubukları | `virajdemiri` | ontakim | T | -0.545 / -0.180 / -0.403 | +0.705 / +0.159 / -0.204 |
+| Direksiyon kutusu (kremayer) | `direksiyonkutusu` | direksiyon | T | -0.220 / -0.225 / -0.395 | +0.380 / -0.012 / -0.264 |
+| Rot kolları, rot başları ve körükler | `rotkollari` | direksiyon | T | -0.654 / -0.169 / -0.344 | +0.814 / -0.073 / -0.267 |
+| Elektro-hidrolik direksiyon pompası (GEP) | `gep` | direksiyon | T | +0.555 / -0.185 / +0.175 | +0.792 / +0.136 / +0.404 |
+| Direksiyon boruları ve yağ soğutucusu | `direksiyonboru` | direksiyon | T | +0.268 / -0.236 / -0.367 | +0.733 / +0.066 / +0.481 |
+| Direksiyon ara mili ve kardan | `direksiyonmili` | direksiyon | T | +0.270 / -0.050 / -0.752 | +0.491 / +0.342 / -0.356 |
+| Fren servosu (Ø250) | `frenservosu` | fren | Y | +0.321 / +0.231 / -0.570 | +0.579 / +0.489 / -0.352 |
+| Fren ana merkezi | `anamerkez` | fren | T | +0.391 / +0.322 / -0.372 | +0.509 / +0.396 / -0.190 |
+| Fren hidroliği deposu | `hidrolikdeposu` | fren | Y | +0.378 / +0.396 / -0.355 | +0.515 / +0.548 / -0.225 |
+| Vakum pompası | `vakumpompasi` | fren | T | +0.216 / +0.329 / -0.074 | +0.238 / +0.431 / -0.000 |
+| Servo vakum hortumu ve çek valf | `vakumhortumu` | fren | T | +0.219 / +0.427 / -0.356 | +0.391 / +0.475 / -0.037 |
+| ABS hidrolik bloğu ve beyni | `absblogu` | fren | T | +0.297 / +0.051 / -0.560 | +0.516 / +0.181 / -0.345 |
+| Fren boruları ve klipsleri | `frenborulari` | fren | T | -0.561 / -0.274 / -2.891 | +0.721 / +0.320 / -0.235 |
+| Arka lastikler (205/60 R16) | `arkalastik` | arkatakim | Y | -0.780 / -0.421 / -3.212 | +0.940 / +0.233 / -2.558 |
+| Arka jantlar (6,5J16) | `arkajant` | arkatakim | Y | -0.761 / -0.315 / -3.106 | +0.921 / +0.127 / -2.664 |
+| Arka göbek rulmanları ve ABS çarkı | `arkagobek` | arkatakim | Y | -0.731 / -0.160 / -2.951 | +0.891 / -0.028 / -2.819 |
+| Arka porya (salıncak pimi) | `arkaporya` | arkatakim | T | -0.658 / -0.246 / -3.073 | +0.818 / +0.081 / -2.742 |
+| Arka fren diskleri ve toz sacları | `arkadisk` | arkatakim | T | -0.720 / -0.246 / -3.037 | +0.879 / +0.058 / -2.733 |
+| Arka kaliperler (el frenli) ve balatalar | `arkakaliper` | arkatakim | Y | -0.723 / -0.100 / -3.052 | +0.883 / +0.048 / -2.918 |
+| Arka kollar ve burçlar | `arkakollar` | arkatakim | T | -0.641 / -0.249 / -3.115 | +0.801 / +0.142 / -2.655 |
+| Arka travers (aks şasisi) | `arkatravers` | arkatakim | T | -0.265 / -0.244 / -3.151 | +0.425 / -0.054 / -2.619 |
+| Arka viraj demiri ve bağlantı çubukları | `arkavirajdemiri` | arkatakim | T | -0.284 / -0.225 / -3.038 | +0.444 / -0.190 / -2.959 |
+| Arka helezon yaylar | `arkayay` | arkatakim | T | -0.397 / -0.211 / -2.957 | +0.557 / +0.062 / -2.813 |
+| Arka amortisörler | `arkaamortisor` | arkatakim | T | -0.576 / -0.219 / -3.120 | +0.736 / +0.252 / -3.031 |
+| El freni kolu ve telleri | `elfreni` | arkatakim | T | -0.606 / -0.273 / -3.022 | +0.766 / +0.092 / -1.104 |
 | Silindir kapağı cıvataları (10) | `kafacivata` | civata | D | -0.198 / +0.192 / -0.087 | +0.198 / +0.327 / +0.087 |
 | Ana yatak cıvataları (10) | `kepcivata` | civata | D | -0.198 / -0.051 / -0.057 | +0.198 / +0.039 / +0.057 |
 | Biyel cıvataları (8) | `biyelcivata` | civata | D | -0.149 / -0.081 / -0.061 | +0.149 / +0.068 / +0.061 |

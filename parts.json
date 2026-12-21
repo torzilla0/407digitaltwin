@@ -1,5 +1,5 @@
 {
- "surum": "v3.5 · tüm parçalar katalog çizimlerinden detaylandırıldı",
+ "surum": "v4.0 · direksiyon, fren hidroliği ve arka takım eklendi (117 parça)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -4943,6 +4943,1661 @@
    "adet": ""
   },
   {
+   "id": "direksiyonkutusu",
+   "ad": "Direksiyon kutusu (kremayer)",
+   "sistem": "direksiyon",
+   "ref": "D2F440A65A",
+   "cagri": [
+    "01",
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4000 LL",
+     "qty": "01",
+     "name": "STEERING GEAR ASSY, Position 60LYAM",
+     "applicable": "TRAVEL MECHANISM STEERING 174",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4000 LJ",
+     "qty": "01",
+     "name": "STEERING GEAR ASSY, Position 60DHKK",
+     "applicable": "TRAVEL MECHANISM STEERING 184",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4010 F8",
+     "qty": "02",
+     "name": "SELF LOCKING NUT, M 14X100",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "4010 C7",
+     "qty": "02",
+     "name": "ADJUSTMENT SHIM, 2 MM",
+     "applicable": "17 INCH TYRE FITMENT",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "4010 C8",
+     "qty": "02",
+     "name": "ADJUSTMENT SHIM, 3 MM",
+     "applicable": "Except 17 INCH TYRE FITMENT",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kremayer stroku 174 ya da 184 mm (iki sürüm var) · 2 bağlantı saplaması M14",
+   "guven": "T",
+   "not": "Elektro-hidrolik direksiyon: direksiyon motor kayışından değil, kendi elektrik motorlu pompasından (GEP) güç alır. Sol direksiyon, OPR 10597 öncesi sürüm. Pinyon ve döner valf sürücü tarafında (sol). Hidrolik silindir sağ (boru) tarafında. 16 inç tekerlekte 3 mm ayar pulu (03). Ön aksın arkasında, aks şasisi üstünde varsayıldı; aks şasisi katalogda olmadığı için çizilmedi.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F440A65A",
+   "patlat": [
+    0,
+    -0.1,
+    -0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "rotkollari",
+   "ad": "Rot kolları, rot başları ve körükler",
+   "sistem": "direksiyon",
+   "ref": "D2F440D01A",
+   "cagri": [
+    "03",
+    "04",
+    "05",
+    "70"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "3812 E7",
+     "qty": "02",
+     "name": "STEERING ROD",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4066 71",
+     "qty": "01",
+     "name": "STEERING GAITER KIT, LEFT ( BLOCK SIDE )",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4066 72",
+     "qty": "01",
+     "name": "STEERING GAITER KIT, RIGHT ( TUBE SIDE )",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "3817 58",
+     "qty": "01",
+     "name": "STEERING ROD BALLJOINT KIT, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "3817 57",
+     "qty": "01",
+     "name": "STEERING ROD BALLJOINT KIT, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "16073157 80",
+     "qty": "01",
+     "name": "EM:STEERING BALL JOINT PSA, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "16073158 80",
+     "qty": "01",
+     "name": "EM:STEERING BALL JOINT PSA, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "4010 F5",
+     "qty": "02",
+     "name": "STEERING GEAR NUT, 10X125-18,25",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Rot başı somunu M10×1,25",
+   "guven": "T",
+   "not": "İç rot (03) kremayerin ucuna bilyayla bağlanır; körük (04) bu mafsalı korur. Rot başı (05) poryadaki rot kolu gözüne aşağıdan somunla (70) bağlanır. Rot ayarı kontra somunla yapılır (ön düzen).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F440D01A",
+   "patlat": [
+    0,
+    -0.05,
+    -0.08
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "gep",
+   "ad": "Elektro-hidrolik direksiyon pompası (GEP)",
+   "sistem": "direksiyon",
+   "ref": "D2F440G05A",
+   "cagri": [
+    "01",
+    "02",
+    "05",
+    "70",
+    "71"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4007 ZH",
+     "qty": "01",
+     "name": "ELECTRIC PUMP POWER STEERING, ASS",
+     "applicable": "Except 215X55X17 W TYRE",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4007 ZJ",
+     "qty": "01",
+     "name": "ELECTRIC PUMP POWER STEERING, ASS",
+     "applicable": "215X55X17 W TYRE",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4009 J8",
+     "qty": "01",
+     "name": "HYDRAULIC RESERVOIR CAP, Replaced by 4009 W7",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4009 K9",
+     "qty": "01",
+     "name": "POWER STEERING PUMP BRACKET",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6939 97",
+     "qty": "02",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 54",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Elektrik motoru + pompa + elektronik + yağ deposu tek ünite",
+   "guven": "T",
+   "not": "Direksiyon yağı basıncını elektrik motoru üretir; araç hızına ve direksiyon hareketine göre devir ayarlanır. Yeri temsili: sol önde, akünün altında, tampon arkasında varsayıldı. Depo kapağı (02) seviye çubukludur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F440G05A",
+   "patlat": [
+    0.1,
+    -0.04,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "direksiyonboru",
+   "ad": "Direksiyon boruları ve yağ soğutucusu",
+   "sistem": "direksiyon",
+   "ref": "D2F440H51A",
+   "cagri": [
+    "01",
+    "02",
+    "04",
+    "07",
+    "10",
+    "80"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4014 R8",
+     "qty": "01",
+     "name": "STEERING HIGH PRESSURE PIPE, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4012 H8",
+     "qty": "01",
+     "name": "STEERING LOW PRESSURE PIPE, Replaced by 16105697 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4013 55",
+     "qty": "01",
+     "name": "RADIATOR POWER-STEERING, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "4018 AF",
+     "qty": "01",
+     "name": "POWER STEERING PIPE CLAMP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "4019 C8",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "80",
+     "pn": "6981 H7",
+     "qty": "02",
+     "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yüksek basınç borusu (01) pompadan valfe, alçak basınç dönüşü (02) valften ön alttaki soğutucuya (04) ve oradan depoya gider. OPR 10555 öncesi sürüm. Güzergâh temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F440H51A",
+   "patlat": [
+    0.04,
+    -0.06,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "direksiyonmili",
+   "ad": "Direksiyon ara mili ve kardan",
+   "sistem": "direksiyon",
+   "ref": "D2F441C01A",
+   "cagri": [
+    "01",
+    "04",
+    "05",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4123 EW",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "Until OPR 10044",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4123 EW",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "ML6C And Since OPR 10101",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4123 ES",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "HP AUTOMATIC GEARBOX",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4152 99",
+     "qty": "01",
+     "name": "STEERING COLUMN GASKET",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4105 63",
+     "qty": "01",
+     "name": "STEERING UNIVERSAL JOINT SCREW, DIAM 8X125-35",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "4105 49",
+     "qty": "01",
+     "name": "COLUMN FIXING SAFETY CLIP",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kardan sıkma cıvatası M8×1,25 × 35",
+   "guven": "T",
+   "not": "Direksiyon kolonu (01, otomatik şanzımanlı sürüm 4123 ES) tek parça gelir; burada sadece motor bölmesindeki ara mil, kardanlar ve torpido geçiş contası (04) çizildi. Alt kardan pinyona sıkma cıvatası (05) ve emniyet klipsiyle (06) bağlanır.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F441C01A",
+   "patlat": [
+    0,
+    0.06,
+    -0.08
+   ],
+   "adet": ""
+  },
+  {
+   "id": "frenservosu",
+   "ad": "Fren servosu (Ø250)",
+   "sistem": "fren",
+   "ref": "D2F445C25H",
+   "cagri": [
+    "01",
+    "02",
+    "05",
+    "06",
+    "70"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4535 V7",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "LEFT HAND DRIVE And Until OPR 11192",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4535 Z5",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "LEFT HAND DRIVE And Since OPR 11193 Until OPR 12046",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4535 CR",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 255",
+     "applicable": "LEFT HAND DRIVE And Since OPR 12047",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4535 V8",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "RIGHT HAND DRIVE And Until OPR 11192",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4535 Z6",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "RIGHT HAND DRIVE And Since OPR 11193 Until OPR 12057",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "4535 CS",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 255",
+     "applicable": "RIGHT HAND DRIVE And Since OPR 12058",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4537 81",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER BRACKET",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4599 40",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER KIT",
+     "applicable": "Until OPR 11192",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4599 52",
+     "qty": "01",
+     "name": "CURVED UNION",
+     "applicable": "Since OPR 11193",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "4533 49",
+     "qty": "01",
+     "name": "BRAKE PEDAL PUSH-ROD PIN",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 70",
+     "qty": "04",
+     "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Ø250 mm · tek diyaframlı",
+   "guven": "Y",
+   "not": "Pedal kuvvetini motor vakumuyla büyütür. Sol direksiyon, OPR 11192 öncesi sürüm 4535 V7 (OPR 11193–12046 arası 4535 Z5). Arkasında döküm ara braket (2) ile torpidoya bağlanır. Konum temsili: sol direksiyon, sürücü tarafı (+X, şanzıman tarafı), torpido duvarı motorun ~40 cm arkasında varsayıldı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F445C25H",
+   "patlat": [
+    0,
+    0.12,
+    -0.14
+   ],
+   "adet": ""
+  },
+  {
+   "id": "anamerkez",
+   "ad": "Fren ana merkezi",
+   "sistem": "fren",
+   "ref": "D2F446A01A",
+   "cagri": [
+    "01",
+    "05",
+    "07",
+    "70"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4601 P6",
+     "qty": "01",
+     "name": "BRAKE MASTER CYLINDER, DIAM 22,2, Replaced by 4637 17",
+     "applicable": "DIAMETER 283 THICKNESS 26 And Since OPR 11683",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4654 15",
+     "qty": "01",
+     "name": "REPAIR KIT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "4602 23",
+     "qty": "01",
+     "name": "BRAKE MASTER-CYLINDER SEAL",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 35",
+     "qty": "02",
+     "name": "NUT WITH BASE, 8X125",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Tandem · Ø22,2 mm (katalogdaki satır)",
+   "guven": "T",
+   "not": "Pedal basıncını iki ayrı devreye dağıtır. Dikkat: bu çizimdeki ana merkez satırı OPR 11683 sonrası (283×26 disk) içindir; bu aracın ana merkez numarası katalogda bulunamadı, çap doğrulanmalı. Şekil ve konum temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F446A01A",
+   "patlat": [
+    0,
+    0.06,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "hidrolikdeposu",
+   "ad": "Fren hidroliği deposu",
+   "sistem": "fren",
+   "ref": "D2F446A01A",
+   "cagri": [
+    "02",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "4635 A3",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR, Replaced by 4635 F7",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "4643 31",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR CAP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4644 18",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR FILTER, Replaced by 4644 20",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "Y",
+   "not": "Ana merkezin üstüne oturur; MIN/MAX çizgileri ve seviye anahtarı var. Videoda torpidoda sol tarafta görülen hazne büyük olasılıkla bu.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F446A01A",
+   "patlat": [
+    0,
+    0.22,
+    0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "vakumpompasi",
+   "ad": "Vakum pompası",
+   "sistem": "fren",
+   "ref": "D2F445E12A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "70"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4565 87",
+     "qty": "01",
+     "name": "BRAKE VACUUM PUMP, Replaced by 98018887 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4599 36",
+     "qty": "01",
+     "name": "VACUUM PUMP GASKET ASSY",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "4599 53",
+     "qty": "01",
+     "name": "VACUUM PUMP VALVE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6913 P5",
+     "qty": "03",
+     "name": "SCREW, DIAM 6X100-30, Replaced by 6913 P4",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "3 cıvata M6",
+   "guven": "T",
+   "not": "Dizelde emme vakumu olmadığı için servo vakumunu bu pompa üretir. Katalog çiziminde silindir kapağının ucuna bağlı ve eksantrikten tahrikli; şanzıman tarafındaki uçta, egzoz eksantriği ekseninde varsayıldı.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F445E12A",
+   "patlat": [
+    0.12,
+    0.04,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "vakumhortumu",
+   "ad": "Servo vakum hortumu ve çek valf",
+   "sistem": "fren",
+   "ref": "D2F445C25H",
+   "cagri": [
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "4578 32",
+     "qty": "01",
+     "name": "BRAKE VACUUM HOSE",
+     "applicable": "Until OPR 11192",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Vakum pompasından servonun çek valfine gider (OPR 11192 öncesi sürüm). Güzergâh temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F445C25H",
+   "patlat": [
+    0.04,
+    0.14,
+    -0.04
+   ],
+   "adet": ""
+  },
+  {
+   "id": "absblogu",
+   "ad": "ABS hidrolik bloğu ve beyni",
+   "sistem": "fren",
+   "ref": "D2F445J30A",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "2 giriş · 4 çıkış (temsili)",
+   "guven": "T",
+   "not": "Tekerlek kilitlenmesini önler. Katalogdaki blok sayfası yalnız OPR 11074 sonrası ESP (Bosch 8.1) içindir; bu aracın (OPR ≈ 10311–10555) ABS bloğunun sayfası yok, numara verilmedi. Şekil Bosch 8.x benzeri, konum (servo altında) temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F445J30A",
+   "patlat": [
+    0,
+    -0.04,
+    -0.14
+   ],
+   "adet": ""
+  },
+  {
+   "id": "frenborulari",
+   "ad": "Fren boruları ve klipsleri",
+   "sistem": "fren",
+   "ref": "D2F448A75A",
+   "cagri": [
+    "01",
+    "06",
+    "08"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4814 W3",
+     "qty": "03",
+     "name": "PIPE FASTENER CLIP, 4 T 5-5-8-8",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "4815 19",
+     "qty": "14",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "6542 FK",
+     "qty": "02",
+     "name": "SHEATH, DIAM 6X9 LONG 1550",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Boru Ø4,75 mm (temsili)",
+   "guven": "T",
+   "not": "Ana merkez → ABS (2), ABS → ön kaliper hortumları (2) ve tabandan arka aksa (2). Arka borular arka takım eklenince kaliperlere bağlanacak; şimdilik arka aks hizasında bitiyor. Güzergâh temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F448A75A",
+   "patlat": [
+    0,
+    -0.06,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkalastik",
+   "ad": "Arka lastikler (205/60 R16)",
+   "sistem": "arkatakim",
+   "ref": "D2F554D01A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5400 L0",
+     "qty": "04",
+     "name": "SUMMER TYRE GOODYEAR+PIRELLI, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE",
+     "supplier": "- NCT5"
+    },
+    {
+     "code": "01",
+     "pn": "5400 C9",
+     "qty": "04",
+     "name": "SUMMER TYRE MICHELIN, 205/60 R16 92H",
+     "applicable": "205X60X16 H TYRE",
+     "supplier": "- PRIMACY"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G8",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 205/60 R16 92V",
+     "applicable": "205X60X16 V TYRE",
+     "supplier": "- P6"
+    },
+    {
+     "code": "01",
+     "pn": "5400 G9",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 94W",
+     "applicable": "215X55X17 W TYRE",
+     "supplier": "- P7"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H2",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 215/55 R17 98W",
+     "applicable": "TYRE 215X55X17 W REINFORCED",
+     "supplier": "- P7"
+    },
+    {
+     "code": "01",
+     "pn": "5400 S7",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/40 R19 96Y",
+     "applicable": "235/40 R19 Y REINFORCED TYRE",
+     "supplier": "- PZERO NERO"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "235X45X18 W TYRE",
+     "supplier": "- PZERO NERO"
+    },
+    {
+     "code": "01",
+     "pn": "5400 H3",
+     "qty": "04",
+     "name": "SUMMER TYRE PIRELLI, 235/45 R18 98Y",
+     "applicable": "TYRE 235X45X18 Y REINFORCED",
+     "supplier": "- PZERO NERO"
+    }
+   ],
+   "olcu": "205/60 R16 · Ø ≈ 652 mm",
+   "guven": "Y",
+   "not": "Ön lastiklerle aynı ebat varsayıldı (ön lastik modeli arka aksa taşındı). Arka aks: araçta aks mesafesi 2725 mm, iz ≈ 1,51 m (temsili). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F554D01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkajant",
+   "ad": "Arka jantlar (6,5J16)",
+   "sistem": "arkatakim",
+   "ref": "D2F554A20A",
+   "cagri": [
+    "01",
+    "15"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5402 J2",
+     "qty": "05",
+     "name": "ALLOY WHEEL KIT, 6,50 J16 CH 5-44",
+     "applicable": "WHEEL UNIVERS 16 POUCES",
+     "supplier": ""
+    },
+    {
+     "code": "15",
+     "pn": "5405 67",
+     "qty": "16",
+     "name": "WHEEL MOUNTING SCREW, 12X125",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "6,5J × 16 · ET44 · 5 bijon",
+   "guven": "Y",
+   "not": "Ön jantlarla aynı (\"Univers\" deseni varsayımı).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F554A20A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkagobek",
+   "ad": "Arka göbek rulmanları ve ABS çarkı",
+   "sistem": "arkatakim",
+   "ref": "D2F551G01A",
+   "cagri": [
+    "02",
+    "03",
+    "04",
+    "05"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "3748 87",
+     "qty": "02",
+     "name": "REAR HUB BEARING",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "16077043 80",
+     "qty": "02",
+     "name": "EM:WHEEL BEARING KIT PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "3739 28",
+     "qty": "02",
+     "name": "REAR WHEEL BEARING NUT, M30X150",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "3740 45",
+     "qty": "02",
+     "name": "WHEEL HUB PLUG",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4549 19",
+     "qty": "01",
+     "name": "ANTILOCK WHEEL RADIAL TARGET",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Göbek somunu M30 × 1,5",
+   "guven": "Y",
+   "not": "Rulman flanşlı göbekle tek parça (2). Somun (3) ve tapa (4) jant göbek kapağının altında. ABS çarkı (5) sensörün okuduğu dişli halka.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551G01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkaporya",
+   "ad": "Arka porya (salıncak pimi)",
+   "sistem": "arkatakim",
+   "ref": "D2F551G01A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5176 28",
+     "qty": "01",
+     "name": "REAR SWIVEL PIN, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5176 29",
+     "qty": "01",
+     "name": "REAR SWIVEL PIN, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Göbeği taşır; üst salıncak, iki alt kol, toe ayar kolu ve amortisör buna bağlanır. Döküm şekli temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551G01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkadisk",
+   "ad": "Arka fren diskleri ve toz sacları",
+   "sistem": "arkatakim",
+   "ref": "D2F442E01A",
+   "cagri": [
+    "03",
+    "70",
+    "71"
+   ],
+   "satirlar": [
+    {
+     "code": "03",
+     "pn": "4209 A8",
+     "qty": "02",
+     "name": "BRAKE DISC PROTECTOR",
+     "applicable": "Until DATE 20111231",
+     "supplier": ""
+    },
+    {
+     "code": "70",
+     "pn": "6905 36",
+     "qty": "04",
+     "name": "COUNTERSUNK HEAD CAPSCREW, DIAM 6X100-14",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 G0",
+     "qty": "06",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M 6X100-20",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Dolu disk · Ø ≈ 290 × 12 mm (temsili)",
+   "guven": "T",
+   "not": "Diskin kendi satırı bu katalog sayfasında listelenmiyor; numara verilmedi. Toz sacı (3) 31.12.2011 öncesi araçlarda var.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F442E01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkakaliper",
+   "ad": "Arka kaliperler (el frenli) ve balatalar",
+   "sistem": "arkatakim",
+   "ref": "D2F442E01A",
+   "cagri": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "4252 79",
+     "qty": "01",
+     "name": "BRAKE PAD KIT REAR, Replaced by 4254 91",
+     "applicable": "Until OPR 11633",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "4254 21",
+     "qty": "01",
+     "name": "BRAKE PAD KIT REAR, Replaced by 4254 91",
+     "applicable": "Since OPR 11634",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "E172240",
+     "qty": "01",
+     "name": "EM: 4 PSA RR BRAKE PADS",
+     "applicable": "Until OPR 11633",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "LVX L11 6 3",
+     "qty": "01",
+     "name": "M:4 REAR BRAKE PADS PSA",
+     "applicable": "Until OPR 11633",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4401 G4",
+     "qty": "01",
+     "name": "BRAKE CALIPER CYLINDER, LEFT, AR",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4401 G5",
+     "qty": "01",
+     "name": "BRAKE CALIPER CYLINDER, RIGHT, AR",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4404 A0",
+     "qty": "02",
+     "name": "BRAKE CALIPER YOKE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "4439 36",
+     "qty": "02",
+     "name": "SET COLUMN SCREW",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "4428 46",
+     "qty": "02",
+     "name": "BLEED SCREW WITH CAP, DIAM 10",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "4223 23",
+     "qty": "02",
+     "name": "BRAKE BLEEDER SCREW CAP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "4405 48",
+     "qty": "04",
+     "name": "BRAKE CALIPER FIXING SCREW, 12X150-30",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Kaliper cıvatası 12 × 1,5 – 30",
+   "guven": "Y",
+   "not": "Kaliper silindirinde el freni mekanizması ve kolu var; el freni teli bu kola bağlanır. Balata seti OPR 11633 öncesi sürüm.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F442E01A",
+   "patlat": [
+    0,
+    0.06,
+    -0.06
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkakollar",
+   "ad": "Arka kollar ve burçlar",
+   "sistem": "arkatakim",
+   "ref": "D2F551A60A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "08",
+    "09",
+    "10",
+    "11",
+    "19"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5175 CG",
+     "qty": "01",
+     "name": "TRAILING ARM, LEFT, SUP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5175 CH",
+     "qty": "01",
+     "name": "TRAILING ARM, RIGHT, SUP",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5175 CF",
+     "qty": "02",
+     "name": "REAR SUSPENSION ARM, INF",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5175 CC",
+     "qty": "01",
+     "name": "LONGITUDINAL REAR ARMS, LEFT, Replaced by 98011458 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5175 CE",
+     "qty": "01",
+     "name": "LONGITUDINAL REAR ARMS, RIGHT, Replaced by 98011457 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "08",
+     "pn": "5178 47",
+     "qty": "02",
+     "name": "REAR SUSPENSION LINK",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "5131 C5",
+     "qty": "04",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "10",
+     "pn": "5131 C4",
+     "qty": "02",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT, Replaced by 98010499 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "11",
+     "pn": "5131 C3",
+     "qty": "02",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 71",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Until OPR 10758",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 71",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Until OPR 10758",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "215X55X17 W TYRE And GOOD TERRAIN",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Since OPR 10759",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Since OPR 10759",
+     "supplier": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 81",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "FR/RR HEAVY DUTY SUSPENSION",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Cıvatalar 12 × 1,25 ve 12 × 1,75",
+   "guven": "T",
+   "not": "Çok kollu arka süspansiyon: üst salıncak (01), yay tablalı alt enine kol (02), boyuna alt kol (03), toe ayar kolu (08), burçlar (09–11), darbe takozu (19). Kol geometrisi temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551A60A",
+   "patlat": [
+    0,
+    -0.05,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkatravers",
+   "ad": "Arka travers (aks şasisi)",
+   "sistem": "arkatakim",
+   "ref": "D2F551A26A",
+   "cagri": [
+    "01",
+    "05",
+    "06",
+    "07",
+    "20"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5148 H8",
+     "qty": "01",
+     "name": "REAR SUSPENSION CROSSMEMBER, ASS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "5152 66",
+     "qty": "04",
+     "name": "REAR CROSSMEMBER FLEXIB JOINTS",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "5165 31",
+     "qty": "02",
+     "name": "REAR CROSSMEMBER RETAINER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "07",
+     "pn": "5153 30",
+     "qty": "02",
+     "name": "REAR SUSPENSN CROSSMEMBR SCREW, 12X175-115",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "20",
+     "pn": "5154 18",
+     "qty": "02",
+     "name": "SUSPENSION CROSSMEMBER PLUG",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Travers cıvatası 12 × 1,75 – 115",
+   "guven": "T",
+   "not": "Kolları taşır, gövdeye 4 esnek takozla (05) bağlanır. OPR 10940 öncesi sürüm. Şekil temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551A26A",
+   "patlat": [
+    0,
+    -0.12,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkavirajdemiri",
+   "ad": "Arka viraj demiri ve bağlantı çubukları",
+   "sistem": "arkatakim",
+   "ref": "D2F551A26A",
+   "cagri": [
+    "02",
+    "03",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "5170 C7",
+     "qty": "01",
+     "name": "REAR ANTI-ROLL BAR, 15100-N/MM",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5172 45",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5178 52",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR LINK, Replaced by 98071300 80",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073260 80",
+     "qty": "02",
+     "name": "EM:STAB ROD PSA",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "Sertlik 15 100 N/mm",
+   "guven": "T",
+   "not": "Traverse yataklarla (03) bağlı; uçları bağlantı çubuklarıyla (04) alt kollara gider.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551A26A",
+   "patlat": [
+    0,
+    -0.1,
+    -0.08
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkayay",
+   "ad": "Arka helezon yaylar",
+   "sistem": "arkatakim",
+   "ref": "D2F551A26A",
+   "cagri": [
+    "12",
+    "14"
+   ],
+   "satirlar": [
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AP1 And WITHOUT COMPACT DISC And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AP2 And WITHOUT COMPACT DISC And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AA And WITHOUT COMPACT DISC And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "MOUNTING COMPACT DISC And FIXED ROOF",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "WITHOUT COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "MOUNTING COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+     "supplier": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "HS",
+     "supplier": ""
+    },
+    {
+     "code": "14",
+     "pn": "5165 33",
+     "qty": "02",
+     "name": "REAR SPRING UPPER CUP",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yay alt enine kolun tablasıyla gövde arasında, amortisörden ayrı. Numara donanıma göre 5102 K7 ya da K6 (CD çalar / sunroof); senin araçta hangisi olduğu bilinmiyor.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F551A26A",
+   "patlat": [
+    0,
+    0.12,
+    0
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "arkaamortisor",
+   "ad": "Arka amortisörler",
+   "sistem": "arkatakim",
+   "ref": "D2F552C01A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "06"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5206 AY",
+     "qty": "02",
+     "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS",
+     "applicable": "Until OPR 10339",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "5206 FG",
+     "qty": "02",
+     "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS",
+     "applicable": "Since OPR 10340 Until OPR 10766",
+     "supplier": ""
+    },
+    {
+     "code": "01",
+     "pn": "16072797 80",
+     "qty": "01",
+     "name": "EM:2 RR DAMPERS ONLY PSA",
+     "applicable": "Since OPR 10340 Until OPR 10766 Or Until OPR 10339",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "5220 74",
+     "qty": "02",
+     "name": "REAR SHOCK ABSORBER EYE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "5224 38",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER FIXING SCREW",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "5224 39",
+     "qty": "02",
+     "name": "PLAIN WASHER, 10X35-4 5",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "06",
+     "pn": "5254 38",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": "",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Normal süspansiyon. Numara üretim tarihine göre değişiyor (OPR 10339 öncesi 5206 AY, sonrası 5206 FG). Alt göz poryada, üst göz gövdede.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F552C01A",
+   "patlat": [
+    0,
+    0.1,
+    -0.05
+   ],
+   "adet": "2"
+  },
+  {
+   "id": "elfreni",
+   "ad": "El freni kolu ve telleri",
+   "sistem": "arkatakim",
+   "ref": "D2F447A01A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "09"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4701 A4",
+     "qty": "01",
+     "name": "HANDBRAKE LEVER",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "02",
+     "pn": "6339 18",
+     "qty": "01",
+     "name": "SWITCH",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "4745 X4",
+     "qty": "02",
+     "name": "SECONDARY BRAKE CABLE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "03",
+     "pn": "E074142",
+     "qty": "02",
+     "name": "EM:BRAKE CABLE PSA",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4769 37",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, LEFT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "04",
+     "pn": "4769 38",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, RIGHT",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "05",
+     "pn": "4769 39",
+     "qty": "02",
+     "name": "SECONDARY BRAKE CABLE GUIDE",
+     "applicable": "",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "4769 51",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, LEFT, + UP TO O 10646 4769 53 (1), Replaced by 4769 80",
+     "applicable": "Until OPR 11983",
+     "supplier": ""
+    },
+    {
+     "code": "09",
+     "pn": "4769 52",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, RIGHT, + UP TO O 10646 4769 53 (1), Replaced by 4769 81",
+     "applicable": "Until OPR 11983",
+     "supplier": ""
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Kol (1) ön koltuklar arasında; dengeleyiciden iki tel (3) arka kaliperlerin kollarına gider. Güzergâh temsili (depo ve egzozun yanından).",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F447A01A",
+   "patlat": [
+    0,
+    0.1,
+    0
+   ],
+   "adet": ""
+  },
+  {
    "id": "kafacivata",
    "ad": "Silindir kapağı cıvataları (10)",
    "sistem": "civata",
@@ -9477,6 +11132,1005 @@
     }
    ]
   },
+  "D2F440A65A": {
+   "baslik": "STEERING RACK",
+   "uygulama": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And LEFT HAND DRIVE And Until OPR 10597",
+   "tarih": "23.07.2011",
+   "img": "img/D2F440A65A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4000 LL",
+     "qty": "01",
+     "name": "STEERING GEAR ASSY, Position 60LYAM",
+     "applicable": "TRAVEL MECHANISM STEERING 174"
+    },
+    {
+     "code": "01",
+     "pn": "4000 LJ",
+     "qty": "01",
+     "name": "STEERING GEAR ASSY, Position 60DHKK",
+     "applicable": "TRAVEL MECHANISM STEERING 184"
+    },
+    {
+     "code": "02",
+     "pn": "4010 F8",
+     "qty": "02",
+     "name": "SELF LOCKING NUT, M 14X100",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4010 C7",
+     "qty": "02",
+     "name": "ADJUSTMENT SHIM, 2 MM",
+     "applicable": "17 INCH TYRE FITMENT"
+    },
+    {
+     "code": "03",
+     "pn": "4010 C8",
+     "qty": "02",
+     "name": "ADJUSTMENT SHIM, 3 MM",
+     "applicable": "Except 17 INCH TYRE FITMENT"
+    },
+    {
+     "code": "04",
+     "pn": "4022 C0",
+     "qty": "02",
+     "name": "SWIVEL BALL PIVOT PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "4010 F5",
+     "qty": "02",
+     "name": "STEERING GEAR NUT, 10X125-18,25",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F440D01A": {
+   "baslik": "STEERING RACK COMPONENTS",
+   "uygulama": "UNVARIABLE POWER STEERING And LEFT HAND DRIVE And Until OPR 10597",
+   "tarih": "13.02.2012",
+   "img": "img/D2F440D01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4048 Z2",
+     "qty": "01",
+     "name": "STEERING VALVE KIT",
+     "applicable": "TRAVEL MECHANISM STEERING 184 And ASSISTED ELECTROHYDRAULIC STEERING"
+    },
+    {
+     "code": "01",
+     "pn": "4048 Z4",
+     "qty": "01",
+     "name": "STEERING VALVE KIT",
+     "applicable": "TRAVEL MECHANISM STEERING 174 And ASSISTED ELECTROHYDRAULIC STEERING"
+    },
+    {
+     "code": "01",
+     "pn": "4048 Z6",
+     "qty": "01",
+     "name": "STEERING VALVE KIT",
+     "applicable": "TRAVEL MECHANISM STEERING 184 And ASSISTED MANUAL STEERING"
+    },
+    {
+     "code": "02",
+     "pn": "4062 24",
+     "qty": "01",
+     "name": "STEERING RACK PISTON",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "3812 E7",
+     "qty": "02",
+     "name": "STEERING ROD",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4066 71",
+     "qty": "01",
+     "name": "STEERING GAITER KIT, LEFT ( BLOCK SIDE )",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4066 72",
+     "qty": "01",
+     "name": "STEERING GAITER KIT, RIGHT ( TUBE SIDE )",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "3817 58",
+     "qty": "01",
+     "name": "STEERING ROD BALLJOINT KIT, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "3817 57",
+     "qty": "01",
+     "name": "STEERING ROD BALLJOINT KIT, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "16073157 80",
+     "qty": "01",
+     "name": "EM:STEERING BALL JOINT PSA, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "16073158 80",
+     "qty": "01",
+     "name": "EM:STEERING BALL JOINT PSA, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "4010 F5",
+     "qty": "02",
+     "name": "STEERING GEAR NUT, 10X125-18,25",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F440G05A": {
+   "baslik": "POWER STEERING PUMP",
+   "uygulama": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And Until OPR 10597",
+   "tarih": "23.07.2011",
+   "img": "img/D2F440G05A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4007 ZH",
+     "qty": "01",
+     "name": "ELECTRIC PUMP POWER STEERING, ASS",
+     "applicable": "Except 215X55X17 W TYRE"
+    },
+    {
+     "code": "01",
+     "pn": "4007 ZJ",
+     "qty": "01",
+     "name": "ELECTRIC PUMP POWER STEERING, ASS",
+     "applicable": "215X55X17 W TYRE"
+    },
+    {
+     "code": "02",
+     "pn": "4009 J8",
+     "qty": "01",
+     "name": "HYDRAULIC RESERVOIR CAP, Replaced by 4009 W7",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4009 K9",
+     "qty": "01",
+     "name": "POWER STEERING PUMP BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6939 97",
+     "qty": "02",
+     "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 54",
+     "qty": "03",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "75",
+     "pn": "6555 N7",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F440H51A": {
+   "baslik": "HP/BP PIPING",
+   "uygulama": "UNVARIABLE POWER STEERING And LEFT HAND DRIVE And Until OPR 10555",
+   "tarih": "23.07.2011",
+   "img": "img/D2F440H51A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4014 R8",
+     "qty": "01",
+     "name": "STEERING HIGH PRESSURE PIPE, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "4012 H8",
+     "qty": "01",
+     "name": "STEERING LOW PRESSURE PIPE, Replaced by 16105697 80",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4013 55",
+     "qty": "01",
+     "name": "RADIATOR POWER-STEERING, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "4018 AF",
+     "qty": "01",
+     "name": "POWER STEERING PIPE CLAMP",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "4019 C8",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6916 40",
+     "qty": "02",
+     "name": "SCREW CBX, DIAM 8X125-25",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6913 J1",
+     "qty": "04",
+     "name": "SCREW, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "73",
+     "pn": "6922 54",
+     "qty": "01",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+     "applicable": ""
+    },
+    {
+     "code": "74",
+     "pn": "6922 H3",
+     "qty": "02",
+     "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-25",
+     "applicable": ""
+    },
+    {
+     "code": "76",
+     "pn": "6941 15",
+     "qty": "02",
+     "name": "PRESSURE NUT, 6X100-15-9",
+     "applicable": ""
+    },
+    {
+     "code": "80",
+     "pn": "6981 H7",
+     "qty": "02",
+     "name": "HOSE CLIP, DIAM 16-27 LARG 9",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F441C01A": {
+   "baslik": "STEERING COLUMN SUPPORT",
+   "uygulama": "LEFT HAND DRIVE And MANUALLY ADJUSTED STEERING COLUMN And Until OPR 10555",
+   "tarih": "23.07.2011",
+   "img": "img/D2F441C01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4123 EW",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "Until OPR 10044"
+    },
+    {
+     "code": "01",
+     "pn": "4123 EW",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "ML6C And Since OPR 10101"
+    },
+    {
+     "code": "01",
+     "pn": "4123 ES",
+     "qty": "01",
+     "name": "STEERING COLUMN, ENS",
+     "applicable": "HP AUTOMATIC GEARBOX"
+    },
+    {
+     "code": "04",
+     "pn": "4152 99",
+     "qty": "01",
+     "name": "STEERING COLUMN GASKET",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4105 63",
+     "qty": "01",
+     "name": "STEERING UNIVERSAL JOINT SCREW, DIAM 8X125-35",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "4105 49",
+     "qty": "01",
+     "name": "COLUMN FIXING SAFETY CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 C9",
+     "qty": "02",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6939 83",
+     "qty": "01",
+     "name": "SELF LOCKING NUT, DIAM 8X125-7-13, Replaced by 6939 C2",
+     "applicable": ""
+    },
+    {
+     "code": "72",
+     "pn": "6936 80",
+     "qty": "04",
+     "name": "NUT WITH WASHER, DIAM 8X125-9,7-13",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F442E01A": {
+   "baslik": "REAR BRAKE DISC CALIPER FRICTION PAD",
+   "uygulama": "",
+   "tarih": "10.08.2012",
+   "img": "img/D2F442E01A.jpg",
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "4252 79",
+     "qty": "01",
+     "name": "BRAKE PAD KIT REAR, Replaced by 4254 91",
+     "applicable": "Until OPR 11633"
+    },
+    {
+     "code": "02",
+     "pn": "4254 21",
+     "qty": "01",
+     "name": "BRAKE PAD KIT REAR, Replaced by 4254 91",
+     "applicable": "Since OPR 11634"
+    },
+    {
+     "code": "02",
+     "pn": "E172240",
+     "qty": "01",
+     "name": "EM: 4 PSA RR BRAKE PADS",
+     "applicable": "Until OPR 11633"
+    },
+    {
+     "code": "02",
+     "pn": "LVX L11 6 3",
+     "qty": "01",
+     "name": "M:4 REAR BRAKE PADS PSA",
+     "applicable": "Until OPR 11633"
+    },
+    {
+     "code": "03",
+     "pn": "4209 A8",
+     "qty": "02",
+     "name": "BRAKE DISC PROTECTOR",
+     "applicable": "Until DATE 20111231"
+    },
+    {
+     "code": "04",
+     "pn": "4401 G4",
+     "qty": "01",
+     "name": "BRAKE CALIPER CYLINDER, LEFT, AR",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4401 G5",
+     "qty": "01",
+     "name": "BRAKE CALIPER CYLINDER, RIGHT, AR",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4404 A0",
+     "qty": "02",
+     "name": "BRAKE CALIPER YOKE",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "4439 36",
+     "qty": "02",
+     "name": "SET COLUMN SCREW",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "4428 46",
+     "qty": "02",
+     "name": "BLEED SCREW WITH CAP, DIAM 10",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "4223 23",
+     "qty": "02",
+     "name": "BRAKE BLEEDER SCREW CAP",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "4405 48",
+     "qty": "04",
+     "name": "BRAKE CALIPER FIXING SCREW, 12X150-30",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6905 36",
+     "qty": "04",
+     "name": "COUNTERSUNK HEAD CAPSCREW, DIAM 6X100-14",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6922 G0",
+     "qty": "06",
+     "name": "SELF LOCKING SELF-TAP SCREWS, M 6X100-20",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F445C25H": {
+   "baslik": "BRAKE APMLIFIER UNION",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F445C25H.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4535 V7",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "LEFT HAND DRIVE And Until OPR 11192"
+    },
+    {
+     "code": "01",
+     "pn": "4535 Z5",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "LEFT HAND DRIVE And Since OPR 11193 Until OPR 12046"
+    },
+    {
+     "code": "01",
+     "pn": "4535 CR",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 255",
+     "applicable": "LEFT HAND DRIVE And Since OPR 12047"
+    },
+    {
+     "code": "01",
+     "pn": "4535 V8",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "RIGHT HAND DRIVE And Until OPR 11192"
+    },
+    {
+     "code": "01",
+     "pn": "4535 Z6",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 250",
+     "applicable": "RIGHT HAND DRIVE And Since OPR 11193 Until OPR 12057"
+    },
+    {
+     "code": "01",
+     "pn": "4535 CS",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER, DIAM 255",
+     "applicable": "RIGHT HAND DRIVE And Since OPR 12058"
+    },
+    {
+     "code": "02",
+     "pn": "4537 81",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4578 32",
+     "qty": "01",
+     "name": "BRAKE VACUUM HOSE",
+     "applicable": "Until OPR 11192"
+    },
+    {
+     "code": "04",
+     "pn": "4578 J1",
+     "qty": "01",
+     "name": "BRAKE VACUUM HOSE",
+     "applicable": "Since OPR 11193"
+    },
+    {
+     "code": "05",
+     "pn": "4599 40",
+     "qty": "01",
+     "name": "BRAKE AMPLIFIER KIT",
+     "applicable": "Until OPR 11192"
+    },
+    {
+     "code": "05",
+     "pn": "4599 52",
+     "qty": "01",
+     "name": "CURVED UNION",
+     "applicable": "Since OPR 11193"
+    },
+    {
+     "code": "06",
+     "pn": "4533 49",
+     "qty": "01",
+     "name": "BRAKE PEDAL PUSH-ROD PIN",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 70",
+     "qty": "04",
+     "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6991 Y9",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F445E12A": {
+   "baslik": "BRAKE VACUUM PUMP",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F445E12A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4565 87",
+     "qty": "01",
+     "name": "BRAKE VACUUM PUMP, Replaced by 98018887 80",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "4599 36",
+     "qty": "01",
+     "name": "VACUUM PUMP GASKET ASSY",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4599 53",
+     "qty": "01",
+     "name": "VACUUM PUMP VALVE",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6913 P5",
+     "qty": "03",
+     "name": "SCREW, DIAM 6X100-30, Replaced by 6913 P4",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F445J30A": {
+   "baslik": "BRAKE HYD BLOCK",
+   "uygulama": "8 1 BOSCH ESP And Since OPR 11074",
+   "tarih": "21.02.2012",
+   "img": "img/D2F445J30A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4541 FA",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK, Replaced by 4541 HE",
+     "applicable": "PART TO BE CONFIGURED And Until OPR 11528"
+    },
+    {
+     "code": "01",
+     "pn": "4541 HE",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 11529 Until OPR 11710"
+    },
+    {
+     "code": "01",
+     "pn": "4541 JK",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 11711 Until OPR 12055"
+    },
+    {
+     "code": "01",
+     "pn": "4541 KV",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 12056 Until OPR 12414"
+    },
+    {
+     "code": "01",
+     "pn": "4541 TK",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "PART TO BE CONFIGURED And Since OPR 12415"
+    },
+    {
+     "code": "01",
+     "pn": "4541 HF",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "- And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Until OPR 11255"
+    },
+    {
+     "code": "01",
+     "pn": "4541 FC",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK, Replaced by 4541 HF",
+     "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11256 Until OPR 11528"
+    },
+    {
+     "code": "01",
+     "pn": "4541 HF",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11529 Until OPR 11710"
+    },
+    {
+     "code": "01",
+     "pn": "4541 JL",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11711 Until OPR 12055"
+    },
+    {
+     "code": "01",
+     "pn": "4541 KW",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 12056 Until OPR 12414"
+    },
+    {
+     "code": "01",
+     "pn": "4541 TL",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+     "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 12415"
+    },
+    {
+     "code": "03",
+     "pn": "4537 98",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYD BLOCK SUPPOR",
+     "applicable": "Until OPR 12438"
+    },
+    {
+     "code": "03",
+     "pn": "4537 C2",
+     "qty": "01",
+     "name": "BRAKE CONTROL HYD BLOCK SUPPOR",
+     "applicable": "Since OPR 12439"
+    },
+    {
+     "code": "04",
+     "pn": "4548 51",
+     "qty": "01",
+     "name": "ELASTIC BRACKET",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6925 37",
+     "qty": "01",
+     "name": "SCREW CBLX RDL, 6X100-16",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F446A01A": {
+   "baslik": "BRAKE MASTER CYLINDER FLUID RESERVOIR",
+   "uygulama": "Until OPR 12347",
+   "tarih": "21.02.2013",
+   "img": "img/D2F446A01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4601 P6",
+     "qty": "01",
+     "name": "BRAKE MASTER CYLINDER, DIAM 22,2, Replaced by 4637 17",
+     "applicable": "DIAMETER 283 THICKNESS 26 And Since OPR 11683"
+    },
+    {
+     "code": "02",
+     "pn": "4635 A3",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR, Replaced by 4635 F7",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4643 31",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR CAP",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4644 18",
+     "qty": "01",
+     "name": "BRAKE FLUID RESERVOIR FILTER, Replaced by 4644 20",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4654 15",
+     "qty": "01",
+     "name": "REPAIR KIT",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "4637 06",
+     "qty": "01",
+     "name": "SPINDLE",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "4602 23",
+     "qty": "01",
+     "name": "BRAKE MASTER-CYLINDER SEAL",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 35",
+     "qty": "02",
+     "name": "NUT WITH BASE, 8X125",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6987 98",
+     "qty": "01",
+     "name": "CLIP, 4X11,5",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F447A01A": {
+   "baslik": "HAND BRAKE",
+   "uygulama": "",
+   "tarih": "21.02.2012",
+   "img": "img/D2F447A01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4701 A4",
+     "qty": "01",
+     "name": "HANDBRAKE LEVER",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "6339 18",
+     "qty": "01",
+     "name": "SWITCH",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4745 X4",
+     "qty": "02",
+     "name": "SECONDARY BRAKE CABLE",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "E074142",
+     "qty": "02",
+     "name": "EM:BRAKE CABLE PSA",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4769 37",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4769 38",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4769 39",
+     "qty": "02",
+     "name": "SECONDARY BRAKE CABLE GUIDE",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "4754 28",
+     "qty": "01",
+     "name": "SHEAT RETAINER",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "4714 05",
+     "qty": "02",
+     "name": "SPACER, 18X9-8",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "4769 51",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, LEFT, + UP TO O 10646 4769 53 (1), Replaced by 4769 80",
+     "applicable": "Until OPR 11983"
+    },
+    {
+     "code": "09",
+     "pn": "4769 52",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, RIGHT, + UP TO O 10646 4769 53 (1), Replaced by 4769 81",
+     "applicable": "Until OPR 11983"
+    },
+    {
+     "code": "10",
+     "pn": "4769 80",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, LEFT",
+     "applicable": "Since OPR 11984"
+    },
+    {
+     "code": "10",
+     "pn": "4769 81",
+     "qty": "01",
+     "name": "SECONDARY BRAKE CABLE GUIDE, RIGHT",
+     "applicable": "Since OPR 11984"
+    },
+    {
+     "code": "11",
+     "pn": "4769 53",
+     "qty": "02",
+     "name": "HANDBRAKE CABLE BRACKET, Replaced by 4769 82",
+     "applicable": "Since OPR 10647"
+    },
+    {
+     "code": "12",
+     "pn": "4125 06",
+     "qty": "02",
+     "name": "RUBBER BUFFER",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6935 09",
+     "qty": "02",
+     "name": "NUT WITH BASE, 8X125-7,3-13",
+     "applicable": ""
+    },
+    {
+     "code": "71",
+     "pn": "6936 C9",
+     "qty": "10",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F448A75A": {
+   "baslik": "BRAKE PIPINGS FASTENING",
+   "uygulama": "",
+   "tarih": "21.02.2012",
+   "img": "img/D2F448A75A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "4814 W3",
+     "qty": "03",
+     "name": "PIPE FASTENER CLIP, 4 T 5-5-8-8",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "4814 W4",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP, 6 DIAM 6",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "4814 W5",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP, 6 DIAM 6",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "4815 25",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4815 18",
+     "qty": "02",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "4815 19",
+     "qty": "14",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "4815 22",
+     "qty": "02",
+     "name": "WIRING HARNESS CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "6542 FK",
+     "qty": "02",
+     "name": "SHEATH, DIAM 6X9 LONG 1550",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "2152 46",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6997 26",
+     "qty": "02",
+     "name": "HOG RING, 4,8-8",
+     "applicable": ""
+    }
+   ]
+  },
   "D2F550A30A": {
    "baslik": "FRONT SPRING FRONT TORSION BAR",
    "uygulama": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION",
@@ -10089,6 +12743,408 @@
     }
    ]
   },
+  "D2F551A26A": {
+   "baslik": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
+   "uygulama": "Until OPR 10940",
+   "tarih": "25.08.2011",
+   "img": "img/D2F551A26A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5148 H8",
+     "qty": "01",
+     "name": "REAR SUSPENSION CROSSMEMBER, ASS",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "5170 C7",
+     "qty": "01",
+     "name": "REAR ANTI-ROLL BAR, 15100-N/MM",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5172 45",
+     "qty": "02",
+     "name": "ANTI ROLL BAR BEARING",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "5178 52",
+     "qty": "02",
+     "name": "ANTI-ROLL BAR LINK, Replaced by 98071300 80",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "16073260 80",
+     "qty": "02",
+     "name": "EM:STAB ROD PSA",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "5152 66",
+     "qty": "04",
+     "name": "REAR CROSSMEMBER FLEXIB JOINTS",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "5165 31",
+     "qty": "02",
+     "name": "REAR CROSSMEMBER RETAINER",
+     "applicable": ""
+    },
+    {
+     "code": "07",
+     "pn": "5153 30",
+     "qty": "02",
+     "name": "REAR SUSPENSN CROSSMEMBR SCREW, 12X175-115",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "5173 22",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X175-45",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "9181 71",
+     "qty": "04",
+     "name": "SCREW CBX, 8X125-30, Replaced by 98037258 80",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "5171 15",
+     "qty": "02",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "5132 76",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X175-145",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AP1 And WITHOUT COMPACT DISC And FIXED ROOF"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AP2 And WITHOUT COMPACT DISC And FIXED ROOF"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K7",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "AA And WITHOUT COMPACT DISC And FIXED ROOF"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "MOUNTING COMPACT DISC And FIXED ROOF"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "WITHOUT COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "MOUNTING COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH"
+    },
+    {
+     "code": "12",
+     "pn": "5102 K6",
+     "qty": "02",
+     "name": "REAR SUSPENSION SPRING",
+     "applicable": "HS"
+    },
+    {
+     "code": "13",
+     "pn": "5254 38",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "14",
+     "pn": "5165 33",
+     "qty": "02",
+     "name": "REAR SPRING UPPER CUP",
+     "applicable": ""
+    },
+    {
+     "code": "20",
+     "pn": "5154 18",
+     "qty": "02",
+     "name": "SUSPENSION CROSSMEMBER PLUG",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 86",
+     "qty": "04",
+     "name": "NUT WITH BASE, 10X150-13,3",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F551A60A": {
+   "baslik": "TRAILING ARM REAR SWIVEL PIN",
+   "uygulama": "",
+   "tarih": "27.03.2012",
+   "img": "img/D2F551A60A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5175 CG",
+     "qty": "01",
+     "name": "TRAILING ARM, LEFT, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "5175 CH",
+     "qty": "01",
+     "name": "TRAILING ARM, RIGHT, SUP",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "5175 CF",
+     "qty": "02",
+     "name": "REAR SUSPENSION ARM, INF",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5175 CC",
+     "qty": "01",
+     "name": "LONGITUDINAL REAR ARMS, LEFT, Replaced by 98011458 80",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5175 CE",
+     "qty": "01",
+     "name": "LONGITUDINAL REAR ARMS, RIGHT, Replaced by 98011457 80",
+     "applicable": ""
+    },
+    {
+     "code": "08",
+     "pn": "5178 47",
+     "qty": "02",
+     "name": "REAR SUSPENSION LINK",
+     "applicable": ""
+    },
+    {
+     "code": "09",
+     "pn": "5131 C5",
+     "qty": "04",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT",
+     "applicable": ""
+    },
+    {
+     "code": "10",
+     "pn": "5131 C4",
+     "qty": "02",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT, Replaced by 98010499 80",
+     "applicable": ""
+    },
+    {
+     "code": "11",
+     "pn": "5131 C3",
+     "qty": "02",
+     "name": "REAR SUSPENSION FLEXIBLE JOINT",
+     "applicable": ""
+    },
+    {
+     "code": "12",
+     "pn": "5169 07",
+     "qty": "02",
+     "name": "REAR SUSPENSION SUPPORT PIN, 12X15-25",
+     "applicable": ""
+    },
+    {
+     "code": "13",
+     "pn": "5132 81",
+     "qty": "02",
+     "name": "BOLT PIN, 6X100-16",
+     "applicable": "VARIABLE SUSPENSION"
+    },
+    {
+     "code": "14",
+     "pn": "5132 76",
+     "qty": "04",
+     "name": "SCREW WITH BASE, 12X175-145",
+     "applicable": ""
+    },
+    {
+     "code": "15",
+     "pn": "5132 77",
+     "qty": "02",
+     "name": "SCREW WITH BASE, 12X125-85",
+     "applicable": ""
+    },
+    {
+     "code": "16",
+     "pn": "5132 78",
+     "qty": "06",
+     "name": "BOLT PIN, 12X125-85",
+     "applicable": ""
+    },
+    {
+     "code": "17",
+     "pn": "5132 80",
+     "qty": "06",
+     "name": "BOLT PIN, 12X125-90",
+     "applicable": ""
+    },
+    {
+     "code": "18",
+     "pn": "5132 79",
+     "qty": "02",
+     "name": "BOLT PIN, 12X125-110",
+     "applicable": ""
+    },
+    {
+     "code": "19",
+     "pn": "5166 71",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Until OPR 10758"
+    },
+    {
+     "code": "19",
+     "pn": "5166 71",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Until OPR 10758"
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "215X55X17 W TYRE And GOOD TERRAIN"
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Since OPR 10759"
+    },
+    {
+     "code": "19",
+     "pn": "5166 70",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Since OPR 10759"
+    },
+    {
+     "code": "19",
+     "pn": "5166 81",
+     "qty": "02",
+     "name": "BUFFER",
+     "applicable": "FR/RR HEAVY DUTY SUSPENSION"
+    },
+    {
+     "code": "70",
+     "pn": "6936 A0",
+     "qty": "02",
+     "name": "BASE NUT, 6X100-6-10",
+     "applicable": "VARIABLE SUSPENSION"
+    },
+    {
+     "code": "71",
+     "pn": "6936 65",
+     "qty": "08",
+     "name": "NUT WITH BASE, 12X125-11,6-25",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F551G01A": {
+   "baslik": "REAR ARMS STOPS HUBS BEARINGS",
+   "uygulama": "",
+   "tarih": "22.02.2012",
+   "img": "img/D2F551G01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5176 28",
+     "qty": "01",
+     "name": "REAR SWIVEL PIN, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "01",
+     "pn": "5176 29",
+     "qty": "01",
+     "name": "REAR SWIVEL PIN, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "3748 87",
+     "qty": "02",
+     "name": "REAR HUB BEARING",
+     "applicable": ""
+    },
+    {
+     "code": "02",
+     "pn": "16077043 80",
+     "qty": "02",
+     "name": "EM:WHEEL BEARING KIT PSA",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "3739 28",
+     "qty": "02",
+     "name": "REAR WHEEL BEARING NUT, M30X150",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "3740 45",
+     "qty": "02",
+     "name": "WHEEL HUB PLUG",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "4549 19",
+     "qty": "01",
+     "name": "ANTILOCK WHEEL RADIAL TARGET",
+     "applicable": ""
+    }
+   ]
+  },
   "D2F552A30A": {
    "baslik": "SHOCK ABSORBERS",
    "uygulama": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION",
@@ -10121,6 +13177,84 @@
      "pn": "6936 C4",
      "qty": "02",
      "name": "SELF LOCKING NUT, 10X150",
+     "applicable": ""
+    }
+   ]
+  },
+  "D2F552C01A": {
+   "baslik": "REAR SHOCK ABSORBER",
+   "uygulama": "NORMAL SUSPENSION And WITHOUT VARIABLE SUSPENSION",
+   "tarih": "27.03.2012",
+   "img": "img/D2F552C01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "5206 AY",
+     "qty": "02",
+     "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS",
+     "applicable": "Until OPR 10339"
+    },
+    {
+     "code": "01",
+     "pn": "5206 FG",
+     "qty": "02",
+     "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS",
+     "applicable": "Since OPR 10340 Until OPR 10766"
+    },
+    {
+     "code": "01",
+     "pn": "16072797 80",
+     "qty": "01",
+     "name": "EM:2 RR DAMPERS ONLY PSA",
+     "applicable": "Since OPR 10340 Until OPR 10766 Or Until OPR 10339"
+    },
+    {
+     "code": "02",
+     "pn": "5220 74",
+     "qty": "02",
+     "name": "REAR SHOCK ABSORBER EYE",
+     "applicable": ""
+    },
+    {
+     "code": "03",
+     "pn": "5224 38",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER FIXING SCREW",
+     "applicable": ""
+    },
+    {
+     "code": "04",
+     "pn": "5224 39",
+     "qty": "02",
+     "name": "PLAIN WASHER, 10X35-4 5",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "5218 06",
+     "qty": "01",
+     "name": "ARM HINGE PROTECTOR, LEFT",
+     "applicable": ""
+    },
+    {
+     "code": "05",
+     "pn": "5218 07",
+     "qty": "01",
+     "name": "ARM HINGE PROTECTOR, RIGHT",
+     "applicable": ""
+    },
+    {
+     "code": "06",
+     "pn": "5254 38",
+     "qty": "02",
+     "name": "SHOCK-ABSORBER ROD PROTECTOR",
+     "applicable": ""
+    },
+    {
+     "code": "70",
+     "pn": "6936 65",
+     "qty": "02",
+     "name": "NUT WITH BASE, 12X125-11,6-25",
      "applicable": ""
     }
    ]

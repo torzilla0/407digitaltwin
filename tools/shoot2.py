@@ -69,7 +69,7 @@ try:
             if st.startswith('sys:'):
                 _, sid, cam, tgt, name = st.split(':')
                 pg.evaluate('document.querySelector("[data-close=info]")?.click()')
-                pg.click(f'#chips button[data-s="{sid}"]')
+                pg.evaluate(f'document.querySelector(\'#chips button[data-s="{sid}"]\').click()')
                 pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set({cam}); a.controls.target.set({tgt}); a.controls.update();}})()''')
                 snap(name)
         for st in steps:
