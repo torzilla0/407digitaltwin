@@ -40,6 +40,9 @@ SYSTEMS = [
     {'id': 'elektrik','ad': 'Elektrik',           'renk': '#f2e24f'},
     {'id': 'aktarma','ad': 'Şanzıman ve aktarma', 'renk': '#7a8cff'},
     {'id': 'ontakim','ad': 'Ön takım ve fren',    'renk': '#ff9f5a'},
+    {'id': 'direksiyon','ad': 'Direksiyon',        'renk': '#e86fa8'},
+    {'id': 'fren',   'ad': 'Fren hidroliği',      'renk': '#d94848'},
+    {'id': 'arkatakim','ad': 'Arka takım',        'renk': '#c9a14a'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
 ]
 
@@ -315,6 +318,21 @@ part('yay', 'Ön helezon yaylar', 'ontakim', 'D2F550A30A', ['01', '03', '04'],
 part('virajdemiri', 'Ön viraj demiri ve bağlantı çubukları', 'ontakim', 'D2F550C01A', ['01', '02', '03', '04'],
      'Çap 23,5 / 24 / 24,5 / 25 mm (hangisi olduğu bilinmiyor; 24 çizildi)', 'T',
      'Virajda gövdenin yatmasını azaltır. Uçları bağlantı çubuklarıyla amortisörlere gider (temsili).', '', (0, -0.08, -0.1))
+
+# --- direksiyon (5. dalga · B2) ---
+# (direksiyon part() satırları buraya)
+# --- /direksiyon ---
+
+
+# --- fren hidroliği (5. dalga · B5) ---
+# (fren part() satırları buraya)
+# --- /fren ---
+
+
+# --- arka takım (5. dalga) ---
+# (arka takım part() satırları buraya)
+# --- /arka takım ---
+
 
 # --- cıvatalar ---
 part('kafacivata', 'Silindir kapağı cıvataları (10)', 'civata', 'D2F002A72A', ['10'],

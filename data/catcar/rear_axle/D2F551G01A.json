@@ -1,0 +1,71 @@
+{
+ "info": {
+  "Code": "D2F551G01A",
+  "Name": "REAR ARMS STOPS HUBS BEARINGS",
+  "Date": "22.02.2012"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/95/00017595.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5176 28",
+   "qty": "01",
+   "name": "REAR SWIVEL PIN, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5176 29",
+   "qty": "01",
+   "name": "REAR SWIVEL PIN, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "3748 87",
+   "qty": "02",
+   "name": "REAR HUB BEARING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "16077043 80",
+   "qty": "02",
+   "name": "EM:WHEEL BEARING KIT PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3739 28",
+   "qty": "02",
+   "name": "REAR WHEEL BEARING NUT, M30X150",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "3740 45",
+   "qty": "02",
+   "name": "WHEEL HUB PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4549 19",
+   "qty": "01",
+   "name": "ANTILOCK WHEEL RADIAL TARGET",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear axle",
+ "title": "REAR ARMS STOPS HUBS BEARINGS",
+ "refdoc": "D2F551G01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyZWFyIGF4bGUiLCI4MCI6IlJFQVIgQVJNUyBTVE9QUyBIVUJTIEJFQVJJTkdTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAzMHx8cmVmZG9jcz09RDJGNTUxRzAxQXx8cmVmZG9jPT1EMkY1NTFHMDFBfHxzdWJHcnBOYW1lPT1SRUFSIEFSTVMgU1RPUFMgSFVCUyBCRUFSSU5HU3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/rear_axle/D2F551G01A_00017595.jpg"
+}

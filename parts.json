@@ -74,6 +74,21 @@
    "renk": "#ff9f5a"
   },
   {
+   "id": "direksiyon",
+   "ad": "Direksiyon",
+   "renk": "#e86fa8"
+  },
+  {
+   "id": "fren",
+   "ad": "Fren hidroliği",
+   "renk": "#d94848"
+  },
+  {
+   "id": "arkatakim",
+   "ad": "Arka takım",
+   "renk": "#c9a14a"
+  },
+  {
    "id": "civata",
    "ad": "Cıvatalar",
    "renk": "#c8ced6"

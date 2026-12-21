@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F440A66B",
+  "Name": "STEERING RACK",
+  "Date": "23.07.2011",
+  "Application": "UNVARIABLE POWER STEERING And ASSISTED ELECTROHYDRAULIC STEERING And RIGHT HAND DRIVE And Since OPR 10598 Until OPR 11129"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/53/00058353.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4001 N3",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60LYFD, ENS, Replaced by 4001 V6",
+   "applicable": "TRAVEL MECHANISM STEERING 174",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4000 RP",
+   "qty": "01",
+   "name": "STEERING GEAR ASSY, Position 60LYFB, Replaced by 4001 V4",
+   "applicable": "TRAVEL MECHANISM STEERING 184",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4010 F8",
+   "qty": "02",
+   "name": "SELF LOCKING NUT, M 14X100",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4010 C7",
+   "qty": "02",
+   "name": "ADJUSTMENT SHIM, 2 MM",
+   "applicable": "17 INCH TYRE FITMENT",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4010 C8",
+   "qty": "02",
+   "name": "ADJUSTMENT SHIM, 3 MM",
+   "applicable": "Except 17 INCH TYRE FITMENT",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4022 C0",
+   "qty": "02",
+   "name": "SWIVEL BALL PIVOT PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "4010 E3",
+   "qty": "02",
+   "name": "STEERING GEAR NUT, M12X150-212-19",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "steering rack",
+ "title": "STEERING RACK",
+ "refdoc": "D2F440A66B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJzdGVlcmluZyByYWNrIiwiODAiOiJTVEVFUklORyBSQUNLIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAzN3x8cmVmZG9jcz09RDJGNDQwQTY2Qnx8cmVmZG9jPT1EMkY0NDBBNjZCfHxzdWJHcnBOYW1lPT1TVEVFUklORyBSQUNLfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/steering_rack/D2F440A66B_00058353.jpg"
+}

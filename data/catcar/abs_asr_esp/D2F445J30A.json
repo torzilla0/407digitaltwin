@@ -1,0 +1,136 @@
+{
+ "info": {
+  "Code": "D2F445J30A",
+  "Name": "BRAKE HYD BLOCK",
+  "Date": "21.02.2012",
+  "Application": "8 1 BOSCH ESP And Since OPR 11074"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/38/00092338.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4541 FA",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK, Replaced by 4541 HE",
+   "applicable": "PART TO BE CONFIGURED And Until OPR 11528",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 HE",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 11529 Until OPR 11710",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 JK",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 11711 Until OPR 12055",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 KV",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 12056 Until OPR 12414",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 TK",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "PART TO BE CONFIGURED And Since OPR 12415",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 HF",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "- And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Until OPR 11255",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 FC",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK, Replaced by 4541 HF",
+   "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11256 Until OPR 11528",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 HF",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11529 Until OPR 11710",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 JL",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 11711 Until OPR 12055",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 KW",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 12056 Until OPR 12414",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4541 TL",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYDRAULIC BLOCK",
+   "applicable": "CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 12415",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4537 98",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYD BLOCK SUPPOR",
+   "applicable": "Until OPR 12438",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4537 C2",
+   "qty": "01",
+   "name": "BRAKE CONTROL HYD BLOCK SUPPOR",
+   "applicable": "Since OPR 12439",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4548 51",
+   "qty": "01",
+   "name": "ELASTIC BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6925 37",
+   "qty": "01",
+   "name": "SCREW CBLX RDL, 6X100-16",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "ABS/ASR/ESP",
+ "title": "BRAKE HYD BLOCK",
+ "refdoc": "D2F445J30A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJBQlNcL0FTUlwvRVNQIiwiODAiOiJCUkFLRSBIWUQgQkxPQ0sifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMzQwfHxyZWZkb2NzPT1EMkY0NDVKMzBBfHxyZWZkb2M9PUQyRjQ0NUozMEF8fHN1YkdycE5hbWU9PUJSQUtFIEhZRCBCTE9DS3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/abs_asr_esp/D2F445J30A_00092338.jpg"
+}

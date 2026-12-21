@@ -1,0 +1,89 @@
+{
+ "info": {
+  "Code": "D2F552C03A",
+  "Name": "REAR SHOCK ABSORBER",
+  "Date": "27.03.2012",
+  "Application": "FR/RR HEAVY DUTY SUSPENSION And WITHOUT VARIABLE SUSPENSION",
+  "Notes": "A) WHEN CHANGING THE DAMPER, REPLACE THE STOP\n5166 81"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/89/00013089.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5206 ER",
+   "qty": "02",
+   "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS, SEE A",
+   "applicable": "Until OPR 10339",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5206 FJ",
+   "qty": "02",
+   "name": "REAR SUSPENSION SHOCK-ABSORBER, ENS, SEE A",
+   "applicable": "Since OPR 10340",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5220 74",
+   "qty": "02",
+   "name": "REAR SHOCK ABSORBER EYE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5224 38",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER FIXING SCREW",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5224 39",
+   "qty": "02",
+   "name": "PLAIN WASHER, 10X35-4 5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5218 06",
+   "qty": "01",
+   "name": "ARM HINGE PROTECTOR, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5218 07",
+   "qty": "01",
+   "name": "ARM HINGE PROTECTOR, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5254 38",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 65",
+   "qty": "02",
+   "name": "NUT WITH BASE, 12X125-11,6-25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear shock absorbers",
+ "title": "REAR SHOCK ABSORBER",
+ "refdoc": "D2F552C03A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyZWFyIHNob2NrIGFic29yYmVycyIsIjgwIjoiUkVBUiBTSE9DSyBBQlNPUkJFUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMzJ8fHJlZmRvY3M9PUQyRjU1MkMwM0F8fHJlZmRvYz09RDJGNTUyQzAzQXx8c3ViR3JwTmFtZT09UkVBUiBTSE9DSyBBQlNPUkJFUnx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/rear_shock_absorbers/D2F552C03A_00013089.jpg"
+}

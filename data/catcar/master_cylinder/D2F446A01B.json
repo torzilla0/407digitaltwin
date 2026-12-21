@@ -1,0 +1,81 @@
+{
+ "info": {
+  "Code": "D2F446A01B",
+  "Name": "BRAKE MASTER CYLINDER FLUID RESERVOIR",
+  "Date": "21.02.2013",
+  "Supplier": "TEVES",
+  "Application": "Since OPR 12348"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/90/00087890.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4601 Y8",
+   "qty": "01",
+   "name": "BRAKE MASTER CYLINDER, DIAM 22",
+   "applicable": "DIAMETER 283 THICKNESS 26",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4635 F7",
+   "qty": "01",
+   "name": "BRAKE FLUID RESERVOIR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4643 31",
+   "qty": "01",
+   "name": "BRAKE FLUID RESERVOIR CAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4644 20",
+   "qty": "01",
+   "name": "BRAKE FLUID RESERVOIR FILTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4654 15",
+   "qty": "01",
+   "name": "REPAIR KIT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "4637 17",
+   "qty": "01",
+   "name": "SPINDLE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "4602 23",
+   "qty": "01",
+   "name": "BRAKE MASTER-CYLINDER SEAL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 35",
+   "qty": "02",
+   "name": "NUT WITH BASE, 8X125",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "master cylinder",
+ "title": "BRAKE MASTER CYLINDER FLUID RESERVOIR",
+ "refdoc": "D2F446A01B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJtYXN0ZXIgY3lsaW5kZXIiLCI4MCI6IkJSQUtFIE1BU1RFUiBDWUxJTkRFUiBGTFVJRCBSRVNFUlZPSVIifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDQ1fHxyZWZkb2NzPT1EMkY0NDZBMDFCfHxyZWZkb2M9PUQyRjQ0NkEwMUJ8fHN1YkdycE5hbWU9PUJSQUtFIE1BU1RFUiBDWUxJTkRFUiBGTFVJRCBSRVNFUlZPSVJ8fHN1cHBsaWVyPT1URVZFUyA%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/master_cylinder/D2F446A01B_00087890.jpg"
+}

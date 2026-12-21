@@ -1,0 +1,207 @@
+{
+ "info": {
+  "Code": "D2F551A60A",
+  "Name": "TRAILING ARM REAR SWIVEL PIN",
+  "Date": "27.03.2012"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/88/00013088.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5175 CG",
+   "qty": "01",
+   "name": "TRAILING ARM, LEFT, SUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "5175 CH",
+   "qty": "01",
+   "name": "TRAILING ARM, RIGHT, SUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5175 CF",
+   "qty": "02",
+   "name": "REAR SUSPENSION ARM, INF",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5175 CC",
+   "qty": "01",
+   "name": "LONGITUDINAL REAR ARMS, LEFT, Replaced by 98011458 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5175 CE",
+   "qty": "01",
+   "name": "LONGITUDINAL REAR ARMS, RIGHT, Replaced by 98011457 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "5178 47",
+   "qty": "02",
+   "name": "REAR SUSPENSION LINK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "5131 C5",
+   "qty": "04",
+   "name": "REAR SUSPENSION FLEXIBLE JOINT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5131 C4",
+   "qty": "02",
+   "name": "REAR SUSPENSION FLEXIBLE JOINT, Replaced by 98010499 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5131 C3",
+   "qty": "02",
+   "name": "REAR SUSPENSION FLEXIBLE JOINT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5169 07",
+   "qty": "02",
+   "name": "REAR SUSPENSION SUPPORT PIN, 12X15-25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5132 81",
+   "qty": "02",
+   "name": "BOLT PIN, 6X100-16",
+   "applicable": "VARIABLE SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "5132 76",
+   "qty": "04",
+   "name": "SCREW WITH BASE, 12X175-145",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5132 77",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X125-85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "5132 78",
+   "qty": "06",
+   "name": "BOLT PIN, 12X125-85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "5132 80",
+   "qty": "06",
+   "name": "BOLT PIN, 12X125-90",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "18",
+   "pn": "5132 79",
+   "qty": "02",
+   "name": "BOLT PIN, 12X125-110",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 71",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Until OPR 10758",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 71",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Until OPR 10758",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 70",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "215X55X17 W TYRE And GOOD TERRAIN",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 70",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "205X60X16 V TYRE And GOOD TERRAIN And Since OPR 10759",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 70",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "205X60X16 H TYRE And GOOD TERRAIN And Since OPR 10759",
+   "supplier": ""
+  },
+  {
+   "code": "19",
+   "pn": "5166 81",
+   "qty": "02",
+   "name": "BUFFER",
+   "applicable": "FR/RR HEAVY DUTY SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 A0",
+   "qty": "02",
+   "name": "BASE NUT, 6X100-6-10",
+   "applicable": "VARIABLE SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6936 65",
+   "qty": "08",
+   "name": "NUT WITH BASE, 12X125-11,6-25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear axle",
+ "title": "TRAILING ARM REAR SWIVEL PIN",
+ "refdoc": "D2F551A60A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyZWFyIGF4bGUiLCI4MCI6IlRSQUlMSU5HIEFSTSBSRUFSIFNXSVZFTCBQSU4ifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDMwfHxyZWZkb2NzPT1EMkY1NTFBNjBBfHxyZWZkb2M9PUQyRjU1MUE2MEF8fHN1YkdycE5hbWU9PVRSQUlMSU5HIEFSTSBSRUFSIFNXSVZFTCBQSU58fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/rear_axle/D2F551A60A_00013088.jpg"
+}

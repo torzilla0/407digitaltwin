@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F445C25H",
+  "Name": "BRAKE APMLIFIER UNION",
+  "Date": "23.07.2011",
+  "Supplier": "TEVES"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/63/00077763.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4535 V7",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 250",
+   "applicable": "LEFT HAND DRIVE And Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4535 Z5",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 250",
+   "applicable": "LEFT HAND DRIVE And Since OPR 11193 Until OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4535 CR",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 255",
+   "applicable": "LEFT HAND DRIVE And Since OPR 12047",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4535 V8",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 250",
+   "applicable": "RIGHT HAND DRIVE And Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4535 Z6",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 250",
+   "applicable": "RIGHT HAND DRIVE And Since OPR 11193 Until OPR 12057",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4535 CS",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER, DIAM 255",
+   "applicable": "RIGHT HAND DRIVE And Since OPR 12058",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4537 81",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4578 32",
+   "qty": "01",
+   "name": "BRAKE VACUUM HOSE",
+   "applicable": "Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4578 J1",
+   "qty": "01",
+   "name": "BRAKE VACUUM HOSE",
+   "applicable": "Since OPR 11193",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4599 40",
+   "qty": "01",
+   "name": "BRAKE AMPLIFIER KIT",
+   "applicable": "Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4599 52",
+   "qty": "01",
+   "name": "CURVED UNION",
+   "applicable": "Since OPR 11193",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "4533 49",
+   "qty": "01",
+   "name": "BRAKE PEDAL PUSH-ROD PIN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 70",
+   "qty": "04",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6991 Y9",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "brake servo",
+ "title": "BRAKE APMLIFIER UNION",
+ "refdoc": "D2F445C25H",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJicmFrZSBzZXJ2byIsIjgwIjoiQlJBS0UgQVBNTElGSUVSIFVOSU9OIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDA0NHx8cmVmZG9jcz09RDJGNDQ1QzI1SHx8cmVmZG9jPT1EMkY0NDVDMjVIfHxzdWJHcnBOYW1lPT1CUkFLRSBBUE1MSUZJRVIgVU5JT058fHN1cHBsaWVyPT1URVZFUyA%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/brake_servo/D2F445C25H_00077763.jpg"
+}

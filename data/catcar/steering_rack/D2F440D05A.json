@@ -1,0 +1,112 @@
+{
+ "info": {
+  "Code": "D2F440D05A",
+  "Name": "STEERING RACK COMPONENTS",
+  "Date": "08.02.2012",
+  "Application": "UNVARIABLE POWER STEERING And RIGHT HAND DRIVE And Until OPR 10597"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/25/00017525.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4048 Z3",
+   "qty": "01",
+   "name": "STEERING VALVE KIT",
+   "applicable": "TRAVEL MECHANISM STEERING 184 And ASSISTED ELECTROHYDRAULIC STEERING",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4048 Z5",
+   "qty": "01",
+   "name": "STEERING VALVE KIT",
+   "applicable": "TRAVEL MECHANISM STEERING 174 And ASSISTED ELECTROHYDRAULIC STEERING",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "4048 Z8",
+   "qty": "01",
+   "name": "STEERING VALVE KIT",
+   "applicable": "TRAVEL MECHANISM STEERING 184 And ASSISTED MANUAL STEERING",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4062 24",
+   "qty": "01",
+   "name": "STEERING RACK PISTON",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "3812 E7",
+   "qty": "02",
+   "name": "STEERING ROD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4066 72",
+   "qty": "01",
+   "name": "STEERING GAITER KIT, LEFT ( TUBE SIDE )",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4066 71",
+   "qty": "01",
+   "name": "STEERING GAITER KIT, RIGHT ( BLOCK SIDE )",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3817 58",
+   "qty": "01",
+   "name": "STEERING ROD BALLJOINT KIT, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "3817 57",
+   "qty": "01",
+   "name": "STEERING ROD BALLJOINT KIT, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "16073157 80",
+   "qty": "01",
+   "name": "EM:STEERING BALL JOINT PSA, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "16073158 80",
+   "qty": "01",
+   "name": "EM:STEERING BALL JOINT PSA, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "4010 F5",
+   "qty": "02",
+   "name": "STEERING GEAR NUT, 10X125-18,25",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "steering rack",
+ "title": "STEERING RACK COMPONENTS",
+ "refdoc": "D2F440D05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJzdGVlcmluZyByYWNrIiwiODAiOiJTVEVFUklORyBSQUNLIENPTVBPTkVOVFMifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDM3fHxyZWZkb2NzPT1EMkY0NDBEMDVBfHxyZWZkb2M9PUQyRjQ0MEQwNUF8fHN1YkdycE5hbWU9PVNURUVSSU5HIFJBQ0sgQ09NUE9ORU5UU3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/steering_rack/D2F440D05A_00017525.jpg"
+}

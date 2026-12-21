@@ -1,0 +1,200 @@
+{
+ "info": {
+  "Code": "D2F551A26A",
+  "Name": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
+  "Date": "25.08.2011",
+  "Application": "Until OPR 10940"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/83/00017583.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5148 H8",
+   "qty": "01",
+   "name": "REAR SUSPENSION CROSSMEMBER, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5170 C7",
+   "qty": "01",
+   "name": "REAR ANTI-ROLL BAR, 15100-N/MM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5172 45",
+   "qty": "02",
+   "name": "ANTI ROLL BAR BEARING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5178 52",
+   "qty": "02",
+   "name": "ANTI-ROLL BAR LINK, Replaced by 98071300 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "16073260 80",
+   "qty": "02",
+   "name": "EM:STAB ROD PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5152 66",
+   "qty": "04",
+   "name": "REAR CROSSMEMBER FLEXIB JOINTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5165 31",
+   "qty": "02",
+   "name": "REAR CROSSMEMBER RETAINER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "5153 30",
+   "qty": "02",
+   "name": "REAR SUSPENSN CROSSMEMBR SCREW, 12X175-115",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "5173 22",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X175-45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "9181 71",
+   "qty": "04",
+   "name": "SCREW CBX, 8X125-30, Replaced by 98037258 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "5171 15",
+   "qty": "02",
+   "name": "REAR SUSPENSION FLEXIBLE JOINT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5132 76",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X175-145",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AP1 And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AP2 And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AA And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "MOUNTING COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "WITHOUT COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "MOUNTING COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "HS",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5254 38",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "5165 33",
+   "qty": "02",
+   "name": "REAR SPRING UPPER CUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "5154 18",
+   "qty": "02",
+   "name": "SUSPENSION CROSSMEMBER PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 86",
+   "qty": "04",
+   "name": "NUT WITH BASE, 10X150-13,3",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear springs",
+ "title": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
+ "refdoc": "D2F551A26A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyZWFyIHNwcmluZ3MiLCI4MCI6IlNVU1AgQ1JPU1NNRU1CUiBUT1JTSU9OIEJBUiBSRUNFU1MgRE9PUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMzF8fHJlZmRvY3M9PUQyRjU1MUEyNkF8fHJlZmRvYz09RDJGNTUxQTI2QXx8c3ViR3JwTmFtZT09U1VTUCBDUk9TU01FTUJSIFRPUlNJT04gQkFSIFJFQ0VTUyBET09SfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/rear_springs/D2F551A26A_00017583.jpg"
+}

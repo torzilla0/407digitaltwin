@@ -2381,3 +2381,17 @@ BUILD.virajdemiri = ({ mat }) => {
   }
   return g;
 };
+
+// ================= 5. dalga · DİREKSİYON (B2) =================
+// (direksiyon parçaları bu bölüme)
+// ================= /DİREKSİYON =================
+
+
+// ================= 5. dalga · FREN HİDROLİĞİ (B5) =================
+// (fren hidroliği parçaları bu bölüme)
+// ================= /FREN HİDROLİĞİ =================
+
+
+// ================= 5. dalga · ARKA TAKIM =================
+// (arka takım parçaları bu bölüme)
+// ================= /ARKA TAKIM =================

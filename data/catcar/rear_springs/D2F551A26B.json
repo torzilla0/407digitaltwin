@@ -1,0 +1,240 @@
+{
+ "info": {
+  "Code": "D2F551A26B",
+  "Name": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
+  "Date": "25.08.2011",
+  "Application": "Since OPR 10941"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/71/00078471.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "5148 H8",
+   "qty": "01",
+   "name": "REAR SUSPENSION CROSSMEMBER, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "5170 E8",
+   "qty": "01",
+   "name": "REAR ANTI-ROLL BAR, 15100N/MM",
+   "applicable": "Since OPR 11487",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5172 55",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT, Replaced by 5172 59",
+   "applicable": "Until OPR 11059",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5172 59",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT, AR",
+   "applicable": "Since OPR 11060",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5172 54",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT, Replaced by 5172 60",
+   "applicable": "Until OPR 11059",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "5172 60",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT, AR",
+   "applicable": "Since OPR 11060",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "5178 52",
+   "qty": "02",
+   "name": "ANTI-ROLL BAR LINK, Replaced by 98071300 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "16073260 80",
+   "qty": "02",
+   "name": "EM:STAB ROD PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "5152 66",
+   "qty": "04",
+   "name": "REAR CROSSMEMBER FLEXIB JOINTS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "5165 31",
+   "qty": "02",
+   "name": "REAR CROSSMEMBER RETAINER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "5153 30",
+   "qty": "02",
+   "name": "REAR SUSPENSN CROSSMEMBR SCREW, 12X175-115",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "5173 22",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X175-45",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "3648 20",
+   "qty": "04",
+   "name": "SCREW WITH BASE, 10X150-30",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "5132 76",
+   "qty": "02",
+   "name": "SCREW WITH BASE, 12X175-145",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AP1 And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AP2 And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K7",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "AA And WITHOUT COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "MOUNTING COMPACT DISC And FIXED ROOF",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "WITHOUT COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "MOUNTING COMPACT DISC And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "5102 K6",
+   "qty": "02",
+   "name": "REAR SUSPENSION SPRING",
+   "applicable": "HS",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "5254 38",
+   "qty": "02",
+   "name": "SHOCK-ABSORBER ROD PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "5165 33",
+   "qty": "02",
+   "name": "REAR SPRING UPPER CUP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5172 61",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, LEFT, AR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "5172 62",
+   "qty": "01",
+   "name": "ANTI-ROLL BAR BEARING CLAMP, RIGHT, AR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "5154 18",
+   "qty": "02",
+   "name": "SUSPENSION CROSSMEMBER PLUG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 86",
+   "qty": "04",
+   "name": "NUT WITH BASE, 10X150-13,3",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6936 70",
+   "qty": "02",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear springs",
+ "title": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
+ "refdoc": "D2F551A26B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJyZWFyIHNwcmluZ3MiLCI4MCI6IlNVU1AgQ1JPU1NNRU1CUiBUT1JTSU9OIEJBUiBSRUNFU1MgRE9PUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMzF8fHJlZmRvY3M9PUQyRjU1MUEyNkJ8fHJlZmRvYz09RDJGNTUxQTI2Qnx8c3ViR3JwTmFtZT09U1VTUCBDUk9TU01FTUJSIFRPUlNJT04gQkFSIFJFQ0VTUyBET09SfHxzdXBwbGllcj09",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/rear_springs/D2F551A26B_00078471.jpg"
+}

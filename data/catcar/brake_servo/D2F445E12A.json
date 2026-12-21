@@ -1,0 +1,48 @@
+{
+ "info": {
+  "Code": "D2F445E12A",
+  "Name": "BRAKE VACUUM PUMP",
+  "Date": "23.07.2011",
+  "Supplier": "BOSCH"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/90/00077590.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "4565 87",
+   "qty": "01",
+   "name": "BRAKE VACUUM PUMP, Replaced by 98018887 80",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "4599 36",
+   "qty": "01",
+   "name": "VACUUM PUMP GASKET ASSY",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4599 53",
+   "qty": "01",
+   "name": "VACUUM PUMP VALVE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6913 P5",
+   "qty": "03",
+   "name": "SCREW, DIAM 6X100-30, Replaced by 6913 P4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "brake servo",
+ "title": "BRAKE VACUUM PUMP",
+ "refdoc": "D2F445E12A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJicmFrZSBzZXJ2byIsIjgwIjoiQlJBS0UgVkFDVVVNIFBVTVAifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDQ0fHxyZWZkb2NzPT1EMkY0NDVFMTJBfHxyZWZkb2M9PUQyRjQ0NUUxMkF8fHN1YkdycE5hbWU9PUJSQUtFIFZBQ1VVTSBQVU1QfHxzdXBwbGllcj09Qk9TQ0gg",
+ "img_file": "/home/claude/407digitaltwin/data/catcar/brake_servo/D2F445E12A_00077590.jpg"
+}
