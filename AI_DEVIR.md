@@ -32,7 +32,7 @@ parmakla 360° gezinme; parçaya dokununca bilgi; gerçek ölçek; motordan baş
 
 ## 3. Mevcut durum
 
-v3.2 · **93 parça · 16 sistem** (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
+v3.5 · **93 parça · 16 sistem**, hepsi katalog çizimlerinden detaylandırıldı (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
 yağlama, aksesuar kayışı, elektrik, şanzıman/aktarma, cıvatalar). Ayrıntı: `YAPILANLAR_VE_YAPILACAKLAR.md`.
 Canlı: https://torzilla0.github.io/407digitaltwin/
 
@@ -187,7 +187,7 @@ Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıc�
 ### G — Katalog çiziminden detaylandırma (2. yol)
 Parçanın katalog çizimine bak, görünen ayrıntıları (salyangoz, kaburga, flanş, saplama, kulak, çıkıntı) mevcut ana ölçüleri ve
 bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ekran görüntüsü al. Yardımcılar: `scrollGeo` (spiral salyangoz),
-`earsX` (kulaklı flanş). **Bitenler:** turbo (v3.3), blok, silindir kapağı, şanzıman, jant (v3.4). Yeni yardımcılar: `blokDetay`, `detayKafa`, `bellFlangeGeo`, `rimProfile`, `spokeGeo`. Sıradaki adaylar: karter, kafa kapağı, alternatör, kompresör, radyatör, porya.
+`earsX` (kulaklı flanş). **Bitenler:** turbo (v3.3), blok, silindir kapağı, şanzıman, jant (v3.4). Yeni yardımcılar: `blokDetay`, `detayKafa`, `bellFlangeGeo`, `rimProfile`, `spokeGeo`. **v3.5: tüm parçalar detaylandırıldı** (grup önekli yardımcılar: `a_*` motor içi, `b_*` akışkan sistemleri, `c_*` aktarma/şasi/elektrik). Model ≈1 milyon köşe, ≈1 870 mesh: sıradaki öncelik C4 performans.
 
 ### C — Görüntüleyici
 - **C1 Türkçe katalog adları** — `tools/ceviri.json` (İngilizce terim → Türkçe) ve make_parts'ta `name_tr`.

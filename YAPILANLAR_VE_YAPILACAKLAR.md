@@ -83,7 +83,15 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [x] v3.4: **blok** (silindir şişkinlikleri, kaburgalar, göbek tapaları, yağ filtresi ve su pompası yüzeyleri, kulaklar), **silindir kapağı** (emme çıkıntıları, manifold saplamaları, cıvata kuyuları, tapalar, kaldırma kulağı), **şanzıman** (çan flanşı + 9 kulak, içte tork konvertörü, hidrolik blok kapağı, filtre karteri, tapalar, diferansiyel, vites seçici kolu, sensörler), **jant** ("Univers" deseni, gerçek jant profili, supap). Üç paralel kopyada yapılıp birleştirildi; tüm parçalar hatasız oluşuyor.
 - Kalan: delikler gerçek oyuk değil; şanzımanın hidrolik kapağının hangi yüzde olduğu belirsiz; kızdırma bujisi kuyuları dış yüzde yok.
 
-### 9. Yayın
+### 9. Tüm parçaların detaylandırılması (v3.5)
+- [x] Kalan 88 parça üç grupta paralel detaylandırıldı ve birleştirildi: **A** motor içi (krank, pistonlar, segmanlar, biyeller, kasnak, tahrik plakası, eksantrikler, yaylar, zincir, triger kayışı ve kasnakları, karter, conta, kafa kapağı, cıvatalar), **B** soğutma, hava, egzoz, EGR, yakıt, motor beyni, **C** yağlama, aksesuar, elektrik, aktarma, ön takım ve fren.
+- [x] Kinematik (Çalıştır, patlatma) korundu; 93 parçanın hepsi hatasız oluşuyor (≈1 milyon köşe, ≈1 870 mesh).
+- [x] Katalog düzeltmesi: ön aks çizimindeki 07 alt değil **üst salıncak**; notu düzeltildi, parça henüz çizilmedi.
+- Bilinen: delikler gerçek oyuk değil; alternatör triger kapağına ~1 cm yakın; tek başına gösterilen karterde cıvata gövdeleri flanşın üstünde görünüyor.
+- [ ] **Performans (C4) artık önemli:** aynı malzemeli küçük parçalar birleştirilmeli; tablette akıcılık kontrol edilmeli.
+- [ ] Üst salıncak (07) çizilecek.
+
+### 10. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.

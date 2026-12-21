@@ -300,9 +300,9 @@ part('porya', 'Porya (aks taşıyıcı) ve salıncak pimi', 'ontakim', 'D2F550B0
      '—', 'T',
      '407 önde "salıncak pimi" kullanır: amortisör pime sabit, tekerlek taşıyıcı pimin etrafında döner. Şekil temsili. ' + ONT,
      '', (0, 0, 0), '2')
-part('altsalincak', 'Alt salıncaklar ve burçlar', 'ontakim', 'D2F550B03A', ['06', '07', '08', '10', '11', '13'],
+part('altsalincak', 'Alt salıncaklar ve burçlar', 'ontakim', 'D2F550B03A', ['06', '08', '10', '11', '13'],
      'Cıvatalar 14×1,5 ve 12×1,25', 'T',
-     'Arka salıncak (06) ve ön kol (07) bir üçgen oluşturur; iç uçları aks şasisine burçla bağlanır. Aks şasisinin katalog sayfası bu araç için yok.',
+     'Alt salıncak (06) preslenmiş sac üçgen; iç uçları aks şasisine burçlarla bağlanır. Katalogdaki 07 alt değil, salıncak pimi tepesindeki üst salıncaktır; hava kutusu ve takozla yer çakıştığı için henüz çizilmedi. Aks şasisinin katalog sayfası bu araç için yok.',
      '', (0, -0.06, 0), '2')
 part('rotiller', 'Rotiller', 'ontakim', 'D2F550B03A', ['12', '14'],
      '—', 'T', 'Alt rotil (14) salıncağı taşıyıcıya, üst mafsal (12) taşıyıcıyı salıncak pimine bağlar. ' + ONT, '', (0, -0.03, 0), '4')
@@ -365,7 +365,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3.4 · turbo, blok, silindir kapağı, şanzıman ve jant detaylandırıldı',
+    'surum': 'v3.5 · tüm parçalar katalog çizimlerinden detaylandırıldı',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

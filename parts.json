@@ -1,5 +1,5 @@
 {
- "surum": "v3.4 · turbo, blok, silindir kapağı, şanzıman ve jant detaylandırıldı",
+ "surum": "v3.5 · tüm parçalar katalog çizimlerinden detaylandırıldı",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -4426,7 +4426,6 @@
    "ref": "D2F550B03A",
    "cagri": [
     "06",
-    "07",
     "08",
     "10",
     "11",
@@ -4482,22 +4481,6 @@
      "supplier": ""
     },
     {
-     "code": "07",
-     "pn": "3520 N8",
-     "qty": "01",
-     "name": "FRONT AXLE TRIANGLE FRONT ARM, LEFT",
-     "applicable": "",
-     "supplier": ""
-    },
-    {
-     "code": "07",
-     "pn": "3521 J8",
-     "qty": "01",
-     "name": "FRONT AXLE TRIANGLE FRONT ARM, RIGHT",
-     "applicable": "",
-     "supplier": ""
-    },
-    {
      "code": "08",
      "pn": "3523 AQ",
      "qty": "02",
@@ -4540,7 +4523,7 @@
    ],
    "olcu": "Cıvatalar 14×1,5 ve 12×1,25",
    "guven": "T",
-   "not": "Arka salıncak (06) ve ön kol (07) bir üçgen oluşturur; iç uçları aks şasisine burçla bağlanır. Aks şasisinin katalog sayfası bu araç için yok.",
+   "not": "Alt salıncak (06) preslenmiş sac üçgen; iç uçları aks şasisine burçlarla bağlanır. Katalogdaki 07 alt değil, salıncak pimi tepesindeki üst salıncaktır; hava kutusu ve takozla yer çakıştığı için henüz çizilmedi. Aks şasisinin katalog sayfası bu araç için yok.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F550B03A",
    "patlat": [
     0,
