@@ -80,7 +80,8 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 ### 8. Katalog çiziminden detaylandırma (v3.3, deneme: turbo)
 - [x] Turbo, katalog çizimi D2F003L16A'ya bakılarak yeniden modellendi: gerçek spiral salyangozlar (kompresör + türbin), teğet kompresör çıkışı, 4 saplamalı türbin giriş flanşı, 3 kulaklı çıkış flanşı, yatak gövdesinde yağ giriş/dönüş bağlantıları, ısı kalkanı, değişken kanat vakum kapsülü + çubuk + kol. Bağlantı noktaları (hortumlar, manifold) değişmedi.
 - [x] `tools/shoot2.py` yeni adım: `part:<id>:<kamera>:<hedef>:<ad>` (tek parçayı yalnız gösterir).
-- [ ] Sıradakiler: blok, silindir kapağı, şanzıman, jant.
+- [x] v3.4: **blok** (silindir şişkinlikleri, kaburgalar, göbek tapaları, yağ filtresi ve su pompası yüzeyleri, kulaklar), **silindir kapağı** (emme çıkıntıları, manifold saplamaları, cıvata kuyuları, tapalar, kaldırma kulağı), **şanzıman** (çan flanşı + 9 kulak, içte tork konvertörü, hidrolik blok kapağı, filtre karteri, tapalar, diferansiyel, vites seçici kolu, sensörler), **jant** ("Univers" deseni, gerçek jant profili, supap). Üç paralel kopyada yapılıp birleştirildi; tüm parçalar hatasız oluşuyor.
+- Kalan: delikler gerçek oyuk değil; şanzımanın hidrolik kapağının hangi yüzde olduğu belirsiz; kızdırma bujisi kuyuları dış yüzde yok.
 
 ### 9. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.

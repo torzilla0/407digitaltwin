@@ -4,10 +4,10 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 
 | Parça | id | Sistem | Güven | min (x / y / z) | max (x / y / z) |
 |---|---|---|---|---|---|
-| Silindir bloğu | `blok` | govde | Y | -0.215 / -0.107 / -0.167 | +0.229 / +0.235 / +0.167 |
+| Silindir bloğu | `blok` | govde | Y | -0.219 / -0.107 / -0.167 | +0.229 / +0.235 / +0.167 |
 | Ana yatak kepleri (5) | `kepler` | govde | T | -0.198 / -0.043 / -0.061 | +0.198 / +0.001 / +0.061 |
 | Yağ karteri | `karter` | govde | T | -0.220 / -0.231 / -0.135 | +0.220 / -0.073 / +0.135 |
-| Silindir kapağı | `kafa` | govde | D | -0.215 / +0.237 / -0.124 | +0.215 / +0.401 / +0.112 |
+| Silindir kapağı | `kafa` | govde | D | -0.217 / +0.237 / -0.142 | +0.221 / +0.401 / +0.119 |
 | Silindir kapağı contası | `conta` | govde | D | -0.215 / +0.235 / -0.106 | +0.215 / +0.237 / +0.106 |
 | Eksantrik yatak gövdesi | `kamyatagi` | govde | T | -0.217 / +0.371 / -0.098 | +0.215 / +0.405 / +0.098 |
 | Üst kapak (emme odası dahil) | `kapak` | govde | T | -0.209 / +0.401 / -0.096 | +0.263 / +0.496 / +0.219 |
@@ -34,7 +34,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Yakıt pompası dişlisi | `pompadisli` | triger | T | -0.250 / +0.126 / +0.108 | -0.222 / +0.210 / +0.192 |
 | Triger kapakları (üst, alt, arka) | `kapaklar` | triger | Y | -0.266 / -0.054 / -0.158 | -0.217 / +0.458 / +0.205 |
 | Su pompası | `supompasi` | sogutma | D | -0.250 / +0.055 / -0.135 | -0.207 / +0.145 / -0.045 |
-| Turbo (Garrett GT1749V, değişken geometrili) | `turbo` | hava | T | -0.030 / +0.100 / -0.337 | +0.178 / +0.253 / -0.171 |
+| Turbo (Garrett GT1749V, değişken geometrili) | `turbo` | hava | T | -0.036 / +0.088 / -0.335 | +0.178 / +0.272 / -0.174 |
 | Turbo yağ besleme ve dönüş boruları | `turboyag` | hava | T | +0.059 / -0.034 / -0.252 | +0.126 / +0.239 / -0.126 |
 | Hava filtresi kutusu | `havakutusu` | hava | Y | +0.330 / +0.126 / -0.120 | +0.710 / +0.405 / +0.567 |
 | Hava debimetresi (MAF) | `debimetre` | hava | D | +0.240 / +0.272 / -0.128 | +0.330 / +0.370 / -0.052 |
@@ -76,7 +76,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Marş motoru | `mars` | elektrik | T | +0.225 / +0.005 / -0.235 | +0.400 / +0.134 / -0.145 |
 | Akü | `aku` | elektrik | Y | +0.572 / +0.165 / +0.140 | +0.748 / +0.385 / +0.420 |
 | Kızdırma bujileri (4) ve kontrol kutusu | `kizdirma` | elektrik | D | -0.330 / +0.243 / -0.117 | +0.146 / +0.368 / +0.093 |
-| Otomatik şanzıman (ZF 4HP20) | `sanziman` | aktarma | T | +0.227 / -0.210 / -0.255 | +0.600 / +0.185 / +0.185 |
+| Otomatik şanzıman (ZF 4HP20) | `sanziman` | aktarma | T | +0.227 / -0.222 / -0.264 | +0.600 / +0.212 / +0.203 |
 | Şanzıman beyni (TCU) | `sanzimanbeyni` | aktarma | T | +0.390 / +0.167 / +0.025 | +0.510 / +0.197 / +0.115 |
 | Şanzıman yağ soğutucusu | `sanzimansogutucu` | aktarma | T | +0.365 / -0.083 / +0.115 | +0.464 / +0.080 / +0.200 |
 | Aks milleri (sol, sağ) | `akslar` | aktarma | Y | -0.730 / -0.154 / -0.220 | +0.860 / -0.034 / -0.100 |
@@ -84,7 +84,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Sol takoz (şanzıman) | `takozsol` | aktarma | T | +0.540 / +0.165 / -0.090 | +0.780 / +0.250 / +0.030 |
 | Tork kolu (alt bağlantı) | `torkkolu` | aktarma | T | +0.095 / -0.265 / -0.385 | +0.145 / -0.160 / -0.095 |
 | Ön lastikler (205/60 R16) | `lastik` | ontakim | Y | -0.803 / -0.421 / -0.486 | +0.962 / +0.233 / +0.167 |
-| Ön jantlar (6,5J16) | `jant` | ontakim | Y | -0.783 / -0.309 / -0.375 | +0.942 / +0.121 / +0.055 |
+| Ön jantlar (6,5J16) | `jant` | ontakim | Y | -0.786 / -0.315 / -0.381 | +0.946 / +0.127 / +0.061 |
 | Ön fren diskleri | `frendiski` | ontakim | T | -0.744 / -0.239 / -0.305 | +0.904 / +0.051 / -0.015 |
 | Ön fren kaliperleri ve balatalar | `kaliper` | ontakim | T | -0.719 / -0.078 / -0.315 | +0.879 / +0.043 / -0.200 |
 | Ön göbekler ve rulmanlar | `gobek` | ontakim | Y | -0.756 / -0.162 / -0.228 | +0.916 / -0.026 / -0.092 |

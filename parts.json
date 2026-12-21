@@ -1,5 +1,5 @@
 {
- "surum": "v3.3 · turbo detaylandırıldı",
+ "surum": "v3.4 · turbo, blok, silindir kapağı, şanzıman ve jant detaylandırıldı",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -108,7 +108,7 @@
    ],
    "olcu": "Çap 85 · strok 88 · silindir aralığı 93 mm · krank ekseninden tablaya ≈ 235 mm",
    "guven": "Y",
-   "not": "Dökme demir. Pistonlarla birlikte yenisi gelir. Dış hatlar çizimden, yükseklik biyel boyu + strok + piston yüksekliğinden türetildi.",
+   "not": "Dökme demir. Pistonlarla birlikte yenisi gelir. Dış hatlar çizimden, yükseklik biyel boyu + strok + piston yüksekliğinden türetildi. Şekil katalog çiziminden detaylandırıldı (v3.4): silindir şişkinlikleri, kaburgalar, göbek tapaları, yağ filtresi ve su pompası oturma yüzeyleri, braket kulakları.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F001C73A; çap/strok: mymotorlist.com; aralık: PSA DW10 eğitim dokümanı",
    "patlat": [
     0,
@@ -193,7 +193,7 @@
    ],
    "olcu": "Yükseklik 134 mm (blok yüzeyinden eksantrik yatak gövdesine)",
    "guven": "D",
-   "not": "Alüminyum, 16 supaplı. Supaplarla birlikte gelir. Egzoz kanalları arkada (torpido tarafı).",
+   "not": "Alüminyum, 16 supaplı. Supaplarla birlikte gelir. Egzoz kanalları arkada (torpido tarafı). Şekil katalog çiziminden detaylandırıldı (v3.4): emme kanalı çıkıntıları, manifold saplamaları, cıvata kuyuları, uç tapaları, kaldırma kulağı.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A; yükseklik: Revue Technique DW10BTED4",
    "patlat": [
     0,
@@ -3801,7 +3801,7 @@
    ],
    "olcu": "4 ileri · tork konvertörlü",
    "guven": "T",
-   "not": "Katalogda \"HP20\": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür.",
+   "not": "Katalogda \"HP20\": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, vites seçici kolu, sensörler.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F222B05A, D2F222E01A, D2F222E50A",
    "patlat": [
     0.25,
@@ -4222,7 +4222,7 @@
    ],
    "olcu": "6,5J × 16 · ET44 · 5 bijon (12×1,25)",
    "guven": "Y",
-   "not": "Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili.",
+   "not": "Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili. Desen: katalogdaki 16 inç \"Univers\" alüminyum jant (çağrı 01) varsayıldı; gerçek jant profili (flanş, oturma, hump, kanal) ve supap eklendi (v3.4).",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F554A20A",
    "patlat": [
     0,

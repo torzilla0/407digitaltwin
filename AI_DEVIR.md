@@ -187,7 +187,7 @@ Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıc�
 ### G — Katalog çiziminden detaylandırma (2. yol)
 Parçanın katalog çizimine bak, görünen ayrıntıları (salyangoz, kaburga, flanş, saplama, kulak, çıkıntı) mevcut ana ölçüleri ve
 bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ekran görüntüsü al. Yardımcılar: `scrollGeo` (spiral salyangoz),
-`earsX` (kulaklı flanş). **Bitenler:** turbo (v3.3). **Sıradakiler:** blok, silindir kapağı, şanzıman, jant.
+`earsX` (kulaklı flanş). **Bitenler:** turbo (v3.3), blok, silindir kapağı, şanzıman, jant (v3.4). Yeni yardımcılar: `blokDetay`, `detayKafa`, `bellFlangeGeo`, `rimProfile`, `spokeGeo`. Sıradaki adaylar: karter, kafa kapağı, alternatör, kompresör, radyatör, porya.
 
 ### C — Görüntüleyici
 - **C1 Türkçe katalog adları** — `tools/ceviri.json` (İngilizce terim → Türkçe) ve make_parts'ta `name_tr`.

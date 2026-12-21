@@ -56,7 +56,7 @@ def part(id, ad, sistem, ref, codes, olcu, guven, not_='', kaynak='', patlat=(0,
 # --- gövde ---
 part('blok', 'Silindir bloğu', 'govde', 'D2F001C73A', ['01'],
      'Çap 85 · strok 88 · silindir aralığı 93 mm · krank ekseninden tablaya ≈ 235 mm',
-     'Y', 'Dökme demir. Pistonlarla birlikte yenisi gelir. Dış hatlar çizimden, yükseklik biyel boyu + strok + piston yüksekliğinden türetildi.',
+     'Y', 'Dökme demir. Pistonlarla birlikte yenisi gelir. Dış hatlar çizimden, yükseklik biyel boyu + strok + piston yüksekliğinden türetildi. Şekil katalog çiziminden detaylandırıldı (v3.4): silindir şişkinlikleri, kaburgalar, göbek tapaları, yağ filtresi ve su pompası oturma yüzeyleri, braket kulakları.',
      f'{EPC}, çizim D2F001C73A; çap/strok: mymotorlist.com; aralık: PSA DW10 eğitim dokümanı', (0, 0, 0))
 part('kepler', 'Ana yatak kepleri (5)', 'govde', 'D2F001C73A', [],
      'Krank ana muylusunu alttan saran 5 kep', 'T',
@@ -66,7 +66,7 @@ part('karter', 'Yağ karteri', 'govde', 'D2F111A32A', ['01', '02'],
      'Derin haznesi şanzıman tarafına yakın. Boşaltma tapası M14×1,25.', '', (0, -0.30, 0))
 part('kafa', 'Silindir kapağı', 'govde', 'D2F002A72A', ['01'],
      'Yükseklik 134 mm (blok yüzeyinden eksantrik yatak gövdesine)', 'D',
-     'Alüminyum, 16 supaplı. Supaplarla birlikte gelir. Egzoz kanalları arkada (torpido tarafı).',
+     'Alüminyum, 16 supaplı. Supaplarla birlikte gelir. Egzoz kanalları arkada (torpido tarafı). Şekil katalog çiziminden detaylandırıldı (v3.4): emme kanalı çıkıntıları, manifold saplamaları, cıvata kuyuları, uç tapaları, kaldırma kulağı.',
      f'{EPC}, çizim D2F002A72A; yükseklik: Revue Technique DW10BTED4', (0, 0.10, 0))
 part('conta', 'Silindir kapağı contası', 'govde', 'D2F002A72A', ['03'],
      'Kalınlık 1,25 / 1,30 / 1,35 / 1,40 mm', 'D',
@@ -262,7 +262,7 @@ part('kizdirma', 'Kızdırma bujileri (4) ve kontrol kutusu', 'elektrik', 'D2F55
 # --- şanzıman ve aktarma ---
 part('sanziman', 'Otomatik şanzıman (ZF 4HP20)', 'aktarma', 'D2F222B05A', ['01'],
      '4 ileri · tork konvertörlü', 'T',
-     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür.',
+     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, vites seçici kolu, sensörler.',
      f'{EPC}, çizimler D2F222B05A, D2F222E01A, D2F222E50A', (0.25, 0, 0))
 part('sanzimanbeyni', 'Şanzıman beyni (TCU)', 'aktarma', 'D2F225C40A', ['01'],
      '—', 'T', 'Vites geçişlerini yönetir. OPR 10800 öncesi sürüm. Yeri temsili.', '', (0.25, 0.10, 0.05))
@@ -287,7 +287,7 @@ part('lastik', 'Ön lastikler (205/60 R16)', 'ontakim', 'D2F554D01A', ['01'],
      '', (0, 0, 0), '2')
 part('jant', 'Ön jantlar (6,5J16)', 'ontakim', 'D2F554A20A', ['01', '02', '10', '15'],
      '6,5J × 16 · ET44 · 5 bijon (12×1,25)', 'Y',
-     'Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili.', '', (0, 0, 0), '2')
+     'Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili. Desen: katalogdaki 16 inç "Univers" alüminyum jant (çağrı 01) varsayıldı; gerçek jant profili (flanş, oturma, hump, kanal) ve supap eklendi (v3.4).', '', (0, 0, 0), '2')
 part('frendiski', 'Ön fren diskleri', 'ontakim', '', [],
      'Ø ≈ 290 mm, havalandırmalı (temsili)', 'T',
      'Bu motor-gövde için katalogda ön fren sayfası boş ("not found"); numara verilmedi, ölçü temsili.', 'Katalogda sayfa yok', (0, 0, 0), '2')
@@ -365,7 +365,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v3.3 · turbo detaylandırıldı',
+    'surum': 'v3.4 · turbo, blok, silindir kapağı, şanzıman ve jant detaylandırıldı',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,
