@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { BUILD, slider, C } from './builders.js';
 
 const $ = id => document.getElementById(id);
@@ -41,6 +42,35 @@ const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.16); arac.add
   }
 }
 
+// ---- performans: hareketsiz parçalarda aynı görünümlü meshleri tek mesh'e birleştir ----
+// Hareketli parçalar (anim tanımlı) olduğu gibi kalır. Çizim sayısını ~1870'ten ~250 civarına indirir.
+function mergeStatic(obj) {
+  let moving = false;
+  obj.traverse(o => { if (o.userData.anim) moving = true; });
+  if (moving) return obj;
+  obj.updateMatrixWorld(true);
+  const inv = obj.matrixWorld.clone().invert(), groups = new Map(), keep = [];
+  obj.traverse(o => {
+    if (!o.isMesh || o.isInstancedMesh || Array.isArray(o.material)) { if (o.isMesh) keep.push(o); return; }
+    const m = o.material, key = [m.color.getHexString(), m.roughness, m.metalness, m.transparent, m.opacity, m.userData.shell, m.map ? m.map.uuid : ''].join('|');
+    let g = o.geometry.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld));
+    for (const k of Object.keys(g.attributes)) if (k !== 'position' && k !== 'normal') g.deleteAttribute(k);
+    if (!g.attributes.normal) g.computeVertexNormals();
+    if (!g.index) { const n = g.attributes.position.count, a = new (n > 65535 ? Uint32Array : Uint16Array)(n); for (let i = 0; i < n; i++) a[i] = i; g.setIndex(new THREE.BufferAttribute(a, 1)); }
+    g.morphAttributes = {};
+    if (!groups.has(key)) groups.set(key, { mat: m, geos: [] });
+    groups.get(key).geos.push(g);
+  });
+  const out = new THREE.Group(); out.position.copy(obj.position); out.quaternion.copy(obj.quaternion); out.scale.copy(obj.scale);
+  for (const { mat, geos } of groups.values()) {
+    const merged = geos.length === 1 ? geos[0] : mergeGeometries(geos, false);
+    if (!merged) { for (const g of geos) out.add(new THREE.Mesh(g, mat)); continue; }
+    out.add(new THREE.Mesh(merged, mat));
+  }
+  for (const o of keep) { const c = o.clone(false); new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld).decompose(c.position, c.quaternion, c.scale); out.add(c); }
+  return out;
+}
+
 // ---- parçalar ----
 const pickables = [], entries = [];
 for (const p of DATA.parcalar) {
@@ -51,7 +81,7 @@ for (const p of DATA.parcalar) {
   } };
   const build = BUILD[p.id];
   if (!build) { console.warn('üretici yok', p.id); continue; }
-  const obj = build(ctx);
+  const obj = mergeStatic(build(ctx));
   motor.add(obj);
   obj.traverse(o => { if (o.isMesh) { o.userData.part = p; pickables.push(o); } });
   const e = { p, obj, mats, base: obj.position.clone(), off: new THREE.Vector3(...p.patlat) };
