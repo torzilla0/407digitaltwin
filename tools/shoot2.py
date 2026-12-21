@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 SITE = str(__import__('pathlib').Path(__file__).resolve().parents[1])
 OUT = str(__import__('pathlib').Path(__file__).resolve().parents[1] / 'shots'); os.makedirs(OUT, exist_ok=True)
 THREE = os.environ.get('THREE_DIR', 'node_modules/three')  # npm install three@0.170.0
-srv = subprocess.Popen([sys.executable, '-m', 'http.server', '8765', '--bind', '127.0.0.1'], cwd=SITE,
+srv = subprocess.Popen([sys.executable, '-m', 'http.server', os.environ.get('PORT', '8765'), '--bind', '127.0.0.1'], cwd=SITE,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
 steps = sys.argv[1:] or ['front', 'krank', 'piston', 'explode', 'portrait']
@@ -29,7 +29,7 @@ try:
             logs = []
             pg.on('console', lambda m: logs.append(f'{m.type}: {m.text}'))
             pg.on('pageerror', lambda e: logs.append(f'PAGEERROR: {e}'))
-            pg.goto('http://127.0.0.1:8765/index.html')
+            pg.goto(f"http://127.0.0.1:{os.environ.get('PORT', '8765')}/index.html")
             pg.wait_for_function('window.__atlas', timeout=60000)
             pg.wait_for_timeout(1200)
             return pg, logs
