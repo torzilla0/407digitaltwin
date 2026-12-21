@@ -3069,3 +3069,13 @@ BUILD.elfreni = ({ mat }) => {
   return g;
 };
 // ================= /ARKA TAKIM =================
+
+
+// ================= 6. dalga · KLİMA VE KALORİFER =================
+// (klima ve kalorifer parçaları bu bölüme)
+// ================= /KLİMA VE KALORİFER =================
+
+
+// ================= 6. dalga · KAPORTA =================
+// (kaporta parçaları bu bölüme)
+// ================= /KAPORTA =================

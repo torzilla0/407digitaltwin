@@ -43,6 +43,8 @@ SYSTEMS = [
     {'id': 'direksiyon','ad': 'Direksiyon',        'renk': '#e86fa8'},
     {'id': 'fren',   'ad': 'Fren hidroliği',      'renk': '#d94848'},
     {'id': 'arkatakim','ad': 'Arka takım',        'renk': '#c9a14a'},
+    {'id': 'klima',  'ad': 'Klima ve kalorifer',  'renk': '#5ad1e8'},
+    {'id': 'kaporta','ad': 'Kaporta',             'renk': '#8fa3b8'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
 ]
 
@@ -405,6 +407,16 @@ part('arkaamortisor', 'Arka amortisörler', 'arkatakim', 'D2F552C01A', ['01', '0
 part('elfreni', 'El freni kolu ve telleri', 'arkatakim', 'D2F447A01A', ['01', '02', '03', '04', '05', '09'],
      '—', 'T', 'Kol (1) ön koltuklar arasında; dengeleyiciden iki tel (3) arka kaliperlerin kollarına gider. Güzergâh temsili (depo ve egzozun yanından).', '', (0, 0.1, 0))
 # --- /arka takım ---
+
+
+# --- klima ve kalorifer (6. dalga) ---
+# (klima part() satırları buraya)
+# --- /klima ---
+
+
+# --- kaporta (6. dalga) ---
+# (kaporta part() satırları buraya)
+# --- /kaporta ---
 
 
 # --- cıvatalar ---

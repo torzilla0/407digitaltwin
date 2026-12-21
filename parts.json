@@ -89,6 +89,16 @@
    "renk": "#c9a14a"
   },
   {
+   "id": "klima",
+   "ad": "Klima ve kalorifer",
+   "renk": "#5ad1e8"
+  },
+  {
+   "id": "kaporta",
+   "ad": "Kaporta",
+   "renk": "#8fa3b8"
+  },
+  {
    "id": "civata",
    "ad": "Cıvatalar",
    "renk": "#c8ced6"
