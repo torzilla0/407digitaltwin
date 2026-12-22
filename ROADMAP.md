@@ -14,6 +14,12 @@ Hazırlanma: 23 Aralık 2026 · Başlangıç sürümü: **v4.1** (135 parça, 21
 | Renk | **Gri / gümüş metalik** | Kaporta malzemesi |
 | Kabin | **Mekanik kısımlar** (pedallar, kolon ve simit, vites kolu, gösterge paneli iskeleti) | Tam iç mekan yok |
 | Portfolyo | **Demo videosu / GIF** + **teknik yazı** | İngilizce sürüm ve açılış sayfası yok |
+| Kaporta referansı (K1) | **2004–2008 ilk kasa**; gerçek 407 fotoğraflarından modellenecek | Faz 1 fotoğraf referanslı |
+| Açılan parçalar (K2) | **Kapılar ve bagaj açılsın** | Faz 1.5 |
+| Video (K3) | **Sessiz görüntü + video senaryosu**; seslendirmeyi kullanıcı yapacak | Faz 6.1 senaryo metni üretir |
+| Teknik yazı (K4, K5) | **Türkçe**, **Medium**'da; LinkedIn'e kısa gönderi + link | Faz 6.3 |
+| Fotoğraflar repoya (K6) | **Girmesin** | Yalnız kırpılmış karşılaştırma görselleri, kişisel bilgi yok |
+| Direksiyon simidinin dönmesi | **Gerekli değil** | Faz 3.1'de simit sabit; düşük öncelik |
 | Elektrik | **Veri bulunursa devre şemasıyla, bulunamazsa temsili demet** | Faz 4'te önce veri araştırması |
 
 ## Önerilen sıra (özet)
@@ -56,6 +62,7 @@ Amaç: Sonraki büyük işler (kaporta, kabin, elektrik) güvenle eklensin, tabl
 
 Amaç: Yandan, önden, arkadan ve 3/4 açıdan bakan biri "bu bir 407" desin. Gri/gümüş metalik, varsayılan gizli.
 
+- **1.0 Fotoğraf referansları** — gerçek ilk kasa (2004–2008) 407 sedan fotoğrafları (tam yan, tam ön, tam arka, 3/4) ve yayımlanmış ölçü çizimleri bulunur; **yalnız referans** olarak kullanılır (repoya konmaz, kopyalanmaz). Fotoğraf, bilinen ölçülerle (aks mesafesi, boy, yükseklik, jant çapı) ölçeklenip perspektif düzeltilir; siluet, kapı/cam çizgileri, far ve hava girişi hatları bu fotoğraflardan ölçülür. Senin fotoğrafların gelince (Faz F) aynı işlem onlarla tekrarlanır.
 - **1.1 Referans ölçüleri toplama** — resmi teknik ölçüler (boy 4676, en 1811, yükseklik 1447, aks 2725, ön çıkıntı 1029,
   arka 922, iz), yayımlanmış ölçü çizimlerinden **ölçü alma** (görsel kopyalanmaz), katalogdaki kaporta grubu
   (sedan indeks 3) numaraları ve parça sınırları. *Çıktı:* `docs/kaporta_olculer.md` (30 istasyonda kesit yüksekliği ve
@@ -73,8 +80,9 @@ Amaç: Yandan, önden, arkadan ve 3/4 açıdan bakan biri "bu bir 407" desin. Gr
 - **1.4 Ayrıntılar** — aynalar, kapı kolları, silecekler, anten, plaka yerleri, sis farları, tampon alt ızgarası
   (marka amblemi yok). Gri/gümüş metalik malzeme, camlar koyu saydam.
 - **1.5 Açılan parçalar** — kapılar ve bagaj kapağı dokununca/düğmeyle açılır (kaput zaten açık; kapat/aç düğmesi).
-  *Karar K2.*
-- **1.6 Kontrol** — referans ölçü tablosuna karşı kesit karşılaştırması (±2 cm), yandan/önden/arkadan siluet
+  *Karar K2: açılsın.*
+- **1.6 Kontrol** — referans ölçü tablosuna karşı kesit karşılaştırması (±2 cm), referans fotoğraflarla aynı açıdan
+  yan yana/üst üste karşılaştırma (yalnız çalışma sırasında; repoya konmaz), yandan/önden/arkadan siluet
   görüntüleri, şasiyle çakışma yok, kaputu açık motor görünümü bozulmuyor.
 - *Kabul:* 4 açıdan ekran görüntüleri; siluetler ölçü tablosuyla örtüşüyor; varsayılan gizli; tablette akıcı.
 
@@ -102,8 +110,8 @@ Amaç: "Arabamı öğrenmek" hedefi için en çok işe yarayan görüntüleyici 
 Katalog: mech 31 (direksiyon simidi ve kolonu), mech 43 (pedal braketi), mech 17 (vites kumandası),
 equip 10–11 (gösterge paneli), elec 24 (gösterge).
 
-- **3.1 Direksiyon kolonu ve simidi** — ara mile bağlı; **Direksiyon** kaydırıcısıyla simit de döner
-  (kremayer oranına göre ~2,8 tur kilitten kilide). Hava yastığı göbeği şekil olarak, amblemsiz.
+- **3.1 Direksiyon kolonu ve simidi** — ara mile bağlı, sabit (simidin dönmesi gerekli değil — kullanıcı kararı).
+  Hava yastığı göbeği şekil olarak, amblemsiz.
 - **3.2 Pedallar** — otomatik şanzıman: fren ve gaz pedalı, pedal braketi, fren pedalı servo itme çubuğuna bağlı
   (fren servosu mevcut).
 - **3.3 Vites kolu** — P-R-N-D (+ sıralı mod) konsolu; kol, kablo ile şanzımandaki seçici kola bağlı.
@@ -150,7 +158,9 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   8. Kapanış.
 
   Ekran kayıt aracıyla değil, sayfanın saatini adım adım ilerleterek kare kare çekilir: akıcı 60 fps.
-  *Çıktı:* 30–45 sn MP4 (LinkedIn) + 8–10 sn GIF (README). *Karar K3.*
+  *Çıktı:* 30–45 sn **sessiz** MP4 (LinkedIn) + 8–10 sn GIF (README) + **`docs/video_senaryo.md`**: sahne sahne
+  zaman kodlu seslendirme metni (Türkçe; kullanıcı seslendirecek), her sahnede ekranda ne göründüğü ve süre.
+  Seslendirme süresine uysun diye sahne süreleri metnin okunma süresine göre ayarlanır (~2,5 kelime/sn).
 - **6.2 README vitrini** — üstte GIF, 4–6 ekran görüntüsü, özellik listesi, canlı link, "nasıl yapıldı" özeti.
 - **6.3 Teknik yazı** — konu akışı:
   1. Fikir.
@@ -162,7 +172,8 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   7. Doğruluk etiketleri (Doğrulanmış / Yaklaşık / Temsili).
   8. Öğrendiklerim.
 
-  *Karar K4 (dil), K5 (yer).*
+  **Türkçe**, Medium için biçimlendirilmiş (`docs/yazi_medium.md`, görseller ayrı klasörde) + LinkedIn için 4–6
+  satırlık kısa gönderi metni (`docs/linkedin.md`) ve Medium linki için yer tutucu.
 - *Kabul:* video ve GIF hazır, README güncel, yazı taslağı onayına sunulmuş.
 
 ## Faz F · Fotoğraflarla doğrulama (fotoğraflar gelince araya girer)
@@ -190,16 +201,10 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
 
 ---
 
-## Senin karar vermen gereken açık noktalar
+## Kararlar (kapandı)
 
-| # | Ne zaman | Soru | Seçenekler / önerim |
-|---|---|---|---|
-| K1 | Faz 1 başında | Kaportada hangi 407? | 2004–2008 ilk kasa (seninki, 2005) ✔ önerilen; makyajlı 2008+ farklı tampon/stop |
-| K2 | Faz 1 | Kapılar ve bagaj açılsın mı? | Açılsın (dokununca) ✔ önerilen / sabit kalsın |
-| K3 | Faz 6 | Videoda müzik/yazı? | Sessiz + kısa Türkçe alt yazılar ✔ önerilen / müzikli / sadece görüntü |
-| K4 | Faz 6 | Teknik yazının dili? | Türkçe / İngilizce (LinkedIn için daha geniş kitle) / ikisi |
-| K5 | Faz 6 | Yazı nerede yayımlanacak? | Repo içinde `YAZI.md` + LinkedIn gönderisi ✔ önerilen / Medium / kişisel site |
-| K6 | Fotoğraflar gelince | Fotoğrafları repoya koyalım mı? | Hayır, sadece karşılaştırmalarda kırpılmış hali ✔ önerilen (kişisel) / evet |
+K1 ilk kasa (2004–2008) · K2 kapılar ve bagaj açılsın · K3 sessiz video + seslendirme senaryosu · K4/K5 Türkçe,
+Medium + kısa LinkedIn gönderisi · K6 fotoğraflar repoya girmesin · direksiyon simidinin dönmesi gerekli değil.
 
 ## Riskler
 
