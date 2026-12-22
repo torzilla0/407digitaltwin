@@ -201,6 +201,11 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
 
 ---
 
+## Gece çalışması
+
+Kullanıcı istediği gece tek seferlik görevle bütün roadmap paralel ajanlarla yapılacak; sonuçlar doğrudan siteye,
+bildirim yok. Ayrıntılı talimat: [docs/GECE_CALISMASI.md](docs/GECE_CALISMASI.md) · durum: [docs/gece_durum.md](docs/gece_durum.md).
+
 ## Kararlar (kapandı)
 
 K1 ilk kasa (2004–2008) · K2 kapılar ve bagaj açılsın · K3 sessiz video + seslendirme senaryosu · K4/K5 Türkçe,
