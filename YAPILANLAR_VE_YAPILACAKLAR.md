@@ -1,5 +1,7 @@
 # Yapılanlar ve yapılacaklar
 
+> Yol haritası ve kullanıcının verdiği kararlar: [ROADMAP.md](ROADMAP.md)
+
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
 Son güncelleme: 22 Aralık 2026 · Sürüm: **v4.1** (135 parça, 21 sistem)

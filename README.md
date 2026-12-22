@@ -1,5 +1,7 @@
 # 407digitaltwin
 
+> Yol haritası ve kullanıcının verdiği kararlar: [ROADMAP.md](ROADMAP.md)
+
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
 Peugeot 407 2.0 HDi (2005, sedan, 4 ileri otomatik) için tarayıcıda çalışan 3D motor atlası.

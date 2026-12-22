@@ -1,5 +1,7 @@
 # AI'a devir talimatı — 407digitaltwin
 
+> Yol haritası ve kullanıcının verdiği kararlar: [ROADMAP.md](ROADMAP.md)
+
 Bu dosya, projeye sonradan katılan bir yapay zekâ (ya da geliştirici) içindir. Kodu değiştirmeden önce
 bu dosyayı, `YAPILANLAR_VE_YAPILACAKLAR.md`, `README.md` ve `docs/yerlesim.md`'yi baştan sona oku.
 
