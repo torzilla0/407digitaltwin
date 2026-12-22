@@ -1621,12 +1621,12 @@
   "sistem": "fren",
   "guven": "T",
   "min": [
-   -0.561,
+   -0.623,
    -0.274,
-   -2.891
+   -2.98
   ],
   "max": [
-   0.721,
+   0.783,
    0.32,
    -0.235
   ]
@@ -1821,6 +1821,294 @@
    0.766,
    0.092,
    -1.104
+  ]
+ },
+ {
+  "id": "kondenser",
+  "ad": "Klima kondenseri ve kurutucu",
+  "sistem": "klima",
+  "guven": "T",
+  "min": [
+   -0.414,
+   -0.236,
+   0.56
+  ],
+  "max": [
+   0.345,
+   0.196,
+   0.641
+  ]
+ },
+ {
+  "id": "klimaborulari",
+  "ad": "Klima boruları ve servis ventilleri",
+  "sistem": "klima",
+  "guven": "T",
+  "min": [
+   -0.432,
+   -0.29,
+   -0.538
+  ],
+  "max": [
+   0.275,
+   0.247,
+   0.622
+  ]
+ },
+ {
+  "id": "genlesmevalfi",
+  "ad": "Genleşme valfi (ekspansiyon valfi)",
+  "sistem": "klima",
+  "guven": "Y",
+  "min": [
+   -0.135,
+   0.17,
+   -0.614
+  ],
+  "max": [
+   -0.065,
+   0.27,
+   -0.504
+  ]
+ },
+ {
+  "id": "isiticiunitesi",
+  "ad": "Isıtıcı / klima ünitesi (evaporatör gövdesi)",
+  "sistem": "klima",
+  "guven": "T",
+  "min": [
+   -0.46,
+   -0.052,
+   -0.925
+  ],
+  "max": [
+   0.285,
+   0.481,
+   -0.504
+  ]
+ },
+ {
+  "id": "kabinfani",
+  "ad": "Kabin fanı (kalorifer motoru)",
+  "sistem": "klima",
+  "guven": "Y",
+  "min": [
+   -0.434,
+   0.14,
+   -0.884
+  ],
+  "max": [
+   -0.166,
+   0.297,
+   -0.616
+  ]
+ },
+ {
+  "id": "polenfiltresi",
+  "ad": "Polen filtresi (aktif karbonlu)",
+  "sistem": "klima",
+  "guven": "Y",
+  "min": [
+   -0.433,
+   0.172,
+   -0.86
+  ],
+  "max": [
+   -0.165,
+   0.212,
+   -0.64
+  ]
+ },
+ {
+  "id": "kaloriferpetegi",
+  "ad": "Kalorifer peteği",
+  "sistem": "klima",
+  "guven": "T",
+  "min": [
+   -0.071,
+   0.14,
+   -0.792
+  ],
+  "max": [
+   0.2,
+   0.34,
+   -0.563
+  ]
+ },
+ {
+  "id": "kaloriferhortumlari",
+  "ad": "Kalorifer hortumları",
+  "sistem": "klima",
+  "guven": "T",
+  "min": [
+   0.018,
+   0.193,
+   -0.561
+  ],
+  "max": [
+   0.371,
+   0.282,
+   -0.008
+  ]
+ },
+ {
+  "id": "kaput",
+  "ad": "Kaput (açık)",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.775,
+   0.418,
+   -0.625
+  ],
+  "max": [
+   0.935,
+   1.382,
+   0.501
+  ]
+ },
+ {
+  "id": "onpanel",
+  "ad": "Ön tampon ve ızgara",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.757,
+   -0.225,
+   0.709
+  ],
+  "max": [
+   0.917,
+   0.341,
+   0.904
+  ]
+ },
+ {
+  "id": "camurluklar",
+  "ad": "Çamurluklar, marşpiyeller ve davlumbazlar",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.832,
+   -0.261,
+   -3.551
+  ],
+  "max": [
+   0.992,
+   0.625,
+   0.709
+  ]
+ },
+ {
+  "id": "solkapilar",
+  "ad": "Sol kapılar (ön ve arka)",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   0.889,
+   -0.26,
+   -2.363
+  ],
+  "max": [
+   1.089,
+   0.647,
+   -0.651
+  ]
+ },
+ {
+  "id": "sagkapilar",
+  "ad": "Sağ kapılar (ön ve arka)",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.929,
+   -0.26,
+   -2.363
+  ],
+  "max": [
+   -0.729,
+   0.647,
+   -0.651
+  ]
+ },
+ {
+  "id": "tavan",
+  "ad": "Tavan ve direkler",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.791,
+   0.533,
+   -3.071
+  ],
+  "max": [
+   0.951,
+   1.03,
+   -0.591
+  ]
+ },
+ {
+  "id": "camlar",
+  "ad": "Camlar",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.775,
+   0.571,
+   -3.071
+  ],
+  "max": [
+   0.935,
+   0.985,
+   -0.651
+  ]
+ },
+ {
+  "id": "bagaj",
+  "ad": "Bagaj kapağı ve arka tampon",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.813,
+   -0.144,
+   -3.842
+  ],
+  "max": [
+   0.973,
+   0.643,
+   -3.071
+  ]
+ },
+ {
+  "id": "farlar",
+  "ad": "Farlar ve stop lambaları",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.816,
+   0.127,
+   -3.76
+  ],
+  "max": [
+   0.976,
+   0.603,
+   0.67
+  ]
+ },
+ {
+  "id": "govdeiskeleti",
+  "ad": "Gövde iskeleti",
+  "sistem": "kaporta",
+  "guven": "T",
+  "min": [
+   -0.7,
+   -0.165,
+   -3.71
+  ],
+  "max": [
+   0.86,
+   0.554,
+   0.795
   ]
  },
  {

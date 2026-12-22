@@ -40,32 +40,35 @@ try:
         if 'front' in steps:
             snap('1_front')
         if 'krank' in steps:
-            pg.click('#chips button[data-s="krank"]'); snap('2_krank')
+            pg.evaluate('document.querySelector(\'#chips button[data-s="krank"]\').click()'); snap('2_krank')
         if 'piston' in steps:
             pg.evaluate(f'{A}.showInfo({A}.byId.pistonlar, true)'); pg.wait_for_timeout(700); snap('3_piston')
         if 'supap' in steps:
             pg.evaluate(f'{A}.S.sel=null; document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s="supap"]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s="supap"]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(-0.45,1.05,0.55); a.controls.target.set(-0.08,0.78,0.08); a.controls.update();}})()''')
             snap('4_supap')
         if 'triger' in steps:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s="triger"]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s="triger"]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(-1.15,0.95,0.55); a.controls.target.set(-0.3,0.62,0.06); a.controls.update();}})()''')
             snap('5_triger')
         if 'explode' in steps:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s=""]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s=""]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.S.exp=1; document.getElementById("rExp").value=1; a.pose();
               a.camera.position.set(0.9,1.3,1.5); a.controls.target.set(-0.08,0.55,0.08); a.controls.update();}})()''')
             snap('6_explode')
         if 'run' in steps:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s="krank"]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s="krank"]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.S.exp=0; a.pose(); a.camera.position.set(0.55,0.75,0.75); a.controls.target.set(-0.08,0.55,0.08); a.controls.update();}})()''')
             for i, th in enumerate([0.0, 1.2, 2.4]):
                 pg.evaluate(f'{A}.S.th={th}; {A}.pose()'); snap(f'7_run{i}')
         for st in steps:
+            if st.startswith('steer:'):   # steer:<-1…1>  (artı = sola); sonraki sys:/part: adımları bu açıyla çekilir
+                pg.evaluate(f'(()=>{{const a={A}; a.S.steer={float(st.split(":")[1])}; a.pose();}})()')
+                continue
             if st.startswith('sys:'):
                 _, sid, cam, tgt, name = st.split(':')
                 pg.evaluate('document.querySelector("[data-close=info]")?.click()')
@@ -82,13 +85,13 @@ try:
                 pg.evaluate(f'''(()=>{{const a={A}; a.applyLook();}})()''')
         if 'video' in steps:
             pg.evaluate('document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s=""]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s=""]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.byId.motorkapagi._e.obj.visible=false;
               a.camera.position.set(0.25,1.55,1.45); a.controls.target.set(0.0,0.62,0.12); a.camera.fov=55; a.camera.updateProjectionMatrix(); a.controls.update();}})()''')
             snap('30_video_karsilastirma')
         if 'tap' in steps:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
-            pg.click('#chips button[data-s=""]')
+            pg.evaluate('document.querySelector(\'#chips button[data-s=""]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(0.05,1.42,1.38); a.controls.target.set(-0.06,0.6,0.06); a.controls.update();}})()''')
             pg.wait_for_timeout(300)
             pg.mouse.click(640, 430); snap('8_tap')

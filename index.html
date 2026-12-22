@@ -34,11 +34,12 @@ button.on{border-color:var(--acc);background:#3a1d17}
 <canvas id="scene"></canvas>
 <div id="load">Motor yükleniyor…</div>
 <div class="top">
-  <div class="title"><b>407 2.0 HDi · motor atlası</b><span id="sub">DW10BTED4 (RHR) · v4.0: motor, şanzıman, ön ve arka takım, direksiyon, frenler</span></div>
+  <div class="title"><b>407 2.0 HDi · motor atlası</b><span id="sub">DW10BTED4 (RHR) · v4.1: motor, şasi, direksiyon, frenler, klima, kaporta</span></div>
   <div class="tools">
     <button id="bList">Parçalar</button>
     <button id="bFront">Kaput önü</button>
     <button id="bXray" class="on">X-ray</button>
+    <button id="bBody" class="on" title="Kaportayı göster / gizle">Kaporta</button>
     <button id="bColor">Renkler</button>
     <button id="bHelp" aria-label="Kaynaklar ve açıklama">?</button>
   </div>
@@ -50,6 +51,7 @@ button.on{border-color:var(--acc);background:#3a1d17}
 .ctrl{align-self:flex-start;display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 10px 6px 6px;max-width:100%}
 .ctrl label{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:14px}
 .ctrl input[type=range]{width:min(240px,40vw);accent-color:var(--acc);height:32px}
+#rSteer{width:min(160px,30vw)}
 #stat{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums;min-width:12em}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .chips::-webkit-scrollbar{display:none}
@@ -60,6 +62,7 @@ button.on{border-color:var(--acc);background:#3a1d17}
   <div class="ctrl">
     <button id="bRun">▶ Çalıştır</button>
     <label>Patlat <input id="rExp" type="range" min="0" max="1" step="0.01" value="0"></label>
+    <label title="Sola / sağa çevir · çift dokunuş: düz">Direksiyon <input id="rSteer" type="range" min="-1" max="1" step="0.01" value="0" aria-label="Direksiyon: sol solda, sağ sağda"></label>
     <span id="stat"></span>
   </div>
   <div class="chips" id="chips"></div>
@@ -92,6 +95,10 @@ details{font-size:14px;margin-bottom:8px}summary{cursor:pointer;color:var(--mut)
 #list button.it:hover,#list button.it.on{background:#262b33}
 #list button.it small{color:var(--mut);margin-left:6px}
 .hint{position:fixed;left:50%;top:84px;transform:translateX(-50%);color:var(--mut);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;pointer-events:none;transition:opacity .8s;white-space:nowrap}
+@media (max-width:1000px){
+  .title span{display:none}.title b{font-size:18px}
+  .tools{flex-wrap:nowrap}.tools button{padding:8px 11px;font-size:14px}
+}
 @media (max-width:720px){
   .sheet{top:auto;left:10px;right:10px;width:auto;bottom:128px;max-height:52%}
   .title b{font-size:17px}.title span{display:none}

@@ -1,0 +1,64 @@
+{
+ "info": {
+  "Code": "D2F667T05B",
+  "Name": "WATER REHEATER",
+  "Date": "23.07.2011",
+  "Application": "DIESEL FUEL And PASS COMP PROGRAMMABLE ADDITIONAL HEATING And Since OPR 12047"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/09/00085409.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6462 AE",
+   "qty": "01",
+   "name": "WATER REHEATER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6462 AF",
+   "qty": "01",
+   "name": "REHEATER CONTROL-UNIT PUMP",
+   "applicable": "Since OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6462 Y3",
+   "qty": "01",
+   "name": "COOLANT HEATER TRANSMITTER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6462 Y0",
+   "qty": "01",
+   "name": "COOLANT HEATER LABEL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6462 H5",
+   "qty": "01",
+   "name": "RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6935 C7",
+   "qty": "04",
+   "name": "NUT WITH WASHER, M6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating equipment",
+ "title": "WATER REHEATER",
+ "refdoc": "D2F667T05B",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgZXF1aXBtZW50IiwiODAiOiJXQVRFUiBSRUhFQVRFUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDl8fHJlZmRvY3M9PUQyRjY2N1QwNUJ8fHJlZmRvYz09RDJGNjY3VDA1Qnx8c3ViR3JwTmFtZT09V0FURVIgUkVIRUFURVJ8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/wt_B/data/catcar/heating_equipment/D2F667T05B_00085409.jpg"
+}

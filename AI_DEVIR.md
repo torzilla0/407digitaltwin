@@ -32,7 +32,7 @@ parmakla 360° gezinme; parçaya dokununca bilgi; gerçek ölçek; motordan baş
 
 ## 3. Mevcut durum
 
-v4.0 · **117 parça · 19 sistem**, hepsi katalog çizimlerinden detaylandırıldı (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
+v4.1 · **135 parça · 21 sistem**, hepsi katalog çizimlerinden detaylandırıldı (gövde, krank, supap, triger, soğutma, hava/turbo, egzoz/FAP, EGR, yakıt,
 yağlama, aksesuar kayışı, elektrik, şanzıman/aktarma, cıvatalar). Ayrıntı: `YAPILANLAR_VE_YAPILACAKLAR.md`.
 Canlı: https://torzilla0.github.io/407digitaltwin/
 
@@ -160,7 +160,7 @@ Konsolda hata olmamalı; `portrait` (820×1180) görüntüsü tablet için kontr
 
 ## 8. Kalan işler
 
-Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F. **Bitenler:** B1, B2 (direksiyon), B5 (fren hidroliği), arka takım (v4.0).
+Kodlar kullanıcıyla konuşurken kullanılsın ("B2'yi yap" gibi). **Kullanıcı girdisi gerektirmeyenler:** B, C, F. **Bitenler:** B1, B2 (direksiyon + dönüş), B3/B4 (klima, kalorifer), B5 (fren hidroliği), arka takım, D1–D3 (kaporta, kaput açık, yarı saydam) (v4.1). Yardımcı önekleri: `s_` direksiyon dönüşü, `k_` klima, `g_` kaporta.
 
 ### A — Doğrulama (kullanıcı fotoğrafı gerekir)
 - **Girdi:** gündüz fotoğrafları (motor üstten, sağdan, soldan, torpido tarafından), kapı direği/bagaj etiketi (OPR),

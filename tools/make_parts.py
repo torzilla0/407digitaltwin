@@ -410,12 +410,66 @@ part('elfreni', 'El freni kolu ve telleri', 'arkatakim', 'D2F447A01A', ['01', '0
 
 
 # --- klima ve kalorifer (6. dalga) ---
-# (klima part() satırları buraya)
+KLN = 'Kondenser ve klima borularının kendi numaraları bu araç için katalogda yok; şekil çizimden, konum temsili.'
+part('kondenser', 'Klima kondenseri ve kurutucu', 'klima', 'D2F667P01A', ['07', '10'],
+     'Çekirdek ≈ 600 × 360 × 16 mm (temsili)', 'T',
+     'Radyatörün önünde; kompresörden gelen sıcak gazı soğutup sıvılaştırır. Yanındaki şişe kurutucu (nem tutucu). '
+     'Giriş bloğunda basınç müşürü var. Katalogda yalnız takoz (7) ve etiket (10) satırları çıktı. ' + KLN, '', (0, 0, 0.15))
+part('klimaborulari', 'Klima boruları ve servis ventilleri', 'klima', '', [],
+     'Basma Ø11 · emme Ø16 · sıvı Ø9 (temsili)', 'T',
+     'Kompresör → kondenser (basma), kurutucu → genleşme valfi (sıvı hattı), evaporatör → kompresör (emme). '
+     'Kırmızı kapaklı ventil yüksek, mavi kapaklı alçak basınç dolum ağzı. ' + KLN, 'Katalogda sayfa yok', (0, 0.04, 0))
+part('genlesmevalfi', 'Genleşme valfi (ekspansiyon valfi)', 'klima', 'D2F667H01A', ['02', '05'],
+     '—', 'Y',
+     'Torpido duvarında, evaporatör girişinde. Sıvı soğutucunun basıncını düşürüp evaporatöre püskürtür; katalogda '
+     '"refrigerant pressure relief valve" adıyla geçiyor. Bağlama plakası (5) ile birlikte. Yeri temsili.', '', (0, 0, 0.08))
+part('isiticiunitesi', 'Isıtıcı / klima ünitesi (evaporatör gövdesi)', 'klima', 'D2F667H01A', ['01'],
+     '≈ 380 × 340 × 265 mm + fan gövdesi (temsili)', 'T',
+     'Kabinde, torpidonun arkasında. İçinde evaporatör ve kalorifer peteği var; klapeler havayı ön cama, havalandırma '
+     'ağızlarına ve ayaklara dağıtır. Numara klima tipine göre değişir (tek/çift bölge, ek ısıtıcı var/yok). '
+     'Klape motorları ve tahliye borusu D2F667C10A çiziminde.', f'{EPC}, çizimler D2F667H01A, D2F667C10A', (0, 0.15, -0.15))
+part('kabinfani', 'Kabin fanı (kalorifer motoru)', 'klima', 'D2F667B01A', ['01'],
+     'Çark Ø ≈ 190 mm (temsili)', 'Y',
+     'Fan gövdesinin altına takılır, havayı polen filtresinden geçirip üniteye üfler. OPR 11437 öncesi sürüm. '
+     'Çark "Çalıştır" ile döner.', '', (0, -0.15, 0))
+part('polenfiltresi', 'Polen filtresi (aktif karbonlu)', 'klima', 'D2F667C10A', ['05', '06'],
+     '—', 'Y',
+     'Kabine giren havayı süzer; yolcu tarafında, fan gövdesinin altındaki yuvaya kayar. Kapak (6) ile kapanır. '
+     'Yılda bir ya da 15 000 km\'de değişir.', '', (-0.15, -0.05, 0))
+part('kaloriferpetegi', 'Kalorifer peteği', 'klima', 'D2F667D16A', ['01', '02', '03', '05', '06'],
+     '≈ 240 × 180 × 24 mm (temsili)', 'T',
+     'Ünitenin içinde; motor suyu içinden geçerek kabin havasını ısıtır. Boruları torpido duvarından motor bölmesine çıkar. '
+     'Çizim ek ısıtıcılı sürüm (D16A); ek ısıtıcısız araçta D2F667D15A (aynı petek).', '', (0, -0.05, -0.25))
+part('kaloriferhortumlari', 'Kalorifer hortumları', 'klima', 'D2F667D16A', ['07', '08', '09', '10', '15', '20', '24'],
+     'İç çap ≈ 16 mm (temsili)', 'T',
+     'Su çıkış gövdesinden kalorifer peteğine giden ve dönen iki hortum. Otomatik şanzımanlı (BVA4) satırlar: 07, 08 (6466 CS), '
+     '10 (6466 CA), braket 20. Güzergâh hava kutusunun altından ve fren servosunun yanından temsili.', '', (0, 0.06, 0))
 # --- /klima ---
 
 
 # --- kaporta (6. dalga) ---
-# (kaporta part() satırları buraya)
+KAP = 'Gövde kesitleri 407 sedanın genel çizgilerinden (uzun ön çıkıntı, eğik ön cam, kuyruğa inen tavan) yorumlandı; ölçüler gerçek, ara şekil temsili. Varsayılan olarak yarı saydam: seçilince opak olur.'
+KSRC = 'Ölçüler: cararac.com (Peugeot 407 2004–2008 sedan teknik verileri: 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922 mm); kesit şekli genel görünüşten yorum'
+part('kaput', 'Kaput (açık)', 'kaporta', '', [], 'Menteşe torpido tarafında, ~48° açık', 'T',
+     'Kaput önü görünümünde motoru görmek için açık çizildi; iç takviye çerçevesi ve sol öndeki kaput çubuğu var. ' + KAP, KSRC, (0, 0.35, 0))
+part('onpanel', 'Ön tampon ve ızgara', 'kaporta', '', [], 'Ön çıkıntı 1029 mm', 'T',
+     'Büyük ağızlı ön ızgara ve alt spoiler. Amblem çizilmedi. ' + KAP, KSRC, (0, 0, 0.4))
+part('camurluklar', 'Çamurluklar, marşpiyeller ve davlumbazlar', 'kaporta', '', [], 'Kemer yarıçapı ≈ 375 mm', 'T',
+     'Ön ve arka çamurluklar, kapı altı marşpiyeller, tekerlek kemeri dudakları ve plastik iç davlumbazlar. ' + KAP, KSRC, (0, 0.05, 0))
+part('solkapilar', 'Sol kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,50 / −1,27 / −2,20 m (temsili)', 'T',
+     'Sürücü tarafı. Kapı kolları ve dikiz aynası dahil; cam ve çerçeveler "Camlar" ve "Tavan" parçalarında. ' + KAP, KSRC, (0.35, 0, 0), '2')
+part('sagkapilar', 'Sağ kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,50 / −1,27 / −2,20 m (temsili)', 'T',
+     'Yolcu tarafı. Kapı kolları ve dikiz aynası dahil. ' + KAP, KSRC, (-0.35, 0, 0), '2')
+part('tavan', 'Tavan ve direkler', 'kaporta', '', [], 'Tavan yüksekliği 1447 mm', 'T',
+     'Tavan, A–B–C direkleri, cam çerçeveleri ve ön cam altındaki ızgara. ' + KAP, KSRC, (0, 0.4, 0))
+part('camlar', 'Camlar', 'kaporta', '', [], 'Ön cam yaklaşık 60° eğik (temsili)', 'T',
+     'Ön cam, yan camlar ve arka cam; çok saydam çizildi. ' + KAP, KSRC, (0, 0.25, 0))
+part('bagaj', 'Bagaj kapağı ve arka tampon', 'kaporta', '', [], 'Arka çıkıntı 922 mm', 'T',
+     'Bagaj kapağı, arka tampon, difüzör ve plaka yeri. ' + KAP, KSRC, (0, 0.1, -0.4))
+part('farlar', 'Farlar ve stop lambaları', 'kaporta', '', [], '—', 'T',
+     '407\'ye özgü uzun, geriye kaçan ön farlar; sinyaller ve stoplar. Şekil temsili. ' + KAP, KSRC, (0, 0.05, 0.15))
+part('govdeiskeleti', 'Gövde iskeleti', 'kaporta', '', [], 'Torpido duvarı z ≈ −0,41 m (araç çerçevesi)', 'T',
+     'Torpido duvarı, cam altı sacı, amortisör kule tablaları (ön amortisör üst noktasında), egzoz tünelli kabin tabanı, ön ve arka tampon kirişleri. ' + KAP, KSRC, (0, -0.1, 0))
 # --- /kaporta ---
 
 
@@ -468,7 +522,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v4.0 · direksiyon, fren hidroliği ve arka takım eklendi (117 parça)',
+    'surum': 'v4.1 · direksiyon dönüşü, klima ve kalorifer, kaporta (135 parça)',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

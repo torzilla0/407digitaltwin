@@ -2,7 +2,7 @@
 
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
-Son güncelleme: 22 Aralık 2026 · Sürüm: **v4.0** (117 parça, 19 sistem)
+Son güncelleme: 22 Aralık 2026 · Sürüm: **v4.1** (135 parça, 21 sistem)
 Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
@@ -101,7 +101,15 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [x] Arka tekerlek çizgi halkaları kaldırıldı; yakıt dolum borusu arka sağ lastikten kaçacak şekilde çamurluğun üstünden geçirildi.
 - Bilinen: kremayer stroku 174/184 belirsiz; direksiyon dönüşü canlandırılmadı; ana merkez numarası ve ABS'nin yeri doğrulanmadı; arka fren boruları arka kaliperlere henüz bağlanmadı; aks şasisi çizilmedi.
 
-### 12. Yayın
+### 12. Altıncı dalga (v4.1, +18 parça)
+- [x] **Direksiyon dönüşü:** alt çubukta "Direksiyon" kaydırıcısı (çift dokunuş: düz). Kremayer, rotlar, porya, göbek, disk, kaliper, jant ve lastik pim ekseni etrafında döner; sol/sağ farklı açı (Ackermann'a yakın); durum satırında teker açısı. Ön fren hortumları dönüşe uyar. Hareketli parçalar `anim(th, S)` alır.
+- [x] **Arka fren boruları** arka kaliperlere esnek hortumla bağlandı.
+- [x] **Klima ve kalorifer** (8): kondenser + kurutucu, klima boruları ve servis ventilleri, genleşme valfi, ısıtıcı/klima ünitesi, kabin fanı (Çalıştır'da döner), polen filtresi, kalorifer peteği, kalorifer hortumları.
+- [x] **Kaporta** (10): açık kaput, ön tampon ve ızgara, çamurluklar, sol/sağ kapılar, tavan ve direkler, camlar, bagaj ve arka tampon, farlar ve stoplar, gövde iskeleti (torpido duvarı, kuleler, taban). Ölçüler: boy 4676, en 1811, yükseklik 1447, aks 2725, ön çıkıntı 1029, arka 922 mm (cararac.com). Yarı saydam; üstte **Kaporta** düğmesiyle gizlenebilir.
+- [x] Dokunarak seçmede yarı saydam kabuklar içteki parçaların önüne geçmiyor. Tablette üst düğmeler tek satır.
+- Bilinen: kaporta şekli temsili, kapılar açılmıyor, katalog numarası yok; klima boru güzergâhları doğrulanmadı.
+
+### 13. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.

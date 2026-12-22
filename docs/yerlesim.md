@@ -105,7 +105,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Vakum pompası | `vakumpompasi` | fren | T | +0.216 / +0.329 / -0.074 | +0.238 / +0.431 / -0.000 |
 | Servo vakum hortumu ve çek valf | `vakumhortumu` | fren | T | +0.219 / +0.427 / -0.356 | +0.391 / +0.475 / -0.037 |
 | ABS hidrolik bloğu ve beyni | `absblogu` | fren | T | +0.297 / +0.051 / -0.560 | +0.516 / +0.181 / -0.345 |
-| Fren boruları ve klipsleri | `frenborulari` | fren | T | -0.561 / -0.274 / -2.891 | +0.721 / +0.320 / -0.235 |
+| Fren boruları ve klipsleri | `frenborulari` | fren | T | -0.623 / -0.274 / -2.980 | +0.783 / +0.320 / -0.235 |
 | Arka lastikler (205/60 R16) | `arkalastik` | arkatakim | Y | -0.780 / -0.421 / -3.212 | +0.940 / +0.233 / -2.558 |
 | Arka jantlar (6,5J16) | `arkajant` | arkatakim | Y | -0.761 / -0.315 / -3.106 | +0.921 / +0.127 / -2.664 |
 | Arka göbek rulmanları ve ABS çarkı | `arkagobek` | arkatakim | Y | -0.731 / -0.160 / -2.951 | +0.891 / -0.028 / -2.819 |
@@ -118,6 +118,24 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Arka helezon yaylar | `arkayay` | arkatakim | T | -0.397 / -0.211 / -2.957 | +0.557 / +0.062 / -2.813 |
 | Arka amortisörler | `arkaamortisor` | arkatakim | T | -0.576 / -0.219 / -3.120 | +0.736 / +0.252 / -3.031 |
 | El freni kolu ve telleri | `elfreni` | arkatakim | T | -0.606 / -0.273 / -3.022 | +0.766 / +0.092 / -1.104 |
+| Klima kondenseri ve kurutucu | `kondenser` | klima | T | -0.414 / -0.236 / +0.560 | +0.345 / +0.196 / +0.641 |
+| Klima boruları ve servis ventilleri | `klimaborulari` | klima | T | -0.432 / -0.290 / -0.538 | +0.275 / +0.247 / +0.622 |
+| Genleşme valfi (ekspansiyon valfi) | `genlesmevalfi` | klima | Y | -0.135 / +0.170 / -0.614 | -0.065 / +0.270 / -0.504 |
+| Isıtıcı / klima ünitesi (evaporatör gövdesi) | `isiticiunitesi` | klima | T | -0.460 / -0.052 / -0.925 | +0.285 / +0.481 / -0.504 |
+| Kabin fanı (kalorifer motoru) | `kabinfani` | klima | Y | -0.434 / +0.140 / -0.884 | -0.166 / +0.297 / -0.616 |
+| Polen filtresi (aktif karbonlu) | `polenfiltresi` | klima | Y | -0.433 / +0.172 / -0.860 | -0.165 / +0.212 / -0.640 |
+| Kalorifer peteği | `kaloriferpetegi` | klima | T | -0.071 / +0.140 / -0.792 | +0.200 / +0.340 / -0.563 |
+| Kalorifer hortumları | `kaloriferhortumlari` | klima | T | +0.018 / +0.193 / -0.561 | +0.371 / +0.282 / -0.008 |
+| Kaput (açık) | `kaput` | kaporta | T | -0.775 / +0.418 / -0.625 | +0.935 / +1.382 / +0.501 |
+| Ön tampon ve ızgara | `onpanel` | kaporta | T | -0.757 / -0.225 / +0.709 | +0.917 / +0.341 / +0.904 |
+| Çamurluklar, marşpiyeller ve davlumbazlar | `camurluklar` | kaporta | T | -0.832 / -0.261 / -3.551 | +0.992 / +0.625 / +0.709 |
+| Sol kapılar (ön ve arka) | `solkapilar` | kaporta | T | +0.889 / -0.260 / -2.363 | +1.089 / +0.647 / -0.651 |
+| Sağ kapılar (ön ve arka) | `sagkapilar` | kaporta | T | -0.929 / -0.260 / -2.363 | -0.729 / +0.647 / -0.651 |
+| Tavan ve direkler | `tavan` | kaporta | T | -0.791 / +0.533 / -3.071 | +0.951 / +1.030 / -0.591 |
+| Camlar | `camlar` | kaporta | T | -0.775 / +0.571 / -3.071 | +0.935 / +0.985 / -0.651 |
+| Bagaj kapağı ve arka tampon | `bagaj` | kaporta | T | -0.813 / -0.144 / -3.842 | +0.973 / +0.643 / -3.071 |
+| Farlar ve stop lambaları | `farlar` | kaporta | T | -0.816 / +0.127 / -3.760 | +0.976 / +0.603 / +0.670 |
+| Gövde iskeleti | `govdeiskeleti` | kaporta | T | -0.700 / -0.165 / -3.710 | +0.860 / +0.554 / +0.795 |
 | Silindir kapağı cıvataları (10) | `kafacivata` | civata | D | -0.198 / +0.192 / -0.087 | +0.198 / +0.327 / +0.087 |
 | Ana yatak cıvataları (10) | `kepcivata` | civata | D | -0.198 / -0.051 / -0.057 | +0.198 / +0.039 / +0.057 |
 | Biyel cıvataları (8) | `biyelcivata` | civata | D | -0.149 / -0.081 / -0.061 | +0.149 / +0.068 / +0.061 |

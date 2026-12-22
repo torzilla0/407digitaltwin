@@ -1,0 +1,224 @@
+{
+ "info": {
+  "Code": "D2F667T01A",
+  "Name": "WATER REHEATER",
+  "Date": "10.10.2011",
+  "Application": "AUTOMATIC ADDITIONAL HEATING"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/47/00017747.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6462 R2",
+   "qty": "01",
+   "name": "WATER REHEATER, SEE A + C",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6462 R8",
+   "qty": "01",
+   "name": "REHEATER CONTROL-UNIT PUMP",
+   "applicable": "Until OPR 11556",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "6462 X7",
+   "qty": "01",
+   "name": "REHEATER CONTROL-UNIT PUMP",
+   "applicable": "Since OPR 11557",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6462 S3",
+   "qty": "01",
+   "name": "HEATER HARNESS",
+   "applicable": "Until OPR 11556",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6462 Y6",
+   "qty": "01",
+   "name": "HEATER HARNESS",
+   "applicable": "Since OPR 11557 Until OPR 12045",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "6462 AH",
+   "qty": "01",
+   "name": "HEATER HARNESS",
+   "applicable": "Since OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6462 S6",
+   "qty": "01",
+   "name": "HEATER SUPPORT KIT, Replaced by 6462 AF",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6462 S8",
+   "qty": "01",
+   "name": "EXHAUST END PIECE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "6462 S9",
+   "qty": "01",
+   "name": "HEATER COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6462 Z3",
+   "qty": "01",
+   "name": "HEATER BODY, Replaced by 6462 AF",
+   "applicable": "Until OPR 12045",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "6462 AG",
+   "qty": "01",
+   "name": "HEATER BODY",
+   "applicable": "Since OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "6462 S5",
+   "qty": "01",
+   "name": "SET HEATER CONNECTIONS, Replaced by 6462 Z6",
+   "applicable": "Until OPR 11528",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "6462 Z6",
+   "qty": "01",
+   "name": "SET HEATER CONNECTIONS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6462 T3",
+   "qty": "01",
+   "name": "HEAT EXCHANGER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "6462 T4",
+   "qty": "01",
+   "name": "BURNER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "6462 T5",
+   "qty": "01",
+   "name": "VENTILATOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "6462 H5",
+   "qty": "01",
+   "name": "RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6462 T1",
+   "qty": "01",
+   "name": "HEATER TEMPERATURE SENSOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "6462 T2",
+   "qty": "01",
+   "name": "SET HEATER COVERS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "17",
+   "pn": "6462 T0",
+   "qty": "01",
+   "name": "FIXING SET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6462 S2",
+   "qty": "01",
+   "name": "AIR INTAKE SILENCER",
+   "applicable": "Until OPR 12045",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6462 AJ",
+   "qty": "01",
+   "name": "AIR INTAKE SILENCER",
+   "applicable": "Since OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "6462 S0",
+   "qty": "01",
+   "name": "EXHAUST TUBE",
+   "applicable": "Until OPR 12045",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "6462 AN",
+   "qty": "01",
+   "name": "EXHAUST TUBE",
+   "applicable": "Since OPR 12046",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6922 54",
+   "qty": "01",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 6X100-20",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6939 97",
+   "qty": "03",
+   "name": "NUT WITH WASHER, DIAM 6X100-7-18",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "heating equipment",
+ "title": "WATER REHEATER",
+ "refdoc": "D2F667T01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImhlYXRpbmcgZXF1aXBtZW50IiwiODAiOiJXQVRFUiBSRUhFQVRFUiJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzNDl8fHJlZmRvY3M9PUQyRjY2N1QwMUF8fHJlZmRvYz09RDJGNjY3VDAxQXx8c3ViR3JwTmFtZT09V0FURVIgUkVIRUFURVJ8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/home/claude/wt_B/data/catcar/heating_equipment/D2F667T01A_00017747.jpg"
+}

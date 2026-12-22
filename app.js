@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { BUILD, slider, C } from './builders.js';
+import { BUILD, slider, C, steerInfo } from './builders.js';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -81,11 +81,11 @@ for (const p of DATA.parcalar) {
 const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
 
 // ---- durum ----
-const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false };
+const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: true };
 
 function applyLook() {
   for (const { p, mats, obj } of entries) {
-    obj.visible = !p.gizli || S.sel === p;
+    obj.visible = (!p.gizli || S.sel === p) && (p.sistem !== 'kaporta' || S.body || S.sel === p || S.focus === 'kaporta');
     let ghost = false;
     if (S.xray) ghost = S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false);
     const isSel = S.sel === p;
@@ -102,13 +102,14 @@ function applyLook() {
 }
 function pose() {
   for (const e of entries) {
-    e.obj.userData.anim?.(S.th);
-    e.obj.traverse(o => { if (o !== e.obj && o.userData.anim) o.userData.anim(S.th); });
+    e.obj.userData.anim?.(S.th, S);
+    e.obj.traverse(o => { if (o !== e.obj && o.userData.anim) o.userData.anim(S.th, S); });
     e.obj.position.copy(e.base).addScaledVector(e.off, S.exp);
   }
   const deg = ((S.th * 180 / Math.PI) % 720 + 720) % 720;
   const phase = ['Güç', 'Egzoz', 'Emme', 'Sıkıştırma'][Math.floor(deg / 180)];
-  $('stat').textContent = `Krank ${Math.round(deg % 360)}° · 1. silindir: ${phase}`;
+  const st = steerInfo(S), wa = Math.round((st.sol + st.sag) / 2 * 180 / Math.PI);
+  $('stat').textContent = `Krank ${Math.round(deg % 360)}° · 1. silindir: ${phase}` + (wa ? ` · Teker ${Math.abs(wa)}° ${wa > 0 ? 'sola' : 'sağa'}` : '');
 }
 
 // ---- çipler ----
@@ -199,7 +200,8 @@ function pick(x, y) {
   ray.setFromCamera(new THREE.Vector2((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1), camera);
   const hits = ray.intersectObjects(pickables, false);
   const hits2 = hits.filter(h => h.object.parent && isShown(h.object));
-  const hit = hits2.find(h => !isGhost(h.object.userData.part)) || hits2[0];
+  const shell = h => h.object.material?.userData?.shell > 0 && S.sel !== h.object.userData.part;   // yarı saydam kabuk (kaporta, kapaklar) içteki parçanın önüne geçmesin
+  const hit = hits2.find(h => !isGhost(h.object.userData.part) && !shell(h)) || hits2.find(h => !isGhost(h.object.userData.part)) || hits2[0];
   if (hit) showInfo(hit.object.userData.part); else closeInfo();
 }
 
@@ -217,20 +219,24 @@ $('bFront').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());
 
 // ---- düğmeler ----
 $('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('on', S.xray); if (S.sel) showInfo(S.sel); else applyLook(); save(); };
+$('bBody').onclick = e => { S.body = !S.body; e.currentTarget.classList.toggle('on', S.body); applyLook(); save(); };
 $('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList.toggle('on', S.sysColor); applyLook(); save(); };
 $('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
 $('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); save(); });
+// direksiyon: −1…1 (artı = sola); ortaya yakınsa sıfıra oturt, çift dokunuşta düzle
+$('rSteer').addEventListener('input', e => { let v = -e.target.value; if (Math.abs(v) < 0.04) v = 0; S.steer = v; pose(); save(); });
+$('rSteer').addEventListener('dblclick', e => { e.target.value = 0; S.steer = 0; pose(); save(); });
 
 // ---- yeniden yüklemede durumu koru ----
 function save() {
-  window.claude?.hot?.snapshot?.(() => ({ sel: S.sel?.id ?? null, focus: S.focus, xray: S.xray, sysColor: S.sysColor, exp: S.exp, th: S.th,
+  window.claude?.hot?.snapshot?.(() => ({ sel: S.sel?.id ?? null, focus: S.focus, xray: S.xray, sysColor: S.sysColor, exp: S.exp, th: S.th, steer: S.steer, body: S.body,
     cam: camera.position.toArray(), tgt: controls.target.toArray() }));
 }
 function start(d = {}) {
   if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
-  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35 });
-  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp;
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? true });
+  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer; $('bBody').classList.toggle('on', S.body);
   renderChips(); pose(); applyLook();
   if (d.sel && byId[d.sel]) showInfo(byId[d.sel]);
   save();

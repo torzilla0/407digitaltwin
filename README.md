@@ -13,7 +13,7 @@ dokunursun: o parça öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orij
 
 Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md)
 
-## Neler var (v4.0 · 117 parça)
+## Neler var (v4.1 · 135 parça)
 
 | Sistem | Parçalar |
 |---|---|
@@ -34,9 +34,11 @@ Ne yapıldı, sırada ne var: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPI
 | Direksiyon | elektro-hidrolik direksiyon kutusu, rot kolları, elektrikli pompa (GEP), borular, ara mil |
 | Fren hidroliği | servo, ana merkez, hidrolik deposu, vakum pompası, ABS bloğu, fren boruları |
 | Arka takım | jant ve lastik, göbek, porya, disk, el frenli kaliper, kollar, travers, viraj demiri, yay, amortisör, el freni |
+| Klima ve kalorifer | kondenser, klima boruları, genleşme valfi, ısıtıcı ünitesi, kabin fanı, polen filtresi, kalorifer peteği ve hortumları |
+| Kaporta | açık kaput, tamponlar, çamurluklar, kapılar, tavan, camlar, farlar, gövde iskeleti (yarı saydam, gizlenebilir) |
 | Cıvatalar | silindir kapağı, ana yatak ve biyel cıvataları |
 
-Düğmeler: **X-ray** (odak dışını saydamlaştır), **Patlat** (sök), **Çalıştır** (pistonlar, biyeller,
+Düğmeler: **Direksiyon** (tekerlekleri çevir), **Kaporta** (göster/gizle), **X-ray** (odak dışını saydamlaştır), **Patlat** (sök), **Çalıştır** (pistonlar, biyeller,
 supaplar ve kamlar 30 dev/dk'da döner), **Parçalar** (ad ya da PSA no ile ara), **Renkler** (sisteme göre boya).
 
 ## Yerelde çalıştırma
