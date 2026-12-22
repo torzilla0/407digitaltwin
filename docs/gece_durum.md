@@ -8,3 +8,4 @@ Henüz başlamadı. (Görev her dalganın başında ve sonunda bu dosyayı günc
 | D1 | bekliyor |
 | D2 | bekliyor |
 | D3 | bekliyor |
+| D4 | bekliyor |

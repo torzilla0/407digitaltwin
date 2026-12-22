@@ -19,7 +19,8 @@ teknik kurallar [AI_DEVIR.md](../AI_DEVIR.md)'de.
    **repoya konmaz** (yalnız çalışma klasöründe ölçü almak için).
 5. Parça numarası uydurulmaz; emin olunmayan konum/şekil "T" (Temsili).
 6. Arayüz ve tüm metinler Türkçe.
-7. Faz F (kullanıcı fotoğrafları) bu gece **yapılmaz**; fotoğraf yok.
+7. Faz F: yalnız mevcut fotoğraf (`docs/arac_foto/motor_bolmesi_on_ust.jpg`, kullanıcının aracı, repoda saklanmasına izin var)
+   kullanılır; gözlemler `docs/foto_gozlemleri.md`'de. Web'den bulunan referans fotoğraflar repoya konmaz.
 
 ## Kurulum (görevin başında)
 1. Repoyu ekle ve klonla: `torzilla0/407digitaltwin`, push yetkisiyle. Çalışma klasörü `~/407digitaltwin`.
@@ -94,9 +95,23 @@ teknik kurallar [AI_DEVIR.md](../AI_DEVIR.md)'de.
   - Performans 2. adım: InstancedMesh, LOD, hareketli parçaların sabit alt parçaları. Hedef < 400 çizim çağrısı.
 - Birleştir → kapı (artık `check.py` ile) → commit "Gece D2" → push.
 
-### Dalga 3 · Portfolyo (Faz 6), en son
+### Dalga 3 · 3 ajan paralel (öğretici özellikler + fotoğraf doğrulaması)
+- **A · Faz F fotoğrafla doğrulama** — `docs/foto_gozlemleri.md` tablosunu uygula: kamera eşleştirme (fotoğrafla aynı
+  bakış), yarı saydam üst üste karşılaştırma görselleri `docs/arac_foto/karsilastirma_*.jpg`, konum düzeltmeleri,
+  `arac` notları ve güven yükseltmeleri, yeni parçalar (cam suyu deposu, radyatör üst örtüsü). Kaporta kaput
+  açıklığı ve cam altı da karşılaştırılır. Yalnız ilgili `builders/*.js` ve make_parts notları.
+- **B · Faz 2.6 Sistem akış haritası** — ayrı modül (`harita.js` + `harita.json`), büyük yakınlaştırılabilir SVG,
+  "Harita" düğmesi; 3D ile iki yönlü bağlantı. `app.js`/`index.html`'e yalnız küçük bağlama kancaları
+  (ayrı, işaretli blok).
+- **C · Faz 2.7 Belirti rehberi + 2.8 Bakım modu** — ayrı modül (`rehber.js` + `rehber.json`), "Rehber" düğmesi
+  (Belirtiler / Bakım sekmeleri). Kaynakları web'den doğrula ve yaz. `app.js`/`index.html`'e yalnız küçük
+  kancalar (ayrı, işaretli blok, B'ninkiyle çakışmayan).
+- Birleştir (`app.js`/`index.html` kancalarını elle birleştir) → kapı → commit "Gece D3" → push.
+
+### Dalga 4 · Portfolyo (Faz 6), en son
 - **A · Video**
-  - Sahne senaryosu: kaput önü açılış → X-ray odak → patlatma → Çalıştır → akış → kaporta açılıp kapanma → kapanış.
+  - Sahne senaryosu: kaput önü açılış (gerçek fotoğrafla geçiş) → X-ray odak → patlatma → Çalıştır → akış →
+    sistem haritası → belirti rehberi örneği (turbo basmıyor) → kaporta açılıp kapanma → kapanış.
   - Sayfa saatini adım adım ilerleterek kare kare çekim, 60 fps; ffmpeg ile 30–45 sn sessiz MP4 + 8–10 sn GIF.
   - `docs/video_senaryo.md`: zaman kodlu Türkçe seslendirme metni, sahne süreleri okuma süresine (~2,5 kelime/sn) göre.
   - Video ve GIF `docs/medya/`'ya; büyükse yalnız GIF repoya, MP4 rapordaki yere.
@@ -106,7 +121,7 @@ teknik kurallar [AI_DEVIR.md](../AI_DEVIR.md)'de.
 - **C · README vitrini**
   - En üstte GIF; 4–6 ekran görüntüsü; özellik listesi; canlı link; "nasıl yapıldı" özeti.
   - YAPILANLAR, AI_DEVIR ve ROADMAP güncellenir (biten fazlar ✔).
-- Kapı → commit "Gece D3" → push.
+- Kapı → commit "Gece D4" → push.
 
 ## Bitiş
 - `docs/gece_raporu.md` yazılır, push'lanır:

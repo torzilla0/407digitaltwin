@@ -18,7 +18,8 @@ Hazırlanma: 23 Aralık 2026 · Başlangıç sürümü: **v4.1** (135 parça, 21
 | Açılan parçalar (K2) | **Kapılar ve bagaj açılsın** | Faz 1.5 |
 | Video (K3) | **Sessiz görüntü + video senaryosu**; seslendirmeyi kullanıcı yapacak | Faz 6.1 senaryo metni üretir |
 | Teknik yazı (K4, K5) | **Türkçe**, **Medium**'da; LinkedIn'e kısa gönderi + link | Faz 6.3 |
-| Fotoğraflar repoya (K6) | **Girmesin** | Yalnız kırpılmış karşılaştırma görselleri, kişisel bilgi yok |
+| Fotoğraflar repoya (K6) | Genel kural **girmesin**; ama kullanıcı **motor bölmesi fotoğrafının** repoda saklanmasına izin verdi | `docs/arac_foto/` (EXIF temizlendi) |
+| Ek öğretici özellikler | **Sistem akış haritası** (büyük diyagram), **belirti → olası parça rehberi**, **bakım modu** | Faz 2.6–2.8 |
 | Direksiyon simidinin dönmesi | **Gerekli değil** | Faz 3.1'de simit sabit; düşük öncelik |
 | Elektrik | **Veri bulunursa devre şemasıyla, bulunamazsa temsili demet** | Faz 4'te önce veri araştırması |
 
@@ -104,6 +105,28 @@ Amaç: "Arabamı öğrenmek" hedefi için en çok işe yarayan görüntüleyici 
 - **2.4 Çizimde çağrı numarası işaretleme (C2)** — çizimdeki rakamları OCR ile bulup panelde parçanın yerini daire
   içine alma. *Kabul:* ilk dalga parçalarının %80'inde doğru yer.
 - **2.5 Ölçüm aracı (C5)** — iki noktaya dokun, mesafe mm.
+- **2.6 Sistem akış haritası (büyük öğretici diyagram)** — motorun nasıl çalıştığını tek bir büyük haritada anlatan,
+  ayrı bir "Harita" görünümü:
+  - Kutular: yakıt deposu → besleme pompası → filtre → YB pompası → rail → enjektör → silindir; hava filtresi →
+    debimetre → turbo kompresörü → intercooler → dozaj kelebeği → emme → silindir; silindir → egzoz manifoldu →
+    EGR (geri emmeye) / turbo türbini → katalizör → FAP → susturucu; yanma → piston → biyel → krank → volan/tork
+    konvertörü → şanzıman → diferansiyel → akslar → tekerlek.
+  - Krank → triger kayışı → eksantrikler → supaplar; krank → aksesuar kayışı → alternatör/klima kompresörü;
+    eksantrik → vakum pompası → fren servosu ve turbo aktüatörü.
+  - Yağ ve su devreleri, motor beyninin sensörleri ve aktüatörleri (kesikli sinyal çizgileri).
+  - Okların türü/rengi akış cinsine göre (yakıt, hava, egzoz, güç, yağ, su, elektrik sinyali, vakum).
+  - Bir kutuya dokununca 3D'de o parça odaklanır; 3D'de bir parçaya dokununca haritada yeri yanar.
+  - Yakınlaştırılıp kaydırılabilen büyük SVG; tablette rahat okunur; Türkçe kısa açıklamalar.
+  - *Kabul:* en az 60 kutu, 8 akış türü, iki yönlü 3D bağlantısı; "Çalıştır"da akış okları hareket eder.
+- **2.7 Belirti → olası parça rehberi (OBD'siz)** — "Turbo basmıyor / güç düşük", "İlk çalıştırmada zor çalışıyor",
+  "Siyah duman", "Beyaz duman", "Rölantide titreme", "Hararet", "Yağ eksiltiyor", "Fren pedalı sert", "Direksiyon ağır",
+  "Klima soğutmuyor", "FAP uyarısı", "Vites geçişleri sert" vb. Her belirti için olası parçalar (3D'de sırayla
+  parlar), neden olabileceği, basitten zora kontrol sırası, ilgili parça numaraları. Kaynaklar belirtilir; "tavsiye
+  değil, bilgi" notu. *Kabul:* en az 12 belirti, her biri 3–6 parçaya bağlı.
+- **2.8 Bakım modu** — periyodik bakım parçaları vurgulanır: motor yağı ve filtresi, hava filtresi, yakıt filtresi,
+  polen filtresi, triger seti + su pompası, aksesuar kayışı, fren balataları/diskleri, fren hidroliği, şanzıman yağı,
+  antifriz, kızdırma bujileri. Her birinde katalog numarası, tipik değişim aralığı (kaynaklı, "üretici kitapçığına
+  bakın" notuyla) ve parçanın yeri.
 
 ## Faz 3 · Kabin mekaniği
 
@@ -176,7 +199,10 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   satırlık kısa gönderi metni (`docs/linkedin.md`) ve Medium linki için yer tutucu.
 - *Kabul:* video ve GIF hazır, README güncel, yazı taslağı onayına sunulmuş.
 
-## Faz F · Fotoğraflarla doğrulama (fotoğraflar gelince araya girer)
+## Faz F · Fotoğraflarla doğrulama
+
+**İlk fotoğraf geldi (23 Ara):** motor bölmesi, önden üstten → [docs/foto_gozlemleri.md](docs/foto_gozlemleri.md). Gece bununla
+kamera eşleştirmeli doğrulama yapılır (cam suyu deposu ve radyatör üst örtüsü yeni parça). Diğer fotoğraflar geldikçe aynı işlem.
 
 **Çekilecek fotoğraflar (gündüz, mümkünse kaput açık):**
 1. Motor bölmesi: tam üstten, sol yandan (akü/şanzıman), sağ yandan (triger), torpido tarafından.
@@ -209,7 +235,7 @@ bildirim yok. Ayrıntılı talimat: [docs/GECE_CALISMASI.md](docs/GECE_CALISMASI
 ## Kararlar (kapandı)
 
 K1 ilk kasa (2004–2008) · K2 kapılar ve bagaj açılsın · K3 sessiz video + seslendirme senaryosu · K4/K5 Türkçe,
-Medium + kısa LinkedIn gönderisi · K6 fotoğraflar repoya girmesin · direksiyon simidinin dönmesi gerekli değil.
+Medium + kısa LinkedIn gönderisi · K6 fotoğraflar repoya girmesin (istisna: kullanıcının izin verdiği motor bölmesi fotoğrafı) · direksiyon simidinin dönmesi gerekli değil.
 
 ## Riskler
 
