@@ -1,0 +1,63 @@
+{
+ "info": {
+  "Code": "D2F886A80A",
+  "Name": "BOOT FUSE BOX",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/48/00091048.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6580 S9",
+   "qty": "01",
+   "name": "BOOT DISTRIBUTION BOX, Replaced by 6580 XF",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6580 S0",
+   "qty": "01",
+   "name": "MULTI-FUNCTION SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6580 R7",
+   "qty": "01",
+   "name": "SERVITUDE HOUSING COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6504 54",
+   "qty": "01",
+   "name": "FUSE, 40 A, Replaced by 6500 GJ",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "6500 P0",
+   "qty": "03",
+   "name": "MINI FUSE, 15A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 C9",
+   "qty": "03",
+   "name": "NUT WITH BASE, 6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "units / connector boards / kits",
+ "title": "BOOT FUSE BOX",
+ "refdoc": "D2F886A80A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InVuaXRzIFwvIGNvbm5lY3RvciBib2FyZHMgXC8ga2l0cyIsIjgwIjoiQk9PVCBGVVNFIEJPWCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDA5NDJ8fHJlZmRvY3M9PUQyRjg4NkE4MEF8fHJlZmRvYz09RDJGODg2QTgwQXx8c3ViR3JwTmFtZT09Qk9PVCBGVVNFIEJPWHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/root/wt_B/data/catcar/units_connector_boards_kits/D2F886A80A_00091048.jpg"
+}

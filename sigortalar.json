@@ -1,0 +1,105 @@
+{
+ "_aciklama": "Peugeot 407 (2004–2006, 'Type 1', BSI EVOLUTION öncesi) sigorta haritası ve parça–sigorta eşlemesi. Elle düzenlenir; elektrik.js okur. Ayrıntı ve kaynak değerlendirmesi: docs/elektrik_kaynaklar.md. guven: y = kaynaklar uyumlu, o = kaynaklar arasında fark var, d = tek kaynak ya da yorum.",
+ "kaynaklar": {
+  "ag": { "ad": "autogenius.info — Peugeot 407 (2005) sigorta şeması", "url": "https://www.autogenius.info/peugeot-407-2005-fuse-box-diagram/", "not": "Üçüncü taraf site; el kitabı tablolarıyla aynı yapı, kaynak belirtmiyor." },
+  "fb": { "ad": "fuse-box.info — Peugeot 407 (2004–2010) sigortalar", "url": "https://fuse-box.info/?p=8029", "not": "Üçüncü taraf; yıllara göre (2004, 2005, 2007–2008, 2009–2010) ayrı tablolar." },
+  "fr": { "ad": "fuseandrelay.com — Peugeot 407 (Type 1, 2007 öncesi)", "url": "https://fuseandrelay.com/peugeot/407.html", "not": "Üçüncü taraf; kutu yerlerini de veriyor (motor: akünün yanında; kabin: sürücü tarafı, alt panel)." },
+  "kat": { "ad": "PSA parça kataloğu (catcar.info)", "url": "https://www.catcar.info/peugeot/", "not": "Kutuların ve sigorta takımının numaraları: D2F665H01A (BSM), D2F665G01A (BSI), D2F886A80A (bagaj), D2F665H70A (röleler)." }
+ },
+ "renk": { "5": "#c8a165", "10": "#d63b3b", "15": "#3a7bd5", "20": "#f2d23c", "25": "#e6e6e6", "30": "#3faa55", "40": "#f08c2a" },
+ "kutular": {
+  "bsm": {
+   "ad": "Motor bölmesi sigorta kutusu (BSM)",
+   "yer": "Motor bölmesinde sol önde, akünün yanında (koruma kapağının altında). 10–14 maxi sigortadır; değişimi servise bırakılması önerilir.",
+   "dal": ["aku_arti", "mars", "beyin", "tcu", "on1", "gecis1"],
+   "sigortalar": [
+    { "no": "1", "a": 20, "gorev": "Motor beyni (enjeksiyon kontrol ünitesi)", "parca": ["beyin"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "2", "a": 15, "gorev": "Korna", "parca": ["ondemet"], "guven": "o", "k": ["fb", "fr", "ag"], "not": "fuse-box.info ve fuseandrelay 15 A, autogenius 10 A diyor." },
+    { "no": "3", "a": 10, "gorev": "Ön (ve arka) cam yıkama pompası", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "4", "a": 20, "gorev": "Far yıkama pompası (varsa)", "parca": ["farlar"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "5", "a": 15, "gorev": "Yakıt pompası (depo içi besleme)", "parca": ["depo"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "6", "a": 10, "gorev": "Otomatik şanzıman beyni", "parca": ["sanzimanbeyni"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "7", "a": 10, "gorev": "Elektro-hidrolik direksiyon pompası (GEP), su seviye sensörü", "parca": ["gep", "genlesme"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "8", "a": 20, "gorev": "Marş motoru bobini (marş rölesi kumandası)", "parca": ["mars"], "guven": "o", "k": ["fb", "fr", "ag"], "not": "2004 tablosunda ve autogenius'ta 15 A, 2005 tablosunda ve fuseandrelay'de 20 A." },
+    { "no": "9", "a": 10, "gorev": "Xenon far beslemesi, stop müşürü, far yükseklik ayar motorları", "parca": ["farlar", "pedalbraketi"], "guven": "o", "k": ["fb", "fr", "ag"], "not": "Stop müşürü 2005 tablosunda ve fuseandrelay'de var, 2004 tablosunda ve autogenius'ta yok. Bu araçta halojen far var (katalog: HALOGEN BULB demeti); xenon kısmı boşta kalır." },
+    { "no": "10", "a": 30, "maxi": true, "gorev": "Motor aktüatörleri: elektrovalfler (EGR, turbo), sensörler, ısıtıcılar", "parca": ["beyin", "egrvakum"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "11", "a": 40, "maxi": true, "gorev": "Kalorifer/klima fanı (ya da boş)", "parca": ["kabinfani"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "12", "a": 30, "maxi": true, "gorev": "Ön silecek motoru", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "13", "a": 40, "maxi": true, "gorev": "BSI beslemesi (kontak sonrası)", "parca": ["bsi"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "14", "a": 30, "maxi": true, "gorev": "Hava pompası (benzinli) / turbo basınç elektrovalfi", "guven": "o", "k": ["ag", "fb", "fr"], "not": "autogenius ve fuse-box.info: hava pompası (benzinli motorlarda); fuseandrelay: aşırı doldurma basıncı elektrovalfi. Dizelde hangisi olduğu doğrulanmadı." }
+   ],
+   "roleler": [
+    { "ad": "Röle kutusu (04, 6547 SB) ve maxi sigorta bloğu (05, 6500 Z1)", "not": "Katalog satırı; içindeki rölelerin görevleri katalogda yazmıyor.", "k": ["kat"] },
+    { "ad": "Anahtarlama ve koruma ünitesi, dizel (06, 6500 EJ)", "not": "Katalog satırı (yalnız dizel).", "k": ["kat"] },
+    { "ad": "Elektrik röleleri: 25 A siyah (6555 HJ), 35 A yeşil × 3 (6547 TX, dizel)", "not": "D2F665H70A; hangi devreye ait oldukları katalogda yok (fan, kızdırma olabilir — doğrulanmadı).", "k": ["kat"] }
+   ]
+  },
+  "bsi": {
+   "ad": "BSI (kabin sigorta kutusu)",
+   "yer": "Sol direksiyonda sürücü tarafında, gösterge panelinin alt kısmında (kapağı açıp kutuyu aşağı çekerek). G36–G40 ayrı bir tutucudadır.",
+   "dal": ["gecis1", "gecis2", "gosterge", "kolon", "pedal", "vites", "arka1"],
+   "sigortalar": [
+    { "no": "F1", "a": 15, "gorev": "Teşhis (OBD) soketi, direksiyon kilidi, bagaj sigorta kutusu", "parca": ["direksiyonkolonu", "bagajsigorta"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F4", "a": 20, "gorev": "Direksiyon altı kumandalar, radyo, alarm, navigasyon/telematik, şanzıman, römork kutusu", "parca": ["viteskonsolu", "direksiyonkolonu"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F5", "a": 15, "gorev": "Alarm sireni, lastik basınç ünitesi", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F6", "a": 10, "gorev": "Şanzıman (vites konsolu), fren lambası müşürü, aynalar, okuma lambaları, teşhis, sensörler", "parca": ["viteskonsolu", "pedalbraketi"], "guven": "o", "k": ["ag", "fb", "fr"], "not": "Fren lambası müşürü yalnız autogenius'ta; diğerleri 'debriyaj müşürü' diyor (otomatikte yok)." },
+    { "no": "F7", "a": 15, "gorev": "Ek (aksesuar) alarm", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F9", "a": 30, "gorev": "Arka cam motorları", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F10", "a": 20, "gorev": "Ön 12 V priz ve çakmak, torpido gözü lambası, telematik", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F11", "a": 15, "gorev": "Çocuk kilidi, arka kapı süper kilidi", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F12", "a": 30, "gorev": "Ön cam motorları, açılır tavan", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F14", "a": 10, "gorev": "Motor, bagaj ve römork sigorta kutuları (kumanda), silecek rölesi", "parca": ["bsm", "bagajsigorta"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F15", "a": 15, "gorev": "Gösterge kümesi, klima paneli, yağmur/ışık sensörü, koltuklar, hava yastığı beyni", "parca": ["gostergekumesi"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F16", "a": 30, "gorev": "Merkezi kilit", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F20–F22", "a": null, "gorev": "Boş (10 / 15 / 20 A yuva)", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "Şönt", "a": null, "gorev": "PARC şöntü: araç uzun süre dururken (park/nakliye) bazı tüketicileri kesen yeşil köprü", "guven": "o", "k": ["ag", "fr", "kat"], "not": "Katalogda 'SHUNT, LARG 18, GREEN' (6504 81). Adı sitelerde S1 ya da F23." },
+    { "no": "G36", "a": 30, "gorev": "Hi-Fi amfi (sağ koltuk)", "guven": "o", "k": ["ag", "fb", "fr"] },
+    { "no": "G37", "a": 15, "gorev": "Şanzıman beslemesi", "parca": ["sanzimanbeyni"], "guven": "d", "k": ["fb", "fr", "ag"], "not": "fuseandrelay ve autogenius: 6 ileri otomatik (AM6) içindir; 4HP20'de kullanılıp kullanılmadığı doğrulanmadı." },
+    { "no": "G38", "a": 30, "gorev": "Isıtmalı koltuklar", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "G39", "a": 30, "gorev": "Koltuk hafıza ünitesi / sağ elektrikli koltuk", "guven": "o", "k": ["ag", "fb", "fr"] },
+    { "no": "G40", "a": 30, "gorev": "Sol (sürücü) elektrikli koltuk", "guven": "y", "k": ["ag", "fb", "fr"] }
+   ],
+   "roleler": [
+    { "ad": "BSI kontrol kutusu (01): OPR 10233'e kadar Siemens 6580 FW, 10738–10919 JCAE 6580 EA/FV", "not": "Bu aracın aralığı (OPR 10311–10555) için satır yok. BSI yazılımı araca göre yapılandırılır.", "k": ["kat"] },
+    { "ad": "Katalogdaki sigorta takımı (20–22): 10 A × 3, 15 A × 6, 20 A × 1, 30 A × 4, 40 A × 1", "not": "5 A sigorta yok: 2007 sonrası 'BSI EVOLUTION' tablosundaki 5 A sigortaların bu araçta olmadığını destekler.", "k": ["kat"] }
+   ]
+  },
+  "bagajsigorta": {
+   "ad": "Bagaj sigorta kutusu",
+   "yer": "Bagajın sağ yan panelinde (koruma kapağının iki vidası çevrilerek).",
+   "dal": ["arka1", "arka2", "arka3", "bagaj"],
+   "sigortalar": [
+    { "no": "F1", "a": 15, "gorev": "Arka silecek (sedan'da yok, boş olabilir)", "guven": "o", "k": ["fb", "fr"], "not": "2004 tablosunda 'kullanılmıyor'." },
+    { "no": "F2", "a": 15, "gorev": "Yakıt kapağı kilidi", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F3", "a": 15, "gorev": "Arka 12 V priz", "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F4", "a": 15, "gorev": "Partikül filtresi (FAP katkı sistemi)", "parca": ["depo"], "guven": "y", "k": ["ag", "fb", "fr"] },
+    { "no": "F5", "a": 40, "gorev": "Arka cam rezistansı (buz çözücü)", "guven": "y", "k": ["ag", "fb", "fr"] }
+   ],
+   "roleler": [
+    { "ad": "Katalogda kutuyla gelen sigortalar: 15 A × 3, 40 A × 1", "not": "D2F886A80A. Sedan'da 15 A'lardan birinin (F1, arka silecek) takılı olmaması bununla uyumlu.", "k": ["kat"] }
+   ]
+  }
+ },
+ "parcalar": {
+  "beyin":         { "beyin": "Kendisi motor beyni; beslemesi BSM'den (1 ve 10). Büyük olasılıkla Siemens (katalogda 'Delphi hariç' enjeksiyon seçili; doğrulanmadı).", "konnektor": "2 büyük konnektör (siyah, kahverengi) — renk ve yer temsili", "dal": ["beyin"] },
+  "enjektorler":   { "beyin": "Motor beyni her enjektörü ayrı kabloyla sürer; sigortası yok.", "konnektor": "Her enjektörün üstünde 2 uçlu konnektör; demet enjektör sırası boyunca (torpido tarafı)", "dal": ["beyin", "motor_ecu", "motor_on", "motor_arka", "enj"] },
+  "debimetre":     { "beyin": "Motor beyni okur (hava miktarı, hava sıcaklığı).", "konnektor": "Sensör başında tek konnektör", "dal": ["beyin", "motor_ecu", "motor_on", "debimetre"] },
+  "kizdirma":      { "beyin": "Kızdırma kutusunu motor beyni yönetir; buji akımı aküden kalın kabloyla gelir (el kitabı listesinde sigortası yok).", "konnektor": "Kutuda konnektör; bujilere ortak demet", "dal": ["beyin", "motor_ecu", "motor_on", "motor_arka", "kizdirma"] },
+  "alternator":    { "beyin": "Şarjı motor beyni/BSI izler; B+ kablosu akü artısına gider (sigortasız ana hat).", "konnektor": "B+ saplaması + kumanda konnektörü", "dal": ["beyin", "motor_ecu", "alt"] },
+  "mars":          { "beyin": "Kontak → BSI → BSM marş rölesi → solenoid.", "konnektor": "Solenoidde kalın + kablo ve ince kumanda kablosu", "dal": ["aku_arti", "mars"] },
+  "aku":           { "beyin": "Akü artısı BSM'ye, eksisi gövde ve şanzımana bağlı.", "konnektor": "Kutup başı pabuçları", "dal": ["aku_arti", "mars", "aku_eksi", "sase"] },
+  "sanzimanbeyni": { "beyin": "Kendisi şanzıman beyni; motor beyni ve BSI ile CAN hattıyla konuşur.", "konnektor": "Tek büyük konnektör", "dal": ["tcu"] },
+  "gep":           { "beyin": "Pompanın kendi elektroniği var; araç hızı bilgisini hattan alır. Güç beslemesi kalın kabloyla (maxi sigorta, el kitabı listesinde yok).", "konnektor": "Elektronik kutusunda güç + sinyal konnektörü", "dal": ["on1", "gep"] },
+  "fan":           { "beyin": "Fanı motor beyni BSM'deki röleler üzerinden çalıştırır (su sıcaklığı ve klimaya göre).", "konnektor": "Fan davlumbazında konnektör", "role": "Katalogda fanla birlikte 45 A gri röle (6555 VL, D2F112C75A); yeri temsili", "dal": ["on1", "on2", "on3", "on4", "fan"] },
+  "genlesme":      { "konnektor": "Seviye sensörü kabın altında", "dal": ["on1", "on2", "on3", "on4", "on5", "genlesme"] },
+  "farlar":        { "beyin": "Farları BSI ve BSM yönetir (multipleks); far ayar motorları BSM 9.", "konnektor": "Her farın arkasında konnektör; stoplar arka demette", "dal": ["on1", "on2", "far_sol", "on3", "on4", "on5", "on6", "arka1", "arka2", "stop_sol", "arka3", "stop_sag"] },
+  "absblogu":      { "beyin": "ABS beyni bloğun üstünde; besleme doğrudan maxi sigortalardan (el kitabı listesinde yok).", "konnektor": "Beyin yüzünde tek büyük konnektör", "dal": ["gecis1", "abs"] },
+  "egrvakum":      { "beyin": "Elektrovalfleri motor beyni sürer.", "konnektor": "Her valfte 2 uçlu konnektör (dalları çizilmedi)", "dal": ["beyin"] },
+  "kabinfani":     { "beyin": "Klima paneli/BSI kumanda eder.", "konnektor": "Fan gövdesinde (dalı çizilmedi)", "dal": ["gecis1", "gecis2"] },
+  "gostergekumesi":{ "beyin": "BSI ile CAN hattıyla konuşur.", "konnektor": "Kümenin arkasında tek konnektör", "dal": ["gosterge"] },
+  "pedalbraketi":  { "beyin": "Stop müşürü BSI'ya ve motor beynine bilgi verir.", "konnektor": "Müşürde konnektör", "dal": ["pedal"] },
+  "viteskonsolu":  { "beyin": "Vites konumu ve M (+/−) bilgisi şanzıman beynine gider.", "konnektor": "Konsol altında konnektör", "dal": ["vites"] },
+  "direksiyonkolonu": { "beyin": "Direksiyon altı kumandalar (COM 2000) BSI'ya bağlı.", "konnektor": "Kolon üstünde kumanda konnektörleri", "dal": ["kolon"] },
+  "depo":          { "beyin": "Pompa ve şamandıra BSI/motor beyni üzerinden; FAP katkı pompası bagaj F4.", "konnektor": "Pompa kapağında konnektör", "dal": ["arka1", "arka_depo"] }
+ }
+}

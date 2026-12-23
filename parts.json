@@ -1,5 +1,5 @@
 {
- "surum": "v4.2 · gerçekçi kaporta, akış animasyonları, Türkçe katalog adları, kabin mekaniği, şasi (149 parça)",
+ "surum": "v4.2 · gerçekçi kaporta, akış animasyonları, Türkçe katalog adları, kabin mekaniği, şasi (157 parça)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -270,6 +270,22 @@
     "kaloriferhortumlari",
     "kabinfani",
     "polenfiltresi"
+   ]
+  },
+  {
+   "id": "tesisat",
+   "ad": "Elektrik tesisatı",
+   "renk": "#ffd166",
+   "anlatim": "Elektrik tesisatı, aküden ve alternatörden gelen akımı sigortalardan geçirip beyinlere, motorlara ve lambalara dağıtır. Akünün yanındaki sigorta kutusu (BSM) motor tarafını, sürücü tarafında gösterge paneli altındaki BSI ise kabin tarafını besler ve yönetir. Kablolar demet hâlinde gider: motor demeti enjektörlere ve sensörlere, ön demet farlara ve fana, arka demet depoya ve stoplara uzanır. Sigorta kutusuna dokununca sigorta haritası açılır; demet güzergâhları temsilidir.",
+   "tur": [
+    "akukablolari",
+    "bsm",
+    "motordemeti",
+    "ondemet",
+    "bsi",
+    "kabindemeti",
+    "arkademet",
+    "bagajsigorta"
    ]
   },
   {
@@ -8561,6 +8577,733 @@
    "adet": ""
   },
   {
+   "id": "akukablolari",
+   "ad": "Akü kabloları (+ ve şase)",
+   "sistem": "tesisat",
+   "ref": "D2F556A01A",
+   "cagri": [
+    "02",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "5638 K5",
+     "qty": "01",
+     "name": "BATTERY NEGATIVE CABLE, Position 9663716480",
+     "applicable": "BVA4",
+     "supplier": "",
+     "name_tr": "Akü eksi (−) kablosu, ref. 9663716480",
+     "applicable_tr": "BVA4"
+    },
+    {
+     "code": "03",
+     "pn": "5642 HF",
+     "qty": "01",
+     "name": "BATTERY POSITIVE CABLE, Position 9662166080, Replaced by 5642 JC",
+     "applicable": "BVA4 And Since OPR 10311 Except 8 1 BOSCH ESP",
+     "supplier": "",
+     "name_tr": "Akü artı (+) kablosu, ref. 9662166080, yenisi: 5642 JC",
+     "applicable_tr": "BVA4 · Since OPR 10311 Except 8 1 BOSCH ESP"
+    }
+   ],
+   "olcu": "Kesit ≈ 25–35 mm² (temsili)",
+   "guven": "T",
+   "not": "Artı kablo (03; BVA4, OPR 10311 sonrası, Bosch ESP 8.1 hariç: 5642 HF) aküden motor bölmesi sigorta kutusuna (BSM) ve oradan marş motoruna gider. Eksi kablo (02, BVA4: 5638 K5) akünün eksi ucunu şanzımana ve gövdeye bağlar (şase). Eksi kablo sökülünce tüm araç akımsız kalır. Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F556A01A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "bsm",
+   "ad": "Motor bölmesi sigorta kutusu (BSM)",
+   "sistem": "tesisat",
+   "ref": "D2F665H01A",
+   "cagri": [
+    "01",
+    "04",
+    "05",
+    "06",
+    "08",
+    "12"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6500 CG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Until OPR 10067",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 10067'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6500 AY",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 6500 CG",
+     "applicable": "Since OPR 10670 Until OPR 10800",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu, yenisi: 6500 CG",
+     "applicable_tr": "OPR 10670–10800 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 CG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Since OPR 10801 Until OPR 11192",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 10801–11192 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 FQ",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11189 Until OPR 11283",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11189–11283 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 FQ",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11284 Until OPR 11991",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11284–11991 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 HG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11991 Until OPR 12011",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11991–12011 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 HK",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 12012 Until OPR 12432",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 12012–12432 arası"
+    },
+    {
+     "code": "01",
+     "pn": "96758779 80",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Since OPR 12433",
+     "supplier": "",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 12433'ten itibaren"
+    },
+    {
+     "code": "04",
+     "pn": "6547 SB",
+     "qty": "01",
+     "name": "RELAY BOX",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Röle kutusu"
+    },
+    {
+     "code": "05",
+     "pn": "6500 Z1",
+     "qty": "01",
+     "name": "MAXI FUSES BOX",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Maxi fuses kutu"
+    },
+    {
+     "code": "06",
+     "pn": "6500 EJ",
+     "qty": "01",
+     "name": "SWITCHING AND PROTECTION UNIT",
+     "applicable": "DIESEL FUEL",
+     "supplier": "",
+     "name_tr": "Switching and protection unit",
+     "applicable_tr": "DIESEL FUEL"
+    },
+    {
+     "code": "08",
+     "pn": "6545 XN",
+     "qty": "01",
+     "name": "FUSE BOX SUPPORT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Fuse kutu taşıyıcısı"
+    },
+    {
+     "code": "12",
+     "pn": "1922 P6",
+     "qty": "01",
+     "name": "BSM VENTILATION PIPE",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Sigorta kutusu (BSM) havalandırma borusu"
+    }
+   ],
+   "olcu": "≈ 100 × 130 × 170 mm (temsili) · 9 mini + 5 maxi sigorta",
+   "guven": "T",
+   "not": "BSM (\"Boîtier de Servitude Moteur\"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067'ye kadar ve 10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak açık çizildi. Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F665H01A",
+   "patlat": [
+    0.06,
+    0.12,
+    0.04
+   ],
+   "adet": "",
+   "arac": "Fotoğrafta görüldü: akünün yanında siyah sigorta kutusu (sol ön). Tam yeri ve biçimi temsili."
+  },
+  {
+   "id": "motordemeti",
+   "ad": "Motor kablo demeti",
+   "sistem": "tesisat",
+   "ref": "D2F660D55A",
+   "cagri": [
+    "01",
+    "02",
+    "15",
+    "16",
+    "17"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6569 85",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9657923780, Replaced by 6569 AX",
+     "applicable": "BVA4 And Since OPR 10311",
+     "supplier": "",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9657923780, yenisi: 6569 AX",
+     "applicable_tr": "BVA4 · OPR 10311'den itibaren"
+    },
+    {
+     "code": "02",
+     "pn": "1920 JJ",
+     "qty": "01",
+     "name": "ENGINE EXTRA WIRE-ASSEMBLY, Position 9656995380",
+     "applicable": "Since OPR 10164",
+     "supplier": "",
+     "name_tr": "Motor ek kablo demeti, ref. 9656995380",
+     "applicable_tr": "OPR 10164'ten itibaren"
+    },
+    {
+     "code": "15",
+     "pn": "6545 J8",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "BVA4",
+     "supplier": "",
+     "name_tr": "Motor kablo demeti braketi",
+     "applicable_tr": "BVA4"
+    },
+    {
+     "code": "16",
+     "pn": "6556 SC",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Motor kablo demeti braketi"
+    },
+    {
+     "code": "17",
+     "pn": "6545 V2",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Motor kablo demeti braketi"
+    }
+   ],
+   "olcu": "Ana demet Ø ≈ 20 mm (temsili)",
+   "guven": "T",
+   "not": "Motor beynini sensörlere ve aktüatörlere bağlar: enjektörler (demet enjektör sırası boyunca, torpido tarafında), debimetre, kızdırma kutusu, alternatör; motor beyninin beslemesi BSM'den gelir. Bu araç için satır: 6569 85 (BVA4, OPR 10311 sonrası). Ek kablo (02) 1920 JJ (OPR 10164 sonrası). Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F660D55A",
+   "patlat": [
+    0,
+    0.06,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "ondemet",
+   "ad": "Ön demet (motor bölmesi ana demeti)",
+   "sistem": "tesisat",
+   "ref": "D2F660C10A",
+   "cagri": [
+    "01",
+    "08",
+    "50",
+    "55"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6592 KX",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "TYRE DEFLECTION INDICATOR And Since OPR 10070",
+     "supplier": "",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "TYRE DEFLECTION INDICATOR · OPR 10070'ten itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6568 EY",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA4 And TYRE DEFLECTION INDICATOR And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA4 · TYRE DEFLECTION INDICATOR · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6568 EZ",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA4 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA4 · lastik basınç uyarısız · OPR 10283–10555 arası"
+    },
+    {
+     "code": "08",
+     "pn": "6567 HX",
+     "qty": "01",
+     "name": "MAIN HARNESS, ALIM PRESSOSTAT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Main kablo demeti, ALIM PRESSOSTAT"
+    },
+    {
+     "code": "50",
+     "pn": "6556 SH",
+     "qty": "01",
+     "name": "HARNESS BRACKET, RIGHT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Kablo demeti braketi, sağ"
+    },
+    {
+     "code": "50",
+     "pn": "6556 SN",
+     "qty": "01",
+     "name": "HARNESS BRACKET, LEFT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Kablo demeti braketi, sol"
+    },
+    {
+     "code": "55",
+     "pn": "6556 WJ",
+     "qty": "01",
+     "name": "MAIN WIRING LOOM DUCT, LEFT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Main kablo loom duct, sol"
+    },
+    {
+     "code": "55",
+     "pn": "6556 WK",
+     "qty": "01",
+     "name": "MAIN WIRING LOOM DUCT, RIGHT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Main kablo loom duct, sağ"
+    }
+   ],
+   "olcu": "Ana demet Ø ≈ 20 mm (temsili)",
+   "guven": "T",
+   "not": "BSM'den farlara, kornaya, soğutma fanına, direksiyon pompasına (GEP), genleşme kabı seviye sensörüne ve şanzıman beynine gider; torpido duvarındaki lastik geçişten kabine girip BSI'ya bağlanır, ABS beyni dalı da buradan ayrılır. Halojen farlı, BVA4, OPR 10283–10555: 6568 EY (lastik basınç uyarılı) ya da 6568 EZ (uyarısız). Korna diski temsili olarak bu parçada çizildi. Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F660C10A",
+   "patlat": [
+    0,
+    0,
+    0.04
+   ],
+   "adet": ""
+  },
+  {
+   "id": "bsi",
+   "ad": "BSI (kabin sigorta kutusu ve akıllı ara birim)",
+   "sistem": "tesisat",
+   "ref": "D2F665G01A",
+   "cagri": [
+    "01",
+    "10",
+    "15",
+    "16",
+    "20",
+    "21",
+    "22",
+    "25"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6580 FW",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, SIEMENS",
+     "applicable": "Until OPR 10233",
+     "supplier": "",
+     "name_tr": "Anc control kutu, SIEMENS",
+     "applicable_tr": "OPR 10233'e kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6580 EA",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JL",
+     "applicable": "NEW SPECIFICATION And PART TO BE CONFIGURED And Since OPR 10738 Until OPR 10919",
+     "supplier": "",
+     "name_tr": "Anc control kutu, JCAE, yenisi: 6580 JL",
+     "applicable_tr": "NEW SPECIFICATION · yapılandırılacak parça · OPR 10738–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6580 FV",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JN",
+     "applicable": "NEW SPECIFICATION And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 10738 Until OPR 10919",
+     "supplier": "",
+     "name_tr": "Anc control kutu, JCAE, yenisi: 6580 JN",
+     "applicable_tr": "NEW SPECIFICATION · yapılandırılmış parça · siparişte şase no (VIN) belirtilmeli · OPR 10738–10919 arası"
+    },
+    {
+     "code": "10",
+     "pn": "6556 G1",
+     "qty": "01",
+     "name": "SPARE FUSE SUPPORT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Spare fuse taşıyıcı"
+    },
+    {
+     "code": "15",
+     "pn": "6556 VF",
+     "qty": "01",
+     "name": "BSI SUPPORT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Bsi taşıyıcı"
+    },
+    {
+     "code": "16",
+     "pn": "6556 TG",
+     "qty": "01",
+     "name": "FUSE BOX SUPPORT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Fuse kutu taşıyıcısı"
+    },
+    {
+     "code": "20",
+     "pn": "6500 N9",
+     "qty": "03",
+     "name": "MINI FUSE, 10A",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Mini fuse, 10A"
+    },
+    {
+     "code": "20",
+     "pn": "6500 P0",
+     "qty": "06",
+     "name": "MINI FUSE, 15A",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Mini fuse, 15A"
+    },
+    {
+     "code": "20",
+     "pn": "6500 P1",
+     "qty": "01",
+     "name": "MINI FUSE, 20A",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Mini fuse, 20A"
+    },
+    {
+     "code": "21",
+     "pn": "6504 54",
+     "qty": "01",
+     "name": "FUSE, 40 A, Replaced by 6500 GJ",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Fuse, 40 –, yenisi: 6500 GJ"
+    },
+    {
+     "code": "22",
+     "pn": "6504 49",
+     "qty": "04",
+     "name": "FUSE, 30 AMP",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Fuse, 30 –"
+    },
+    {
+     "code": "25",
+     "pn": "6504 81",
+     "qty": "01",
+     "name": "SHUNT, LARG 18, GREEN",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Shunt, genişlik 18, yeşil"
+    }
+   ],
+   "olcu": "≈ 150 × 130 × 70 mm (temsili) · mini sigortalar + PARC şöntü",
+   "guven": "T",
+   "not": "BSI = \"Boîtier de Servitude Intelligent\": aracın gövde beyni. Kabin sigortalarını taşır; kapı kilitleri, camlar, silecekler, lambalar ve gösterge gibi işleri yönetir, diğer beyinlerle çok-yollu (multipleks/CAN) hatla konuşur. Sol direksiyonda sürücü tarafında, gösterge paneli altında. Dokununca sigorta haritası açılır. Kutunun satırı (01) OPR 10311–10555 için boş: 10233'e kadar Siemens 6580 FW, 10738–10919 arası JCAE; yazılımı araca göre yapılandırılır (VIN ile sipariş). Katalogdaki sigorta takımı: 10 A × 3, 15 A × 6, 20 A × 1, 30 A × 4, 40 A × 1 ve yeşil şönt. Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F665G01A",
+   "patlat": [
+    0,
+    -0.06,
+    -0.06
+   ],
+   "adet": ""
+  },
+  {
+   "id": "kabindemeti",
+   "ad": "Kabin demeti (gösterge paneli)",
+   "sistem": "tesisat",
+   "ref": "D2F660T50A",
+   "cagri": [
+    "01",
+    "55",
+    "57"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6513 XN",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT Except SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT Except SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XP",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XQ",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XR",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YH",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YH",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · elektrikli sunroof (sıkışma korumalı) · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YJ",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YK",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YL",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "supplier": "",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "55",
+     "pn": "6556 SS",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Pass comp kablo loom duct"
+    },
+    {
+     "code": "57",
+     "pn": "6556 WH",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT, LEFT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Pass comp kablo loom duct, sol"
+    },
+    {
+     "code": "57",
+     "pn": "6556 WF",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT, RIGHT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Pass comp kablo loom duct, sağ"
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Sol direksiyon. BSI'dan gösterge kümesine, direksiyon altı kumandalara, fren pedalındaki stop müşürüne ve vites konsoluna gider (yolcu tarafı dalları çizilmedi). Numara donanıma göre değişir: yan/perde hava yastığı tipi, ses amfisi ve hafızalı koltuk (OPR 10283–10555 için 6513 XN, XP, XQ, XR …). Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F660T50A",
+   "patlat": [
+    0,
+    0,
+    -0.04
+   ],
+   "adet": ""
+  },
+  {
+   "id": "arkademet",
+   "ad": "Arka demet (taban, depo, bagaj)",
+   "sistem": "tesisat",
+   "ref": "D2F660V05A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6534 PQ",
+     "qty": "01",
+     "name": "REAR WIRING HARNESS, Position 9658197280",
+     "applicable": "Since OPR 10283",
+     "supplier": "",
+     "name_tr": "Arka kablo kablo demeti, ref. 9658197280",
+     "applicable_tr": "OPR 10283'ten itibaren"
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "BSI'dan sol marşpiyel boyunca tabandan geçer: yakıt deposu pompası/şamandırası, bagaj sigorta kutusu ve stop lambaları. Bu araç için 6534 PQ (OPR 10283 sonrası). Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F660V05A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "bagajsigorta",
+   "ad": "Bagaj sigorta kutusu",
+   "sistem": "tesisat",
+   "ref": "D2F886A80A",
+   "cagri": [
+    "01",
+    "20",
+    "21"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6580 S9",
+     "qty": "01",
+     "name": "BOOT DISTRIBUTION BOX, Replaced by 6580 XF",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Boot distribution kutu, yenisi: 6580 XF"
+    },
+    {
+     "code": "20",
+     "pn": "6504 54",
+     "qty": "01",
+     "name": "FUSE, 40 A, Replaced by 6500 GJ",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Fuse, 40 –, yenisi: 6500 GJ"
+    },
+    {
+     "code": "21",
+     "pn": "6500 P0",
+     "qty": "03",
+     "name": "MINI FUSE, 15A",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Mini fuse, 15A"
+    }
+   ],
+   "olcu": "5 sigorta (temsili kutu)",
+   "guven": "T",
+   "not": "Bagajın sağ yan panelinde. Arka cam rezistansı (40 A), FAP katkı sistemi, yakıt kapağı kilidi, arka 12 V priz. Katalogda kutuyla 15 A × 3 ve 40 A × 1 sigorta geliyor. Dokununca sigorta haritası açılır. Konum temsili.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F886A80A",
+   "patlat": [
+    0,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
    "id": "kondenser",
    "ad": "Klima kondenseri ve kurutucu",
    "sistem": "klima",
@@ -9036,14 +9779,14 @@
   },
   {
    "id": "kaput",
-   "ad": "Kaput (açık)",
+   "ad": "Kaput",
    "sistem": "kaporta",
    "ref": "",
    "cagri": [],
    "satirlar": [],
-   "olcu": "Menteşe ekseni cam altında, ~48° açık",
+   "olcu": "Menteşe ekseni cam altında; açılma ~48°",
    "guven": "T",
-   "not": "Kaput önü görünümünde motoru görmek için açık çizildi. Ön kenarı üstten bakınca V biçiminde, farların üstünden geçer. İç takviye çerçevesi, menteşeler ve sol öndeki kaput çubuğu var. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
+   "not": "Motoru görmek için varsayılan açık; bilgi panelindeki düğmeyle ya da seçiliyken kaputa yeniden dokununca kapanır/açılır. Kaput çubuğu yalnız tam açıkken takılı görünür. Ön kenarı üstten bakınca V biçiminde, farların üstünden geçer. İç takviye çerçevesi, menteşeler ve sol öndeki kaput çubuğu var. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
    "kaynak": "Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md",
    "patlat": [
     0,
@@ -9097,7 +9840,7 @@
    "satirlar": [],
    "olcu": "Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)",
    "guven": "T",
-   "not": "Sürücü tarafı. Her kapı kendi menteşe ekseninde ayrı grup (ileride açılacak). Kapı camları, siyah B direği, alt koruma şeridi, gövde renkli kollar ve dikiz aynası dahil. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
+   "not": "Sürücü tarafı. Her kapı kendi menteşe ekseninde ~65° açılır (seçiliyken kapıya yeniden dokun, paneldeki düğme ya da alttaki Kapılar düğmesi). Kapı camları, siyah B direği, alt koruma şeridi, gövde renkli kollar ve dikiz aynası dahil. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
    "kaynak": "Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md",
    "patlat": [
     0.35,
@@ -9115,7 +9858,7 @@
    "satirlar": [],
    "olcu": "Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)",
    "guven": "T",
-   "not": "Yolcu tarafı. Her kapı kendi menteşe ekseninde ayrı grup. Kapı camları, siyah B direği, alt koruma şeridi, kollar ve dikiz aynası dahil. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
+   "not": "Yolcu tarafı. Her kapı kendi menteşe ekseninde ~65° açılır (seçiliyken kapıya yeniden dokun, paneldeki düğme ya da alttaki Kapılar düğmesi). Kapı camları, siyah B direği, alt koruma şeridi, kollar ve dikiz aynası dahil. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
    "kaynak": "Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md",
    "patlat": [
     -0.35,
@@ -9169,7 +9912,7 @@
    "satirlar": [],
    "olcu": "Arka çıkıntı 922 mm",
    "guven": "T",
-   "not": "Kısa bagaj kapağı (arka cam altındaki menteşe ekseninde ayrı grup, ileride açılacak), arka tampon, koyu şerit, plaka yeri ve alt difüzör. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
+   "not": "Kısa bagaj kapağı (arka cam altındaki menteşe ekseninde ~70° açılır), arka tampon, koyu şerit, plaka yeri ve alt difüzör. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
    "kaynak": "Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md",
    "patlat": [
     0,
@@ -9187,7 +9930,7 @@
    "satirlar": [],
    "olcu": "Ön far boyu ≈ 0,6 m (cam altından çamurluk üstüne)",
    "guven": "T",
-   "not": "407'ye özgü uzun, geriye kaçan ön farlar (projektörlü, arka ucunda sinyal), sis farları, yan sinyaller, yatay stop lambaları ve tampon reflektörleri. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
+   "not": "407'ye özgü uzun, geriye kaçan ön farlar (koyu krom iç gövde, projektör merceği ve yansıtıcı çanağı camın arkasında, arka ucunda sinyal), sis farları, yan sinyaller, yatay stop lambaları ve tampon reflektörleri. Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.",
    "kaynak": "Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md",
    "patlat": [
     0,
@@ -9328,7 +10071,17 @@
      "applicable": "",
      "name_tr": "Lastik takoz"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2611,
+     0.2321
+    ],
+    "02": [
+     0.4056,
+     0.7
+    ]
+   }
   },
   "D2F001C73A": {
    "baslik": "CYLINDER BLOCK PISTON",
@@ -9466,7 +10219,69 @@
      "applicable": "",
      "name_tr": "Merkezleme pimi, Ø16X14"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.146,
+     0.165
+    ],
+    "04": [
+     0.1833,
+     0.7936
+    ],
+    "05": [
+     0.35,
+     0.2606
+    ],
+    "06": [
+     0.9433,
+     0.3055
+    ],
+    "07": [
+     0.4789,
+     0.4358
+    ],
+    "08": [
+     0.2144,
+     0.911
+    ],
+    "09": [
+     0.3344,
+     0.1606
+    ],
+    "10": [
+     0.3811,
+     0.1495
+    ],
+    "11": [
+     0.5811,
+     0.7229
+    ],
+    "12": [
+     0.0589,
+     0.7
+    ],
+    "13": [
+     0.5111,
+     0.7587
+    ],
+    "15": [
+     0.4767,
+     0.722
+    ],
+    "16": [
+     0.6489,
+     0.4541
+    ],
+    "17": [
+     0.8733,
+     0.667
+    ],
+    "71": [
+     0.9222,
+     0.1165
+    ]
+   }
   },
   "D2F002A72A": {
    "baslik": "CYLINDER HEAD - COVER",
@@ -9636,7 +10451,73 @@
      "applicable": "",
      "name_tr": "Emme manifoldu conta seti, HMI"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.089,
+     0.517
+    ],
+    "02": [
+     0.4456,
+     0.0726
+    ],
+    "03": [
+     0.4544,
+     0.8998
+    ],
+    "04": [
+     0.2256,
+     0.6792
+    ],
+    "05": [
+     0.9544,
+     0.6893
+    ],
+    "06": [
+     0.2833,
+     0.761
+    ],
+    "07": [
+     0.43,
+     0.5248
+    ],
+    "08": [
+     0.4922,
+     0.33
+    ],
+    "09": [
+     0.87,
+     0.409
+    ],
+    "10": [
+     0.6844,
+     0.5836
+    ],
+    "11": [
+     0.23,
+     0.8631
+    ],
+    "12": [
+     0.9589,
+     0.0818
+    ],
+    "13": [
+     0.5267,
+     0.0322
+    ],
+    "14": [
+     0.7989,
+     0.057
+    ],
+    "15": [
+     0.0733,
+     0.2785
+    ],
+    "17": [
+     0.3311,
+     0.0634
+    ]
+   }
   },
   "D2F003C72A": {
    "baslik": "GEAR HOUSING - PLUGS",
@@ -9692,7 +10573,33 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.0722,
+     0.1459
+    ],
+    "02": [
+     0.8456,
+     0.411
+    ],
+    "03": [
+     0.8344,
+     0.6211
+    ],
+    "04": [
+     0.5922,
+     0.3615
+    ],
+    "70": [
+     0.1644,
+     0.6376
+    ],
+    "71": [
+     0.3544,
+     0.7982
+    ]
+   }
   },
   "D2F003L16A": {
    "baslik": "TURBO CHARGER OIL RETURN HOSE",
@@ -9894,7 +10801,93 @@
      "applicable": "",
      "name_tr": "Düz pul, 8X22-2,5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2122,
+     0.3257
+    ],
+    "02": [
+     0.0322,
+     0.8
+    ],
+    "03": [
+     0.8511,
+     0.2505
+    ],
+    "04": [
+     0.5833,
+     0.6596
+    ],
+    "05": [
+     0.4678,
+     0.8706
+    ],
+    "06": [
+     0.3367,
+     0.2028
+    ],
+    "08": [
+     0.0722,
+     0.1954
+    ],
+    "11": [
+     0.7567,
+     0.0303
+    ],
+    "12": [
+     0.7289,
+     0.1248
+    ],
+    "13": [
+     0.5856,
+     0.6211
+    ],
+    "15": [
+     0.9333,
+     0.4394
+    ],
+    "16": [
+     0.6756,
+     0.5349
+    ],
+    "18": [
+     0.7311,
+     0.4752
+    ],
+    "19": [
+     0.3144,
+     0.6523
+    ],
+    "71": [
+     0.1044,
+     0.0138
+    ],
+    "72": [
+     0.5544,
+     0.7523
+    ],
+    "73": [
+     0.5978,
+     0.2156
+    ],
+    "75": [
+     0.1967,
+     0.8358
+    ],
+    "76": [
+     0.1011,
+     0.4578
+    ],
+    "77": [
+     0.3144,
+     0.7734
+    ],
+    "78": [
+     0.0378,
+     0.5018
+    ]
+   }
   },
   "D2F003L36A": {
    "baslik": "AIR AIR DISTRIBUTION CHAMBER",
@@ -9942,7 +10935,25 @@
      "applicable": "",
      "name_tr": "Flanş, boy 41 kalınlık 21"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.8744,
+     0.1963
+    ],
+    "02": [
+     0.3522,
+     0.2688
+    ],
+    "03": [
+     0.8756,
+     0.1018
+    ],
+    "04": [
+     0.8756,
+     0.0468
+    ]
+   }
   },
   "D2F003L64A": {
    "baslik": "TURBO AIR PIPING",
@@ -10102,7 +11113,65 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6989,
+     0.4531
+    ],
+    "02": [
+     0.9078,
+     0.7344
+    ],
+    "03": [
+     0.4678,
+     0.4789
+    ],
+    "04": [
+     0.528,
+     0.865
+    ],
+    "05": [
+     0.04,
+     0.4494
+    ],
+    "07": [
+     0.2744,
+     0.1847
+    ],
+    "08": [
+     0.6011,
+     0.6158
+    ],
+    "09": [
+     0.4189,
+     0.3557
+    ],
+    "10": [
+     0.0244,
+     0.114
+    ],
+    "11": [
+     0.87,
+     0.4136
+    ],
+    "14": [
+     0.6989,
+     0.3006
+    ],
+    "15": [
+     0.9711,
+     0.2086
+    ],
+    "70": [
+     0.3544,
+     0.0138
+    ],
+    "72": [
+     0.7422,
+     0.6204
+    ]
+   }
   },
   "D2F005A72L": {
    "baslik": "CRANKSHAFT PULLEY",
@@ -10330,7 +11399,93 @@
      "applicable": "",
      "name_tr": "Krank kaması, 18,5X6-6"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.0433,
+     0.4878
+    ],
+    "02": [
+     0.6744,
+     0.4382
+    ],
+    "03": [
+     0.2089,
+     0.5983
+    ],
+    "04": [
+     0.6589,
+     0.9007
+    ],
+    "05": [
+     0.3389,
+     0.9251
+    ],
+    "07": [
+     0.7989,
+     0.2154
+    ],
+    "08": [
+     0.8456,
+     0.2846
+    ],
+    "09": [
+     0.4744,
+     0.6573
+    ],
+    "11": [
+     0.8356,
+     0.8586
+    ],
+    "13": [
+     0.9222,
+     0.8624
+    ],
+    "15": [
+     0.2978,
+     0.0243
+    ],
+    "16": [
+     0.1378,
+     0.161
+    ],
+    "17": [
+     0.0556,
+     0.1301
+    ],
+    "19": [
+     0.6178,
+     0.1676
+    ],
+    "21": [
+     0.91,
+     0.3155
+    ],
+    "22": [
+     0.9589,
+     0.3399
+    ],
+    "23": [
+     0.3289,
+     0.2743
+    ],
+    "70": [
+     0.6967,
+     0.2041
+    ],
+    "71": [
+     0.4889,
+     0.3024
+    ],
+    "73": [
+     0.1522,
+     0.2575
+    ],
+    "74": [
+     0.0511,
+     0.2088
+    ]
+   }
   },
   "D2F006A72A": {
    "baslik": "ROD JACKET PISTON RINGS",
@@ -10386,7 +11541,33 @@
      "applicable": "",
      "name_tr": "Piston pimi segmanı (emniyet halkası)"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.4567,
+     0.6725
+    ],
+    "02": [
+     0.3589,
+     0.5606
+    ],
+    "03": [
+     0.8556,
+     0.7183
+    ],
+    "04": [
+     0.8133,
+     0.1312
+    ],
+    "05": [
+     0.8567,
+     0.8119
+    ],
+    "06": [
+     0.8833,
+     0.6404
+    ]
+   }
   },
   "D2F008A72A": {
    "baslik": "CAMSHAFT BELT CAMSHAFT GEAR",
@@ -10570,7 +11751,85 @@
      "applicable": "",
      "name_tr": "Vida, Ø5X80-25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.7856,
+     0.5183
+    ],
+    "02": [
+     0.55,
+     0.9092
+    ],
+    "03": [
+     0.0578,
+     0.2339
+    ],
+    "04": [
+     0.3511,
+     0.6018
+    ],
+    "05": [
+     0.68,
+     0.5661
+    ],
+    "06": [
+     0.1522,
+     0.1128
+    ],
+    "07": [
+     0.1122,
+     0.4963
+    ],
+    "08": [
+     0.87,
+     0.1477
+    ],
+    "09": [
+     0.1456,
+     0.1991
+    ],
+    "10": [
+     0.2933,
+     0.3972
+    ],
+    "11": [
+     0.387,
+     0.459
+    ],
+    "12": [
+     0.3256,
+     0.4908
+    ],
+    "13": [
+     0.1311,
+     0.6633
+    ],
+    "14": [
+     0.1311,
+     0.7661
+    ],
+    "15": [
+     0.5089,
+     0.8523
+    ],
+    "16": [
+     0.3589,
+     0.8211
+    ],
+    "20": [
+     0.1256,
+     0.8596
+    ],
+    "70": [
+     0.2833,
+     0.633
+    ],
+    "71": [
+     0.3856,
+     0.0349
+    ]
+   }
   },
   "D2F009A72A": {
    "baslik": "VALVES GUIDE ROCKER GEAR",
@@ -10708,7 +11967,45 @@
      "applicable": "",
      "name_tr": "Supap lastiği (sap keçesi), Ø10X20 - yükseklik 21,5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6122,
+     0.2101
+    ],
+    "02": [
+     0.6967,
+     0.0284
+    ],
+    "03": [
+     0.5956,
+     0.0578
+    ],
+    "05": [
+     0.3611,
+     0.8358
+    ],
+    "06": [
+     0.0967,
+     0.7752
+    ],
+    "08": [
+     0.9156,
+     0.3459
+    ],
+    "09": [
+     0.9433,
+     0.2486
+    ],
+    "10": [
+     0.9578,
+     0.2028
+    ],
+    "11": [
+     0.8811,
+     0.4633
+    ]
+   }
   },
   "D2F110A72A": {
    "baslik": "ENGINE OIL PUMP CHAIN BELT SUCTION",
@@ -10820,7 +12117,61 @@
      "applicable": "",
      "name_tr": "Yaylı pul, 8X15-0,5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.8367,
+     0.1771
+    ],
+    "02": [
+     0.63,
+     0.8321
+    ],
+    "03": [
+     0.3922,
+     0.8009
+    ],
+    "04": [
+     0.2989,
+     0.8064
+    ],
+    "05": [
+     0.5378,
+     0.5092
+    ],
+    "06": [
+     0.6122,
+     0.5459
+    ],
+    "07": [
+     0.69,
+     0.5807
+    ],
+    "08": [
+     0.27,
+     0.1404
+    ],
+    "09": [
+     0.1111,
+     0.6119
+    ],
+    "10": [
+     0.4589,
+     0.7202
+    ],
+    "71": [
+     0.9478,
+     0.6376
+    ],
+    "72": [
+     0.7144,
+     0.9037
+    ],
+    "73": [
+     0.1111,
+     0.5624
+    ]
+   }
   },
   "D2F111A32A": {
    "baslik": "ENGINE OIL SUMP FILTER PROBE",
@@ -11020,7 +12371,97 @@
      "applicable": "",
      "name_tr": "Bakır conta (pul), Ø16-24 kalınlık 2 bakır"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.192,
+     0.734
+    ],
+    "02": [
+     0.9433,
+     0.6138
+    ],
+    "03": [
+     0.8367,
+     0.689
+    ],
+    "04": [
+     0.1433,
+     0.0486
+    ],
+    "05": [
+     0.5767,
+     0.5771
+    ],
+    "06": [
+     0.4656,
+     0.0505
+    ],
+    "07": [
+     0.0533,
+     0.6321
+    ],
+    "09": [
+     0.4633,
+     0.5569
+    ],
+    "12": [
+     0.0633,
+     0.3606
+    ],
+    "13": [
+     0.1533,
+     0.8789
+    ],
+    "15": [
+     0.26,
+     0.5349
+    ],
+    "16": [
+     0.1,
+     0.245
+    ],
+    "17": [
+     0.1011,
+     0.1807
+    ],
+    "19": [
+     0.8267,
+     0.7899
+    ],
+    "20": [
+     0.74,
+     0.6193
+    ],
+    "22": [
+     0.9222,
+     0.2156
+    ],
+    "24": [
+     0.9211,
+     0.1706
+    ],
+    "70": [
+     0.5156,
+     0.9532
+    ],
+    "71": [
+     0.4056,
+     0.9477
+    ],
+    "72": [
+     0.3256,
+     0.0826
+    ],
+    "73": [
+     0.02,
+     0.4615
+    ],
+    "75": [
+     0.4933,
+     0.6202
+    ]
+   }
   },
   "D2F112A72A": {
    "baslik": "WATER PUMP GASKET WATER OUTL TANK",
@@ -11110,7 +12551,37 @@
      "applicable": "",
      "name_tr": "Flanşlı cıvata, 8X125-30, yenisi: 6925 W9"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.4856,
+     0.8761
+    ],
+    "02": [
+     0.4189,
+     0.8266
+    ],
+    "03": [
+     0.3622,
+     0.6661
+    ],
+    "04": [
+     0.2233,
+     0.3899
+    ],
+    "05": [
+     0.9411,
+     0.8725
+    ],
+    "70": [
+     0.9067,
+     0.6523
+    ],
+    "71": [
+     0.1122,
+     0.7642
+    ]
+   }
   },
   "D2F112C75A": {
    "baslik": "ENGINE MOTOR DRIVEN FAN TUBE",
@@ -11166,7 +12637,33 @@
      "applicable": "",
      "name_tr": "Kelepçe, Ø6-12-30"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.15,
+     0.7633
+    ],
+    "02": [
+     0.1611,
+     0.3202
+    ],
+    "03": [
+     0.47,
+     0.6688
+    ],
+    "04": [
+     0.42,
+     0.5018
+    ],
+    "70": [
+     0.0244,
+     0.5266
+    ],
+    "71": [
+     0.3544,
+     0.0138
+    ]
+   }
   },
   "D2F113A73A": {
    "baslik": "COOLING RADIATOR",
@@ -11226,7 +12723,21 @@
      "applicable": "",
      "name_tr": "Flanş, boy 41 kalınlık 21"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.8567,
+     0.2968
+    ],
+    "02": [
+     0.7744,
+     0.1919
+    ],
+    "03": [
+     0.7744,
+     0.0581
+    ]
+   }
   },
   "D2F113E67B": {
    "baslik": "DURITE HOSE COOLING",
@@ -11498,7 +13009,133 @@
      "applicable": "",
      "name_tr": "Kelepçe, Ø3-12"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.542,
+     0.7
+    ],
+    "02": [
+     0.3633,
+     0.6949
+    ],
+    "03": [
+     0.1011,
+     0.4697
+    ],
+    "04": [
+     0.387,
+     0.458
+    ],
+    "06": [
+     0.4322,
+     0.83
+    ],
+    "07": [
+     0.0922,
+     0.5
+    ],
+    "09": [
+     0.1144,
+     0.0138
+    ],
+    "10": [
+     0.3356,
+     0.341
+    ],
+    "11": [
+     0.3744,
+     0.5414
+    ],
+    "13": [
+     0.1156,
+     0.6608
+    ],
+    "14": [
+     0.7222,
+     0.7638
+    ],
+    "15": [
+     0.9567,
+     0.8888
+    ],
+    "18": [
+     0.3978,
+     0.9053
+    ],
+    "19": [
+     0.72,
+     0.3483
+    ],
+    "20": [
+     0.8178,
+     0.2601
+    ],
+    "21": [
+     0.9589,
+     0.477
+    ],
+    "22": [
+     0.7844,
+     0.0864
+    ],
+    "23": [
+     0.8144,
+     0.205
+    ],
+    "24": [
+     0.2078,
+     0.4991
+    ],
+    "25": [
+     0.3478,
+     0.477
+    ],
+    "26": [
+     0.5478,
+     0.4292
+    ],
+    "27": [
+     0.4767,
+     0.4926
+    ],
+    "72": [
+     0.6067,
+     0.7969
+    ],
+    "73": [
+     0.9489,
+     0.7583
+    ],
+    "74": [
+     0.3133,
+     0.6121
+    ],
+    "76": [
+     0.9378,
+     0.3502
+    ],
+    "77": [
+     0.8967,
+     0.7178
+    ],
+    "78": [
+     0.8211,
+     0.4256
+    ],
+    "79": [
+     0.9156,
+     0.3024
+    ],
+    "80": [
+     0.6456,
+     0.5432
+    ],
+    "81": [
+     0.0322,
+     0.5423
+    ]
+   }
   },
   "D2F113E95B": {
    "baslik": "OUTLET TANK SWITCH PROBE",
@@ -11578,7 +13215,45 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 8X125-8-13, yenisi: 4503 43"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.3633,
+     0.1
+    ],
+    "02": [
+     0.7922,
+     0.2761
+    ],
+    "03": [
+     0.5133,
+     0.3147
+    ],
+    "04": [
+     0.9478,
+     0.3147
+    ],
+    "05": [
+     0.6644,
+     0.2303
+    ],
+    "06": [
+     0.1011,
+     0.2248
+    ],
+    "09": [
+     0.7722,
+     0.555
+    ],
+    "10": [
+     0.5078,
+     0.7844
+    ],
+    "70": [
+     0.7167,
+     0.7716
+    ]
+   }
   },
   "D2F113G72A": {
    "baslik": "EXPANSN CHAMBER WATER PIPING",
@@ -11637,7 +13312,29 @@
      "applicable": "",
      "name_tr": "Kablo kılıfı, Ø12X18 kalınlık 1"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1367,
+     0.5771
+    ],
+    "02": [
+     0.19,
+     0.1073
+    ],
+    "03": [
+     0.8678,
+     0.3642
+    ],
+    "70": [
+     0.6256,
+     0.1532
+    ],
+    "72": [
+     0.2233,
+     0.8734
+    ]
+   }
   },
   "D2F114G75A": {
    "baslik": "AIR FILTER AIR HOSE AIR RESONATOR",
@@ -11780,7 +13477,53 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, M6X100"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.8344,
+     0.5833
+    ],
+    "02": [
+     0.4233,
+     0.5506
+    ],
+    "03": [
+     0.3333,
+     0.4972
+    ],
+    "04": [
+     0.219,
+     0.728
+    ],
+    "06": [
+     0.2944,
+     0.2481
+    ],
+    "07": [
+     0.6767,
+     0.2331
+    ],
+    "08": [
+     0.9189,
+     0.3287
+    ],
+    "09": [
+     0.5256,
+     0.3661
+    ],
+    "70": [
+     0.78,
+     0.117
+    ],
+    "71": [
+     0.59,
+     0.2697
+    ],
+    "73": [
+     0.7989,
+     0.0768
+    ]
+   }
   },
   "D2F114N32N": {
    "baslik": "INJECTION PUMP BRACKET",
@@ -11821,7 +13564,21 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø8X125-35"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.77,
+     0.3801
+    ],
+    "03": [
+     0.4722,
+     0.2772
+    ],
+    "70": [
+     0.9567,
+     0.5187
+    ]
+   }
   },
   "D2F114N87K": {
    "baslik": "PIPE SET INJECTOR",
@@ -12093,7 +13850,105 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø6X100-12"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.731,
+     0.821
+    ],
+    "02": [
+     0.0389,
+     0.6826
+    ],
+    "03": [
+     0.3378,
+     0.4204
+    ],
+    "04": [
+     0.3178,
+     0.3081
+    ],
+    "05": [
+     0.9289,
+     0.4007
+    ],
+    "06": [
+     0.5656,
+     0.559
+    ],
+    "07": [
+     0.1589,
+     0.5684
+    ],
+    "08": [
+     0.52,
+     0.1854
+    ],
+    "09": [
+     0.9256,
+     0.4803
+    ],
+    "10": [
+     0.9267,
+     0.4429
+    ],
+    "11": [
+     0.7478,
+     0.2931
+    ],
+    "12": [
+     0.9444,
+     0.0365
+    ],
+    "13": [
+     0.5711,
+     0.9242
+    ],
+    "14": [
+     0.04,
+     0.4242
+    ],
+    "15": [
+     0.54,
+     0.8155
+    ],
+    "16": [
+     0.6844,
+     0.6882
+    ],
+    "17": [
+     0.7356,
+     0.5178
+    ],
+    "18": [
+     0.6578,
+     0.72
+    ],
+    "19": [
+     0.7111,
+     0.8773
+    ],
+    "20": [
+     0.3133,
+     0.9541
+    ],
+    "21": [
+     0.7722,
+     0.1142
+    ],
+    "23": [
+     0.3867,
+     0.3193
+    ],
+    "71": [
+     0.7344,
+     0.4607
+    ],
+    "72": [
+     0.3978,
+     0.8305
+    ]
+   }
   },
   "D2F115A25A": {
    "baslik": "FUEL TANK FUEL GAUGE",
@@ -12319,7 +14174,97 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.9233,
+     0.2786
+    ],
+    "02": [
+     0.3856,
+     0.1407
+    ],
+    "03": [
+     0.3844,
+     0.061
+    ],
+    "04": [
+     0.3889,
+     0.2402
+    ],
+    "05": [
+     0.39,
+     0.6707
+    ],
+    "08": [
+     0.0256,
+     0.2627
+    ],
+    "15": [
+     0.9422,
+     0.3856
+    ],
+    "16": [
+     0.8289,
+     0.2336
+    ],
+    "17": [
+     0.3156,
+     0.2251
+    ],
+    "18": [
+     0.6622,
+     0.5019
+    ],
+    "19": [
+     0.8278,
+     0.8189
+    ],
+    "20": [
+     0.2211,
+     0.5038
+    ],
+    "22": [
+     0.5244,
+     0.7814
+    ],
+    "25": [
+     0.2322,
+     0.5572
+    ],
+    "30": [
+     0.5278,
+     0.909
+    ],
+    "41": [
+     0.4344,
+     0.333
+    ],
+    "60": [
+     0.3011,
+     0.6238
+    ],
+    "71": [
+     0.1056,
+     0.7533
+    ],
+    "72": [
+     0.8944,
+     0.7674
+    ],
+    "73": [
+     0.11,
+     0.3574
+    ],
+    "74": [
+     0.6589,
+     0.5694
+    ],
+    "75": [
+     0.65,
+     0.7345
+    ]
+   }
   },
   "D2F115E70A": {
    "baslik": "SECURING PIPING FUEL FILTER",
@@ -12473,7 +14418,77 @@
      "applicable": "",
      "name_tr": "Pullu somun, Ø6X100-7-18"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.3278,
+     0.5064
+    ],
+    "02": [
+     0.4633,
+     0.8171
+    ],
+    "03": [
+     0.6133,
+     0.7693
+    ],
+    "04": [
+     0.8511,
+     0.3971
+    ],
+    "05": [
+     0.2078,
+     0.7969
+    ],
+    "07": [
+     0.2611,
+     0.4256
+    ],
+    "08": [
+     0.07,
+     0.2638
+    ],
+    "09": [
+     0.85,
+     0.5469
+    ],
+    "10": [
+     0.5,
+     0.3667
+    ],
+    "11": [
+     0.714,
+     0.597
+    ],
+    "12": [
+     0.7022,
+     0.2895
+    ],
+    "13": [
+     0.36,
+     0.8309
+    ],
+    "14": [
+     0.1011,
+     0.6443
+    ],
+    "15": [
+     0.4967,
+     0.5579
+    ],
+    "22": [
+     0.1911,
+     0.5671
+    ],
+    "70": [
+     0.0278,
+     0.3539
+    ],
+    "74": [
+     0.9744,
+     0.8631
+    ]
+   }
   },
   "D2F116A01A": {
    "baslik": "ACCELERATOR PEDAL",
@@ -12576,7 +14591,33 @@
      "name_tr": "Kelepçe",
      "applicable_tr": "REGULATOR OR SPEED LIMIT"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5056,
+     0.6073
+    ],
+    "02": [
+     0.53,
+     0.7655
+    ],
+    "03": [
+     0.1133,
+     0.0151
+    ],
+    "70": [
+     0.2711,
+     0.4237
+    ],
+    "71": [
+     0.7611,
+     0.4896
+    ],
+    "72": [
+     0.1844,
+     0.1874
+    ]
+   }
   },
   "D2F116J55B": {
    "baslik": "REGULATOR BOX EXH TEMP PROBE",
@@ -12680,7 +14721,57 @@
      "applicable": "",
      "name_tr": "Bağlama kelepçesi (kablo bağı), boy 200X5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.0522,
+     0.2239
+    ],
+    "02": [
+     0.724,
+     0.928
+    ],
+    "04": [
+     0.2544,
+     0.0633
+    ],
+    "05": [
+     0.0922,
+     0.3725
+    ],
+    "06": [
+     0.2989,
+     0.322
+    ],
+    "07": [
+     0.15,
+     0.3587
+    ],
+    "09": [
+     0.5167,
+     0.7275
+    ],
+    "70": [
+     0.7589,
+     0.8009
+    ],
+    "73": [
+     0.1356,
+     0.0541
+    ],
+    "74": [
+     0.5789,
+     0.722
+    ],
+    "76": [
+     0.1811,
+     0.2266
+    ],
+    "80": [
+     0.6878,
+     0.7037
+    ]
+   }
   },
   "D2F116J87A": {
    "baslik": "GAS RECYCLING CIRCUIT",
@@ -12944,7 +15035,137 @@
      "applicable": "",
      "name_tr": "Kelepçe, 1 T 13"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.608,
+     0.662
+    ],
+    "02": [
+     0.5344,
+     0.4716
+    ],
+    "03": [
+     0.29,
+     0.6064
+    ],
+    "04": [
+     0.368,
+     0.394
+    ],
+    "05": [
+     0.4789,
+     0.444
+    ],
+    "06": [
+     0.1678,
+     0.1945
+    ],
+    "07": [
+     0.0789,
+     0.2248
+    ],
+    "08": [
+     0.6789,
+     0.5101
+    ],
+    "09": [
+     0.3522,
+     0.7486
+    ],
+    "10": [
+     0.3211,
+     0.3624
+    ],
+    "11": [
+     0.2778,
+     0.5569
+    ],
+    "12": [
+     0.1833,
+     0.3073
+    ],
+    "13": [
+     0.9044,
+     0.7697
+    ],
+    "14": [
+     0.4456,
+     0.2596
+    ],
+    "15": [
+     0.14,
+     0.478
+    ],
+    "16": [
+     0.2489,
+     0.6431
+    ],
+    "17": [
+     0.7433,
+     0.8119
+    ],
+    "18": [
+     0.18,
+     0.6211
+    ],
+    "19": [
+     0.6178,
+     0.7477
+    ],
+    "20": [
+     0.5956,
+     0.3165
+    ],
+    "21": [
+     0.8967,
+     0.4046
+    ],
+    "22": [
+     0.1144,
+     0.7385
+    ],
+    "23": [
+     0.7778,
+     0.2128
+    ],
+    "30": [
+     0.3933,
+     0.3128
+    ],
+    "70": [
+     0.5211,
+     0.7257
+    ],
+    "71": [
+     0.1433,
+     0.5413
+    ],
+    "72": [
+     0.0456,
+     0.5908
+    ],
+    "73": [
+     0.1033,
+     0.3569
+    ],
+    "75": [
+     0.5889,
+     0.4853
+    ],
+    "77": [
+     0.2289,
+     0.1128
+    ],
+    "80": [
+     0.7333,
+     0.656
+    ],
+    "81": [
+     0.1033,
+     0.8633
+    ]
+   }
   },
   "D2F117A70B": {
    "baslik": "FRONT CATALYTIC EXHAUST MANIFOLD",
@@ -13178,7 +15399,105 @@
      "applicable": "",
      "name_tr": "Saplama, 8X125-72-16-12"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.653,
+     0.171
+    ],
+    "02": [
+     0.42,
+     0.213
+    ],
+    "03": [
+     0.6689,
+     0.0394
+    ],
+    "04": [
+     0.6544,
+     0.1706
+    ],
+    "05": [
+     0.0744,
+     0.0578
+    ],
+    "10": [
+     0.0422,
+     0.3917
+    ],
+    "11": [
+     0.5078,
+     0.2486
+    ],
+    "12": [
+     0.0889,
+     0.4303
+    ],
+    "14": [
+     0.5711,
+     0.5312
+    ],
+    "15": [
+     0.4533,
+     0.856
+    ],
+    "16": [
+     0.7267,
+     0.7055
+    ],
+    "17": [
+     0.2733,
+     0.4844
+    ],
+    "18": [
+     0.3756,
+     0.6248
+    ],
+    "19": [
+     0.4611,
+     0.955
+    ],
+    "20": [
+     0.82,
+     0.6945
+    ],
+    "21": [
+     0.2633,
+     0.9532
+    ],
+    "70": [
+     0.3622,
+     0.3367
+    ],
+    "71": [
+     0.13,
+     0.1422
+    ],
+    "72": [
+     0.0633,
+     0.1578
+    ],
+    "73": [
+     0.8722,
+     0.7936
+    ],
+    "74": [
+     0.5567,
+     0.878
+    ],
+    "75": [
+     0.2833,
+     0.6651
+    ],
+    "76": [
+     0.08,
+     0.8927
+    ],
+    "77": [
+     0.5256,
+     0.1771
+    ]
+   }
   },
   "D2F117E70A": {
    "baslik": "INTERMEDIATE AND REAR EXHAUST",
@@ -13274,7 +15593,53 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 6X100"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.7189,
+     0.8138
+    ],
+    "02": [
+     0.2567,
+     0.944
+    ],
+    "03": [
+     0.6844,
+     0.2596
+    ],
+    "04": [
+     0.7833,
+     0.5422
+    ],
+    "05": [
+     0.2211,
+     0.1844
+    ],
+    "06": [
+     0.3678,
+     0.5862
+    ],
+    "07": [
+     0.1611,
+     0.6633
+    ],
+    "09": [
+     0.3144,
+     0.2193
+    ],
+    "70": [
+     0.9167,
+     0.5826
+    ],
+    "71": [
+     0.5033,
+     0.5853
+    ],
+    "72": [
+     0.1044,
+     0.3165
+    ]
+   }
   },
   "D2F117H60A": {
    "baslik": "EXHAUST SYSTEM HEAT SHIELD",
@@ -13440,7 +15805,61 @@
      "applicable": "",
      "name_tr": "Düz pul, 8X22-2,5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2189,
+     0.455
+    ],
+    "02": [
+     0.081,
+     0.673
+    ],
+    "03": [
+     0.9333,
+     0.7482
+    ],
+    "04": [
+     0.9289,
+     0.1774
+    ],
+    "06": [
+     0.6122,
+     0.0138
+    ],
+    "07": [
+     0.4678,
+     0.1774
+    ],
+    "09": [
+     0.5911,
+     0.0506
+    ],
+    "10": [
+     0.1933,
+     0.2629
+    ],
+    "70": [
+     0.3111,
+     0.398
+    ],
+    "71": [
+     0.5489,
+     0.4844
+    ],
+    "72": [
+     0.0944,
+     0.4568
+    ],
+    "73": [
+     0.5633,
+     0.7932
+    ],
+    "74": [
+     0.1922,
+     0.1801
+    ]
+   }
   },
   "D2F118A66L": {
    "baslik": "FIXING POWER UNIT",
@@ -13768,7 +16187,153 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø8X125-25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1622,
+     0.1942
+    ],
+    "02": [
+     0.07,
+     0.2345
+    ],
+    "03": [
+     0.733,
+     0.167
+    ],
+    "05": [
+     0.7789,
+     0.2008
+    ],
+    "06": [
+     0.1433,
+     0.015
+    ],
+    "07": [
+     0.69,
+     0.2983
+    ],
+    "08": [
+     0.05,
+     0.3199
+    ],
+    "09": [
+     0.4856,
+     0.015
+    ],
+    "10": [
+     0.178,
+     0.427
+    ],
+    "11": [
+     0.0522,
+     0.288
+    ],
+    "12": [
+     0.9422,
+     0.8302
+    ],
+    "13": [
+     0.7044,
+     0.5882
+    ],
+    "14": [
+     0.3144,
+     0.515
+    ],
+    "15": [
+     0.0533,
+     0.5582
+    ],
+    "16": [
+     0.0567,
+     0.5901
+    ],
+    "17": [
+     0.3956,
+     0.5582
+    ],
+    "18": [
+     0.4889,
+     0.5347
+    ],
+    "19": [
+     0.6511,
+     0.4653
+    ],
+    "20": [
+     0.5344,
+     0.3893
+    ],
+    "21": [
+     0.6244,
+     0.7083
+    ],
+    "22": [
+     0.6811,
+     0.8246
+    ],
+    "23": [
+     0.7811,
+     0.4878
+    ],
+    "24": [
+     0.2189,
+     0.6989
+    ],
+    "25": [
+     0.3144,
+     0.7251
+    ],
+    "26": [
+     0.9344,
+     0.5882
+    ],
+    "70": [
+     0.35,
+     0.2129
+    ],
+    "71": [
+     0.0389,
+     0.3996
+    ],
+    "73": [
+     0.9756,
+     0.1454
+    ],
+    "74": [
+     0.9633,
+     0.4719
+    ],
+    "75": [
+     0.9711,
+     0.2439
+    ],
+    "78": [
+     0.0544,
+     0.6229
+    ],
+    "79": [
+     0.3489,
+     0.3518
+    ],
+    "81": [
+     0.4122,
+     0.7739
+    ],
+    "82": [
+     0.6011,
+     0.8827
+    ],
+    "86": [
+     0.0578,
+     0.6914
+    ],
+    "87": [
+     0.4778,
+     0.9822
+    ]
+   }
   },
   "D2F119A60A": {
    "baslik": "STRAINER FILTER PRIMING PUMP",
@@ -13880,7 +16445,53 @@
      "applicable": "",
      "name_tr": "Flanşlı cıvata, Ø6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.8389,
+     0.1232
+    ],
+    "02": [
+     0.7778,
+     0.591
+    ],
+    "03": [
+     0.4578,
+     0.8805
+    ],
+    "05": [
+     0.6467,
+     0.8097
+    ],
+    "06": [
+     0.2878,
+     0.3575
+    ],
+    "07": [
+     0.8589,
+     0.2638
+    ],
+    "70": [
+     0.1044,
+     0.0156
+    ],
+    "71": [
+     0.24,
+     0.9301
+    ],
+    "72": [
+     0.1044,
+     0.1406
+    ],
+    "73": [
+     0.6033,
+     0.3143
+    ],
+    "74": [
+     0.4967,
+     0.7675
+    ]
+   }
   },
   "D2F119G73A": {
    "baslik": "INJ CALCULATOR SENSOR",
@@ -14148,7 +16759,121 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø8X125-35"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.957,
+     0.479
+    ],
+    "02": [
+     0.5411,
+     0.3687
+    ],
+    "03": [
+     0.5444,
+     0.3077
+    ],
+    "04": [
+     0.4278,
+     0.7917
+    ],
+    "06": [
+     0.5933,
+     0.8405
+    ],
+    "07": [
+     0.0522,
+     0.8396
+    ],
+    "08": [
+     0.2378,
+     0.651
+    ],
+    "11": [
+     0.2811,
+     0.3724
+    ],
+    "15": [
+     0.3133,
+     0.7176
+    ],
+    "17": [
+     0.6511,
+     0.4268
+    ],
+    "18": [
+     0.4978,
+     0.4925
+    ],
+    "19": [
+     0.0767,
+     0.394
+    ],
+    "21": [
+     0.1022,
+     0.0169
+    ],
+    "22": [
+     0.6089,
+     0.6735
+    ],
+    "23": [
+     0.6333,
+     0.3124
+    ],
+    "25": [
+     0.4933,
+     0.651
+    ],
+    "26": [
+     0.3511,
+     0.0178
+    ],
+    "70": [
+     0.4711,
+     0.0178
+    ],
+    "71": [
+     0.6011,
+     0.0178
+    ],
+    "72": [
+     0.3444,
+     0.5422
+    ],
+    "73": [
+     0.0578,
+     0.6257
+    ],
+    "74": [
+     0.3211,
+     0.4409
+    ],
+    "75": [
+     0.8922,
+     0.6435
+    ],
+    "76": [
+     0.3867,
+     0.3105
+    ],
+    "78": [
+     0.7244,
+     0.1435
+    ],
+    "79": [
+     0.85,
+     0.1454
+    ],
+    "80": [
+     0.9733,
+     0.1454
+    ],
+    "81": [
+     0.7767,
+     0.9362
+    ]
+   }
   },
   "D2F222B05A": {
    "baslik": "AUTOMATIC GEARBOX",
@@ -14173,7 +16898,13 @@
      "name_tr": "Otomatik şanzıman, yenilenmiş, CP 23X66 - CD 58X71",
      "applicable_tr": "araç yaşı ≥ 2"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.762,
+     0.204
+    ]
+   }
   },
   "D2F222G01A": {
    "baslik": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
@@ -14277,7 +17008,57 @@
      "applicable": "",
      "name_tr": "Şanzıman havalandırma kapağı"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.17,
+     0.5376
+    ],
+    "02": [
+     0.2578,
+     0.7009
+    ],
+    "03": [
+     0.2522,
+     0.5092
+    ],
+    "04": [
+     0.4678,
+     0.3954
+    ],
+    "05": [
+     0.83,
+     0.444
+    ],
+    "06": [
+     0.4967,
+     0.4303
+    ],
+    "07": [
+     0.7056,
+     0.5844
+    ],
+    "08": [
+     0.9,
+     0.5275
+    ],
+    "09": [
+     0.3,
+     0.256
+    ],
+    "10": [
+     0.1067,
+     0.0138
+    ],
+    "11": [
+     0.65,
+     0.7991
+    ],
+    "12": [
+     0.5067,
+     0.7193
+    ]
+   }
   },
   "D2F224D55A": {
    "baslik": "AUTOMATIC GEARBOX CONTROL LEVER",
@@ -14353,7 +17134,33 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli somun, 6X100-6"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5322,
+     0.4119
+    ],
+    "02": [
+     0.4744,
+     0.1394
+    ],
+    "03": [
+     0.5889,
+     0.0486
+    ],
+    "04": [
+     0.6522,
+     0.8486
+    ],
+    "05": [
+     0.6033,
+     0.7165
+    ],
+    "70": [
+     0.5789,
+     0.3312
+    ]
+   }
   },
   "D2F224D62A": {
    "baslik": "AUTOMATIC GEARBOX CONTROL CABLE",
@@ -14409,7 +17216,29 @@
      "applicable": "",
      "name_tr": "Kelepçe, Ø22"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1411,
+     0.756
+    ],
+    "02": [
+     0.4733,
+     0.845
+    ],
+    "03": [
+     0.3444,
+     0.4394
+    ],
+    "70": [
+     0.3433,
+     0.7404
+    ],
+    "71": [
+     0.5189,
+     0.7055
+    ]
+   }
   },
   "D2F225C40A": {
    "baslik": "ELECTRONIC BOX",
@@ -14529,7 +17358,29 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, 8X125-20, şanzıman demeti braketi bağlantısı"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.864,
+     0.647
+    ],
+    "02": [
+     0.3567,
+     0.1015
+    ],
+    "04": [
+     0.4511,
+     0.0432
+    ],
+    "73": [
+     0.1078,
+     0.1288
+    ],
+    "74": [
+     0.67,
+     0.1776
+    ]
+   }
   },
   "D2F332E36A": {
    "baslik": "DRIVESHAFT",
@@ -14661,7 +17512,53 @@
      "applicable": "",
      "name_tr": "Pullu vida (CZX baş), 8X125-25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5344,
+     0.1547
+    ],
+    "02": [
+     0.3567,
+     0.5276
+    ],
+    "03": [
+     0.0767,
+     0.7063
+    ],
+    "04": [
+     0.3689,
+     0.8168
+    ],
+    "05": [
+     0.7589,
+     0.7238
+    ],
+    "06": [
+     0.8211,
+     0.7514
+    ],
+    "08": [
+     0.89,
+     0.3122
+    ],
+    "09": [
+     0.9367,
+     0.3361
+    ],
+    "10": [
+     0.82,
+     0.2311
+    ],
+    "11": [
+     0.9089,
+     0.7587
+    ],
+    "70": [
+     0.5744,
+     0.3803
+    ]
+   }
   },
   "D2F335A21A": {
    "baslik": "FRONT CRADLE",
@@ -14892,7 +17789,93 @@
      "applicable": "",
      "name_tr": "Pim, 16X15"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1856,
+     0.2798
+    ],
+    "02": [
+     0.2233,
+     0.7982
+    ],
+    "03": [
+     0.8522,
+     0.5697
+    ],
+    "04": [
+     0.576,
+     0.465
+    ],
+    "05": [
+     0.1756,
+     0.4908
+    ],
+    "07": [
+     0.7856,
+     0.2046
+    ],
+    "08": [
+     0.2411,
+     0.1752
+    ],
+    "09": [
+     0.9478,
+     0.2853
+    ],
+    "12": [
+     0.8822,
+     0.2477
+    ],
+    "13": [
+     0.8333,
+     0.645
+    ],
+    "14": [
+     0.9422,
+     0.6092
+    ],
+    "15": [
+     0.2222,
+     0.5679
+    ],
+    "16": [
+     0.4467,
+     0.5697
+    ],
+    "17": [
+     0.4844,
+     0.1606
+    ],
+    "18": [
+     0.2944,
+     0.8275
+    ],
+    "19": [
+     0.2533,
+     0.8982
+    ],
+    "20": [
+     0.6678,
+     0.8752
+    ],
+    "21": [
+     0.8722,
+     0.2982
+    ],
+    "22": [
+     0.9644,
+     0.3651
+    ],
+    "71": [
+     0.6633,
+     0.7018
+    ],
+    "72": [
+     0.3411,
+     0.2294
+    ]
+   }
   },
   "D2F440A65A": {
    "baslik": "STEERING RACK",
@@ -14960,7 +17943,29 @@
      "applicable": "",
      "name_tr": "Direksiyon kutusu somunu, 10X125-18,25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5744,
+     0.3716
+    ],
+    "02": [
+     0.55,
+     0.7706
+    ],
+    "03": [
+     0.4,
+     0.5789
+    ],
+    "04": [
+     0.83,
+     0.7899
+    ],
+    "70": [
+     0.8356,
+     0.8431
+    ]
+   }
   },
   "D2F440D01A": {
    "baslik": "STEERING RACK COMPONENTS",
@@ -15067,7 +18072,33 @@
      "applicable": "",
      "name_tr": "Direksiyon kutusu somunu, 10X125-18,25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.3411,
+     0.1606
+    ],
+    "02": [
+     0.7611,
+     0.2798
+    ],
+    "03": [
+     0.4467,
+     0.7477
+    ],
+    "04": [
+     0.1644,
+     0.6862
+    ],
+    "05": [
+     0.5533,
+     0.8009
+    ],
+    "70": [
+     0.8767,
+     0.9156
+    ]
+   }
   },
   "D2F440G05A": {
    "baslik": "POWER STEERING PUMP",
@@ -15133,7 +18164,29 @@
      "applicable": "",
      "name_tr": "Kelepçe, 6X12-0,7-4"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2322,
+     0.5395
+    ],
+    "02": [
+     0.5456,
+     0.0956
+    ],
+    "05": [
+     0.7389,
+     0.8125
+    ],
+    "70": [
+     0.4233,
+     0.9338
+    ],
+    "71": [
+     0.3767,
+     0.875
+    ]
+   }
   },
   "D2F440H51A": {
    "baslik": "HP/BP PIPING",
@@ -15229,7 +18282,53 @@
      "applicable": "",
      "name_tr": "Hortum kelepçesi, Ø16-27 genişlik 9"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6367,
+     0.2284
+    ],
+    "02": [
+     0.9211,
+     0.7055
+    ],
+    "04": [
+     0.1233,
+     0.8606
+    ],
+    "07": [
+     0.2656,
+     0.7807
+    ],
+    "10": [
+     0.2311,
+     0.911
+    ],
+    "70": [
+     0.9256,
+     0.3422
+    ],
+    "72": [
+     0.6611,
+     0.7486
+    ],
+    "73": [
+     0.1256,
+     0.6945
+    ],
+    "74": [
+     0.0389,
+     0.8147
+    ],
+    "76": [
+     0.9011,
+     0.7606
+    ],
+    "80": [
+     0.2411,
+     0.5147
+    ]
+   }
   },
   "D2F441A01A": {
    "baslik": "STEERING WHEEL CAP COLUMN JACKET",
@@ -15468,7 +18567,41 @@
      "applicable": "",
      "name_tr": "Vida (CBLX baş), Ø4,5X20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1056,
+     0.2058
+    ],
+    "02": [
+     0.07,
+     0.5329
+    ],
+    "04": [
+     0.47,
+     0.1513
+    ],
+    "05": [
+     0.7578,
+     0.7763
+    ],
+    "06": [
+     0.2633,
+     0.8017
+    ],
+    "07": [
+     0.7656,
+     0.1626
+    ],
+    "08": [
+     0.9033,
+     0.3853
+    ],
+    "70": [
+     0.4389,
+     0.8261
+    ]
+   }
   },
   "D2F441C01A": {
    "baslik": "STEERING COLUMN SUPPORT",
@@ -15551,7 +18684,33 @@
      "applicable": "",
      "name_tr": "Pullu somun, Ø8X125-9,7-13"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5611,
+     0.245
+    ],
+    "04": [
+     0.2433,
+     0.9294
+    ],
+    "06": [
+     0.3567,
+     0.7872
+    ],
+    "70": [
+     0.09,
+     0.6963
+    ],
+    "71": [
+     0.0556,
+     0.6138
+    ],
+    "72": [
+     0.8022,
+     0.6128
+    ]
+   }
   },
   "D2F442E01A": {
    "baslik": "REAR BRAKE DISC CALIPER FRICTION PAD",
@@ -15676,7 +18835,49 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, M 6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "02": [
+     0.6367,
+     0.9256
+    ],
+    "03": [
+     0.0656,
+     0.3281
+    ],
+    "04": [
+     0.54,
+     0.5809
+    ],
+    "05": [
+     0.4233,
+     0.5634
+    ],
+    "06": [
+     0.0989,
+     0.0533
+    ],
+    "07": [
+     0.7833,
+     0.4219
+    ],
+    "08": [
+     0.7889,
+     0.3566
+    ],
+    "09": [
+     0.2944,
+     0.7822
+    ],
+    "70": [
+     0.9256,
+     0.3244
+    ],
+    "71": [
+     0.4589,
+     0.3943
+    ]
+   }
   },
   "D2F445A10A": {
    "baslik": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
@@ -15780,7 +18981,53 @@
      "applicable": "",
      "name_tr": "Küresel tapa, Ø25 yükseklik 0,8"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.7922,
+     0.8211
+    ],
+    "02": [
+     0.73,
+     0.2844
+    ],
+    "03": [
+     0.8233,
+     0.3202
+    ],
+    "04": [
+     0.3756,
+     0.1459
+    ],
+    "05": [
+     0.8189,
+     0.0706
+    ],
+    "07": [
+     0.5344,
+     0.3404
+    ],
+    "10": [
+     0.58,
+     0.6468
+    ],
+    "16": [
+     0.2311,
+     0.0138
+    ],
+    "70": [
+     0.5933,
+     0.4917
+    ],
+    "71": [
+     0.26,
+     0.2624
+    ],
+    "72": [
+     0.5256,
+     0.7055
+    ]
+   }
   },
   "D2F445C25H": {
    "baslik": "BRAKE APMLIFIER UNION",
@@ -15910,7 +19157,41 @@
      "applicable": "",
      "name_tr": "Kelepçe"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6544,
+     0.5478
+    ],
+    "02": [
+     0.8433,
+     0.4185
+    ],
+    "03": [
+     0.3089,
+     0.9672
+    ],
+    "04": [
+     0.0911,
+     0.882
+    ],
+    "05": [
+     0.19,
+     0.5646
+    ],
+    "06": [
+     0.1144,
+     0.014
+    ],
+    "70": [
+     0.9611,
+     0.1002
+    ],
+    "71": [
+     0.1756,
+     0.7069
+    ]
+   }
   },
   "D2F445E12A": {
    "baslik": "BRAKE VACUUM PUMP",
@@ -15950,7 +19231,25 @@
      "applicable": "",
      "name_tr": "Vida, Ø6X100-30, yenisi: 6913 P4"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.5022,
+     0.735
+    ],
+    "02": [
+     0.47,
+     0.5627
+    ],
+    "03": [
+     0.2667,
+     0.8081
+    ],
+    "70": [
+     0.9089,
+     0.6376
+    ]
+   }
   },
   "D2F445J30A": {
    "baslik": "BRAKE HYD BLOCK",
@@ -16091,7 +19390,21 @@
      "applicable": "",
      "name_tr": "Pullu vida (CBLX baş), 6X100-16"
     }
-   ]
+   ],
+   "cagrilar": {
+    "03": [
+     0.3922,
+     0.3954
+    ],
+    "04": [
+     0.3389,
+     0.256
+    ],
+    "70": [
+     0.1056,
+     0.0138
+    ]
+   }
   },
   "D2F446A01A": {
    "baslik": "BRAKE MASTER CYLINDER FLUID RESERVOIR",
@@ -16172,7 +19485,45 @@
      "applicable": "",
      "name_tr": "Klips, 4X11,5"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.7944,
+     0.218
+    ],
+    "02": [
+     0.5433,
+     0.2068
+    ],
+    "03": [
+     0.4589,
+     0.0404
+    ],
+    "04": [
+     0.4522,
+     0.1241
+    ],
+    "05": [
+     0.3189,
+     0.5132
+    ],
+    "06": [
+     0.1478,
+     0.8318
+    ],
+    "07": [
+     0.6322,
+     0.9079
+    ],
+    "70": [
+     0.3611,
+     0.9727
+    ],
+    "71": [
+     0.5611,
+     0.9511
+    ]
+   }
   },
   "D2F447A01A": {
    "baslik": "HAND BRAKE",
@@ -16321,7 +19672,61 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 6X100"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.07,
+     0.4073
+    ],
+    "02": [
+     0.1789,
+     0.1863
+    ],
+    "03": [
+     0.4878,
+     0.6976
+    ],
+    "04": [
+     0.1333,
+     0.8324
+    ],
+    "05": [
+     0.8789,
+     0.6414
+    ],
+    "06": [
+     0.2011,
+     0.4766
+    ],
+    "07": [
+     0.1356,
+     0.4457
+    ],
+    "09": [
+     0.7367,
+     0.5309
+    ],
+    "10": [
+     0.86,
+     0.4354
+    ],
+    "11": [
+     0.6411,
+     0.4775
+    ],
+    "12": [
+     0.5489,
+     0.4382
+    ],
+    "70": [
+     0.3044,
+     0.2416
+    ],
+    "71": [
+     0.7044,
+     0.6564
+    ]
+   }
   },
   "D2F448A75A": {
    "baslik": "BRAKE PIPINGS FASTENING",
@@ -16409,7 +19814,49 @@
      "applicable": "",
      "name_tr": "Kelepçe, 4,8-8"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.3056,
+     0.0211
+    ],
+    "02": [
+     0.6389,
+     0.0221
+    ],
+    "03": [
+     0.8767,
+     0.42
+    ],
+    "04": [
+     0.3044,
+     0.2721
+    ],
+    "05": [
+     0.6411,
+     0.2721
+    ],
+    "06": [
+     0.9789,
+     0.2711
+    ],
+    "07": [
+     0.3011,
+     0.5064
+    ],
+    "08": [
+     0.6344,
+     0.5092
+    ],
+    "09": [
+     0.9767,
+     0.5092
+    ],
+    "70": [
+     0.2933,
+     0.7472
+    ]
+   }
   },
   "D2F550A30A": {
    "baslik": "FRONT SPRING FRONT TORSION BAR",
@@ -16513,7 +19960,25 @@
      "applicable": "",
      "name_tr": "Pullu somun, Ø8X125-9,7-13"
     }
-   ]
+   ],
+   "cagrilar": {
+    "02": [
+     0.6311,
+     0.3661
+    ],
+    "03": [
+     0.6033,
+     0.6064
+    ],
+    "04": [
+     0.6578,
+     0.1055
+    ],
+    "70": [
+     0.6444,
+     0.0394
+    ]
+   }
   },
   "D2F550B03A": {
    "baslik": "FRONT PIVOTS AND HUBS-HUB BEARING",
@@ -16919,7 +20384,141 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli somun, 14X150-16,6-22, yenisi: 3622 55"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.7411,
+     0.324
+    ],
+    "02": [
+     0.1167,
+     0.5571
+    ],
+    "03": [
+     0.792,
+     0.866
+    ],
+    "04": [
+     0.8856,
+     0.4307
+    ],
+    "05": [
+     0.8322,
+     0.6751
+    ],
+    "06": [
+     0.1744,
+     0.8652
+    ],
+    "07": [
+     0.561,
+     0.153
+    ],
+    "08": [
+     0.1767,
+     0.7519
+    ],
+    "10": [
+     0.1,
+     0.4073
+    ],
+    "11": [
+     0.5656,
+     0.0375
+    ],
+    "12": [
+     0.7256,
+     0.4541
+    ],
+    "13": [
+     0.2422,
+     0.3979
+    ],
+    "14": [
+     0.7233,
+     0.8558
+    ],
+    "16": [
+     0.5067,
+     0.7743
+    ],
+    "17": [
+     0.4244,
+     0.882
+    ],
+    "18": [
+     0.18,
+     0.6545
+    ],
+    "19": [
+     0.6978,
+     0.2388
+    ],
+    "20": [
+     0.57,
+     0.9429
+    ],
+    "21": [
+     0.5744,
+     0.0871
+    ],
+    "22": [
+     0.5611,
+     0.8783
+    ],
+    "23": [
+     0.6733,
+     0.8914
+    ],
+    "24": [
+     0.1067,
+     0.0646
+    ],
+    "25": [
+     0.3044,
+     0.0384
+    ],
+    "26": [
+     0.3033,
+     0.1564
+    ],
+    "27": [
+     0.8756,
+     0.5805
+    ],
+    "28": [
+     0.9433,
+     0.6929
+    ],
+    "29": [
+     0.8811,
+     0.8736
+    ],
+    "30": [
+     0.9533,
+     0.8886
+    ],
+    "31": [
+     0.5211,
+     0.7331
+    ],
+    "32": [
+     0.1833,
+     0.927
+    ],
+    "70": [
+     0.9767,
+     0.1414
+    ],
+    "72": [
+     0.3011,
+     0.9513
+    ],
+    "73": [
+     0.5222,
+     0.6526
+    ]
+   }
   },
   "D2F550C01A": {
    "baslik": "FRONT ANTI ROLL BAR",
@@ -17145,7 +20744,33 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 12X175"
     }
-   ]
+   ],
+   "cagrilar": {
+    "02": [
+     0.9033,
+     0.345
+    ],
+    "03": [
+     0.6589,
+     0.1404
+    ],
+    "04": [
+     0.3078,
+     0.7376
+    ],
+    "05": [
+     0.8789,
+     0.8028
+    ],
+    "06": [
+     0.1033,
+     0.5945
+    ],
+    "70": [
+     0.6078,
+     0.8541
+    ]
+   }
   },
   "D2F551A26A": {
    "baslik": "SUSP CROSSMEMBR TORSION BAR RECESS DOOR",
@@ -17344,7 +20969,69 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 10X150-13,3"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2878,
+     0.5
+    ],
+    "02": [
+     0.3478,
+     0.773
+    ],
+    "03": [
+     0.8011,
+     0.4825
+    ],
+    "04": [
+     0.7844,
+     0.8143
+    ],
+    "05": [
+     0.46,
+     0.5928
+    ],
+    "06": [
+     0.6478,
+     0.6204
+    ],
+    "07": [
+     0.6778,
+     0.7298
+    ],
+    "08": [
+     0.9611,
+     0.5579
+    ],
+    "09": [
+     0.8922,
+     0.6379
+    ],
+    "10": [
+     0.9167,
+     0.7353
+    ],
+    "12": [
+     0.3489,
+     0.1921
+    ],
+    "13": [
+     0.6711,
+     0.2215
+    ],
+    "14": [
+     0.2922,
+     0.1222
+    ],
+    "20": [
+     0.9167,
+     0.3318
+    ],
+    "70": [
+     0.8456,
+     0.8483
+    ]
+   }
   },
   "D2F551A60A": {
    "baslik": "TRAILING ARM REAR SWIVEL PIN",
@@ -17552,7 +21239,73 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 12X125-11,6-25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.0844,
+     0.2472
+    ],
+    "02": [
+     0.5433,
+     0.3015
+    ],
+    "03": [
+     0.4089,
+     0.773
+    ],
+    "08": [
+     0.3189,
+     0.6167
+    ],
+    "09": [
+     0.13,
+     0.2362
+    ],
+    "10": [
+     0.3,
+     0.796
+    ],
+    "11": [
+     0.6722,
+     0.8465
+    ],
+    "12": [
+     0.5178,
+     0.7969
+    ],
+    "14": [
+     0.2933,
+     0.909
+    ],
+    "15": [
+     0.6556,
+     0.9145
+    ],
+    "16": [
+     0.7289,
+     0.1903
+    ],
+    "17": [
+     0.2222,
+     0.2068
+    ],
+    "18": [
+     0.4956,
+     0.409
+    ],
+    "19": [
+     0.5022,
+     0.0809
+    ],
+    "70": [
+     0.3711,
+     0.4531
+    ],
+    "71": [
+     0.0389,
+     0.398
+    ]
+   }
   },
   "D2F551G01A": {
    "baslik": "REAR ARMS STOPS HUBS BEARINGS",
@@ -17616,7 +21369,29 @@
      "applicable": "",
      "name_tr": "ABS çarkı (teker hız halkası)"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2278,
+     0.689
+    ],
+    "02": [
+     0.5633,
+     0.8156
+    ],
+    "03": [
+     0.8733,
+     0.5294
+    ],
+    "04": [
+     0.9622,
+     0.5716
+    ],
+    "05": [
+     0.5978,
+     0.3844
+    ]
+   }
   },
   "D2F552A30A": {
    "baslik": "SHOCK ABSORBERS",
@@ -17656,7 +21431,21 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli somun, 10X150"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6433,
+     0.5312
+    ],
+    "02": [
+     0.6656,
+     0.0697
+    ],
+    "70": [
+     0.4189,
+     0.0523
+    ]
+   }
   },
   "D2F552C01A": {
    "baslik": "REAR SHOCK ABSORBER",
@@ -17747,7 +21536,37 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 12X125-11,6-25"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6856,
+     0.3862
+    ],
+    "02": [
+     0.2478,
+     0.0679
+    ],
+    "03": [
+     0.9556,
+     0.7
+    ],
+    "04": [
+     0.4778,
+     0.1752
+    ],
+    "05": [
+     0.5011,
+     0.6367
+    ],
+    "06": [
+     0.3167,
+     0.3844
+    ],
+    "70": [
+     0.7356,
+     0.8927
+    ]
+   }
   },
   "D2F554A20A": {
    "baslik": "WHEELS",
@@ -17843,7 +21662,33 @@
      "name_tr": "Sibop kapağı",
      "applicable_tr": "lastik basınç uyarısız"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.4033,
+     0.3971
+    ],
+    "02": [
+     0.5056,
+     0.6195
+    ],
+    "10": [
+     0.5433,
+     0.2454
+    ],
+    "11": [
+     0.09,
+     0.4219
+    ],
+    "20": [
+     0.1056,
+     0.8631
+    ],
+    "21": [
+     0.2289,
+     0.8631
+    ]
+   }
   },
   "D2F554D01A": {
    "baslik": "TYRES",
@@ -18004,7 +21849,17 @@
      "name_tr": "Yaz lastiği (Pirelli), 235/45 R18 98Y",
      "applicable_tr": "235/45 R18 W lastik · alüminyum jant + standart lastik"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.6167,
+     0.8294
+    ],
+    "02": [
+     0.8678,
+     0.6367
+    ]
+   }
   },
   "D2F556A01A": {
    "baslik": "BATTERY - WIRES",
@@ -18497,7 +22352,105 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli diş açan vida, Ø6X100-20"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.463,
+     0.471
+    ],
+    "02": [
+     0.89,
+     0.3599
+    ],
+    "03": [
+     0.1422,
+     0.1667
+    ],
+    "05": [
+     0.3122,
+     0.2674
+    ],
+    "06": [
+     0.3344,
+     0.1722
+    ],
+    "07": [
+     0.4478,
+     0.304
+    ],
+    "09": [
+     0.8256,
+     0.2299
+    ],
+    "10": [
+     0.44,
+     0.913
+    ],
+    "26": [
+     0.4122,
+     0.5174
+    ],
+    "30": [
+     0.05,
+     0.217
+    ],
+    "31": [
+     0.7744,
+     0.3123
+    ],
+    "45": [
+     0.1611,
+     0.4753
+    ],
+    "46": [
+     0.0344,
+     0.4835
+    ],
+    "50": [
+     0.6844,
+     0.4698
+    ],
+    "69": [
+     0.2611,
+     0.1804
+    ],
+    "70": [
+     0.1056,
+     0.0174
+    ],
+    "71": [
+     0.2289,
+     0.0174
+    ],
+    "72": [
+     0.3544,
+     0.0174
+    ],
+    "73": [
+     0.4789,
+     0.0174
+    ],
+    "74": [
+     0.6033,
+     0.0174
+    ],
+    "85": [
+     0.0644,
+     0.5449
+    ],
+    "86": [
+     0.0322,
+     0.5723
+    ],
+    "87": [
+     0.9778,
+     0.1419
+    ],
+    "90": [
+     0.6656,
+     0.7207
+    ]
+   }
   },
   "D2F557A55A": {
    "baslik": "ALTERNATOR AND FIXINGS",
@@ -18842,7 +22795,73 @@
      "applicable": "",
      "name_tr": "Kendinden kilitli somun, 8X125-8,8-13"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.847,
+     0.853
+    ],
+    "02": [
+     0.067,
+     0.266
+    ],
+    "03": [
+     0.5589,
+     0.5009
+    ],
+    "04": [
+     0.1011,
+     0.1642
+    ],
+    "06": [
+     0.1967,
+     0.7697
+    ],
+    "08": [
+     0.93,
+     0.3587
+    ],
+    "10": [
+     0.5111,
+     0.2009
+    ],
+    "11": [
+     0.8322,
+     0.2651
+    ],
+    "12": [
+     0.6044,
+     0.9312
+    ],
+    "13": [
+     0.5733,
+     0.3862
+    ],
+    "15": [
+     0.96,
+     0.5642
+    ],
+    "70": [
+     0.0867,
+     0.3844
+    ],
+    "72": [
+     0.4411,
+     0.3294
+    ],
+    "73": [
+     0.5156,
+     0.656
+    ],
+    "76": [
+     0.0478,
+     0.711
+    ],
+    "78": [
+     0.93,
+     0.511
+    ]
+   }
   },
   "D2F558A55A": {
    "baslik": "FASTENING STARTER MOTOR",
@@ -19197,7 +23216,29 @@
      "applicable": "",
      "name_tr": "Flanşlı somun, 8X125-8-13"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2744,
+     0.7257
+    ],
+    "70": [
+     0.8178,
+     0.8399
+    ],
+    "71": [
+     0.8389,
+     0.9522
+    ],
+    "73": [
+     0.07,
+     0.117
+    ],
+    "74": [
+     0.2078,
+     0.0328
+    ]
+   }
   },
   "D2F559K70A": {
    "baslik": "PLUG - PREHEATING PLUG CONTROL BOX",
@@ -19279,6 +23320,1383 @@
      "applicable": "",
      "name_tr": "Kelepçe, 4-7X0,5-3"
     }
+   ],
+   "cagrilar": {
+    "01": [
+     0.8233,
+     0.4193
+    ],
+    "02": [
+     0.3944,
+     0.0431
+    ],
+    "03": [
+     0.9656,
+     0.8009
+    ],
+    "05": [
+     0.9089,
+     0.6468
+    ],
+    "70": [
+     0.8244,
+     0.2028
+    ],
+    "71": [
+     0.2278,
+     0.0119
+    ],
+    "74": [
+     0.6278,
+     0.1349
+    ]
+   }
+  },
+  "D2F660C10A": {
+   "baslik": "MAIN WIRING UNDER BONNET",
+   "uygulama": "HALOGEN BULB And Until OPR 10919",
+   "tarih": "23.07.2011",
+   "img": "img/D2F660C10A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6567 PC",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "TYRE DEFLECTION INDICATOR And Until OPR 10069",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "TYRE DEFLECTION INDICATOR · OPR 10069'a kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6592 KX",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "TYRE DEFLECTION INDICATOR And Since OPR 10070",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "TYRE DEFLECTION INDICATOR · OPR 10070'ten itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6568 EY",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA4 And TYRE DEFLECTION INDICATOR And Since OPR 10283 Until OPR 10555",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA4 · TYRE DEFLECTION INDICATOR · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 08",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE A",
+     "applicable": "BVA4 And TYRE DEFLECTION INDICATOR And Since OPR 10556 Until OPR 10767",
+     "name_tr": "Main kablo demeti, bkz. A",
+     "applicable_tr": "BVA4 · TYRE DEFLECTION INDICATOR · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 AS",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE B",
+     "applicable": "BVA4 And TYRE DEFLECTION INDICATOR And Since OPR 10703",
+     "name_tr": "Main kablo demeti, SEE B",
+     "applicable_tr": "BVA4 · TYRE DEFLECTION INDICATOR · OPR 10703'ten itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6567 PE",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "WITHOUT TYRE DEFLATION INDICATOR And Until OPR 10282",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "lastik basınç uyarısız · OPR 10282'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6568 EZ",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA4 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10283 Until OPR 10555",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA4 · lastik basınç uyarısız · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 09",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE A",
+     "applicable": "BVA4 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10556 Until OPR 10767",
+     "name_tr": "Main kablo demeti, bkz. A",
+     "applicable_tr": "BVA4 · lastik basınç uyarısız · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 AT",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE B",
+     "applicable": "BVA4 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10703",
+     "name_tr": "Main kablo demeti, SEE B",
+     "applicable_tr": "BVA4 · lastik basınç uyarısız · OPR 10703'ten itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6568 NL",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA AM6 And TYRE DEFLECTION INDICATOR And Until OPR 10555",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA AM6 · TYRE DEFLECTION INDICATOR · OPR 10555'e kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6573 12",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE A",
+     "applicable": "BVA AM6 And TYRE DEFLECTION INDICATOR And Since OPR 10556 Until OPR 10767",
+     "name_tr": "Main kablo demeti, bkz. A",
+     "applicable_tr": "BVA AM6 · TYRE DEFLECTION INDICATOR · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 AX",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE B",
+     "applicable": "BVA AM6 And TYRE DEFLECTION INDICATOR And Since OPR 10703",
+     "name_tr": "Main kablo demeti, SEE B",
+     "applicable_tr": "BVA AM6 · TYRE DEFLECTION INDICATOR · OPR 10703'ten itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6568 NN",
+     "qty": "01",
+     "name": "MAIN HARNESS",
+     "applicable": "BVA AM6 And WITHOUT TYRE DEFLATION INDICATOR And Until OPR 10555",
+     "name_tr": "Main kablo demeti",
+     "applicable_tr": "BVA AM6 · lastik basınç uyarısız · OPR 10555'e kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6573 13",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE A",
+     "applicable": "BVA AM6 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10556 Until OPR 10767",
+     "name_tr": "Main kablo demeti, bkz. A",
+     "applicable_tr": "BVA AM6 · lastik basınç uyarısız · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6573 AY",
+     "qty": "01",
+     "name": "MAIN HARNESS, SEE B",
+     "applicable": "BVA AM6 And WITHOUT TYRE DEFLATION INDICATOR And Since OPR 10703",
+     "name_tr": "Main kablo demeti, SEE B",
+     "applicable_tr": "BVA AM6 · lastik basınç uyarısız · OPR 10703'ten itibaren"
+    },
+    {
+     "code": "02",
+     "pn": "6567 QH",
+     "qty": "01",
+     "name": "ADAPTATION LOOM, Position 9654461880",
+     "applicable": "RIGHT HAND DRIVE",
+     "name_tr": "Adaptation loom, ref. 9654461880",
+     "applicable_tr": "sağ direksiyon"
+    },
+    {
+     "code": "03",
+     "pn": "6567 QF",
+     "qty": "01",
+     "name": "ADAPTATION LOOM, Position 9654462880",
+     "applicable": "RIGHT HAND DRIVE And REGULATOR OR SPEED LIMIT",
+     "name_tr": "Adaptation loom, ref. 9654462880",
+     "applicable_tr": "sağ direksiyon · REGULATOR OR SPEED LIMIT"
+    },
+    {
+     "code": "05",
+     "pn": "6573 EK",
+     "qty": "01",
+     "name": "ADDITION TO MAIN LOOM, Position 9650498580",
+     "applicable": "RIGHT HAND DRIVE",
+     "name_tr": "Addition to main loom, ref. 9650498580",
+     "applicable_tr": "sağ direksiyon"
+    },
+    {
+     "code": "08",
+     "pn": "6567 HX",
+     "qty": "01",
+     "name": "MAIN HARNESS, ALIM PRESSOSTAT",
+     "applicable": "",
+     "name_tr": "Main kablo demeti, ALIM PRESSOSTAT"
+    },
+    {
+     "code": "20",
+     "pn": "1565 C5",
+     "qty": "01",
+     "name": "PIPE FASTENER CLIP, 2T 4,8 A 10",
+     "applicable": "",
+     "name_tr": "Boru tutma klipsi, 2T 4,8 – 10"
+    },
+    {
+     "code": "40",
+     "pn": "8401 NW",
+     "qty": "01",
+     "name": "WIRING SHEATH",
+     "applicable": "",
+     "name_tr": "Kablo kılıfı"
+    },
+    {
+     "code": "45",
+     "pn": "6556 97",
+     "qty": "01",
+     "name": "STOP PLATE",
+     "applicable": "",
+     "name_tr": "Dayama plakası"
+    },
+    {
+     "code": "50",
+     "pn": "6556 SH",
+     "qty": "01",
+     "name": "HARNESS BRACKET, RIGHT",
+     "applicable": "",
+     "name_tr": "Kablo demeti braketi, sağ"
+    },
+    {
+     "code": "50",
+     "pn": "6556 SN",
+     "qty": "01",
+     "name": "HARNESS BRACKET, LEFT",
+     "applicable": "",
+     "name_tr": "Kablo demeti braketi, sol"
+    },
+    {
+     "code": "52",
+     "pn": "6556 SL",
+     "qty": "01",
+     "name": "HARNESS BRACKET FIXING CLAMP",
+     "applicable": "",
+     "name_tr": "Kablo demeti braket bağlama kelepçesi"
+    },
+    {
+     "code": "55",
+     "pn": "6556 WJ",
+     "qty": "01",
+     "name": "MAIN WIRING LOOM DUCT, LEFT",
+     "applicable": "",
+     "name_tr": "Main kablo loom duct, sol"
+    },
+    {
+     "code": "55",
+     "pn": "6556 WK",
+     "qty": "01",
+     "name": "MAIN WIRING LOOM DUCT, RIGHT",
+     "applicable": "",
+     "name_tr": "Main kablo loom duct, sağ"
+    },
+    {
+     "code": "60",
+     "pn": "6556 CF",
+     "qty": "01",
+     "name": "BLANKING CAP",
+     "applicable": "",
+     "name_tr": "Kör tapa"
+    },
+    {
+     "code": "61",
+     "pn": "6556 SJ",
+     "qty": "01",
+     "name": "DOOR CONNECT HARNESS PLUG",
+     "applicable": "",
+     "name_tr": "Door connect kablo demeti tapası"
+    },
+    {
+     "code": "70",
+     "pn": "6992 A8",
+     "qty": "01",
+     "name": "HOG RING, 1,5-3--6,5",
+     "applicable": "",
+     "name_tr": "Kelepçe, 1,5-3--6,5"
+    },
+    {
+     "code": "71",
+     "pn": "6991 G7",
+     "qty": "01",
+     "name": "SUPPORT CLIP, 40X21,4",
+     "applicable": "",
+     "name_tr": "Tutma klipsi, 40X21,4"
+    },
+    {
+     "code": "72",
+     "pn": "1319 L8",
+     "qty": "01",
+     "name": "HOG RING, 1T 25",
+     "applicable": "",
+     "name_tr": "Kelepçe, 1T 25"
+    },
+    {
+     "code": "73",
+     "pn": "6556 SG",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "75",
+     "pn": "6991 V8",
+     "qty": "01",
+     "name": "HOG RING, DIAM 28",
+     "applicable": "",
+     "name_tr": "Kelepçe, Ø28"
+    },
+    {
+     "code": "76",
+     "pn": "6991 Y2",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "77",
+     "pn": "6556 SK",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "78",
+     "pn": "6555 N7",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": "",
+     "name_tr": "Kelepçe, 6X12-0,7-4"
+    },
+    {
+     "code": "79",
+     "pn": "6556 WL",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "80",
+     "pn": "6556 WC",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "81",
+     "pn": "6556 VE",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "82",
+     "pn": "6556 VZ",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "90",
+     "pn": "6980 99",
+     "qty": "01",
+     "name": "STRAP, LONG 140 LARG =5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 140 genişlik =5,5"
+    },
+    {
+     "code": "91",
+     "pn": "6980 A1",
+     "qty": "01",
+     "name": "STRAP, LG 200X5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 200X5"
+    },
+    {
+     "code": "92",
+     "pn": "6980 44",
+     "qty": "01",
+     "name": "STRAP, LONG 163 LARG 5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 163 genişlik 5"
+    },
+    {
+     "code": "93",
+     "pn": "6980 A3",
+     "qty": "01",
+     "name": "STRAP, L =140 LARG=5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), L =140 genişlik=5,5"
+    },
+    {
+     "code": "94",
+     "pn": "6997 H4",
+     "qty": "01",
+     "name": "STRAP",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı)"
+    }
+   ]
+  },
+  "D2F660D55A": {
+   "baslik": "ENGINE WIRING",
+   "uygulama": "",
+   "tarih": "25.10.2012",
+   "img": "img/D2F660D55A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6558 VH",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9651034380",
+     "applicable": "Until OPR 09932",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9651034380",
+     "applicable_tr": "OPR 09932'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6558 XP",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9655093480",
+     "applicable": "Since OPR 09933 Until OPR 10191",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9655093480",
+     "applicable_tr": "OPR 09933–10191 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 17",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9657227380",
+     "applicable": "Since OPR 10192 Until OPR 10310",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9657227380",
+     "applicable_tr": "OPR 10192–10310 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 85",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9657923780, Replaced by 6569 AX",
+     "applicable": "BVA4 And Since OPR 10311",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9657923780, yenisi: 6569 AX",
+     "applicable_tr": "BVA4 · OPR 10311'den itibaren"
+    },
+    {
+     "code": "01",
+     "pn": "6569 R0",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9661714080, Replaced by 6569 AX",
+     "applicable": "BVA AM6 And Since OPR 10570 Until OPR 10674",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9661714080, yenisi: 6569 AX",
+     "applicable_tr": "BVA AM6 · OPR 10570–10674 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 R0",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9661714080, Replaced by 6569 AX",
+     "applicable": "BVM6 And Since OPR 10395 Until OPR 10674",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9661714080, yenisi: 6569 AX",
+     "applicable_tr": "BVM6 · OPR 10395–10674 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 91",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9661714580, Replaced by 6569 AX",
+     "applicable": "BVA AM6 And Since OPR 10675 Until OPR 10688",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9661714580, yenisi: 6569 AX",
+     "applicable_tr": "BVA AM6 · OPR 10675–10688 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 91",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9661714580, Replaced by 6569 AX",
+     "applicable": "BVM6 And Since OPR 10675 Until OPR 10688",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9661714580, yenisi: 6569 AX",
+     "applicable_tr": "BVM6 · OPR 10675–10688 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 Y2",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9662566580, Replaced by 6569 AX",
+     "applicable": "BVA AM6 And Since OPR 10689 Until OPR 10765 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9662566580, yenisi: 6569 AX",
+     "applicable_tr": "BVA AM6 · Since OPR 10689 Until OPR 10765 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 Y2",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9662566580, Replaced by 6569 AX",
+     "applicable": "BVM6 And Since OPR 10689 Until OPR 10765 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9662566580, yenisi: 6569 AX",
+     "applicable_tr": "BVM6 · Since OPR 10689 Until OPR 10765 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 AX",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9662566280",
+     "applicable": "BVA AM6 And Since OPR 10766 Until OPR 10919 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9662566280",
+     "applicable_tr": "BVA AM6 · Since OPR 10766 Until OPR 10919 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 AX",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9662566280",
+     "applicable": "BVM6 And Since OPR 10766 Until OPR 10919 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9662566280",
+     "applicable_tr": "BVM6 · Since OPR 10766 Until OPR 10919 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 EZ",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663859080",
+     "applicable": "BVA AM6 And Since OPR 10920 Until OPR 11191 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663859080",
+     "applicable_tr": "BVA AM6 · Since OPR 10920 Until OPR 11191 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 EZ",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663859080",
+     "applicable": "BVM6 And Since OPR 10920 Until OPR 11191 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663859080",
+     "applicable_tr": "BVM6 · Since OPR 10920 Until OPR 11191 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 LF",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663901980",
+     "applicable": "BVA AM6 And Since OPR 11192 Until OPR 11682 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663901980",
+     "applicable_tr": "BVA AM6 · Since OPR 11192 Until OPR 11682 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 LF",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663901980",
+     "applicable": "BVM6 And Since OPR 11192 Until OPR 11682 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663901980",
+     "applicable_tr": "BVM6 · Since OPR 11192 Until OPR 11682 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 VX",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9687278980",
+     "applicable": "Since OPR 11683 Except MOUNTING DELPHI",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9687278980",
+     "applicable_tr": "Since OPR 11683 Except MOUNTING DELPHI"
+    },
+    {
+     "code": "01",
+     "pn": "6569 Y4",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9661542280",
+     "applicable": "MOUNTING DELPHI And Until OPR 10919",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9661542280",
+     "applicable_tr": "MOUNTING DELPHI · OPR 10919'a kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6569 EY",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663479480",
+     "applicable": "MOUNTING DELPHI And Since OPR 10920 Until OPR 11191",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663479480",
+     "applicable_tr": "MOUNTING DELPHI · OPR 10920–11191 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 LG",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9663901780",
+     "applicable": "MOUNTING DELPHI And Since OPR 11192 Until OPR 11682",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9663901780",
+     "applicable_tr": "MOUNTING DELPHI · OPR 11192–11682 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6569 VY",
+     "qty": "01",
+     "name": "ENGINE ELECTRIC HARNESS, Position 9687279780",
+     "applicable": "MOUNTING DELPHI And Since OPR 11683",
+     "name_tr": "Motor elektrikli kablo demeti, ref. 9687279780",
+     "applicable_tr": "MOUNTING DELPHI · OPR 11683'ten itibaren"
+    },
+    {
+     "code": "02",
+     "pn": "1920 GP",
+     "qty": "01",
+     "name": "ENGINE EXTRA WIRE-ASSEMBLY, Position 9648922180, Replaced by 1920 JJ",
+     "applicable": "Until OPR 10163",
+     "name_tr": "Motor ek kablo demeti, ref. 9648922180, yenisi: 1920 JJ",
+     "applicable_tr": "OPR 10163'e kadar"
+    },
+    {
+     "code": "02",
+     "pn": "1920 JJ",
+     "qty": "01",
+     "name": "ENGINE EXTRA WIRE-ASSEMBLY, Position 9656995380",
+     "applicable": "Since OPR 10164",
+     "name_tr": "Motor ek kablo demeti, ref. 9656995380",
+     "applicable_tr": "OPR 10164'ten itibaren"
+    },
+    {
+     "code": "03",
+     "pn": "6569 Y5",
+     "qty": "01",
+     "name": "INJECTOR HARNESS, Position 9664447580",
+     "applicable": "MOUNTING DELPHI",
+     "name_tr": "Enjektör kablo demeti, ref. 9664447580",
+     "applicable_tr": "MOUNTING DELPHI"
+    },
+    {
+     "code": "10",
+     "pn": "6556 PZ",
+     "qty": "01",
+     "name": "HARNESS PROTECTOR",
+     "applicable": "",
+     "name_tr": "Kablo demeti koruyucusu"
+    },
+    {
+     "code": "11",
+     "pn": "6556 QA",
+     "qty": "01",
+     "name": "HARNESS PROTECTOR",
+     "applicable": "",
+     "name_tr": "Kablo demeti koruyucusu"
+    },
+    {
+     "code": "13",
+     "pn": "6545 K5",
+     "qty": "01",
+     "name": "WIRING HARNESS FIXING CLAMP",
+     "applicable": "",
+     "name_tr": "Kablo demeti kelepçesi"
+    },
+    {
+     "code": "15",
+     "pn": "6545 J8",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "BVA4",
+     "name_tr": "Motor kablo demeti braketi",
+     "applicable_tr": "BVA4"
+    },
+    {
+     "code": "16",
+     "pn": "6556 SC",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "",
+     "name_tr": "Motor kablo demeti braketi"
+    },
+    {
+     "code": "17",
+     "pn": "6545 V2",
+     "qty": "01",
+     "name": "ENGINE HARNESS BRACKET",
+     "applicable": "",
+     "name_tr": "Motor kablo demeti braketi"
+    },
+    {
+     "code": "20",
+     "pn": "6545 FK",
+     "qty": "01",
+     "name": "INJECTOR PIPE SUPPORT",
+     "applicable": "MOUNTING DELPHI",
+     "name_tr": "Enjektör boru taşıyıcısı",
+     "applicable_tr": "MOUNTING DELPHI"
+    },
+    {
+     "code": "40",
+     "pn": "6585 G6",
+     "qty": "01",
+     "name": "SET OF CONNECTOR SEALS, 1 SACHET DE 4 JOINTS, Replaced by 6585 P8",
+     "applicable": "",
+     "name_tr": "Set of konnektör seals, 1 SACHET DE 4 JOINTS, yenisi: 6585 P8"
+    },
+    {
+     "code": "70",
+     "pn": "6991 Y1",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "80",
+     "pn": "6980 A1",
+     "qty": "01",
+     "name": "STRAP, LG 200X5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 200X5"
+    },
+    {
+     "code": "82",
+     "pn": "6990 59",
+     "qty": "01",
+     "name": "STRAP, LONG 150",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 150"
+    },
+    {
+     "code": "90",
+     "pn": "6936 91",
+     "qty": "01",
+     "name": "NUT WITH BASE, 6X100-6-10",
+     "applicable": "",
+     "name_tr": "Flanşlı somun, 6X100-6-10"
+    }
+   ]
+  },
+  "D2F660T50A": {
+   "baslik": "INTERMEDIAT INTERIOR WIRING HARNESS",
+   "uygulama": "LEFT HAND DRIVE",
+   "tarih": "23.07.2011",
+   "img": "img/D2F660T50A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6513 CC",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 JX",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XN",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT Except SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT Except SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH"
+    },
+    {
+     "code": "01",
+     "pn": "6572 59",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 X3",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6578 76",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 JY",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XP",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 60",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 X4",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6578 79",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 CF",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 JZ",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XQ",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 61",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 X5",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6578 82",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 KA",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 XR",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 62",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 X6",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6578 85",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6513 KS",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10282'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YH",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YH",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "THORAX SIDE + CURTAIN AIRBAG And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "THORAX SIDE + CURTAIN AIRBAG · elektrikli sunroof (sıkışma korumalı) · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 WE",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · Since OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT"
+    },
+    {
+     "code": "01",
+     "pn": "6572 C2",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 Z1",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10703–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6578 77",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITHOUT EQUALISER AMPLIFIER · OPR 10920–11192 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 KT",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10282'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YJ",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 C3",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 Z2",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10703–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6578 80",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITHOUT EQUALISER AMPLIFIER · OPR 10920–11192 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 KV",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Until OPR 10282",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10282'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YK",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 C4",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 Z3",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10703–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6578 83",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · THORAX SIDE + CURTAIN AIRBAG · WITH EQUALISER AMPLIFIER · OPR 10920–11192 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6513 KW",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Until OPR 10282",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10282'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6513 YL",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10283–10555 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 C5",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE A",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+     "name_tr": "İnterior wiring.harness, bkz. A",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10556–10767 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6572 Z4",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS, SEE B",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+     "name_tr": "İnterior wiring.harness, SEE B",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10703–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6578 86",
+     "qty": "01",
+     "name": "INTERIOR WIRING.HARNESS",
+     "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+     "name_tr": "İnterior wiring.harness",
+     "applicable_tr": "MEMORY CTRL DRIVERS FRONT SEAT · FR+RR CURTAIN THORAX LAT AIR BAG · WITH EQUALISER AMPLIFIER · OPR 10920–11192 arası"
+    },
+    {
+     "code": "55",
+     "pn": "6556 SS",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT",
+     "applicable": "",
+     "name_tr": "Pass comp kablo loom duct"
+    },
+    {
+     "code": "56",
+     "pn": "6556 WE",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT",
+     "applicable": "",
+     "name_tr": "Pass comp kablo loom duct"
+    },
+    {
+     "code": "57",
+     "pn": "6556 WH",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT, LEFT",
+     "applicable": "",
+     "name_tr": "Pass comp kablo loom duct, sol"
+    },
+    {
+     "code": "57",
+     "pn": "6556 WF",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT, RIGHT",
+     "applicable": "",
+     "name_tr": "Pass comp kablo loom duct, sağ"
+    },
+    {
+     "code": "59",
+     "pn": "6556 WG",
+     "qty": "01",
+     "name": "PASS COMP WIRING LOOM DUCT",
+     "applicable": "",
+     "name_tr": "Pass comp kablo loom duct"
+    },
+    {
+     "code": "70",
+     "pn": "6995 CW",
+     "qty": "01",
+     "name": "HOG RING, 6X12-0,7-4",
+     "applicable": "",
+     "name_tr": "Kelepçe, 6X12-0,7-4"
+    },
+    {
+     "code": "71",
+     "pn": "6991 Y2",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "72",
+     "pn": "6556 ST",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "73",
+     "pn": "6556 SV",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "74",
+     "pn": "6556 VZ",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "75",
+     "pn": "6556 WA",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "76",
+     "pn": "6556 WC",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "77",
+     "pn": "6556 VE",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "78",
+     "pn": "6545 EA",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "80",
+     "pn": "6980 A1",
+     "qty": "01",
+     "name": "STRAP, LG 200X5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 200X5"
+    },
+    {
+     "code": "81",
+     "pn": "6980 99",
+     "qty": "01",
+     "name": "STRAP, LONG 140 LARG =5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 140 genişlik =5,5"
+    },
+    {
+     "code": "82",
+     "pn": "6980 A3",
+     "qty": "01",
+     "name": "STRAP, L =140 LARG=5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), L =140 genişlik=5,5"
+    },
+    {
+     "code": "83",
+     "pn": "7588 E8",
+     "qty": "01",
+     "name": "STRAP, L=140 LARG=2,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), L=140 genişlik=2,5"
+    },
+    {
+     "code": "84",
+     "pn": "6990 E8",
+     "qty": "01",
+     "name": "STRAP, L=176 LARG =4",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), L=176 genişlik =4"
+    }
+   ]
+  },
+  "D2F660V05A": {
+   "baslik": "REAR WIRING HARNESS",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F660V05A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6513 HF",
+     "qty": "01",
+     "name": "REAR WIRING HARNESS, Position 9647601080, Replaced by 6534 PQ",
+     "applicable": "Until OPR 09932",
+     "name_tr": "Arka kablo kablo demeti, ref. 9647601080, yenisi: 6534 PQ",
+     "applicable_tr": "OPR 09932'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6513 LN",
+     "qty": "01",
+     "name": "REAR WIRING HARNESS, Position 9654467280, Replaced by 6534 PQ",
+     "applicable": "Since OPR 09933 Until OPR 10282",
+     "name_tr": "Arka kablo kablo demeti, ref. 9654467280, yenisi: 6534 PQ",
+     "applicable_tr": "OPR 09933–10282 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6534 PQ",
+     "qty": "01",
+     "name": "REAR WIRING HARNESS, Position 9658197280",
+     "applicable": "Since OPR 10283",
+     "name_tr": "Arka kablo kablo demeti, ref. 9658197280",
+     "applicable_tr": "OPR 10283'ten itibaren"
+    },
+    {
+     "code": "40",
+     "pn": "6556 VE",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "41",
+     "pn": "6556 VJ",
+     "qty": "01",
+     "name": "HOG RING",
+     "applicable": "",
+     "name_tr": "Kelepçe"
+    },
+    {
+     "code": "80",
+     "pn": "6980 44",
+     "qty": "01",
+     "name": "STRAP, LONG 163 LARG 5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 163 genişlik 5"
+    },
+    {
+     "code": "81",
+     "pn": "6980 A3",
+     "qty": "01",
+     "name": "STRAP, L =140 LARG=5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), L =140 genişlik=5,5"
+    },
+    {
+     "code": "82",
+     "pn": "6980 99",
+     "qty": "01",
+     "name": "STRAP, LONG 140 LARG =5,5",
+     "applicable": "",
+     "name_tr": "Bağlama kelepçesi (kablo bağı), boy 140 genişlik =5,5"
+    }
    ]
   },
   "D2F661A01A": {
@@ -19287,6 +24705,267 @@
    "tarih": "23.07.2011",
    "img": "img/D2F661A01A.jpg",
    "satirlar": []
+  },
+  "D2F665G01A": {
+   "baslik": "ELECTRONIC BOX 'MUX'",
+   "uygulama": "Except BSI EVOLUTION Except BSI EVOLUTION + COM 2008",
+   "tarih": "23.07.2011",
+   "img": "img/D2F665G01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6580 FW",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, SIEMENS",
+     "applicable": "Until OPR 10233",
+     "name_tr": "Anc control kutu, SIEMENS",
+     "applicable_tr": "OPR 10233'e kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6580 EA",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JL",
+     "applicable": "NEW SPECIFICATION And PART TO BE CONFIGURED And Since OPR 10738 Until OPR 10919",
+     "name_tr": "Anc control kutu, JCAE, yenisi: 6580 JL",
+     "applicable_tr": "NEW SPECIFICATION · yapılandırılacak parça · OPR 10738–10919 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6580 FV",
+     "qty": "01",
+     "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JN",
+     "applicable": "NEW SPECIFICATION And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 10738 Until OPR 10919",
+     "name_tr": "Anc control kutu, JCAE, yenisi: 6580 JN",
+     "applicable_tr": "NEW SPECIFICATION · yapılandırılmış parça · siparişte şase no (VIN) belirtilmeli · OPR 10738–10919 arası"
+    },
+    {
+     "code": "10",
+     "pn": "6556 G1",
+     "qty": "01",
+     "name": "SPARE FUSE SUPPORT",
+     "applicable": "",
+     "name_tr": "Spare fuse taşıyıcı"
+    },
+    {
+     "code": "15",
+     "pn": "6556 VF",
+     "qty": "01",
+     "name": "BSI SUPPORT",
+     "applicable": "",
+     "name_tr": "Bsi taşıyıcı"
+    },
+    {
+     "code": "16",
+     "pn": "6556 TG",
+     "qty": "01",
+     "name": "FUSE BOX SUPPORT",
+     "applicable": "",
+     "name_tr": "Fuse kutu taşıyıcısı"
+    },
+    {
+     "code": "20",
+     "pn": "6500 N9",
+     "qty": "03",
+     "name": "MINI FUSE, 10A",
+     "applicable": "",
+     "name_tr": "Mini fuse, 10A"
+    },
+    {
+     "code": "20",
+     "pn": "6500 P0",
+     "qty": "06",
+     "name": "MINI FUSE, 15A",
+     "applicable": "",
+     "name_tr": "Mini fuse, 15A"
+    },
+    {
+     "code": "20",
+     "pn": "6500 P1",
+     "qty": "01",
+     "name": "MINI FUSE, 20A",
+     "applicable": "",
+     "name_tr": "Mini fuse, 20A"
+    },
+    {
+     "code": "21",
+     "pn": "6504 54",
+     "qty": "01",
+     "name": "FUSE, 40 A, Replaced by 6500 GJ",
+     "applicable": "",
+     "name_tr": "Fuse, 40 –, yenisi: 6500 GJ"
+    },
+    {
+     "code": "22",
+     "pn": "6504 49",
+     "qty": "04",
+     "name": "FUSE, 30 AMP",
+     "applicable": "",
+     "name_tr": "Fuse, 30 –"
+    },
+    {
+     "code": "25",
+     "pn": "6504 81",
+     "qty": "01",
+     "name": "SHUNT, LARG 18, GREEN",
+     "applicable": "",
+     "name_tr": "Shunt, genişlik 18, yeşil"
+    },
+    {
+     "code": "75",
+     "pn": "6936 C9",
+     "qty": "03",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": "",
+     "name_tr": "Flanşlı somun, 6X100"
+    }
+   ]
+  },
+  "D2F665H01A": {
+   "baslik": "CHECKING STAND AND FUSE BOX",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F665H01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6500 CG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Until OPR 10067",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 10067'ye kadar"
+    },
+    {
+     "code": "01",
+     "pn": "6500 AY",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 6500 CG",
+     "applicable": "Since OPR 10670 Until OPR 10800",
+     "name_tr": "Motor fuse kutusu, yenisi: 6500 CG",
+     "applicable_tr": "OPR 10670–10800 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 CG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Since OPR 10801 Until OPR 11192",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 10801–11192 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 FQ",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11189 Until OPR 11283",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11189–11283 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 FQ",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11284 Until OPR 11991",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11284–11991 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 HG",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 11991 Until OPR 12011",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 11991–12011 arası"
+    },
+    {
+     "code": "01",
+     "pn": "6500 HK",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX, Replaced by 96758779 80",
+     "applicable": "Since OPR 12012 Until OPR 12432",
+     "name_tr": "Motor fuse kutusu, yenisi: 96758779 80",
+     "applicable_tr": "OPR 12012–12432 arası"
+    },
+    {
+     "code": "01",
+     "pn": "96758779 80",
+     "qty": "01",
+     "name": "ENGINE FUSE BOX",
+     "applicable": "Since OPR 12433",
+     "name_tr": "Motor fuse kutusu",
+     "applicable_tr": "OPR 12433'ten itibaren"
+    },
+    {
+     "code": "02",
+     "pn": "6588 39",
+     "qty": "01",
+     "name": "COMPUTER HOUSING",
+     "applicable": "EMISSION CONTROL EURO 5 (ENGINE)",
+     "name_tr": "Beyin kutusu",
+     "applicable_tr": "EMISSION CONTROL EURO 5 (ENGINE)"
+    },
+    {
+     "code": "04",
+     "pn": "6547 SB",
+     "qty": "01",
+     "name": "RELAY BOX",
+     "applicable": "",
+     "name_tr": "Röle kutusu"
+    },
+    {
+     "code": "05",
+     "pn": "6500 Z1",
+     "qty": "01",
+     "name": "MAXI FUSES BOX",
+     "applicable": "",
+     "name_tr": "Maxi fuses kutu"
+    },
+    {
+     "code": "06",
+     "pn": "6500 EJ",
+     "qty": "01",
+     "name": "SWITCHING AND PROTECTION UNIT",
+     "applicable": "DIESEL FUEL",
+     "name_tr": "Switching and protection unit",
+     "applicable_tr": "DIESEL FUEL"
+    },
+    {
+     "code": "08",
+     "pn": "6545 XN",
+     "qty": "01",
+     "name": "FUSE BOX SUPPORT",
+     "applicable": "",
+     "name_tr": "Fuse kutu taşıyıcısı"
+    },
+    {
+     "code": "12",
+     "pn": "1922 P6",
+     "qty": "01",
+     "name": "BSM VENTILATION PIPE",
+     "applicable": "",
+     "name_tr": "Sigorta kutusu (BSM) havalandırma borusu"
+    },
+    {
+     "code": "76",
+     "pn": "6924 10",
+     "qty": "01",
+     "name": "SCREW CBLX, DIAM 4,5X20",
+     "applicable": "",
+     "name_tr": "Vida (CBLX baş), Ø4,5X20"
+    },
+    {
+     "code": "80",
+     "pn": "6991 G7",
+     "qty": "01",
+     "name": "SUPPORT CLIP, 40X21,4",
+     "applicable": "",
+     "name_tr": "Tutma klipsi, 40X21,4"
+    }
+   ]
   },
   "D2F667B01A": {
    "baslik": "AIR PULLER-AIR ENTRY-MODULE-REDUCER",
@@ -19481,7 +25160,57 @@
      "applicable": "",
      "name_tr": "Sabit pullu somun, 6X100"
     }
-   ]
+   ],
+   "cagrilar": {
+    "02": [
+     0.0833,
+     0.1505
+    ],
+    "03": [
+     0.0711,
+     0.3514
+    ],
+    "04": [
+     0.9389,
+     0.7128
+    ],
+    "05": [
+     0.11,
+     0.9
+    ],
+    "06": [
+     0.4278,
+     0.8743
+    ],
+    "07": [
+     0.1011,
+     0.5486
+    ],
+    "70": [
+     0.9167,
+     0.3917
+    ],
+    "71": [
+     0.8522,
+     0.4211
+    ],
+    "72": [
+     0.7311,
+     0.7367
+    ],
+    "73": [
+     0.3933,
+     0.1991
+    ],
+    "74": [
+     0.3456,
+     0.1807
+    ],
+    "75": [
+     0.0633,
+     0.4872
+    ]
+   }
   },
   "D2F667D16A": {
    "baslik": "HEATER AND WATER HOSES",
@@ -19701,7 +25430,81 @@
      "applicable": "",
      "name_tr": "Vida (CBLX baş), Ø4,5-30"
     }
-   ]
+   ],
+   "cagrilar": {
+    "02": [
+     0.9256,
+     0.2416
+    ],
+    "03": [
+     0.8122,
+     0.3642
+    ],
+    "06": [
+     0.5322,
+     0.2912
+    ],
+    "07": [
+     0.1911,
+     0.3961
+    ],
+    "08": [
+     0.1122,
+     0.5103
+    ],
+    "09": [
+     0.2544,
+     0.9298
+    ],
+    "10": [
+     0.6844,
+     0.4897
+    ],
+    "15": [
+     0.4667,
+     0.25
+    ],
+    "17": [
+     0.4,
+     0.6208
+    ],
+    "20": [
+     0.9189,
+     0.4579
+    ],
+    "21": [
+     0.3144,
+     0.6592
+    ],
+    "22": [
+     0.7533,
+     0.5552
+    ],
+    "23": [
+     0.1022,
+     0.015
+    ],
+    "70": [
+     0.5122,
+     0.4953
+    ],
+    "71": [
+     0.3011,
+     0.7013
+    ],
+    "72": [
+     0.3356,
+     0.5983
+    ],
+    "74": [
+     0.6878,
+     0.7116
+    ],
+    "75": [
+     0.5489,
+     0.4532
+    ]
+   }
   },
   "D2F667H01A": {
    "baslik": "EVAPORATOR - PRESSURE RELIEF VALVE",
@@ -19761,7 +25564,21 @@
      "applicable": "",
      "name_tr": "Bağlama plakası"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.1389,
+     0.1798
+    ],
+    "02": [
+     0.17,
+     0.5064
+    ],
+    "05": [
+     0.1667,
+     0.7587
+    ]
+   }
   },
   "D2F667N10A": {
    "baslik": "AIR CONDITIONED COMPRESSOR DETAIL",
@@ -19964,7 +25781,29 @@
      "applicable": "",
      "name_tr": "Şanzıman gövdesi saplaması, yenisi: 96784074 80"
     }
-   ]
+   ],
+   "cagrilar": {
+    "01": [
+     0.2989,
+     0.4606
+    ],
+    "02": [
+     0.5189,
+     0.9046
+    ],
+    "03": [
+     0.2433,
+     0.755
+    ],
+    "06": [
+     0.29,
+     0.0284
+    ],
+    "07": [
+     0.9256,
+     0.2945
+    ]
+   }
   },
   "D2F667P01A": {
    "baslik": "CONDENSER - DRIER UNIT",
@@ -19988,6 +25827,72 @@
      "applicable": "(RC)",
      "name_tr": "Bilgi etiketi",
      "applicable_tr": "(RC)"
+    }
+   ],
+   "cagrilar": {
+    "07": [
+     0.1989,
+     0.767
+    ],
+    "10": [
+     0.59,
+     0.089
+    ]
+   }
+  },
+  "D2F886A80A": {
+   "baslik": "BOOT FUSE BOX",
+   "uygulama": "",
+   "tarih": "23.07.2011",
+   "img": "img/D2F886A80A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "6580 S9",
+     "qty": "01",
+     "name": "BOOT DISTRIBUTION BOX, Replaced by 6580 XF",
+     "applicable": "",
+     "name_tr": "Boot distribution kutu, yenisi: 6580 XF"
+    },
+    {
+     "code": "05",
+     "pn": "6580 S0",
+     "qty": "01",
+     "name": "MULTI-FUNCTION SUPPORT",
+     "applicable": "",
+     "name_tr": "Multi-function taşıyıcı"
+    },
+    {
+     "code": "06",
+     "pn": "6580 R7",
+     "qty": "01",
+     "name": "SERVITUDE HOUSING COVER",
+     "applicable": "",
+     "name_tr": "Servitude gövde kapağı"
+    },
+    {
+     "code": "20",
+     "pn": "6504 54",
+     "qty": "01",
+     "name": "FUSE, 40 A, Replaced by 6500 GJ",
+     "applicable": "",
+     "name_tr": "Fuse, 40 –, yenisi: 6500 GJ"
+    },
+    {
+     "code": "21",
+     "pn": "6500 P0",
+     "qty": "03",
+     "name": "MINI FUSE, 15A",
+     "applicable": "",
+     "name_tr": "Mini fuse, 15A"
+    },
+    {
+     "code": "70",
+     "pn": "6936 C9",
+     "qty": "03",
+     "name": "NUT WITH BASE, 6X100",
+     "applicable": "",
+     "name_tr": "Flanşlı somun, 6X100"
     }
    ]
   }

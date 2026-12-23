@@ -1,0 +1,39 @@
+{
+ "info": {
+  "Code": "D2F660P01A",
+  "Name": "CENTRAL ROOF HARNESS",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/61/00017661.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6513 HP",
+   "qty": "01",
+   "name": "INTERIOR LAMP HARNESS, Position 9654470380",
+   "applicable": "WITH ROOF WINDOW",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 99",
+   "qty": "01",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "central harnesses",
+ "title": "CENTRAL ROOF HARNESS",
+ "refdoc": "D2F660P01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNlbnRyYWwgaGFybmVzc2VzIiwiODAiOiJDRU5UUkFMIFJPT0YgSEFSTkVTUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDl8fHJlZmRvY3M9PUQyRjY2MFAwMUF8fHJlZmRvYz09RDJGNjYwUDAxQXx8c3ViR3JwTmFtZT09Q0VOVFJBTCBST09GIEhBUk5FU1N8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/root/wt_B/data/catcar/central_harnesses/D2F660P01A_00017661.jpg"
+}

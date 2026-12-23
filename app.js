@@ -2,9 +2,9 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { BUILD, slider, C, steerInfo } from './builders.js';
 import { Akis } from './akis.js';   // akış animasyonları (Faz 2.1)
+import { birlestir } from './birlestir.js';   // çizim çağrısı azaltma (Faz 0.4)
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -34,34 +34,9 @@ const grid = new THREE.GridHelper(8, 80, 0x2c323a, 0x1f242a); grid.position.z = 
 // araç çerçevesi: zemin, ön aks ortası. Motor krank ekseni zeminden ~42 cm, aksın ~16 cm önünde (tahmini)
 const arac = new THREE.Group(); scene.add(arac);
 const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.16); arac.add(motor);
-// ---- performans: hareketsiz parçalarda aynı görünümlü meshleri tek mesh'e birleştir ----
-// Hareketli parçalar (anim tanımlı) olduğu gibi kalır. Çizim sayısını ~1870'ten ~250 civarına indirir.
-function mergeStatic(obj) {
-  let moving = false;
-  obj.traverse(o => { if (o.userData.anim) moving = true; });
-  if (moving) return obj;
-  obj.updateMatrixWorld(true);
-  const inv = obj.matrixWorld.clone().invert(), groups = new Map(), keep = [];
-  obj.traverse(o => {
-    if (!o.isMesh || o.isInstancedMesh || Array.isArray(o.material)) { if (o.isMesh) keep.push(o); return; }
-    const m = o.material, key = [m.color.getHexString(), m.roughness, m.metalness, m.transparent, m.opacity, m.userData.shell, m.map ? m.map.uuid : ''].join('|');
-    let g = o.geometry.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld));
-    for (const k of Object.keys(g.attributes)) if (k !== 'position' && k !== 'normal') g.deleteAttribute(k);
-    if (!g.attributes.normal) g.computeVertexNormals();
-    if (!g.index) { const n = g.attributes.position.count, a = new (n > 65535 ? Uint32Array : Uint16Array)(n); for (let i = 0; i < n; i++) a[i] = i; g.setIndex(new THREE.BufferAttribute(a, 1)); }
-    g.morphAttributes = {};
-    if (!groups.has(key)) groups.set(key, { mat: m, geos: [] });
-    groups.get(key).geos.push(g);
-  });
-  const out = new THREE.Group(); out.position.copy(obj.position); out.quaternion.copy(obj.quaternion); out.scale.copy(obj.scale);
-  for (const { mat, geos } of groups.values()) {
-    const merged = geos.length === 1 ? geos[0] : mergeGeometries(geos, false);
-    if (!merged) { for (const g of geos) out.add(new THREE.Mesh(g, mat)); continue; }
-    out.add(new THREE.Mesh(merged, mat));
-  }
-  for (const o of keep) { const c = o.clone(false); new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld).decompose(c.position, c.quaternion, c.scale); out.add(c); }
-  return out;
-}
+// ---- performans (Faz 0.4): birlestir.js her parçayı birkaç mesh'e indirir (≈ 950 → ≈ 270 çizim çağrısı) ----
+// Hareketli alt nesneler (anim, kapı grupları…) korunur, hareketsiz meshler onların çerçevesinde köşe renkli tek mesh olur.
+// Sözleşme ve ayrıntı: birlestir.js başındaki açıklama.
 
 // ---- parçalar ----
 const pickables = [], entries = [];
@@ -73,10 +48,11 @@ for (const p of DATA.parcalar) {
   } };
   const build = BUILD[p.id];
   if (!build) { console.warn('üretici yok', p.id); continue; }
-  const obj = mergeStatic(build(ctx));
+  const obj = birlestir(build(ctx));
   motor.add(obj);
-  obj.traverse(o => { if (o.isMesh) { o.userData.part = p; pickables.push(o); } });
-  const e = { p, obj, mats, base: obj.position.clone(), off: new THREE.Vector3(...p.patlat) };
+  const live = new Set();                                  // parçada gerçekten kullanılan malzemeler (birleşik + korunan)
+  obj.traverse(o => { if (o.isMesh) { o.userData.part = p; pickables.push(o); if (o.material?.userData?.base) live.add(o.material); } });
+  const e = { p, obj, mats: [...live], base: obj.position.clone(), off: new THREE.Vector3(...p.patlat) };
   entries.push(e); p._e = e;
 }
 const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
@@ -88,7 +64,16 @@ const LS = {
   set(k, v) { try { localStorage.setItem('atlas407.' + k, JSON.stringify(v)); } catch { /* depolama kapalı olabilir */ } },
 };
 const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false, vites: 0 };
+// ---- eklenti kancaları (gece D2+): ayrı modüller app.js'in çekirdeğine dokunmadan bağlanır ----
+// Modül init(api) içinde api.hooks.<ad>.push(fn) yapar (api = window.__atlas + yardımcılar, dosyanın sonunda).
+//   info(p, el)            bilgi paneli çizildikten sonra (el = #info)
+//   pick(hit, hits, {x,y}) dokunuş; true dönerse varsayılan seçim yapılmaz (hit null olabilir)
+//   tick(dt, now)          her karede, çizimden önce
+//   pose()                 pose() sonunda
+//   look()                 applyLook() sonunda
+const hooks = { info: [], pick: [], tick: [], pose: [], look: [] };
 
+const _sysCol = {}, sysCol = id => _sysCol[id] ??= new THREE.Color(SYS[id].renk);
 function applyLook() {
   for (const { p, mats, obj } of entries) {
     obj.visible = (!p.gizli || S.sel === p) && (p.sistem !== 'kaporta' || S.body || S.sel === p || S.focus === 'kaporta');
@@ -97,14 +82,18 @@ function applyLook() {
     const isSel = S.sel === p;
     for (const m of mats) {
       const shell = m.userData.shell;
-      m.color.copy(S.sysColor ? new THREE.Color(SYS[p.sistem].renk) : m.userData.base);
-      m.transparent = ghost || (shell > 0 && !isSel);
+      m.color.copy(S.sysColor ? sysCol(p.sistem) : m.userData.base);
+      if (m.userData.uVC) m.userData.uVC.value = S.sysColor ? 0 : 1;   // birleşik malzeme: köşe rengi ya da düz sistem rengi
+      const tr = ghost || (shell > 0 && !isSel);
+      if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; }   // OPAQUE tanımı programa gömülü: değişince yenile
       m.opacity = ghost ? 0.045 : (shell > 0 && !isSel ? shell : 1);
       m.depthWrite = !m.transparent;
+      m.forceSinglePass = ghost;                                        // %4,5 hayalet: çift yüzü tek geçişte çiz (çizim çağrısı yarıya iner)
       m.emissive.set(isSel ? 0xff6b4a : 0x000000);
       m.emissiveIntensity = isSel ? 0.2 : 0;
     }
   }
+  for (const h of hooks.look) h();
 }
 function pose() {
   for (const e of entries) {
@@ -116,6 +105,7 @@ function pose() {
   const phase = ['Güç', 'Egzoz', 'Emme', 'Sıkıştırma'][Math.floor(deg / 180)];
   const st = steerInfo(S), wa = Math.round((st.sol + st.sag) / 2 * 180 / Math.PI);
   $('stat').textContent = `Krank ${Math.round(deg % 360)}° · 1. silindir: ${phase}` + (wa ? ` · Teker ${Math.abs(wa)}° ${wa > 0 ? 'sola' : 'sağa'}` : '');
+  for (const h of hooks.pose) h();
 }
 
 // ---- çipler ----
@@ -157,6 +147,7 @@ function showInfo(p, fly = false) {
   info.classList.add('show'); $('list').classList.remove('show'); $('help').classList.remove('show'); frame();
   $('bFocus').onclick = () => flyTo(p);
   $('bIso').onclick = () => { S.xray = !S.xray; $('bXray').classList.toggle('on', S.xray); showInfo(p); };
+  for (const h of hooks.info) h(p, info);
   markList(); applyLook(); save();
   if (fly) flyTo(p);
 }
@@ -212,6 +203,7 @@ function pick(x, y) {
   const hits2 = hits.filter(h => h.object.parent && isShown(h.object));
   const shell = h => h.object.material?.userData?.shell > 0 && S.sel !== h.object.userData.part;   // yarı saydam kabuk (kaporta, kapaklar) içteki parçanın önüne geçmesin
   const hit = hits2.find(h => !isGhost(h.object.userData.part) && !shell(h)) || hits2.find(h => !isGhost(h.object.userData.part)) || hits2[0];
+  for (const h of hooks.pick) if (h(hit || null, hits2, { x, y })) return;
   if (hit) showInfo(hit.object.userData.part); else closeInfo();
 }
 
@@ -361,6 +353,7 @@ renderer.setAnimationLoop(now => {
     if (k === 1) { fly = null; save(); }
   }
   akis.tick(dt);
+  for (const h of hooks.tick) h(dt, now);
   controls.update(); renderer.render(scene, camera);
 });
 
@@ -369,3 +362,43 @@ window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook
   akis, akisAc, renderAkis,                                                     // akış (Faz 2.1): __atlas.akis.show('hava'), akisAc(true)
   kart: { goster: kartGoster, turBaslat, turGit, turDur, get tur() { return tur && { i: tur.i, n: tur.list.length, id: tur.list[tur.i]?.id }; } },   // Faz 2.3
   flyNow() { if (fly) { camera.position.copy(fly.p1); controls.target.copy(fly.t1); fly = null; controls.update(); } } };   // test: uçuşu bitir
+
+// ---- eklentiler ----
+// Her eklenti kendi modülündedir ve init(api) dışa aktarır. Ajanlar yalnız kendi işaretli bloğunu doldurur
+// (import bildirimleri ES modülünde yukarı taşınır; init çağrısı burada, sırayla çalışır). DOM ve CSS'i modül kendisi ekler.
+const api = Object.assign(window.__atlas, { hooks, LS, save, frame, closeInfo, flyTo, startFly, esc, $, SYS, motor, canvas, pickables });
+// ==== [D2-A] kaporta açma, çağrı numaraları ====
+import { init as kapiInit } from './kapilar.js';   // Faz 1.5: kapılar, bagaj, kaput açılır (S.kapi)
+import { init as cagriInit } from './cagri.js';    // Faz 2.4: çizimde çağrı numarası halkaları
+kapiInit(api);
+cagriInit(api);
+// ==== [/D2-A] ====
+//
+//
+//
+// ==== [D2-B] elektrik tesisatı ====
+import { init as elkInit } from './elektrik.js';   // sigorta haritası + demet vurgusu (Faz 4)
+elkInit(api);
+// ==== [/D2-B] ====
+//
+//
+//
+// ==== [D2-C] ölçüm aracı, performans ====
+import { init as olcumInit } from './olcum.js';   // Faz 2.5: "Ölç" düğmesi, iki dokunuşla mm (performans: birlestir.js, yukarıda)
+olcumInit(api);
+// ==== [/D2-C] ====
+//
+//
+//
+// ==== [D3-A] fotoğraf karşılaştırması ====
+// ==== [/D3-A] ====
+//
+//
+//
+// ==== [D3-B] sistem akış haritası ====
+// ==== [/D3-B] ====
+//
+//
+//
+// ==== [D3-C] belirti rehberi ve bakım modu ====
+// ==== [/D3-C] ====

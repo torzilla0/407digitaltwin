@@ -1,0 +1,279 @@
+{
+ "info": {
+  "Code": "D2F660T68A",
+  "Name": "INTERMEDIAT INTERIOR WIRING HARNESS",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/01/00022801.jpg",
+ "rows": [
+  {
+   "code": "20",
+   "pn": "6538 90",
+   "qty": "01",
+   "name": "REAR HARNESS GROMMET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "30",
+   "pn": "6500 J5",
+   "qty": "01",
+   "name": "FUSE-BOX, DIAM 8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "31",
+   "pn": "6500 J8",
+   "qty": "01",
+   "name": "FUSE BOX SHIELD",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "40",
+   "pn": "9365 72",
+   "qty": "01",
+   "name": "HARNESS PROTECTOR",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "50",
+   "pn": "6556 97",
+   "qty": "01",
+   "name": "STOP PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "55",
+   "pn": "6556 SS",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "56",
+   "pn": "6556 WE",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "57",
+   "pn": "6556 WH",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "57",
+   "pn": "6556 WF",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "59",
+   "pn": "6556 WG",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "66",
+   "pn": "1628 YC",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, 1T 12",
+   "applicable": "RIGHT HAND DRIVE",
+   "supplier": ""
+  },
+  {
+   "code": "67",
+   "pn": "6556 VJ",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "68",
+   "pn": "6995 CW",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "69",
+   "pn": "6995 H3",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, DIAM 6,2X12,2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "1618 H2",
+   "qty": "01",
+   "name": "ELECTRIC WIRING HARNESS CLIP, 6T 8",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6991 Y2",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6556 ST",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6556 SV",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6556 VZ",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6556 WA",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6556 WC",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6556 VE",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "1319 L8",
+   "qty": "01",
+   "name": "HOG RING, 1T 25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "79",
+   "pn": "6555 N7",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 A1",
+   "qty": "01",
+   "name": "STRAP, LG 200X5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6980 99",
+   "qty": "01",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "82",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "83",
+   "pn": "7588 E8",
+   "qty": "01",
+   "name": "STRAP, L=140 LARG=2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "84",
+   "pn": "6990 E8",
+   "qty": "01",
+   "name": "STRAP, L=176 LARG =4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "85",
+   "pn": "6990 44",
+   "qty": "01",
+   "name": "PIPE FASTENER CLIP, DIAM 15",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "86",
+   "pn": "6980 42",
+   "qty": "01",
+   "name": "STRAP, L=162",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "87",
+   "pn": "6997 H4",
+   "qty": "01",
+   "name": "STRAP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "88",
+   "pn": "6990 59",
+   "qty": "01",
+   "name": "STRAP, LONG 150",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "central harnesses",
+ "title": "INTERMEDIAT INTERIOR WIRING HARNESS",
+ "refdoc": "D2F660T68A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNlbnRyYWwgaGFybmVzc2VzIiwiODAiOiJJTlRFUk1FRElBVCBJTlRFUklPUiBXSVJJTkcgSEFSTkVTUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDl8fHJlZmRvY3M9PUQyRjY2MFQ2OEF8fHJlZmRvYz09RDJGNjYwVDY4QXx8c3ViR3JwTmFtZT09SU5URVJNRURJQVQgSU5URVJJT1IgV0lSSU5HIEhBUk5FU1N8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/root/wt_B/data/catcar/central_harnesses/D2F660T68A_00022801.jpg"
+}

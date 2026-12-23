@@ -1,0 +1,521 @@
+{
+ "info": {
+  "Code": "D2F660T50A",
+  "Name": "INTERMEDIAT INTERIOR WIRING HARNESS",
+  "Date": "23.07.2011",
+  "Application": "LEFT HAND DRIVE",
+  "Notes": "A - BETWEEN BUILD CODE 10703 AND BUILD CODE 10767 TAKE THIS\nHARNESS IF THE BOOT FUSE BOX IS PRESENT\nB - BETWEEN BUILD CODE 10703 AND BUILD CODE 10767 TAKE THIS\nHARNESS IF THE BOOT FUSE BOX IS ABSENT"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/66/00017666.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6513 CC",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 JX",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 XN",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT Except SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 59",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 X3",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 76",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 JY",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 XP",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 60",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 X4",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 79",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 CF",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Until OPR 09932 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 JZ",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 09933 Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 XQ",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 61",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 X5",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 82",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 KA",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Until OPR 10282 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 XR",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 62",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 X6",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 85",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 11070 Until OPR 11192 Or Since OPR 10920 Until OPR 11069 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 KS",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 YH",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 YH",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "THORAX SIDE + CURTAIN AIRBAG And SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 WE",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10919 Except MEMORY CTRL DRIVERS FRONT SEAT",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 C2",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 Z1",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 77",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 KT",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Until OPR 10282",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 YJ",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 C3",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 Z2",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 80",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITHOUT EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 KV",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Until OPR 10282",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 YK",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 C4",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 Z3",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 83",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And THORAX SIDE + CURTAIN AIRBAG And WITH EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 KW",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Until OPR 10282",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 YL",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10283 Until OPR 10555",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 C5",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE A",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10556 Until OPR 10767",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6572 Z4",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS, SEE B",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10703 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6578 86",
+   "qty": "01",
+   "name": "INTERIOR WIRING.HARNESS",
+   "applicable": "MEMORY CTRL DRIVERS FRONT SEAT And FR+RR CURTAIN THORAX LAT AIR BAG And WITH EQUALISER AMPLIFIER And Since OPR 10920 Until OPR 11192",
+   "supplier": ""
+  },
+  {
+   "code": "55",
+   "pn": "6556 SS",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "56",
+   "pn": "6556 WE",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "57",
+   "pn": "6556 WH",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT, LEFT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "57",
+   "pn": "6556 WF",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT, RIGHT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "59",
+   "pn": "6556 WG",
+   "qty": "01",
+   "name": "PASS COMP WIRING LOOM DUCT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6995 CW",
+   "qty": "01",
+   "name": "HOG RING, 6X12-0,7-4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6991 Y2",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6556 ST",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6556 SV",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "74",
+   "pn": "6556 VZ",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6556 WA",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "76",
+   "pn": "6556 WC",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "77",
+   "pn": "6556 VE",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "78",
+   "pn": "6545 EA",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 A1",
+   "qty": "01",
+   "name": "STRAP, LG 200X5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6980 99",
+   "qty": "01",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "82",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "83",
+   "pn": "7588 E8",
+   "qty": "01",
+   "name": "STRAP, L=140 LARG=2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "84",
+   "pn": "6990 E8",
+   "qty": "01",
+   "name": "STRAP, L=176 LARG =4",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "central harnesses",
+ "title": "INTERMEDIAT INTERIOR WIRING HARNESS",
+ "refdoc": "D2F660T50A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6ImNlbnRyYWwgaGFybmVzc2VzIiwiODAiOiJJTlRFUk1FRElBVCBJTlRFUklPUiBXSVJJTkcgSEFSTkVTUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMzAwfHxzdWJHcnBfaWQ9PUZDVDAzMDl8fHJlZmRvY3M9PUQyRjY2MFQ1MEEiLCJEMkY2NjBUNTJBfHxyZWZkb2M9PUQyRjY2MFQ1MEF8fHN1YkdycE5hbWU9PUlOVEVSTUVESUFUIElOVEVSSU9SIFdJUklORyBIQVJORVNTfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_B/data/catcar/central_harnesses/D2F660T50A_00017666.jpg"
+}

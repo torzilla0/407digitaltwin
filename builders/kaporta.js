@@ -11,7 +11,11 @@ const G_ZF = 1.029, G_ZR = -3.647;
 const G_GAP = 0.0022;                                  // panel aralığının yarısı (toplam ≈ 4,4 mm)
 const G_AY = 0.335, G_AR = 0.39, G_RZ = -2.725;        // kemer merkezi yüksekliği, kemer yarıçapı, arka aks z
 const G_DB = -1.52, G_YDB = 0.285;                     // ön/arka kapı ayrımı, kapı alt kenarı
-const G_HINGE = [0, 0.925, -0.235], G_OPEN = -0.84;    // kaput menteşe ekseni (x yönünde) ve açılma (~48°)
+const G_DT = 0.05;                                     // kapı kalınlığı (iç döşeme ve kenar derinliği)
+const G_HINGE = [0, 0.925, -0.235], G_OPEN = -0.84;    // kaput menteşe ekseni (x yönünde) ve tam açıklık (~48°)
+const G_DOOR_A = 65 * Math.PI / 180, G_BOOT_A = 70 * Math.PI / 180;   // kapı ve bagaj tam açıklığı (Faz 1.5)
+// açıklık durumu S.kapi[id] (0 kapalı … 1 açık, kapilar.js yumuşatır). Yoksa: kapılar/bagaj kapalı, kaput açık.
+const g_kapiK = (S, id) => { const v = S && S.kapi ? S.kapi[id] : undefined; return Number.isFinite(v) ? Math.max(0, Math.min(1, v)) : (id === 'kaput' ? 1 : 0); };
 
 // ---- ölçü tabloları [z, değer] (araç çerçevesi, metre) — kaynak: docs/kaporta_olculer.md ----
 const G_T = {
@@ -124,8 +128,9 @@ function g_cr(K, N) {                                 // merkezcil Catmull-Rom; 
 function g_sec(z) {
   const W = gW(z), yT = gYT(z), yL = Math.min(gYL0(z), yT - 0.05), yBe = gYB(z);
   const yM = g_clamp(gYM(z), yL + 0.04, yBe - 0.03), s = Math.min(1, W / 0.55), Wb = gWb(z);
+  // omuz noktası W'nin 2,2 cm içinde: kesitin en geniş yeri tam W olur (Faz 1.6 kontrolünde eğri 0,9 cm dışa taşıyordu)
   const K = [[W - 0.13 * s, yL + 0.03], [W - 0.035 * s, yL], [W - 0.009 * s, yL + 0.45 * (yM - yL)], [W, yM],
-    [W - 0.009 * s, yBe - Math.min(0.045, 0.4 * (yBe - yM))], [Wb, yBe]];
+    [W - 0.022 * s, yBe - Math.min(0.045, 0.4 * (yBe - yM))], [Wb, yBe]];
   const h = yT - yBe, k = gKG(z);
   const yR = g_clamp(gYR(z), yBe + 0.004, yT - 0.012), Wr = Math.min(gWR(z), Wb - 0.01);
   const c6 = [0.62 * Wb, yT - 0.36 * h], c7 = [0.30 * Wb, yT - 0.085 * h];
@@ -219,16 +224,17 @@ function g_panels() {
     add({ part, sub: R, side: sd, mat: 'glass', zr: [-2.6, -1.5], cons: [gc(p => gBpR(p[1]) - p[2], true, 0.006), gc(p => p[2] - gDloR(p[1]), true, 0.006), ...glassY,
       gc(p => gYR(p[2]) - 0.018 - p[1], true, 0.006)] });
     for (const [zz, sub] of [[[-1.52, -0.42], F], [[-2.45, -1.52], R]])                                                                 // kapı alt şeridi
-      add({ part, sub, side: sd, mat: 'dark', zr: [zz[0] - 0.1, zz[1] + 0.1], cons: [gc(p => p[1] - 0.544, false), gc(p => 0.566 - p[1], false), gc(p => p[2] - zz[0] - 0.03, false), gc(p => zz[1] - 0.03 - p[2], false)] });
+      add({ part, sub, side: sd, mat: 'dark', ic: true, zr: [zz[0] - 0.1, zz[1] + 0.1], cons: [gc(p => p[1] - 0.544, false), gc(p => 0.566 - p[1], false), gc(p => p[2] - zz[0] - 0.03, false), gc(p => zz[1] - 0.03 - p[2], false)] });
   }
   add({ part: 'onpanel', zr: [0.3, 2], cons: [gc(p => p[2] - gBumpF(p[1]), true)] });
   add({ part: 'bagaj', zr: [-9, -3.0], cons: [gc(p => gBumpR(p[1]) - p[2], true), gc(p => 0.735 - p[1], true)] });
   add({ part: 'bagaj', sub: 'bagaj', zr: [-9, -2.9], cons: [gc(p => gBootF(AX(p)) - p[2], true), gc(p => p[1] - 0.762, true), gc(p => gBootX(p[1], p[2]) - AX(p), true)] });
   for (const sd of [1, -1]) {
     const part = sd > 0 ? 'solkapilar' : 'sagkapilar', F = sd > 0 ? 'on-sol' : 'on-sag', R = sd > 0 ? 'arka-sol' : 'arka-sag';
-    add({ part, sub: F, side: sd, zr: [-1.6, -0.3], cons: [gc(p => gDF(p[1]) - p[2], true), gc(p => p[2] - G_DB, true), gc(p => p[1] - G_YDB, true), gc(p => gYB(p[2]) - p[1], false)] });
-    add({ part, sub: R, side: sd, zr: [-2.7, -1.4], cons: [gc(p => G_DB - p[2], true), gc(p => p[2] - gDR(p[1]), true),
-      gc(p => Math.hypot(p[2] - G_RZ, p[1] - G_AY) - (G_AR + 0.035), true), gc(p => p[1] - G_YDB, true), gc(p => gYB(p[2]) - p[1], false)] });
+    // kapı kenarlarında 5 cm derin koyu kenar + 5 cm içeride koyu iç döşeme (ic): açık kapı kalın ve dolu görünür
+    add({ part, sub: F, side: sd, ic: true, zr: [-1.6, -0.3], cons: [gc(p => gDF(p[1]) - p[2], true, G_DT), gc(p => p[2] - G_DB, true, G_DT), gc(p => p[1] - G_YDB, true, G_DT), gc(p => gYB(p[2]) - p[1], false)] });
+    add({ part, sub: R, side: sd, ic: true, zr: [-2.7, -1.4], cons: [gc(p => G_DB - p[2], true, G_DT), gc(p => p[2] - gDR(p[1]), true, G_DT),
+      gc(p => Math.hypot(p[2] - G_RZ, p[1] - G_AY) - (G_AR + 0.035), true, G_DT), gc(p => p[1] - G_YDB, true, G_DT), gc(p => gYB(p[2]) - p[1], false)] });
   }
   add({ part: 'camurluklar', side: -1, zr: [-3.0, -2.7], cons: [gc(p => (1 - Math.pow(Math.pow(Math.abs(p[2] + 2.86) / 0.085, 6) + Math.pow(Math.abs(p[1] - 0.835) / 0.065, 6), 1 / 6)) * 0.065, true, 0.006)] });   // yakıt kapağı (sağ arka)
   add({ part: 'camurluklar', zr: [-2.5, -0.3], cons: [gc(p => G_YDB + 0.002 - p[1], false), gc(p => p[2] + 2.44, false), gc(p => -0.36 - p[2], false)] });   // marşpiyel
@@ -326,6 +332,7 @@ function g_skin() {
   const emit = (P, poly) => {
     const b = buf(P.part, P.sub, P.mat);
     b.poly(poly);
+    if (P.ic) buf(P.part, P.sub, 'dark').poly(poly, G_DT);   // kapı iç döşemesi (dış sacın 5 cm içinde)
     if (P.inner) {                                     // far içi: krom yansıtıcı / turuncu sinyal (içe kaydırılmış kopya)
       const cz = poly.reduce((s, v) => s + v.p[2], 0) / poly.length;
       buf(P.part, P.sub, cz < 0.46 ? 'amber' : 'refl').poly(poly, 0.022);
@@ -388,8 +395,9 @@ function g_mats(mat) {
     glass: mat('#11171b', { roughness: 0.04, metalness: 0.3, kabuk: 0.72 }),
     chrome: mat('#d6dadd', { roughness: 0.12, metalness: 1.0 }),
     plate: mat('#2a2d31', { roughness: 0.6, metalness: 0.2 }),
-    lens: mat('#dfe8ef', { roughness: 0.04, metalness: 0.1, kabuk: 0.4 }),
-    refl: mat('#9aa2a9', { roughness: 0.18, metalness: 0.9 }),
+    lens: mat('#e8f0f6', { roughness: 0.03, metalness: 0.1, kabuk: 0.2 }),         // far camı: açık renk, çok saydam
+    refl: mat('#454c53', { roughness: 0.16, metalness: 0.95 }),                     // far içi: koyu krom (gümüş gövdeden ayrılsın)
+    proj: mat('#1c2834', { roughness: 0.05, metalness: 0.6 }),                      // projektör merceği
     red: mat('#9a1820', { roughness: 0.22, metalness: 0.1 }),
     amber: mat('#d9862a', { roughness: 0.3, metalness: 0.1 }),
   };
@@ -419,22 +427,31 @@ const g_push = (L, k, g) => { (L[k] = L[k] || []).push(g); };
 function g_orient(g, n, up = new THREE.Vector3(0, 0, 1)) { g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, n)); return g; }
 function g_ell(rx, ry, rz, seg = 20) { const g = new THREE.SphereGeometry(1, seg, Math.round(seg * 0.6)); g.scale(rx, ry, rz); return g; }
 
-// ---- kaput ----
-function g_hoodXf(p, isN) {
+// ---- kaput: menteşe ekseninde (x yönünde) dönen alt grup; S.kapi.kaput 0 kapalı … 1 açık (~48°) ----
+function g_hoodXf(p, isN) {                            // kaputun tam açık konumu (ölçü/çakışma araçları için)
   const c = Math.cos(G_OPEN), s = Math.sin(G_OPEN), y = isN ? p[1] : p[1] - G_HINGE[1], z = isN ? p[2] : p[2] - G_HINGE[2];
   const ry = y * c - z * s, rz = y * s + z * c;
   return isN ? [p[0], ry, rz] : [p[0], G_HINGE[1] + ry, G_HINGE[2] + rz];
 }
 BUILD.kaput = ({ mat }) => {
-  const g = g_group(), M = g_mats(mat), L = g_skinLists('kaput', '', g_hoodXf);
+  const g = g_group(), M = g_mats(mat), L = g_skinLists('kaput', '');          // kapalı konumda kurulur
   // iç takviye çerçevesi (kaputun altında), menteşeler
-  const under = (x, z) => g_hoodXf([x, g_topY(z, x) - 0.022, z]);
+  const under = (x, z) => [x, g_topY(z, x) - 0.022, z];
   for (const x of [-0.52, 0.52]) { const pts = []; for (let z = -0.19; z <= 0.70; z += 0.08) pts.push(under(x * (1 - 0.25 * Math.max(0, z - 0.3)), z)); g_push(L, 'dark', tube(pts, 0.011, 6)); }
   for (const z of [-0.12, 0.66]) { const pts = []; for (let x = -0.55; x <= 0.551; x += 0.1) pts.push(under(x, z)); g_push(L, 'dark', tube(pts, 0.011, 6)); }
   for (const x of [-0.6, 0.6]) g_push(L, 'dark', rbox(0.025, 0.05, 0.06, 0.008, x, G_HINGE[1] + 0.01, G_HINGE[2] + 0.01));
-  // kaput çubuğu (sol önde, çamurluk içinden kaputa)
-  g_push(L, 'chrome', tube([[0.715, 0.80, 0.40], under(0.655, 0.38)], 0.006, 6));
-  g_add(g, M, L);
+  const d = new THREE.Group(); d.position.set(...G_HINGE); d.name = 'kaput';
+  d.userData.kapi = 'kaput';
+  d.userData.mentese = { eksen: [1, 0, 0], nokta: [G_HINGE[0] + G_OFF[0], G_HINGE[1] + G_OFF[1], G_HINGE[2] + G_OFF[2]] };
+  for (const k of Object.keys(L)) L[k] = L[k].map(gg => { const q = gg.index ? gg.toNonIndexed() : gg; q.translate(-G_HINGE[0], -G_HINGE[1], -G_HINGE[2]); return q; });
+  g_add(d, M, L);
+  d.userData.anim = (th, S) => { d.rotation.x = G_OPEN * g_kapiK(S, 'kaput'); };
+  g.add(d);
+  // kaput çubuğu (sol önde, çamurluk içinden kaputa): yalnız kaput tam açıkken takılı görünür
+  const st = new THREE.Group(); st.name = 'kaputcubugu';
+  g_add(st, M, { chrome: [tube([[0.715, 0.80, 0.40], g_hoodXf(under(0.655, 0.38))], 0.006, 6)] });
+  st.userData.anim = (th, S) => { st.visible = g_kapiK(S, 'kaput') > 0.985; };
+  g.add(st);
   return g;
 };
 // ---- ön tampon, ızgara, hava girişi ----
@@ -492,12 +509,18 @@ BUILD.camurluklar = ({ mat }) => {
   g_add(g, M, L);
   return g;
 };
-// ---- kapılar: her kapı kendi menteşe ekseninde alt grup (2. dalgada açılacak) ----
+// ---- kapılar: her kapı kendi menteşe ekseninde alt grup; S.kapi[on-sol…] 0 kapalı … 1 açık (~65°) ----
 function g_doorGroup(parent, M, part, sub, sd, hz, extra) {
-  const yh = 0.6, H = [sd * (g_skinX(hz, yh) - 0.015), yh, hz];
+  // eksen kapının en geniş yerinde dış yüzeyin 2 mm dışında: kapının her noktası eksenin içinde kalır, açılırken
+  // ön kenar çamurluğa girmez, geriye ve dışa döner. Eksen yukarı doğru biraz içe yatık (gövde yanı gibi).
+  const sp = g_sec(hz).pts.slice(0, G_J5), wm = sp.reduce((a, q) => q[0] > a[0] ? q : a, sp[0]);
+  const yh = g_clamp(wm[1], 0.45, 0.7), H = [sd * (wm[0] + 0.002), yh, hz];
   const d = new THREE.Group(); d.position.set(...H); d.name = sub;
   d.userData.kapi = sub;
-  d.userData.mentese = { eksen: g_n3([-sd * 0.03, 1, 0.015]), nokta: [H[0] + G_OFF[0], H[1] + G_OFF[1], H[2] + G_OFF[2]] };
+  const ax = g_n3([-sd * 0.03, 1, 0.015]);
+  d.userData.mentese = { eksen: ax, nokta: [H[0] + G_OFF[0], H[1] + G_OFF[1], H[2] + G_OFF[2]] };
+  const axV = new THREE.Vector3(...ax), ang = -sd * G_DOOR_A;                       // sol kapı +X'e, sağ kapı −X'e açılır
+  d.userData.anim = (th, S) => { d.quaternion.setFromAxisAngle(axV, ang * g_kapiK(S, sub)); };
   const L = g_skinLists(part, sub);
   extra(L);
   for (const k of Object.keys(L)) L[k] = L[k].map(gg => { const q = gg.index ? gg.toNonIndexed() : gg; q.translate(-H[0], -H[1], -H[2]); return q; });
@@ -558,10 +581,12 @@ BUILD.bagaj = ({ mat }) => {
     const vg = new THREE.BufferGeometry(); vg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); vg.setIndex(ind); vg.computeVertexNormals();
     g_push(LB, 'dark', vg); }
   g_add(g, M, LB);
-  const zb = gBlBase(0) - 0.006, H = [0, g_topY(zb, 0) - 0.012, zb];
+  // eksen kapağın ön kenarında, dış yüzeyde: açılırken kenar arka cama girmez, yukarı ve geriye döner (~70°)
+  const zb = gBootF(0) - 0.002, H = [0, g_topY(zb, 0) + 0.002, zb];
   const d = new THREE.Group(); d.position.set(...H); d.name = 'bagaj';
   d.userData.kapi = 'bagaj';
   d.userData.mentese = { eksen: [1, 0, 0], nokta: [H[0] + G_OFF[0], H[1] + G_OFF[1], H[2] + G_OFF[2]] };
+  d.userData.anim = (th, S) => { d.rotation.x = G_BOOT_A * g_kapiK(S, 'bagaj'); };
   const L = g_skinLists('bagaj', 'bagaj');
   for (const k of Object.keys(L)) L[k] = L[k].map(gg => { const q = gg.index ? gg.toNonIndexed() : gg; q.translate(-H[0], -H[1], -H[2]); return q; });
   g_add(d, M, L);
@@ -572,10 +597,13 @@ BUILD.bagaj = ({ mat }) => {
 BUILD.farlar = ({ mat }) => {
   const g = g_group(), M = g_mats(mat), L = g_skinLists('farlar', '');
   for (const sd of [1, -1]) {
-    for (const [z, y, r] of [[0.80, 0.712, 0.034], [0.66, 0.748, 0.03]]) {           // projektör mercekleri (camın arkasında)
-      const { p, n } = g_sidePt(z, y, sd), c = p.clone().addScaledVector(n, -0.032);
-      g_push(L, 'chrome', g_orient(latheY([[0, -0.012], [r + 0.012, -0.012], [r + 0.012, 0.0], [r, 0.004], [0, 0.004]], 20), n, new THREE.Vector3(0, 1, 0)).translate(c.x, c.y, c.z));
-      g_push(L, 'lens', new THREE.SphereGeometry(r * 0.8, 16, 10).translate(c.x + n.x * 0.006, c.y + n.y * 0.006, c.z + n.z * 0.006));
+    // projektör ve yansıtıcı çanakları: ön/üst far yüzeyinin 13–16 mm içinde (camın arkasında, iç gövde katmanının önünde);
+    // hiçbir parçası camdan dışarı taşmaz (önceki sürümde yan yüzeyden konumlanan küreler köşede dışarı çıkıyordu)
+    for (const [x, y, r] of [[0.45, 0.70, 0.030], [0.605, 0.705, 0.034]]) {
+      const { p, n } = g_endPt(x, y); p.x *= sd; n.x *= sd;
+      const c = p.clone().addScaledVector(n, -0.016), up = new THREE.Vector3(0, 1, 0);
+      g_push(L, 'chrome', g_orient(latheY([[0, -0.012], [r, -0.006], [r + 0.006, 0.0], [r + 0.006, 0.004], [r - 0.002, 0.004], [r - 0.004, -0.002], [0, -0.008]], 24), n, up).translate(c.x, c.y, c.z));
+      if (r > 0.032) g_push(L, 'proj', g_orient(g_ell(r * 0.68, 0.008, r * 0.68, 18), n, up).translate(c.x + n.x * 0.003, c.y + n.y * 0.003, c.z + n.z * 0.003));
     }
     { const { p, n } = g_endPt(0.762, 0.42); p.x *= sd; n.x *= sd;                    // sis farı: merceği ve yansıtıcı çanağı
       const c = p.clone().addScaledVector(n, -0.016);
@@ -605,5 +633,5 @@ BUILD.govdeiskeleti = ({ mat }) => {
   return g;
 };
 // test ve ölçü araçları için (uygulama kullanmaz): kesit ve tablo fonksiyonları
-export const kaportaOlcu = { sec: g_sec, skinX: g_skinX, topY: g_topY, inside: g_inside, yTop: gYT, yBelt: gYB, yLow: gYL0, w: gW, wb: gWb, rail: gYR, wr: gWR,
+export const kaportaOlcu = { endZ: g_endZ, endPt: g_endPt, lampLow: gLampLow, hoodXf: g_hoodXf, hinge: G_HINGE, open: G_OPEN, off: G_OFF, sec: g_sec, skinX: g_skinX, topY: g_topY, inside: g_inside, yTop: gYT, yBelt: gYB, yLow: gYL0, w: gW, wb: gWb, rail: gYR, wr: gWR,
   hoodF: gHoodF, hoodR: gHoodR, arch: { y: G_AY, r: G_AR, rz: G_RZ } };

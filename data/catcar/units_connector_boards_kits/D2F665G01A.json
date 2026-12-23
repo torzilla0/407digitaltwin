@@ -1,0 +1,120 @@
+{
+ "info": {
+  "Code": "D2F665G01A",
+  "Name": "ELECTRONIC BOX MUX",
+  "Date": "23.07.2011",
+  "Application": "Except BSI EVOLUTION Except BSI EVOLUTION + COM 2008"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/36/00007036.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6580 FW",
+   "qty": "01",
+   "name": "ANC CONTROL BOX, SIEMENS",
+   "applicable": "Until OPR 10233",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6580 EA",
+   "qty": "01",
+   "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JL",
+   "applicable": "NEW SPECIFICATION And PART TO BE CONFIGURED And Since OPR 10738 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6580 FV",
+   "qty": "01",
+   "name": "ANC CONTROL BOX, JCAE, Replaced by 6580 JN",
+   "applicable": "NEW SPECIFICATION And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 10738 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6556 G1",
+   "qty": "01",
+   "name": "SPARE FUSE SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6556 VF",
+   "qty": "01",
+   "name": "BSI SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "6556 TG",
+   "qty": "01",
+   "name": "FUSE BOX SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 N9",
+   "qty": "03",
+   "name": "MINI FUSE, 10A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 P0",
+   "qty": "06",
+   "name": "MINI FUSE, 15A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 P1",
+   "qty": "01",
+   "name": "MINI FUSE, 20A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "21",
+   "pn": "6504 54",
+   "qty": "01",
+   "name": "FUSE, 40 A, Replaced by 6500 GJ",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "6504 49",
+   "qty": "04",
+   "name": "FUSE, 30 AMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "6504 81",
+   "qty": "01",
+   "name": "SHUNT, LARG 18, GREEN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6936 C9",
+   "qty": "03",
+   "name": "NUT WITH BASE, 6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "units / connector boards / kits",
+ "title": "ELECTRONIC BOX 'MUX'",
+ "refdoc": "D2F665G01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InVuaXRzIFwvIGNvbm5lY3RvciBib2FyZHMgXC8ga2l0cyIsIjgwIjoiRUxFQ1RST05JQyBCT1ggJ01VWCcifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTQyfHxyZWZkb2NzPT1EMkY2NjVHMDFBfHxyZWZkb2M9PUQyRjY2NUcwMUF8fHN1YkdycE5hbWU9PUVMRUNUUk9OSUMgQk9YICdNVVgnfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_B/data/catcar/units_connector_boards_kits/D2F665G01A_00007036.jpg"
+}

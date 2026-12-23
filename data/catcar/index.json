@@ -2215,5 +2215,181 @@
    "date": "07.12.2011",
    "n": 24
   }
+ ],
+ "units_connector_boards_kits": [
+  {
+   "ref": "D2F886A80A",
+   "title": "BOOT FUSE BOX",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F665H01A",
+   "title": "CHECKING STAND AND FUSE BOX",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 16
+  },
+  {
+   "ref": "D2F665G02A",
+   "title": "ELECTRONIC BOX 'MUX'",
+   "app": "BSI EVOLUTION + COM 2008 Or BSI EVOLUTION",
+   "date": "23.07.2011",
+   "n": 13
+  },
+  {
+   "ref": "D2F665G01A",
+   "title": "ELECTRONIC BOX 'MUX'",
+   "app": "Except BSI EVOLUTION Except BSI EVOLUTION + COM 2008",
+   "date": "23.07.2011",
+   "n": 13
+  },
+  {
+   "ref": "D2F665H70A",
+   "title": "RELAYS - BUZZER - FLASHER UNIT",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 2
+  }
+ ],
+ "front_harnesses": [
+  {
+   "ref": "D2F660D55A",
+   "title": "ENGINE WIRING",
+   "app": "",
+   "date": "25.10.2012",
+   "n": 36
+  },
+  {
+   "ref": "D2F660C10A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 46
+  },
+  {
+   "ref": "D2F660C11A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Since OPR 10920 Until OPR 11192",
+   "date": "23.07.2011",
+   "n": 36
+  },
+  {
+   "ref": "D2F660C12A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Since OPR 11193",
+   "date": "06.12.2012",
+   "n": 46
+  },
+  {
+   "ref": "D2F660C01A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 40
+  },
+  {
+   "ref": "D2F660C02A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Since OPR 10920 Until OPR 11192",
+   "date": "23.07.2011",
+   "n": 36
+  },
+  {
+   "ref": "D2F660C03A",
+   "title": "MAIN WIRING UNDER BONNET",
+   "app": "HALOGEN BULB And Since OPR 11193",
+   "date": "06.12.2012",
+   "n": 45
+  },
+  {
+   "ref": "D2F660B01A",
+   "title": "SUPPLENTARY FRONT HARNESSES",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 2
+  }
+ ],
+ "central_harnesses": [
+  {
+   "ref": "D2F660P01A",
+   "title": "CENTRAL ROOF HARNESS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 3
+  },
+  {
+   "ref": "D2F660M01A",
+   "title": "HEATER HARNESS AND AIRCONDITIONING",
+   "app": "Until OPR 11437",
+   "date": "23.07.2011",
+   "n": 3
+  },
+  {
+   "ref": "D2F660M05A",
+   "title": "HEATER HARNESS AND AIRCONDITIONING",
+   "app": "Since OPR 11438",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F660T50A",
+   "title": "INTERMEDIAT INTERIOR WIRING HARNESS",
+   "app": "LEFT HAND DRIVE",
+   "date": "23.07.2011",
+   "n": 63
+  },
+  {
+   "ref": "D2F660T55A",
+   "title": "INTERMEDIAT INTERIOR WIRING HARNESS",
+   "app": "RIGHT HAND DRIVE",
+   "date": "23.07.2011",
+   "n": 71
+  },
+  {
+   "ref": "D2F660T68A",
+   "title": "INTERMEDIAT INTERIOR WIRING HARNESS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 33
+  },
+  {
+   "ref": "D2F660R30A",
+   "title": "REAR SIDE DOORS HARNESS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 29
+  }
+ ],
+ "rear_harnesses": [
+  {
+   "ref": "D2F660V40A",
+   "title": "FLAP HARNESS/REAR HINGED DOOR/CHEST",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 7
+  },
+  {
+   "ref": "D2F660V32A",
+   "title": "FLAP HARNESS/REAR HINGED DOOR/CHEST",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F660A61A",
+   "title": "REAR HARNESSES CONNECTION REPAIR KIT",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 1
+  },
+  {
+   "ref": "D2F660V05A",
+   "title": "REAR WIRING HARNESS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 8
+  }
  ]
 }

@@ -1,0 +1,80 @@
+{
+ "info": {
+  "Code": "D2F660V32A",
+  "Name": "FLAP HARNESS/REAR HINGED DOOR/CHEST",
+  "Date": "23.07.2011",
+  "Notes": "A - BETWEEN BUILD CODE 10703 AND BUILD CODE 10767 TAKE THIS\nHARNESS IF THE BOOT FUSE BOX IS PRESENT\nB - BETWEEN BUILD CODE 10703 AND BUILD CODE 10767 TAKE THIS\nHARNESS IF THE BOOT FUSE BOX IS ABSENT"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/72/00017672.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6534 NL",
+   "qty": "01",
+   "name": "TRUNK HARNESS, Position 9647599080, Replaced by 6534 NP",
+   "applicable": "Until OPR 09932",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6534 NP",
+   "qty": "01",
+   "name": "TRUNK HARNESS, Position 9654466780, SEE A",
+   "applicable": "Since OPR 09933 Until OPR 10767",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6534 QE",
+   "qty": "01",
+   "name": "TRUNK HARNESS, Position 9657786080, SEE B",
+   "applicable": "Since OPR 10703 Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6534 QT",
+   "qty": "01",
+   "name": "TRUNK HARNESS, Position 9663098580, Replaced by 6534 TE",
+   "applicable": "Since OPR 10920 Until OPR 11437",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6534 TE",
+   "qty": "01",
+   "name": "TRUNK HARNESS, Position 9664689180",
+   "applicable": "Since OPR 11438",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6534 VR",
+   "qty": "02",
+   "name": "OUTER SLEEVE, COFFRE AR, Position 9647273080",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "73",
+   "pn": "6556 VE",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear harnesses",
+ "title": "FLAP HARNESS/REAR HINGED DOOR/CHEST",
+ "refdoc": "D2F660V32A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InJlYXIgaGFybmVzc2VzIiwiODAiOiJGTEFQIEhBUk5FU1NcL1JFQVIgSElOR0VEIERPT1JcL0NIRVNUIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMxMHx8cmVmZG9jcz09RDJGNjYwVjMyQXx8cmVmZG9jPT1EMkY2NjBWMzJBfHxzdWJHcnBOYW1lPT1GTEFQIEhBUk5FU1MvUkVBUiBISU5HRUQgRE9PUi9DSEVTVHx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/root/wt_B/data/catcar/rear_harnesses/D2F660V32A_00017672.jpg"
+}

@@ -114,3 +114,97 @@ Notlar:
 - Kesitler sabit z düzlemlerinde; ön ve arka yüzde kesit başına tek genişlik kullanıldığından tampon köşeleri biraz yuvarlak.
 - Çamurluk üstü ve omuz çizgisi yumuşak; gerçek araçtaki keskin omuz kırımı tam verilmedi.
 - Fotoğraflar başka 407'lere ait. Kullanıcının kendi fotoğrafları gelince (Faz F) aynı yöntemle tekrar kontrol edilecek.
+
+
+## Kontrol (gece D2)
+Komut: `node tools/kaporta_kontrol.mjs`. Model gerçekten kurulur (BUILD, kapılar/bagaj/kaput kapalı) ve ekrana çizilen üçgenler
+30 istasyonun z düzleminde kesilir; tablo fonksiyonları değil, geometri ölçülür. Her istasyonda 5 ölçü: orta hatta üst (`üst`),
+yan camın alt kenarı (`bel`), kapı/marşpiyel altı (`alt`), en geniş yarı genişlik (`W`), bel hizasında yarı genişlik (`Wb`).
+
+**Sonuç: 30/30 istasyon, 97/97 ölçü ±2 cm içinde; en büyük fark 1,4 cm.** Büyük sapma olmadığı için şekil değiştirilmedi
+(bu dalgada yalnız omuz noktası W'nin 2,2 cm içine alındı; önceki sürümde kesit eğrisi W'yi 0,9 cm aşıyordu).
+- `bel` her istasyonda +1,2 cm: ölçülen, camın görünen alt kenarı. Cam, kapı sacının üst kenarındaki contanın 12 mm üstünden
+  başlar (bilerek); sacın kenarı tablodaki değerde.
+- `Wb` arka kapıda +1,1…+1,4 cm: bel hizasının 1,5 cm altında ölçülür, gövde yanı orada hâlâ dışa açılır. Tolerans içinde.
+- Ön uç (`z 1,029*`): orta hatta deri yok (hava girişi deliği), üst karşılaştırılmaz.
+
+### Kesit karşılaştırması (model − tablo, cm; hedef ±2 cm)
+
+| z | üst | Δ | bel | Δ | alt | Δ | W | Δ | Wb | Δ | ±2 cm |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1,029* | 0,376 | — | — | — | — | — | 0,296 | -0,0 | — | — | ✔ |
+| 0,868 | 0,718 | -0,0 | — | — | 0,198 | -0,0 | 0,723 | -0,0 | — | — | ✔ |
+| 0,707 | 0,778 | -0,0 | — | — | 0,195 | 0,0 | 0,827 | -0,1 | — | — | ✔ |
+| 0,545 | 0,824 | -0,0 | — | — | 0,195 | 0,0 | 0,855 | -0,0 | — | — | ✔ |
+| 0,384 | 0,865 | 0,0 | — | — | — | — | 0,880 | 0,0 | — | — | ✔ |
+| 0,223 | 0,902 | -0,0 | — | — | — | — | 0,895 | -0,3 | — | — | ✔ |
+| 0,062 | 0,935 | -0,1 | — | — | — | — | 0,899 | -0,6 | — | — | ✔ |
+| -0,100 | 0,957 | 0,0 | — | — | — | — | 0,901 | -0,4 | — | — | ✔ |
+| -0,261 | 0,992 | 0,0 | — | — | — | — | 0,905 | -0,0 | — | — | ✔ |
+| -0,422 | 1,069 | -0,0 | — | — | 0,158 | -0,0 | 0,905 | 0,0 | — | — | ✔ |
+| -0,583 | 1,146 | -0,0 | — | — | 0,157 | -0,0 | 0,905 | 0,0 | — | — | ✔ |
+| -0,745 | 1,216 | 0,0 | 0,969 | 1,2 | 0,156 | 0,0 | 0,905 | 0,0 | 0,849 | 0,2 | ✔ |
+| -0,906 | 1,281 | -0,0 | 0,980 | 1,2 | 0,156 | -0,0 | 0,905 | 0,0 | 0,849 | 0,3 | ✔ |
+| -1,067 | 1,339 | -0,0 | 0,988 | 1,2 | 0,155 | 0,0 | 0,906 | 0,1 | 0,850 | 0,4 | ✔ |
+| -1,228 | 1,385 | 0,0 | 0,996 | 1,2 | 0,155 | 0,0 | 0,906 | 0,1 | 0,851 | 0,5 | ✔ |
+| -1,390 | 1,418 | -0,0 | 1,002 | 1,2 | 0,155 | 0,0 | 0,906 | 0,1 | 0,859 | 1,3 | ✔ |
+| -1,551 | 1,435 | 0,0 | — | — | 0,155 | 0,0 | 0,906 | 0,1 | — | — | ✔ |
+| -1,712 | 1,445 | -0,0 | 1,010 | 1,2 | 0,155 | 0,0 | 0,906 | 0,1 | 0,857 | 1,2 | ✔ |
+| -1,873 | 1,446 | -0,0 | 1,013 | 1,2 | 0,156 | -0,0 | 0,906 | 0,1 | 0,856 | 1,1 | ✔ |
+| -2,035 | 1,434 | 0,0 | 1,015 | 1,2 | 0,156 | 0,0 | 0,906 | 0,1 | 0,857 | 1,2 | ✔ |
+| -2,196 | 1,412 | -0,0 | 1,018 | 1,2 | 0,157 | 0,0 | 0,906 | 0,1 | 0,858 | 1,4 | ✔ |
+| -2,357 | 1,381 | -0,0 | 1,019 | 1,2 | — | — | 0,906 | 0,1 | 0,851 | 0,7 | ✔ |
+| -2,518 | 1,342 | 0,1 | — | — | — | — | 0,906 | 0,1 | — | — | ✔ |
+| -2,680 | 1,290 | 0,0 | — | — | — | — | 0,905 | 0,0 | — | — | ✔ |
+| -2,841 | 1,223 | -0,0 | — | — | — | — | 0,905 | 0,0 | — | — | ✔ |
+| -3,002 | 1,135 | 0,0 | — | — | — | — | 0,902 | -0,0 | — | — | ✔ |
+| -3,163 | 1,080 | 0,0 | — | — | 0,262 | 0,0 | 0,891 | -0,0 | — | — | ✔ |
+| -3,325 | 1,050 | 0,0 | — | — | 0,267 | -0,0 | 0,871 | -0,0 | — | — | ✔ |
+| -3,486 | 1,025 | -0,1 | — | — | 0,305 | 0,1 | 0,816 | -0,0 | — | — | ✔ |
+| -3,647* | 0,611 | 0,0 | — | — | 0,453 | — | 0,462 | 0,2 | — | — | ✔ |
+
+* Uç istasyon: kesit 3 mm içeriden; fark aynı z'deki tablo eğrisine göre (önde orta hatta deri yok: en uç yüzey hava girişi deliğidir, ızgara 5,8 cm geride; bu yüzden ön uçta üst karşılaştırılmaz).
+
+Özet: 97/97 ölçü ±2 cm içinde (%100). En büyük fark: 1,4 cm (Wb z -2,196).
+
+### Kapalı kaput boşluğu (kaputun altına 3,3 cm'den fazla yaklaşan parçalar)
+
+Pozitif = parça kaput sacının iç yüzeyinden yukarı taşar (kaput kapalıyken içinden geçer). −3,3 cm'e kadar olanlar iç takviye çerçevesine değebilir.
+
+| Parça | Sistem | Kaput sacı iç yüzeyine göre (cm) | En yüksek nokta (x; y; z, araç çerçevesi) | Kaputun dışında: çamurluk/far üst yüzeyine göre (cm) |
+|---|---|---|---|---|
+| Motor beyni (enjeksiyon kontrol ünitesi) (`beyin`) | yakit | +9,7 | 0,515; 0,929; 0,486 | — |
+| Sağ motor takozu (hidrolik) (`takozsag`) | aktarma | +6,8 | -0,490; 0,920; 0,398 | — |
+| Turbo basınç hortumları (`ichortum`) | hava | +5,6 | 0,188; 0,898; 0,466 | — |
+| Hava kelebeği (dozaj valfi) (`dozaj`) | hava | +5,5 | 0,181; 0,905; 0,440 | — |
+| Üst kapak (emme odası dahil) (`kapak`) | govde | +3,7 | 0,158; 0,903; 0,372 | — |
+| Yağ çubuğu ve kılavuzu (`yagcubugu`) | yag | +3,2 | 0,075; 0,911; 0,318 | — |
+| Fren hidroliği deposu (`hidrolikdeposu`) | fren | +2,8 | 0,394; 0,968; -0,083 | — |
+| EGR valfi (`egrvalf`) | egr | +1,1 | 0,175; 0,873; 0,388 | — |
+| Yüksek basınç boruları (`ybborular`) | yakit | +0,9 | -0,212; 0,899; 0,256 | — |
+| Akü (`aku`) | elektrik | +0,7 | 0,599; 0,829; 0,550 | — |
+| Enjektör dönüş hattı (`donus`) | yakit | -0,2 | -0,224; 0,908; 0,160 | — |
+| Genleşme (su) kabı (`genlesme`) | sogutma | -0,4 | -0,527; 0,838; 0,435 | — |
+| Enjektörler (4) (`enjektorler`) | yakit | -0,8 | -0,228; 0,900; 0,169 | — |
+
+### Açık kapı/bagaj — kabin ve şasi parçalarının kutularına giren köşe sayısı
+
+- on-sol: yok
+- arka-sol: yok
+- on-sag: yok
+- arka-sag: yok
+- bagaj: yok
+
+**Kapalı kaput yorumu.** Kaput varsayılan açık; kapatılınca 10 parça kaput sacının içinden geçer (en çok motor beyni +9,7 cm,
+sağ motor takozu +6,8 cm, turbo basınç hortumu +5,6 cm, hava kelebeği +5,5 cm, üst kapak +3,7 cm). Kaputun yüksekliği ölçü
+tablosuyla ±2 cm uyumlu olduğundan kaput yükseltilmedi: taşan parçaların konumu temsili (T) ve motor grubunun yüksekliği
+(krank zeminden 42 cm) bir varsayım. Öneri: Faz F'de fotoğrafla motor yüksekliği ve beyin/takoz konumları düzeltilsin
+(gerekirse motor ~5 cm alçaltılsın); bu dosyalar kaporta işinin dışında.
+
+**Açık kapı ve bagaj.** Dört kapı ~65°, bagaj ~70° açıkken kabin, ön/arka takım, fren ve direksiyon parçalarının kutularına
+giren köşe yok. Menteşe eksenleri kapının en geniş yerinde dış yüzeyin 2 mm dışında: kapı açılırken çamurluğa girmez.
+
+**Görüntüler** (`docs/medya/`, 1280 × 820, JPEG kalite 80, kaput varsayılan açık hâlinde):
+`kaporta_yan.jpg` (sol yan), `kaporta_on.jpg`, `kaporta_arka.jpg`, `kaporta_34.jpg` (sol ön 3/4), `kaporta_acik.jpg`
+(kapılar, bagaj ve kaput açık, sağ ön 3/4). Referans fotoğraflarla üst üste karşılaştırma yalnız çalışma sırasında yapılır;
+fotoğraflar repoya konmaz.

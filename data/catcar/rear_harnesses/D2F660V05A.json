@@ -1,0 +1,79 @@
+{
+ "info": {
+  "Code": "D2F660V05A",
+  "Name": "REAR WIRING HARNESS",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/71/00017671.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6513 HF",
+   "qty": "01",
+   "name": "REAR WIRING HARNESS, Position 9647601080, Replaced by 6534 PQ",
+   "applicable": "Until OPR 09932",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6513 LN",
+   "qty": "01",
+   "name": "REAR WIRING HARNESS, Position 9654467280, Replaced by 6534 PQ",
+   "applicable": "Since OPR 09933 Until OPR 10282",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6534 PQ",
+   "qty": "01",
+   "name": "REAR WIRING HARNESS, Position 9658197280",
+   "applicable": "Since OPR 10283",
+   "supplier": ""
+  },
+  {
+   "code": "40",
+   "pn": "6556 VE",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "41",
+   "pn": "6556 VJ",
+   "qty": "01",
+   "name": "HOG RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "80",
+   "pn": "6980 44",
+   "qty": "01",
+   "name": "STRAP, LONG 163 LARG 5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "81",
+   "pn": "6980 A3",
+   "qty": "01",
+   "name": "STRAP, L =140 LARG=5,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "82",
+   "pn": "6980 99",
+   "qty": "01",
+   "name": "STRAP, LONG 140 LARG =5,5",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "rear harnesses",
+ "title": "REAR WIRING HARNESS",
+ "refdoc": "D2F660V05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InJlYXIgaGFybmVzc2VzIiwiODAiOiJSRUFSIFdJUklORyBIQVJORVNTIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAzMDB8fHN1YkdycF9pZD09RkNUMDMxMHx8cmVmZG9jcz09RDJGNjYwVjA1QXx8cmVmZG9jPT1EMkY2NjBWMDVBfHxzdWJHcnBOYW1lPT1SRUFSIFdJUklORyBIQVJORVNTfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_B/data/catcar/rear_harnesses/D2F660V05A_00017671.jpg"
+}

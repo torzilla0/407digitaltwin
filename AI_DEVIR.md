@@ -234,9 +234,20 @@ bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ek
 ## 8b. Paralel çalışma düzeni
 Büyük işler 3 kopyada (`wt_A/B/C`) paralel yapılıp `diff -u taban yeni | patch` ile birleştirildi. Her grubun yardımcıları
 önekli (`a_ b_ c_ d_ f_ r_`); yeni sistemler builders.js ve make_parts.py'de işaretli bölümlere yazılır. Görüntü aracı
-paralel çalışsın diye `PORT` ortam değişkenini okur. Yüklemede `mergeStatic` hareketsiz parçaları birleştirir:
-parçanın kendisinde ya da alt nesnelerinde `userData.anim` varsa birleştirilmez — hareketli bir parça eklerken anim'i
-`userData`'ya koymayı unutma.
+paralel çalışsın diye `PORT` ortam değişkenini okur. Yüklemede `birlestir.js` (gece D2, eski `mergeStatic`'in yerine)
+her parçanın hareketsiz meshlerini köşe renkli birkaç mesh'e indirir (kaput önü ≈ 270 çizim çağrısı). Sözleşme:
+`userData.anim` taşıyan alt nesneler ve userData'ları (ör. `userData.kapi`) korunur — hareketli bir parça eklerken anim'i
+`userData`'ya koymayı unutma. anim saf olmalı (aynı `(th, S)` → aynı poz); iç durum tutan anim'e `userData.denemeYok = true`,
+tek başına vurgulanacak bir alt mesh'e `userData.keep = true` konur. Birleşik malzemede `userData.uVC` (köşe rengi aç/kapa) var;
+parça renklerini doğrudan değiştirmek yerine `api.hooks.look` ya da ayrı kaplama nesnesi kullan.
+
+**Eklenti kancaları (gece D2+):** yeni özellikler ayrı modüldür (`kapilar.js`, `cagri.js`, `elektrik.js`, `olcum.js`, …), `init(api)`
+dışa aktarır ve app.js'in sonundaki işaretli bloklardan (`// ==== [D2-A] ====` …) çağrılır. `api.hooks` = `info`, `pick`, `tick`,
+`pose`, `look` (app.js'teki açıklamaya bak). Modül kendi DOM ve CSS'ini ekler; index.html'e dokunmak gerekmez.
+
+**Kontrol kapısı:** `python3 tools/check.py` (parça oluşturma/NaN/anim, sayfa ve 15 etkileşim, 8 mm voksel çakışma — beyaz liste
+`tools/check_beyaz.json`, sayılar; kaput önü > 400 çizim çağrısı hata). Yeni parça eklenip çakışmalar incelendikten sonra
+`python3 tools/check.py --guncelle` ile beyaz liste yenilenir.
 
 ## 9. Bilinen tuzaklar
 - catcar.info derin sayfaları curl ile boş döner; tarayıcı (Playwright) şart. Nazik ol (bekleme).

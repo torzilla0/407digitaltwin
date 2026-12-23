@@ -1,0 +1,120 @@
+{
+ "info": {
+  "Code": "D2F665G02A",
+  "Name": "ELECTRONIC BOX MUX",
+  "Date": "23.07.2011",
+  "Application": "BSI EVOLUTION + COM 2008 Or BSI EVOLUTION"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/31/00069131.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6580 ZL",
+   "qty": "01",
+   "name": "ANC CONTROL BOX",
+   "applicable": "CENTRAL DEAD LOCKING And PART TO BE CONFIGURED And Since OPR 12292",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6580 ZN",
+   "qty": "01",
+   "name": "ANC CONTROL BOX",
+   "applicable": "CENTRAL DEAD LOCKING And CONFIGURED PART And VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER And Since OPR 12292",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6556 G1",
+   "qty": "01",
+   "name": "SPARE FUSE SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "6556 VF",
+   "qty": "01",
+   "name": "BSI SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "16",
+   "pn": "6556 TG",
+   "qty": "01",
+   "name": "FUSE BOX SUPPORT",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 N8",
+   "qty": "03",
+   "name": "MINI FUSE, 5A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 N9",
+   "qty": "01",
+   "name": "MINI FUSE, 10A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 P0",
+   "qty": "05",
+   "name": "MINI FUSE, 15A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 P1",
+   "qty": "01",
+   "name": "MINI FUSE, 20A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6500 P2",
+   "qty": "05",
+   "name": "MINI FUSE, 30A",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "22",
+   "pn": "6504 49",
+   "qty": "01",
+   "name": "FUSE, 30 AMP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "25",
+   "pn": "6504 81",
+   "qty": "01",
+   "name": "SHUNT, LARG 18, GREEN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "75",
+   "pn": "6936 C9",
+   "qty": "03",
+   "name": "NUT WITH BASE, 6X100",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "units / connector boards / kits",
+ "title": "ELECTRONIC BOX 'MUX'",
+ "refdoc": "D2F665G02A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlbGVjdHJpY2FsIGNvbXBvbmVudHMiLCI3MCI6InVuaXRzIFwvIGNvbm5lY3RvciBib2FyZHMgXC8ga2l0cyIsIjgwIjoiRUxFQ1RST05JQyBCT1ggJ01VWCcifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDMwMHx8c3ViR3JwX2lkPT1GQ1QwOTQyfHxyZWZkb2NzPT1EMkY2NjVHMDJBfHxyZWZkb2M9PUQyRjY2NUcwMkF8fHN1YkdycE5hbWU9PUVMRUNUUk9OSUMgQk9YICdNVVgnfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_B/data/catcar/units_connector_boards_kits/D2F665G02A_00069131.jpg"
+}

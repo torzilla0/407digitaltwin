@@ -44,6 +44,7 @@ SYSTEMS = [
     {'id': 'fren',   'ad': 'Fren hidroliği',      'renk': '#d94848'},
     {'id': 'arkatakim','ad': 'Arka takım',        'renk': '#c9a14a'},
     {'id': 'klima',  'ad': 'Klima ve kalorifer',  'renk': '#5ad1e8'},
+    {'id': 'tesisat','ad': 'Elektrik tesisatı',   'renk': '#ffd166'},
     {'id': 'kabin',  'ad': 'Kabin mekaniği',      'renk': '#b0a4ff'},
     {'id': 'kaporta','ad': 'Kaporta',             'renk': '#8fa3b8'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
@@ -482,6 +483,80 @@ part('ortakonsol', 'Orta konsol iskeleti', 'kabin', '', [],
 # --- /kabin ---
 
 
+
+# --- elektrik tesisatı (gece D2-B: sistem 'tesisat', BSM/BSI, demetler) ---
+# Katalog: elec 8 (units / connector boards), 16–18 (ön, orta, arka demetler), 13 (akü kabloları). Sigorta haritası: sigortalar.json
+# (el kitabı kaynaklı yayınlar; ayrıntı docs/elektrik_kaynaklar.md). Şekil ve güzergâh temsili.
+import re as _re
+def _tes_uygun(a):                                 # satır bu araca uyar mı? (BVA4, sol direksiyon, Siemens, OPR 10311–10555)
+    a = _re.sub(r'Except [^|]*?(?= And | Or |$)', '', a or '')
+    if _re.search(r'BVA AM6|BVM6|BVM5|\bAL4\b|RIGHT HAND DRIVE|MOUNTING DELPHI|BSI EVOLUTION', a): return False
+    if any(int(n) > 10555 for n in _re.findall(r'Since OPR (\d+)', a)): return False
+    if any(int(n) < 10311 for n in _re.findall(r'Until OPR (\d+)', a)): return False
+    return True
+def _tes_suz(rows):                                # uymayan satırları at; bir kodun hiç satırı kalmıyorsa hepsini bırak
+    out = []
+    for c in dict.fromkeys(r['code'] for r in rows):
+        rs = [r for r in rows if r['code'] == c]
+        ok = [r for r in rs if _tes_uygun(r['applicable'])]
+        out += ok or rs
+    return out
+def tpart(*a, suz=True, arac=''):
+    part(*a)
+    if suz: P[-1]['satirlar'] = _tes_suz(P[-1]['satirlar'])
+    if arac: P[-1]['arac'] = arac
+TES_T = 'Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). '
+part_tes = tpart
+part_tes('akukablolari', 'Akü kabloları (+ ve şase)', 'tesisat', 'D2F556A01A', ['02', '03'],
+     'Kesit ≈ 25–35 mm² (temsili)', 'T',
+     'Artı kablo (03; BVA4, OPR 10311 sonrası, Bosch ESP 8.1 hariç: 5642 HF) aküden motor bölmesi sigorta kutusuna (BSM) ve oradan marş motoruna gider. '
+     'Eksi kablo (02, BVA4: 5638 K5) akünün eksi ucunu şanzımana ve gövdeye bağlar (şase). Eksi kablo sökülünce tüm araç akımsız kalır. ' + TES_T,
+     '', (0, 0, 0))
+part_tes('bsm', 'Motor bölmesi sigorta kutusu (BSM)', 'tesisat', 'D2F665H01A', ['01', '04', '05', '06', '08', '12'],
+     '≈ 100 × 130 × 170 mm (temsili) · 9 mini + 5 maxi sigorta', 'T',
+     'BSM ("Boîtier de Servitude Moteur"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, '
+     'şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067\'ye kadar ve '
+     '10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve '
+     'dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak açık çizildi. ' + TES_T, '', (0.06, 0.12, 0.04),
+     arac='Fotoğrafta görüldü: akünün yanında siyah sigorta kutusu (sol ön). Tam yeri ve biçimi temsili.')
+part_tes('motordemeti', 'Motor kablo demeti', 'tesisat', 'D2F660D55A', ['01', '02', '15', '16', '17'],
+     'Ana demet Ø ≈ 20 mm (temsili)', 'T',
+     'Motor beynini sensörlere ve aktüatörlere bağlar: enjektörler (demet enjektör sırası boyunca, torpido tarafında), debimetre, kızdırma kutusu, alternatör; '
+     'motor beyninin beslemesi BSM\'den gelir. Bu araç için satır: 6569 85 (BVA4, OPR 10311 sonrası). Ek kablo (02) 1920 JJ (OPR 10164 sonrası). ' + TES_T,
+     '', (0, 0.06, 0))
+part_tes('ondemet', 'Ön demet (motor bölmesi ana demeti)', 'tesisat', 'D2F660C10A', ['01', '08', '50', '55'],
+     'Ana demet Ø ≈ 20 mm (temsili)', 'T',
+     'BSM\'den farlara, kornaya, soğutma fanına, direksiyon pompasına (GEP), genleşme kabı seviye sensörüne ve şanzıman beynine gider; '
+     'torpido duvarındaki lastik geçişten kabine girip BSI\'ya bağlanır, ABS beyni dalı da buradan ayrılır. Halojen farlı, BVA4, OPR 10283–10555: '
+     '6568 EY (lastik basınç uyarılı) ya da 6568 EZ (uyarısız). Korna diski temsili olarak bu parçada çizildi. ' + TES_T, '', (0, 0, 0.04))
+part_tes('bsi', 'BSI (kabin sigorta kutusu ve akıllı ara birim)', 'tesisat', 'D2F665G01A', ['01', '10', '15', '16', '20', '21', '22', '25'],
+     '≈ 150 × 130 × 70 mm (temsili) · mini sigortalar + PARC şöntü', 'T',
+     'BSI = "Boîtier de Servitude Intelligent": aracın gövde beyni. Kabin sigortalarını taşır; kapı kilitleri, camlar, silecekler, lambalar ve gösterge '
+     'gibi işleri yönetir, diğer beyinlerle çok-yollu (multipleks/CAN) hatla konuşur. Sol direksiyonda sürücü tarafında, gösterge paneli altında. '
+     'Dokununca sigorta haritası açılır. Kutunun satırı (01) OPR 10311–10555 için boş: 10233\'e kadar Siemens 6580 FW, 10738–10919 arası JCAE; '
+     'yazılımı araca göre yapılandırılır (VIN ile sipariş). Katalogdaki sigorta takımı: 10 A × 3, 15 A × 6, 20 A × 1, 30 A × 4, 40 A × 1 ve yeşil şönt. ' + TES_T,
+     '', (0, -0.06, -0.06))
+part_tes('kabindemeti', 'Kabin demeti (gösterge paneli)', 'tesisat', 'D2F660T50A', ['01', '55', '57'],
+     '—', 'T',
+     'Sol direksiyon. BSI\'dan gösterge kümesine, direksiyon altı kumandalara, fren pedalındaki stop müşürüne ve vites konsoluna gider (yolcu tarafı dalları çizilmedi). '
+     'Numara donanıma göre değişir: yan/perde hava yastığı tipi, ses amfisi ve hafızalı koltuk (OPR 10283–10555 için 6513 XN, XP, XQ, XR …). ' + TES_T,
+     '', (0, 0, -0.04))
+part_tes('arkademet', 'Arka demet (taban, depo, bagaj)', 'tesisat', 'D2F660V05A', ['01'],
+     '—', 'T',
+     'BSI\'dan sol marşpiyel boyunca tabandan geçer: yakıt deposu pompası/şamandırası, bagaj sigorta kutusu ve stop lambaları. '
+     'Bu araç için 6534 PQ (OPR 10283 sonrası). ' + TES_T, '', (0, 0, 0))
+part_tes('bagajsigorta', 'Bagaj sigorta kutusu', 'tesisat', 'D2F886A80A', ['01', '20', '21'],
+     '5 sigorta (temsili kutu)', 'T',
+     'Bagajın sağ yan panelinde. Arka cam rezistansı (40 A), FAP katkı sistemi, yakıt kapağı kilidi, arka 12 V priz. Katalogda kutuyla 15 A × 3 ve 40 A × 1 sigorta geliyor. '
+     'Dokununca sigorta haritası açılır. Konum temsili.', '', (0, 0, 0))
+next(s for s in SYSTEMS if s['id'] == 'tesisat')['anlatim'] = (
+    'Elektrik tesisatı, aküden ve alternatörden gelen akımı sigortalardan geçirip beyinlere, motorlara ve lambalara dağıtır. '
+    'Akünün yanındaki sigorta kutusu (BSM) motor tarafını, sürücü tarafında gösterge paneli altındaki BSI ise kabin tarafını besler ve yönetir. '
+    'Kablolar demet hâlinde gider: motor demeti enjektörlere ve sensörlere, ön demet farlara ve fana, arka demet depoya ve stoplara uzanır. '
+    'Sigorta kutusuna dokununca sigorta haritası açılır; demet güzergâhları temsilidir.')
+# --- /elektrik tesisatı ---
+
+
 # --- klima ve kalorifer (6. dalga) ---
 KLN = 'Kondenser ve klima borularının kendi numaraları bu araç için katalogda yok; şekil çizimden, konum temsili.'
 part('kondenser', 'Klima kondenseri ve kurutucu', 'klima', 'D2F667P01A', ['07', '10'],
@@ -525,8 +600,8 @@ KAP = ('Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk
        'Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.')
 KSRC = ('Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, '
         'iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md')
-part('kaput', 'Kaput (açık)', 'kaporta', '', [], 'Menteşe ekseni cam altında, ~48° açık', 'T',
-     'Kaput önü görünümünde motoru görmek için açık çizildi. Ön kenarı üstten bakınca V biçiminde, farların üstünden geçer. '
+part('kaput', 'Kaput', 'kaporta', '', [], 'Menteşe ekseni cam altında; açılma ~48°', 'T',
+     'Motoru görmek için varsayılan açık; bilgi panelindeki düğmeyle ya da seçiliyken kaputa yeniden dokununca kapanır/açılır. Kaput çubuğu yalnız tam açıkken takılı görünür. Ön kenarı üstten bakınca V biçiminde, farların üstünden geçer. '
      'İç takviye çerçevesi, menteşeler ve sol öndeki kaput çubuğu var. ' + KAP, KSRC, (0, 0.35, 0))
 part('onpanel', 'Ön tampon ve ızgara', 'kaporta', '', [], 'Ön çıkıntı 1029 mm; hava girişi ≈ 1,0 × 0,19 m', 'T',
      'Alçak, trapez büyük hava girişi ("kedi ağzı") ve yatay krom çıtalar, farlar arasında ince üst ızgara yarığı, '
@@ -535,20 +610,20 @@ part('camurluklar', 'Çamurluklar, marşpiyeller ve davlumbazlar', 'kaporta', ''
      'Ön ve arka çamurluklar, kapı altı marşpiyeller, daire kesimli kemerler, içe kıvrık kemer dudakları ve plastik iç davlumbazlar. '
      'Sağ arka çamurlukta yakıt kapağı. ' + KAP, KSRC, (0, 0.05, 0))
 part('solkapilar', 'Sol kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)', 'T',
-     'Sürücü tarafı. Her kapı kendi menteşe ekseninde ayrı grup (ileride açılacak). Kapı camları, siyah B direği, alt koruma şeridi, '
+     'Sürücü tarafı. Her kapı kendi menteşe ekseninde ~65° açılır (seçiliyken kapıya yeniden dokun, paneldeki düğme ya da alttaki Kapılar düğmesi). Kapı camları, siyah B direği, alt koruma şeridi, '
      'gövde renkli kollar ve dikiz aynası dahil. ' + KAP, KSRC, (0.35, 0, 0), '2')
 part('sagkapilar', 'Sağ kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)', 'T',
-     'Yolcu tarafı. Her kapı kendi menteşe ekseninde ayrı grup. Kapı camları, siyah B direği, alt koruma şeridi, kollar ve dikiz aynası dahil. '
+     'Yolcu tarafı. Her kapı kendi menteşe ekseninde ~65° açılır (seçiliyken kapıya yeniden dokun, paneldeki düğme ya da alttaki Kapılar düğmesi). Kapı camları, siyah B direği, alt koruma şeridi, kollar ve dikiz aynası dahil. '
      + KAP, KSRC, (-0.35, 0, 0), '2')
 part('tavan', 'Tavan ve direkler', 'kaporta', '', [], 'Tavan yüksekliği 1447 mm (z ≈ −1,8 m)', 'T',
      'Tavan, A ve C direkleri, cam çerçeveleri, cam altı ızgarası, silecekler ve tavandaki anten. ' + KAP, KSRC, (0, 0.4, 0))
 part('camlar', 'Camlar', 'kaporta', '', [], 'Ön cam yandan ≈ 22° yatık', 'T',
      'Ön cam ve arka cam; koyu saydam, kenarlarında siyah conta. Kapı camları kapı parçalarında. ' + KAP, KSRC, (0, 0.25, 0))
 part('bagaj', 'Bagaj kapağı ve arka tampon', 'kaporta', '', [], 'Arka çıkıntı 922 mm', 'T',
-     'Kısa bagaj kapağı (arka cam altındaki menteşe ekseninde ayrı grup, ileride açılacak), arka tampon, koyu şerit, plaka yeri '
+     'Kısa bagaj kapağı (arka cam altındaki menteşe ekseninde ~70° açılır), arka tampon, koyu şerit, plaka yeri '
      've alt difüzör. ' + KAP, KSRC, (0, 0.1, -0.4))
 part('farlar', 'Farlar ve stop lambaları', 'kaporta', '', [], 'Ön far boyu ≈ 0,6 m (cam altından çamurluk üstüne)', 'T',
-     '407\'ye özgü uzun, geriye kaçan ön farlar (projektörlü, arka ucunda sinyal), sis farları, yan sinyaller, yatay stop lambaları '
+     '407\'ye özgü uzun, geriye kaçan ön farlar (koyu krom iç gövde, projektör merceği ve yansıtıcı çanağı camın arkasında, arka ucunda sinyal), sis farları, yan sinyaller, yatay stop lambaları '
      've tampon reflektörleri. ' + KAP, KSRC, (0, 0.05, 0.15))
 part('govdeiskeleti', 'Gövde iskeleti', 'kaporta', '', [], 'Torpido duvarı z ≈ −0,41 m (araç çerçevesi)', 'T',
      'Torpido duvarı, cam altı sacı, amortisör kule tablaları (ön amortisör üst noktasında), egzoz tünelli kabin tabanı, '
@@ -614,6 +689,23 @@ out = {
                  'Y': ['Yaklaşık', 'Ölçü bilinen sabitlerden türetildi'],
                  'T': ['Temsili', 'Şekil çizimden yorumlandı, ölçü yok']},
 }
+# --- çizimde çağrı numarası konumları (gece D2-A: OCR → tools/cagrilar.json → cizimler[ref].cagrilar) ---
+# tools/ocr_cagri.py çizimlerdeki rakamları tesseract ile okur; { ref: { "01": [x, y] } } (0..1, görsele göre, rakamın merkezi).
+# "_elle" tablosu (gözle kontrol) OCR'nin üstüne yazılır. Yalnız çizimin kendi satırlarında geçen kodlar alınır. Dosya yoksa ya da çizim yoksa alan eklenmez (panel halkasız gösterir).
+_cag_yol = f'{ROOT}/tools/cagrilar.json'
+if os.path.exists(_cag_yol):
+    _cag = json.load(open(_cag_yol, encoding='utf-8'))
+    _elle = _cag.get('_elle', {})                     # gözle kontrolde düzeltilen konumlar OCR'nin üstüne yazılır (null = halka yok)
+    for _ref, _d in out['cizimler'].items():
+        _kodlar = {r['code'] for r in _d['satirlar']}
+        _c = {**_cag.get(_ref, {}), **_elle.get(_ref, {})}
+        _c = {k: v for k, v in sorted(_c.items()) if k in _kodlar and v}
+        if _c:
+            _d['cagrilar'] = _c
+# --- /çağrı numaraları ---
+
+
+
 # --- çeviri ve sistem anlatımları (gece D1-B: tools/ceviri.json → satırlara name_tr; sistemler[].anlatim) ---
 # Faz 2.2: katalog adlarına Türkçe karşılık (name_tr) ve uygulama notuna Türkçe (applicable_tr).
 # Faz 2.3: her sistemin "Bu ne işe yarar?" anlatımı (anlatim) ve turdaki parça sırası (tur).
