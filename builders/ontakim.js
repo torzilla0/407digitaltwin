@@ -1,8 +1,8 @@
 // Ön takım ve fren — parça şekil üreticileri (BUILD.<id>). Ortak yardımcılar ./ortak.js'te.
 // Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
 import * as THREE from 'three';
-import { AXLE, BUILD, HUB, PI, SIDES, TAU, TYRE, V, WY, WZ, box, c_KN, c_merge, circlePts, cylX, cylY, cylZ, extY,
-  hull, latheX, latheY, mergeGeos, mesh, rbox, s_kp, s_rotKP, s_state, shapeXZ, tube, v2 } from './ortak.js';
+import { AXLE, BUILD, HUB, PI, SIDES, TAU, TYRE, V, WY, WZ, box, c_KN, c_merge, circlePts, cylX, cylY, cylZ, extX, extY, extZ,
+  hull, latheX, latheY, mergeGeos, mesh, rbox, s_kp, s_rotKP, s_state, shapeXZ, shapeZY, tube, v2 } from './ortak.js';
 
 const SUS = { top: 0.40, kx: 0.065, sx: 0.20, sz: -0.05 }; // sz: dikme aksın biraz arkasında (hava kutusuna yer)
 const SZ = AXLE.z + SUS.sz; // dikme üstü (y), porya ve dikme içe kaçıklıkları
@@ -364,5 +364,109 @@ BUILD.virajdemiri = ({ mat }) => {
       mesh(new THREE.CylinderGeometry(0.0085, 0.0085, 0.006, 6).rotateZ(PI / 2).translate(p[0] - s * 0.022, p[1], p[2]), st, g);
     }
   }
+  return g;
+};
+
+// ---- şasi eksikleri (gece D1-C, Faz 5) — yardımcı öneki o_ ----
+function o_bar(p0, p1, w, h) {                       // iki nokta arasında kutu kesitli çubuk (h yüksekliği +Y'ye yakın)
+  const a = V(...p0), b = V(...p1), d = b.clone().sub(a), L = d.length(); d.normalize();
+  const side = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), d).normalize(), up = new THREE.Vector3().crossVectors(d, side);
+  const g = new THREE.BoxGeometry(w, h, L); g.applyMatrix4(new THREE.Matrix4().makeBasis(side, up, d));
+  const m = a.add(b).multiplyScalar(0.5); g.translate(m.x, m.y, m.z); return g;
+}
+const o_hex = (r, h) => new THREE.CylinderGeometry(r, r, h, 6);
+// Üst salıncak (D2F550B03A, 07 ön aks üçgen kolu; 10 gövde braketi C + burçlar 11; 19 dış cıvata 12×1,25-195; 21 iç cıvatalar):
+// salıncak piminin (B) tepesindeki iki kulağa uzun cıvata (19) ile, iç uçları gövdeye cıvatalı C braketine burçlarla bağlanır.
+// Salıncak pimi direksiyonla dönmediği için bu kol da dönmez (sabit). Kol, amortisör kelepçesinin iç yanından ve yay tablasının
+// altından geçer; sol tarafta şanzımanın arkası, vites seçici kolu ile hava kutusunun altı arasında kalır. Konum ve şekil temsili.
+const O_UA = { out: 0.26, inn: 0.36, yo: WY + 0.284, yi: WY + 0.32, zo: 0.055, zi: 0.105 };
+BUILD.ustsalincak = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#5d636a', { roughness: 0.65, metalness: 0.5 }), r = mat('#25282c', { roughness: 0.85 }),
+    st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 });
+  const M = [], R = [], S = [];
+  for (const [xc, s] of SIDES) {
+    const O = [xc - s * O_UA.out, O_UA.yo], I = [xc - s * O_UA.inn, O_UA.yi];
+    // kol: iki bacaklı preslenmiş sac (O ekseni ile I ekseni arasındaki eğik düzlemde), hafifletme deliği
+    const u = V(I[0] - O[0], I[1] - O[1], 0), L = u.length(); u.normalize();
+    const vz = V(0, 0, 1), n = new THREE.Vector3().crossVectors(u, vz);
+    const out = hull([...circlePts(0, O_UA.zo, 0.02, 12), ...circlePts(0, -O_UA.zo, 0.02, 12), ...circlePts(L, O_UA.zi, 0.02, 12), ...circlePts(L, -O_UA.zi, 0.02, 12)]);
+    const hole = hull([...circlePts(L * 0.45, 0.04, 0.012, 8), ...circlePts(L * 0.45, -0.04, 0.012, 8), ...circlePts(L * 0.75, 0.06, 0.01, 8), ...circlePts(L * 0.75, -0.06, 0.01, 8)]);
+    const sh = new THREE.Shape(out.map(([a, b]) => v2(a, b))); sh.holes.push(new THREE.Path(hole.map(([a, b]) => v2(a, b))));
+    const pg = new THREE.ExtrudeGeometry(sh, { depth: 0.005, bevelEnabled: true, bevelThickness: 0.0015, bevelSize: 0.0015, bevelSegments: 1, curveSegments: 6 });
+    pg.translate(0, 0, -0.0025); pg.applyMatrix4(new THREE.Matrix4().makeBasis(u, vz, n)); pg.translate(O[0], O[1], SZ);
+    M.push(pg);
+    for (const sz of [1, -1]) {
+      // dış gözler (salıncak pimi kulaklarının dışında) + burç, pim kulakları
+      M.push(cylZ(0.017, SZ + sz * 0.04 - 0.015, SZ + sz * 0.04 + 0.015, 18).translate(O[0], O[1], sz * 0.015));
+      R.push(cylZ(0.011, SZ + sz * 0.055 - 0.017, SZ + sz * 0.055 + 0.017, 14).translate(O[0], O[1], 0));
+      M.push(rbox(0.035, 0.03, 0.008, 0.003, O[0] + s * 0.017, O[1] - 0.008, SZ + sz * 0.035));
+      // iç burçlar (11) + C braketi yanakları
+      M.push(cylZ(0.017, SZ + sz * O_UA.zi - 0.015, SZ + sz * O_UA.zi + 0.015, 18).translate(I[0], I[1], 0));
+      R.push(cylZ(0.011, SZ + sz * O_UA.zi - 0.017, SZ + sz * O_UA.zi + 0.017, 14).translate(I[0], I[1], 0));
+      for (const dz of [-0.0195, 0.0195]) M.push(box(0.06, 0.05, 0.004, I[0], I[1] + 0.009, SZ + sz * O_UA.zi + dz));
+      S.push(cylZ(0.006, SZ + sz * O_UA.zi - 0.026, SZ + sz * O_UA.zi + 0.026, 8).translate(I[0], I[1], 0));            // iç cıvata (21)
+      S.push(o_hex(0.009, 0.006).rotateX(PI / 2).translate(I[0], I[1], SZ + sz * (O_UA.zi + 0.029)));
+      S.push(cylY(0.006, I[1] + 0.036, I[1] + 0.046, 8).translate(I[0], 0, SZ + sz * 0.065));                          // braket → gövde cıvataları
+      S.push(o_hex(0.009, 0.006).translate(I[0], I[1] + 0.047, SZ + sz * 0.065));
+    }
+    S.push(cylZ(0.006, SZ - 0.0975, SZ + 0.0975, 8).translate(O[0], O[1], 0));                                         // dış cıvata (19)
+    S.push(o_hex(0.0095, 0.007).rotateX(PI / 2).translate(O[0], O[1], SZ + 0.1)); S.push(o_hex(0.0095, 0.007).rotateX(PI / 2).translate(O[0], O[1], SZ - 0.1));
+    M.push(rbox(0.06, 0.008, 0.25, 0.003, I[0], I[1] + 0.032, SZ));                                                    // C braketi üst sacı (10)
+  }
+  mesh(mergeGeos(M), m, g); mesh(mergeGeos(R), r, g); mesh(mergeGeos(S), st, g);
+  return g;
+};
+
+// Ön aks şasisi / beşik (bodywork "subframe", D2F335A21A, OPR 11983 öncesi): arka travers (01, OPR 10181–11346: 3502 CQ),
+// ön çerçeve (02, OPR 11318 öncesi: 3502 AG), alt bağlantı çubuğu (04), tampon takozları (05), braketler (07/08, 21/22),
+// gövde takozları (09 arka, 12 ön). Alt salıncakların ön burçları çatallara, arka burç braketleri arka köşelere; kremayer
+// iki ayağa; alt tork kolu traversin ortasındaki çatala bağlanır. Viraj demiri, egzoz iniş borusu ve yakıt boruları
+// traversin üstünden/altından geçer. Gerçek parça dökme/preslenmiş; şekil temsili, bağlantı noktaları mevcut parçalardan.
+const O_CR = { y0: -0.268, y1: -0.21, zf: -0.265, zr: -0.345, xr: -0.27, xl: 0.43, rl: 0.405, rr: -0.245 };
+// Not: intercooler basınç hortumu (BUILD.ichortum) şanzımanın altından y ≈ −0,27'de öne geçer; sol ray bu yüzden hortumun
+// üstünden (y −0,242…−0,214), ön çerçevenin sol kolu hortumun dışından (x 0,50) geçer.
+BUILD.onakssasisi = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#4a4f55', { roughness: 0.6, metalness: 0.5 }), r = mat('#25282c', { roughness: 0.85 }),
+    st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 });
+  const { y0, y1, zf, zr, xr, xl, rl, rr } = O_CR, ym = (y0 + y1) / 2, M = [], R = [], S = [];
+  // arka travers: ortada alt tork kolunun geçtiği boşluk + altından köprü + tork kolu çatalı
+  for (const [a, b] of [[xr, 0.094], [0.152, xl]]) M.push(rbox(b - a, y1 - y0, zf - zr, 0.008, (a + b) / 2, ym, (zf + zr) / 2));
+  M.push(rbox(0.075, 0.032, zf - zr, 0.006, 0.124, -0.289, (zf + zr) / 2));
+  for (const x of [0.091, 0.155]) M.push(box(0.006, 0.012, zf - zr, x, -0.268, (zf + zr) / 2));   // köprü ayakları
+  const fork = [[-0.30, -0.302], [-0.30, -0.27], [-0.335, -0.262], [-0.355, -0.208], [-0.385, -0.212], [-0.398, -0.24], [-0.385, -0.268], [-0.355, -0.288], [-0.335, -0.302]];
+  for (const x of [0.0975, 0.1385]) M.push(extX(shapeZY(fork), x, 0.004));
+  // kremayer ayakları: üst sac + ön/arka duvar (somun altta, içeride)
+  for (const x of [-0.15, 0.362]) { M.push(box(0.05, 0.003, 0.072, x, -0.1815, -0.296)); for (const dz of [-0.034, 0.034]) M.push(box(0.05, 0.03, 0.004, x, -0.195, -0.296 + dz)); }
+  // arka köşeler: alt salıncak arka burç braketinin üstündeki sac, travers ucuna dik gövde, arka gövde takozları (09) + braket (22)
+  for (const [xb, xo, s] of [[xl, 0.545, 1], [xr, -0.385, -1]]) {
+    M.push(box(Math.abs(xo - xb), 0.008, 0.195, (xb + xo) / 2, -0.189, -0.3475));
+    M.push(box(0.008, 0.087, 0.195, xb + s * 0.004, -0.2285, -0.3475));
+    const mx = xb + s * 0.09, mz = -0.415;
+    R.push(cylY(0.026, -0.185, -0.157, 20).translate(mx, 0, mz));
+    M.push(cylY(0.03, -0.157, -0.15, 20).translate(mx, 0, mz));
+    S.push(cylY(0.007, -0.20, -0.135, 8).translate(mx, 0, mz)); S.push(o_hex(0.011, 0.007).translate(mx, -0.135, mz));
+  }
+  // yan raylar (öne) + alt salıncak ön burç çatalları + ön gövde takozları (12) ve braketleri (21)
+  for (const [x, s, zfr, xm, xb, ya, yb, rf] of [[rl, 1, 0.165, rl, 0.46, -0.242, -0.214, 0.016], [rr, -1, 0.11, -0.255, -0.30, -0.27, -0.235, 0.022]]) {
+    M.push(box(0.04, yb - ya, zfr - zf, x, (ya + yb) / 2, (zfr + zf) / 2));
+    const pts = hull([[x - 0.02, ya], [x - 0.02, yb], [x + 0.02, ya], [x + 0.02, yb], ...circlePts(xb, -0.227, rf, 16)]);
+    for (const dz of [-0.039, 0.039]) M.push(extZ(pts, dz - 0.003, 0.006));
+    const mz = zfr - 0.025;
+    M.push(rbox(0.06, 0.006, 0.06, 0.003, xm, yb - 0.001, mz));
+    R.push(cylY(0.026, yb + 0.002, yb + 0.026, 20).translate(xm, 0, mz));
+    S.push(cylY(0.007, ya + 0.002, yb + 0.04, 8).translate(xm, 0, mz)); S.push(o_hex(0.011, 0.007).translate(xm, yb + 0.042, mz));
+  }
+  // alt bağlantı çubuğu (04): rayların altında, yakıt borularının altından geçen yassı çubuk
+  M.push(box(rl - rr, 0.006, 0.05, (rl + rr) / 2, -0.306, -0.12));
+  for (const [x, yt] of [[rl, -0.242], [rr, -0.27]]) M.push(box(0.03, yt + 0.309, 0.006, x, (yt - 0.309) / 2, -0.12));
+  // ön çerçeve (02): rayların altından öne uzanan iki kol ve ön boru, uç braketleri (11), tampon takozları (05)
+  const FL = [[0.50, -0.285, 0.05], [0.50, -0.285, 0.66]], FR = [[rr, -0.287, 0.05], [-0.30, -0.287, 0.66]];
+  M.push(o_bar(FL[0], FL[1], 0.04, 0.03)); M.push(o_bar(FR[0], FR[1], 0.04, 0.03));
+  M.push(rbox(0.05, 0.03, 0.035, 0.004, 0.49, -0.272, 0.058));                                                      // sol kolun çatala bağlantısı
+  M.push(cylX(0.018, -0.32, 0.52, 20).translate(0, -0.287, 0.66));
+  for (const x of [0.50, -0.30]) { M.push(rbox(0.045, 0.05, 0.045, 0.006, x, -0.272, 0.66)); S.push(cylY(0.007, -0.25, -0.232, 8).translate(x, 0, 0.66)); S.push(o_hex(0.011, 0.007).translate(x, -0.232, 0.66)); }
+  for (const [x, z] of [[0.523, 0.33], [-0.274, 0.38]]) M.push(box(0.006, 0.07, 0.05, x, -0.245, z));
+  for (const [x, z] of [[0.49, 0.058], [rr, 0.05]]) S.push(cylY(0.0065, -0.305, -0.255, 8).translate(x, 0, z));         // çerçeve cıvataları (15)
+  mesh(mergeGeos(M), m, g); mesh(mergeGeos(R), r, g); mesh(mergeGeos(S), st, g);
   return g;
 };

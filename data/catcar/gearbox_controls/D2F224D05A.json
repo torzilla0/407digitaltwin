@@ -1,0 +1,24 @@
+{
+ "info": {
+  "Code": "D2F224D05A",
+  "Name": "KICK DOWN CABLE",
+  "Date": "21.02.2012",
+  "Application": "Auto gearbox AM6"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/26/00063726.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2575 25",
+   "qty": "01",
+   "name": "AGB RECTANGULAR SEAL, 11 X 22 - 7",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox controls",
+ "title": "KICK DOWN CABLE",
+ "refdoc": "D2F224D05A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IGNvbnRyb2xzIiwiODAiOiJLSUNLIERPV04gQ0FCTEUifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE4fHxyZWZkb2NzPT1EMkYyMjREMDVBfHxyZWZkb2M9PUQyRjIyNEQwNUF8fHN1YkdycE5hbWU9PUtJQ0sgRE9XTiBDQUJMRXx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/root/wt_C/data/catcar/gearbox_controls/D2F224D05A_00063726.jpg"
+}

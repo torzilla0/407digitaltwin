@@ -76,7 +76,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Marş motoru | `mars` | elektrik | T | +0.225 / -0.016 / -0.240 | +0.418 / +0.134 / -0.140 |
 | Akü | `aku` | elektrik | Y | +0.560 / +0.153 / +0.125 | +0.769 / +0.410 / +0.435 |
 | Kızdırma bujileri (4) ve kontrol kutusu | `kizdirma` | elektrik | D | -0.330 / +0.243 / -0.117 | +0.150 / +0.409 / +0.095 |
-| Otomatik şanzıman (ZF 4HP20) | `sanziman` | aktarma | T | +0.227 / -0.222 / -0.264 | +0.600 / +0.212 / +0.203 |
+| Otomatik şanzıman (ZF 4HP20) | `sanziman` | aktarma | T | +0.227 / -0.222 / -0.264 | +0.600 / +0.210 / +0.203 |
 | Şanzıman beyni (TCU) | `sanzimanbeyni` | aktarma | T | +0.351 / +0.167 / +0.025 | +0.523 / +0.207 / +0.127 |
 | Şanzıman yağ soğutucusu | `sanzimansogutucu` | aktarma | T | +0.363 / -0.083 / +0.115 | +0.466 / +0.128 / +0.228 |
 | Aks milleri (sol, sağ) | `akslar` | aktarma | Y | -0.744 / -0.144 / -0.207 | +0.904 / -0.027 / -0.113 |
@@ -118,6 +118,20 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Arka helezon yaylar | `arkayay` | arkatakim | T | -0.397 / -0.211 / -2.957 | +0.557 / +0.062 / -2.813 |
 | Arka amortisörler | `arkaamortisor` | arkatakim | T | -0.576 / -0.219 / -3.120 | +0.736 / +0.252 / -3.031 |
 | El freni kolu ve telleri | `elfreni` | arkatakim | T | -0.606 / -0.273 / -3.022 | +0.766 / +0.092 / -1.104 |
+| Üst salıncaklar ve gövde braketleri | `ustsalincak` | ontakim | T | -0.475 / +0.167 / -0.347 | +0.635 / +0.276 / -0.073 |
+| Ön aks şasisi (beşik) ve ön çerçeve | `onakssasisi` | ontakim | T | -0.390 / -0.309 / -0.445 | +0.550 / -0.132 / +0.683 |
+| Direksiyon kolonu (üst) | `direksiyonkolonu` | kabin | T | +0.370 / +0.307 / -1.098 | +0.516 / +0.494 / -0.714 |
+| Direksiyon simidi, hava yastığı ve kolon kapakları | `direksiyonsimidi` | kabin | T | +0.248 / +0.302 / -1.197 | +0.652 / +0.676 / -0.950 |
+| Pedal braketi, fren itme çubuğu ve stop müşürü | `pedalbraketi` | kabin | T | +0.375 / +0.285 / -0.885 | +0.525 / +0.501 / -0.556 |
+| Fren pedalı | `frenpedali` | kabin | T | +0.327 / +0.040 / -0.821 | +0.466 / +0.463 / -0.642 |
+| Gaz pedalı (elektronik) | `gazpedali` | kabin | T | +0.233 / -0.161 / -0.837 | +0.303 / +0.331 / -0.571 |
+| Vites kolu konsolu (P-R-N-D / M) | `viteskonsolu` | kabin | T | +0.010 / -0.057 / -1.106 | +0.150 / +0.133 / -0.914 |
+| Vites kolu ve topuzu | `viteskolu` | kabin | T | +0.056 / -0.057 / -1.033 | +0.104 / +0.244 / -0.926 |
+| Vites kumanda kablosu ve şanzıman braketi | `viteskablosu` | kabin | T | +0.095 / -0.043 / -0.916 | +0.385 / +0.214 / -0.132 |
+| Şanzıman vites seçici kolu | `secicikol` | aktarma | T | +0.372 / +0.180 / -0.174 | +0.474 / +0.212 / -0.093 |
+| Kabin traversi (gösterge paneli kirişi) | `kabintraversi` | kabin | T | -0.635 / +0.392 / -0.965 | +0.794 / +0.585 / -0.812 |
+| Gösterge kümesi | `gostergekumesi` | kabin | T | +0.290 / +0.526 / -0.943 | +0.610 / +0.685 / -0.823 |
+| Orta konsol iskeleti | `ortakonsol` | kabin | T | -0.060 / -0.161 / -1.568 | +0.220 / +0.440 / -0.910 |
 | Klima kondenseri ve kurutucu | `kondenser` | klima | T | -0.414 / -0.236 / +0.560 | +0.345 / +0.196 / +0.641 |
 | Klima boruları ve servis ventilleri | `klimaborulari` | klima | T | -0.432 / -0.290 / -0.538 | +0.275 / +0.247 / +0.622 |
 | Genleşme valfi (ekspansiyon valfi) | `genlesmevalfi` | klima | Y | -0.135 / +0.170 / -0.614 | -0.065 / +0.270 / -0.504 |
@@ -126,16 +140,16 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Polen filtresi (aktif karbonlu) | `polenfiltresi` | klima | Y | -0.433 / +0.172 / -0.860 | -0.165 / +0.212 / -0.640 |
 | Kalorifer peteği | `kaloriferpetegi` | klima | T | -0.071 / +0.140 / -0.792 | +0.200 / +0.340 / -0.563 |
 | Kalorifer hortumları | `kaloriferhortumlari` | klima | T | +0.018 / +0.193 / -0.561 | +0.371 / +0.282 / -0.008 |
-| Kaput (açık) | `kaput` | kaporta | T | -0.775 / +0.418 / -0.625 | +0.935 / +1.382 / +0.501 |
-| Ön tampon ve ızgara | `onpanel` | kaporta | T | -0.757 / -0.225 / +0.709 | +0.917 / +0.341 / +0.904 |
-| Çamurluklar, marşpiyeller ve davlumbazlar | `camurluklar` | kaporta | T | -0.832 / -0.261 / -3.551 | +0.992 / +0.625 / +0.709 |
-| Sol kapılar (ön ve arka) | `solkapilar` | kaporta | T | +0.889 / -0.260 / -2.363 | +1.089 / +0.647 / -0.651 |
-| Sağ kapılar (ön ve arka) | `sagkapilar` | kaporta | T | -0.929 / -0.260 / -2.363 | -0.729 / +0.647 / -0.651 |
-| Tavan ve direkler | `tavan` | kaporta | T | -0.791 / +0.533 / -3.071 | +0.951 / +1.030 / -0.591 |
-| Camlar | `camlar` | kaporta | T | -0.775 / +0.571 / -3.071 | +0.935 / +0.985 / -0.651 |
-| Bagaj kapağı ve arka tampon | `bagaj` | kaporta | T | -0.813 / -0.144 / -3.842 | +0.973 / +0.643 / -3.071 |
-| Farlar ve stop lambaları | `farlar` | kaporta | T | -0.816 / +0.127 / -3.760 | +0.976 / +0.603 / +0.670 |
-| Gövde iskeleti | `govdeiskeleti` | kaporta | T | -0.700 / -0.165 / -3.710 | +0.860 / +0.554 / +0.795 |
+| Kaput (açık) | `kaput` | kaporta | T | -0.756 / +0.378 / -0.426 | +0.916 / +1.155 / +0.433 |
+| Ön tampon ve ızgara | `onpanel` | kaporta | T | -0.800 / -0.225 / +0.206 | +0.960 / +0.351 / +0.872 |
+| Çamurluklar, marşpiyeller ve davlumbazlar | `camurluklar` | kaporta | T | -0.833 / -0.265 / -3.770 | +0.993 / +0.613 / +0.339 |
+| Sol kapılar (ön ve arka) | `solkapilar` | kaporta | T | +0.738 / -0.133 / -2.689 | +1.131 / +0.984 / -0.443 |
+| Sağ kapılar (ön ve arka) | `sagkapilar` | kaporta | T | -0.971 / -0.133 / -2.689 | -0.578 / +0.984 / -0.443 |
+| Tavan ve direkler | `tavan` | kaporta | T | -0.767 / +0.486 / -3.195 | +0.927 / +1.141 / -0.377 |
+| Camlar | `camlar` | kaporta | T | -0.659 / +0.564 / -3.183 | +0.819 / +0.938 / -0.427 |
+| Bagaj kapağı ve arka tampon | `bagaj` | kaporta | T | -0.815 / -0.158 / -3.807 | +0.975 / +0.702 / -3.150 |
+| Farlar ve stop lambaları | `farlar` | kaporta | T | -0.844 / -0.039 / -3.753 | +1.004 / +0.566 / +0.821 |
+| Gövde iskeleti | `govdeiskeleti` | kaporta | T | -0.700 / -0.165 / -3.710 | +0.860 / +0.550 / +0.750 |
 | Silindir kapağı cıvataları (10) | `kafacivata` | civata | D | -0.198 / +0.192 / -0.087 | +0.198 / +0.327 / +0.087 |
 | Ana yatak cıvataları (10) | `kepcivata` | civata | D | -0.198 / -0.051 / -0.057 | +0.198 / +0.039 / +0.057 |
 | Biyel cıvataları (8) | `biyelcivata` | civata | D | -0.149 / -0.081 / -0.061 | +0.149 / +0.068 / +0.061 |

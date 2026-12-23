@@ -1,0 +1,128 @@
+{
+ "info": {
+  "Code": "D2F224D01A",
+  "Name": "KICK DOWN CABLE",
+  "Date": "21.02.2012",
+  "Application": "HP20 (AG)"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/41/00049141.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2540 39",
+   "qty": "01",
+   "name": "AGB PARKING PEG",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2580 12",
+   "qty": "01",
+   "name": "AUTOM GEAR-BOX LOCKING SECTION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2572 18",
+   "qty": "01",
+   "name": "AUTO GEAR-BOX UNLOCKING CAM",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2585 13",
+   "qty": "01",
+   "name": "SELECT SPINDLE FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2575 21",
+   "qty": "01",
+   "name": "AUT GR-BX CTRL CONN ROD WASHER, 6,05X16-2",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2581 25",
+   "qty": "01",
+   "name": "AGB SHAFT SNAP-RING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2571 13",
+   "qty": "01",
+   "name": "SELECT SPINDLE FOR AGB",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2581 22",
+   "qty": "01",
+   "name": "AGB ELASTIC PIN, 5X22,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2585 19",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX LOCK PIN, 12-92",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "2587 12",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX LOCKG PAWL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "11",
+   "pn": "2586 09",
+   "qty": "01",
+   "name": "AGB RELEASE SPRING",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "12",
+   "pn": "2585 20",
+   "qty": "01",
+   "name": "AUTOMATIC GEAR-BOX LOCK PIN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "13",
+   "pn": "2576 05",
+   "qty": "01",
+   "name": "CONNECTING ROD GUIDE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "14",
+   "pn": "2210 45",
+   "qty": "01",
+   "name": "AGB TORX SCREW, DIAM 6X100-13",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox controls",
+ "title": "KICK DOWN CABLE",
+ "refdoc": "D2F224D01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IGNvbnRyb2xzIiwiODAiOiJLSUNLIERPV04gQ0FCTEUifXx8Y29kZT09MVBEMnx8Ym9keT09QjBEQTR8fGVuZ2luZT09QjBGOVF8fGNhdF9pZD09RkNUMDAwMXx8c3ViR3JwX2lkPT1GQ1QwMDE4fHxyZWZkb2NzPT1EMkYyMjREMDFBfHxyZWZkb2M9PUQyRjIyNEQwMUF8fHN1YkdycE5hbWU9PUtJQ0sgRE9XTiBDQUJMRXx8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/root/wt_C/data/catcar/gearbox_controls/D2F224D01A_00049141.jpg"
+}

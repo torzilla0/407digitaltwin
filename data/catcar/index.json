@@ -1821,5 +1821,399 @@
    "date": "10.08.2012",
    "n": 14
   }
+ ],
+ "steering_wheel_and_steering_wheel_controls": [
+  {
+   "ref": "D2F441A01A",
+   "title": "STEERING WHEEL CAP COLUMN JACKET",
+   "app": "",
+   "date": "21.02.2012",
+   "n": 26
+  },
+  {
+   "ref": "D2F662G05A",
+   "title": "SWITCHING BLOCK REMOTE CONTROL",
+   "app": "Except BSI EVOLUTION + COM 2008",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F662G06A",
+   "title": "SWITCHING BLOCK REMOTE CONTROL",
+   "app": "",
+   "date": "07.09.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F662G01A",
+   "title": "SWITCHING BLOCK REMOTE CONTROL",
+   "app": "WITHOUT NAVIGATION SYSTEM Except BSI EVOLUTION + COM 2008",
+   "date": "23.07.2011",
+   "n": 7
+  }
+ ],
+ "pedal_bracket": [
+  {
+   "ref": "D2F445A01A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And LEFT HAND DRIVE And Until OPR 10653",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F445A01B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And LEFT HAND DRIVE And Since OPR 10654 Until OPR 10765",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F445A01C",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And LEFT HAND DRIVE And Since OPR 10766",
+   "date": "21.02.2012",
+   "n": 9
+  },
+  {
+   "ref": "D2F445A20A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And RIGHT HAND DRIVE And Until OPR 10117",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F445A20B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And RIGHT HAND DRIVE And Since OPR 10118 Until OPR 10800",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F445A20C",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And RIGHT HAND DRIVE And Since OPR 10801 Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 5
+  },
+  {
+   "ref": "D2F445A20D",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM5 And RIGHT HAND DRIVE And Since OPR 10920",
+   "date": "21.02.2012",
+   "n": 5
+  },
+  {
+   "ref": "D2F445A05A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM6 And LEFT HAND DRIVE And Until OPR 10654",
+   "date": "23.07.2011",
+   "n": 10
+  },
+  {
+   "ref": "D2F445A05B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM6 And LEFT HAND DRIVE And Since OPR 10655",
+   "date": "21.02.2012",
+   "n": 10
+  },
+  {
+   "ref": "D2F445A25A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM6 And RIGHT HAND DRIVE And Until OPR 10117",
+   "date": "23.07.2011",
+   "n": 9
+  },
+  {
+   "ref": "D2F445A25B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM6 And RIGHT HAND DRIVE And Since OPR 10118 Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 6
+  },
+  {
+   "ref": "D2F445A25C",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVM6 And RIGHT HAND DRIVE And Since OPR 10920",
+   "date": "21.02.2012",
+   "n": 6
+  },
+  {
+   "ref": "D2F445A10B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVA AM6 And LEFT HAND DRIVE And Since OPR 10578 Or Auto gearbox AL4 And LEFT HAND DRIVE And Since OPR 10578 Or BVA4 And LEFT HAND DRIVE And Since OPR 10578",
+   "date": "21.02.2012",
+   "n": 12
+  },
+  {
+   "ref": "D2F445A30C",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVA AM6 And RIGHT HAND DRIVE And Since OPR 10920 Or Auto gearbox AL4 And RIGHT HAND DRIVE And Since OPR 10920 Or BVA4 And RIGHT HAND DRIVE And Since OPR 10920",
+   "date": "21.02.2012",
+   "n": 8
+  },
+  {
+   "ref": "D2F445A30B",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVA4 And RIGHT HAND DRIVE And Since OPR 10118 Until OPR 10919 Or BVA AM6 And RIGHT HAND DRIVE And Since OPR 10118 Until OPR 10919 Or Auto gearbox AL4 And RIGHT HAND DRIVE And Since OPR 10118 Until OPR 10919",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F445A10A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "BVA4 And LEFT HAND DRIVE And Until OPR 10577 Or Auto gearbox AL4 And LEFT HAND DRIVE And Until OPR 10577 Or BVA AM6 And LEFT HAND DRIVE And Until OPR 10577",
+   "date": "23.07.2011",
+   "n": 12
+  },
+  {
+   "ref": "D2F445A30A",
+   "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+   "app": "Auto gearbox AL4 And RIGHT HAND DRIVE And Until OPR 10117 Or BVA4 And RIGHT HAND DRIVE And Until OPR 10117 Or BVA AM6 And RIGHT HAND DRIVE And Until OPR 10117",
+   "date": "23.07.2011",
+   "n": 11
+  }
+ ],
+ "gearbox_controls": [
+  {
+   "ref": "D2F224D60A",
+   "title": "AUTOMATIC GEARBOX CONTROL CABLE",
+   "app": "Auto gearbox AL4",
+   "date": "11.06.2012",
+   "n": 9
+  },
+  {
+   "ref": "D2F224D62A",
+   "title": "AUTOMATIC GEARBOX CONTROL CABLE",
+   "app": "HP AUTOMATIC GEARBOX",
+   "date": "11.06.2012",
+   "n": 6
+  },
+  {
+   "ref": "D2F224D64A",
+   "title": "AUTOMATIC GEARBOX CONTROL CABLE",
+   "app": "Auto gearbox AM6",
+   "date": "21.02.2012",
+   "n": 5
+  },
+  {
+   "ref": "D2F224D50A",
+   "title": "AUTOMATIC GEARBOX CONTROL LEVER",
+   "app": "Auto gearbox AL4",
+   "date": "21.02.2012",
+   "n": 8
+  },
+  {
+   "ref": "D2F224D55A",
+   "title": "AUTOMATIC GEARBOX CONTROL LEVER",
+   "app": "HP AUTOMATIC GEARBOX",
+   "date": "21.02.2012",
+   "n": 8
+  },
+  {
+   "ref": "D2F224D57A",
+   "title": "AUTOMATIC GEARBOX CONTROL LEVER",
+   "app": "Auto gearbox AM6",
+   "date": "21.02.2012",
+   "n": 9
+  },
+  {
+   "ref": "D2F224A01B",
+   "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+   "app": "BVM5 And Until OPR 11409",
+   "date": "23.07.2011",
+   "n": 16
+  },
+  {
+   "ref": "D2F224A01C",
+   "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+   "app": "BVM5 And Since OPR 11410",
+   "date": "21.02.2012",
+   "n": 9
+  },
+  {
+   "ref": "D2F224A10A",
+   "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+   "app": "BVM6 And Until OPR 11409",
+   "date": "23.07.2011",
+   "n": 12
+  },
+  {
+   "ref": "D2F224A10B",
+   "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+   "app": "BVM6 And Since OPR 11410",
+   "date": "21.02.2012",
+   "n": 10
+  },
+  {
+   "ref": "D2F224A01A",
+   "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+   "app": "GEARBOX BE4R And Until OPR 10485",
+   "date": "23.07.2011",
+   "n": 13
+  },
+  {
+   "ref": "D2F224D01A",
+   "title": "KICK DOWN CABLE",
+   "app": "HP20 (AG)",
+   "date": "21.02.2012",
+   "n": 14
+  },
+  {
+   "ref": "D2F224D05A",
+   "title": "KICK DOWN CABLE",
+   "app": "Auto gearbox AM6",
+   "date": "21.02.2012",
+   "n": 1
+  },
+  {
+   "ref": "D2F224D20B",
+   "title": "PARKING SELECTION CONTROL",
+   "app": "Auto gearbox AL4",
+   "date": "21.02.2012",
+   "n": 14
+  }
+ ],
+ "dashboard": [
+  {
+   "ref": "D2F665N01A",
+   "title": "FASCIA PANEL SWITCHES AND PLUGS",
+   "app": "",
+   "date": "23.07.2011",
+   "n": 9
+  }
+ ],
+ "instrument_panel": [
+  {
+   "ref": "D2F661A01A",
+   "title": "INSTRUMENT CLUSTER ASSY",
+   "app": "GRADUATION KMS/H And STD OIL LEVEL INDICATOR And Until OPR 11556",
+   "date": "23.07.2011",
+   "n": 0
+  },
+  {
+   "ref": "D2F661A04A",
+   "title": "INSTRUMENT CLUSTER ASSY",
+   "app": "GRADUATION KMS/H And TWO-FUNCTIONS INDICATOR OIL LEVEL+TEMPERATURE And Until OPR 11556",
+   "date": "23.07.2011",
+   "n": 0
+  },
+  {
+   "ref": "D2F661A02A",
+   "title": "INSTRUMENT CLUSTER ASSY",
+   "app": "GRADUATION MPH And STD OIL LEVEL INDICATOR And Until OPR 11556",
+   "date": "23.07.2011",
+   "n": 0
+  },
+  {
+   "ref": "D2F661A05A",
+   "title": "INSTRUMENT CLUSTER ASSY",
+   "app": "GRADUATION MPH And TWO-FUNCTIONS INDICATOR OIL LEVEL+TEMPERATURE And Until OPR 11556",
+   "date": "23.07.2011",
+   "n": 0
+  },
+  {
+   "ref": "D2F661A06A",
+   "title": "INSTRUMENT CLUSTER ASSY",
+   "app": "GRADUATION 260 KM/H OR 160 M/H LIGHT BACKGROUND And Since OPR 11557",
+   "date": "23.07.2011",
+   "n": 4
+  }
+ ],
+ "subframe": [
+  {
+   "ref": "D2F335A21L",
+   "title": "FRONT CRADLE",
+   "app": "STEEL SUBFRAME WITH FRAME And Since OPR 11984 Until OPR 12021",
+   "date": "23.07.2011",
+   "n": 23
+  },
+  {
+   "ref": "D2F335A21M",
+   "title": "FRONT CRADLE",
+   "app": "STEEL SUBFRAME WITH FRAME And Since OPR 12022",
+   "date": "23.07.2011",
+   "n": 23
+  },
+  {
+   "ref": "D2F335A21B",
+   "title": "FRONT CRADLE",
+   "app": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 11984 Until OPR 12021",
+   "date": "23.07.2011",
+   "n": 23
+  },
+  {
+   "ref": "D2F335A21C",
+   "title": "FRONT CRADLE",
+   "app": "ALUMINIUM SUBFRAME WITH FRAME And Since OPR 12022",
+   "date": "23.07.2011",
+   "n": 24
+  },
+  {
+   "ref": "D2F335A21A",
+   "title": "FRONT CRADLE",
+   "app": "Until OPR 11983",
+   "date": "23.07.2011",
+   "n": 27
+  }
+ ],
+ "crossmember": [
+  {
+   "ref": "D2F771E01A",
+   "title": "BULKHEAD CROSSMEMBER SOUND PROOFING",
+   "app": "LEFT HAND DRIVE",
+   "date": "23.07.2011",
+   "n": 8
+  },
+  {
+   "ref": "D2F771E05A",
+   "title": "BULKHEAD CROSSMEMBER SOUND PROOFING",
+   "app": "RIGHT HAND DRIVE",
+   "date": "23.07.2011",
+   "n": 8
+  }
+ ],
+ "front_brakes_other_variants": [
+  {
+   "ref": "D2F442A01A",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 1.8 i 16v 117 (B0F6U)",
+   "date": "07.12.2011",
+   "n": 14
+  },
+  {
+   "ref": "D2F442A04A",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 2.0 i 16v 143 (B0FAT)",
+   "date": "07.12.2011",
+   "n": 24
+  },
+  {
+   "ref": "D2F442A05A",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 2.0 i 16v 138 (B0F6V)",
+   "date": "07.12.2011",
+   "n": 18
+  },
+  {
+   "ref": "D2F442A25A",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 1.6 HDi 110 particle emission filter (DV6TED4) (B0F9W)",
+   "date": "07.12.2011",
+   "n": 24
+  },
+  {
+   "ref": "D2F442A33H",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 2.0 HDi 163 PEF (B0FBB)",
+   "date": "17.09.2013",
+   "n": 13
+  },
+  {
+   "ref": "D2F442A34H",
+   "title": "FRONT BRAKES DISC CALIPER FRICTION PAD",
+   "app": "Başka motor: 2.2 HDi particle emission filter 175 (B0FJ0)",
+   "date": "07.12.2011",
+   "n": 24
+  }
  ]
 }

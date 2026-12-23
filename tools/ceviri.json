@@ -1,0 +1,1092 @@
+{
+ "_not": "Katalog adlarının Türkçesi (Faz 2.2). make_parts.py bunu okuyup satırlara name_tr (ve applicable_tr) ekler. Sıra: tam ad → baş (ilk virgüle kadar) → kelime sözlüğü. Virgülden sonraki ekler 'ek_ifade' ve 'ek' ile çevrilir; sayılar ve kodlar aynen kalır. Parça numaraları hiç değişmez. 'EM:' ve 'M:' satırları muadil (yan sanayi / PSA dışı eşdeğer) parçalardır.",
+ "tam": {
+  "LEVER, LG 17,5X58,7": "Makaralı parmak külbütör, boy 17,5X58,7",
+  "LEVER": "Makaralı parmak külbütör",
+  "FLYWHEEL NEW, SEE A": "Tahrik plakası (volan), yeni, bkz. A",
+  "FLYWHEEL SCREW, M9X100-22": "Tahrik plakası (volan) cıvatası, M9X100-22",
+  "DAMPER": "Lastik takoz",
+  "CYLINDER-HEAD, (CYLINDER HEAD SUPPLIED WITH VALVES)": "Silindir kapağı (supaplarıyla birlikte gelir)",
+  "DRIVE BELT ALTERNATEUR, K6 - LE 1217": "Aksesuar (alternatör) kayışı, 6PK, boy 1217"
+ },
+ "bas": {
+  "12V STARTING BATTERY": "12 V marş aküsü",
+  "ADJUSTABLE COLLAR": "ayarlı kelepçe",
+  "ADJUSTMENT SHIM": "ayar pulu (şim)",
+  "AGB OIL RIGID PIPE": "otomatik şanzıman yağ borusu (sert)",
+  "AGB PLUG SEAL": "otomatik şanzıman tapa contası",
+  "AGB RING SEAL": "otomatik şanzıman O-ring contası",
+  "AGB SCREW": "otomatik şanzıman cıvatası",
+  "AGB VENT PIPE": "otomatik şanzıman havalandırma borusu",
+  "AIR ANTIRECYCLING GRILLE": "hava geri dönüş önleme ızgarası",
+  "AIR COND COMPRESSOR ST EXCH": "klima kompresörü, yenilenmiş",
+  "AIR CONDITIONER REDUCTION GEAR": "klima klape redüksiyon dişlisi",
+  "AIR DOSER": "hava kelebeği (dozaj valfi)",
+  "AIR FILTER": "hava filtresi",
+  "AIR HOSE": "hava hortumu",
+  "AIR HOSE SEAL": "hava hortumu contası",
+  "AIR INTAKE PIPE": "hava emiş borusu",
+  "AIR INTAKE REMPERATURE SENSOR": "emme havası sıcaklık sensörü",
+  "AIR REHEATING RESISTANCE": "hava ısıtma rezistansı (ek ısıtıcı)",
+  "AIR-AIR DISTRIBUTION CHAMBER": "intercooler (hava-hava soğutucu)",
+  "ALLOY WHEEL KIT": "alüminyum jant seti",
+  "ALTERNATOR BRACKET": "alternatör braketi",
+  "ALTERNATOR EXCHANGE": "alternatör, yenilenmiş",
+  "ALTERNATOR FIXING SCREW": "alternatör bağlama cıvatası",
+  "ALTERNATOR NEW": "alternatör, yeni",
+  "ALTERNATOR PROTECTOR": "alternatör koruyucusu",
+  "ALTERNATOR TENSION ROLLER": "aksesuar kayışı gergi makarası",
+  "ANTI ROLL BAR BEARING": "viraj demiri burcu",
+  "ANTI-ROLL BAR BEARING CLAMP": "viraj demiri burç kelepçesi",
+  "ANTI-ROLL BAR LINK": "viraj demiri bağlantı çubuğu (Z rot)",
+  "ANTI-TORQUE LINK": "tork kolu (motor takozu)",
+  "ANTILOCK WHEEL RADIAL TARGET": "ABS çarkı (teker hız halkası)",
+  "ARM HINGE PROTECTOR": "kol mafsalı koruyucusu",
+  "AUT GR-BX OIL-WATER DIST GASKT": "otomatik şanzıman yağ soğutucusu contası",
+  "AUTO-GEARBOX ELECTRON COMPUTER": "otomatik şanzıman beyni",
+  "AUTOM GEAR-BOX OIL-WATER DISTR": "otomatik şanzıman yağ soğutucusu (yağ-su eşanjörü)",
+  "AXLE ARM BEARING BRACKET": "salıncak burcu braketi",
+  "BALL JOINT SUSPENSION": "salıncak rotili",
+  "BARE SPARE WHEEL": "yedek jant (lastiksiz)",
+  "BASE NUT": "flanşlı somun",
+  "BATTERY CABLE SUPPORT": "akü kablosu tutucusu",
+  "BATTERY CHARGE STATUS UNIT": "akü şarj durumu ünitesi",
+  "BATTERY INFORMATION LABEL": "akü bilgi etiketi",
+  "BATTERY MTG": "akü bağlama parçası",
+  "BATTERY NEGATIVE CABLE": "akü eksi (−) kablosu",
+  "BATTERY POSITIVE CABLE": "akü artı (+) kablosu",
+  "BATTERY TRAY": "akü tablası",
+  "BEARING HALF BEARING": "yatak zarfı (yarım yatak)",
+  "BELT PROTECTOR": "triger kayışı kapağı",
+  "BLEED SCREW WITH CAP": "kapaklı hava alma vidası",
+  "BOLT H RPL": "pullu altıgen cıvata",
+  "BOLT PIN": "pim cıvata",
+  "BRACKET": "braket",
+  "BRAKE AMPLIFIER": "fren servosu",
+  "BRAKE AMPLIFIER BRACKET": "fren servosu braketi",
+  "BRAKE AMPLIFIER KIT": "fren servosu seti",
+  "BRAKE BLEEDER SCREW CAP": "fren hava alma vidası kapağı",
+  "BRAKE CALIPER CYLINDER": "fren kaliperi (silindir)",
+  "BRAKE CALIPER FIXING SCREW": "fren kaliperi bağlama cıvatası",
+  "BRAKE CALIPER YOKE": "fren kaliperi taşıyıcısı (çatal)",
+  "BRAKE CONTROL HYD BLOCK SUPPOR": "ABS hidrolik bloğu taşıyıcısı",
+  "BRAKE CONTROL HYDRAULIC BLOCK": "ABS / ESP hidrolik bloğu",
+  "BRAKE DISC PROTECTOR": "fren diski toz sacı",
+  "BRAKE FLUID RESERVOIR": "fren hidroliği deposu",
+  "BRAKE FLUID RESERVOIR CAP": "fren hidroliği deposu kapağı",
+  "BRAKE FLUID RESERVOIR FILTER": "fren hidroliği deposu süzgeci",
+  "BRAKE MASTER CYLINDER": "fren ana merkezi",
+  "BRAKE MASTER-CYLINDER SEAL": "fren ana merkezi contası",
+  "BRAKE PAD KIT REAR": "arka fren balata seti",
+  "BRAKE PEDAL PUSH-ROD PIN": "fren pedalı itme çubuğu pimi",
+  "BRAKE VACUUM HOSE": "fren vakum hortumu",
+  "BRAKE VACUUM PUMP": "fren vakum pompası",
+  "BSM VENTILATION PIPE": "sigorta kutusu (BSM) havalandırma borusu",
+  "BUFFER": "darbe takozu",
+  "BUTTON": "tıpa (düğme)",
+  "CAGED NUT": "kafesli somun",
+  "CAMSHAFT PULLEY SCREW": "eksantrik dişlisi cıvatası",
+  "CATALYST MUFFLER": "katalizör",
+  "CENTRING BUSH": "merkezleme burcu",
+  "CENTRING PIN": "merkezleme pimi",
+  "CLIP": "klips",
+  "CLIP SEAL": "klipsli conta",
+  "COLUMN FIXING SAFETY CLIP": "kolon bağlantısı emniyet klipsi",
+  "COLUMN SCREW": "saplama",
+  "COMPRESSOR CLUTH": "kompresör kavraması",
+  "COMPRESSOR PULLEY MOUNTING ASY": "kompresör kasnağı bağlantı takımı",
+  "COMPUTER COVER": "beyin kapağı",
+  "COMPUTER HOUSING": "beyin kutusu",
+  "CONNECTOR": "konnektör (soket)",
+  "CONTROL CAPSULE TURBO KIT": "turbo kumanda kapsülü seti",
+  "COOLANT MANIFOLD GASKET": "su manifoldu contası",
+  "COOLANT PUMP + TIMING KIT": "su pompası + triger seti",
+  "COPPER GASKET": "bakır conta (pul)",
+  "COUNTERSUNK HEAD CAPSCREW": "havşa başlı cıvata",
+  "CRANK DAMPER PULLEY HUB": "krank kasnağı göbeği",
+  "CRANKSHAFT BEARING SEAL": "krank keçesi",
+  "CRANKSHAFT KEY": "krank kaması",
+  "CRANKSHAFT PULLEY SCREW": "krank kasnağı cıvatası",
+  "CRANKSHAFT THRUST BEARING": "krank eksenel yatağı (aksiyel pul)",
+  "CURVED UNION": "dirsek rakor",
+  "CYLINDER BLOCK NEW+PISTONS": "silindir bloğu, yeni (pistonlarla)",
+  "CYLINDER HEAD BOLT": "silindir kapağı cıvatası",
+  "CYLINDER HOUSING PLUG SEAL": "blok tapası contası",
+  "CYLINDER-BLOCK CORE-PLUG": "blok su tapası",
+  "CYLINDER-HEAD": "silindir kapağı",
+  "CYLINDER-HEAD COVER": "üst kapak (külbütör kapağı)",
+  "CYLINDER-HEAD COVER STUD": "üst kapak saplaması",
+  "CYLINDER-HEAD GASKET": "silindir kapağı contası",
+  "CYLINDER-HEAD WATER HOSE": "silindir kapağı su hortumu",
+  "CYLINDER-HEAD WELL-PLUG": "silindir kapağı kuyu tapası",
+  "DAMPER": "lastik takoz",
+  "DEGASING BOX BRACKET WIR SHEAT": "genleşme kabı braketi kablo kılıfı",
+  "DIESEL FILTER PROTECTOR": "mazot filtresi koruyucusu",
+  "DIESEL FUEL DAMPER": "yakıt titreşim sönümleyicisi",
+  "DIFFERENTIAL PRESSURE SENSOR": "fark basınç sensörü",
+  "DISTRIB.CHAMBER SIDE AIR UNION": "emme odası tarafı hava rakoru",
+  "DISTRIBUTION MOTOR KIT": "triger seti",
+  "DRIVE BELT ALTERNATEUR": "aksesuar (alternatör) kayışı",
+  "DRIVE SHAFT BUSH": "aks mili burcu",
+  "DRIVE-SHAFT BEARING": "aks mili ara rulmanı",
+  "DRIVE-SHAFT EXCHANGE": "aks mili, yenilenmiş",
+  "DRIVE-SHAFT NEW": "aks mili, yeni",
+  "DRIVESHAFT GAITER KIT": "aks körüğü seti",
+  "DRY TYPE AIR FILTER": "kuru tip hava filtresi",
+  "DUAL FUEL LINE": "çift yakıt hattı (gidiş-dönüş)",
+  "DULLING PLATE FOR ENGINE BRACK": "motor braketi sönümleme plakası",
+  "EGR CONTROL VACUUM PIPE": "EGR kumanda vakum borusu",
+  "ELASTIC BRACKET": "elastik braket",
+  "ELASTIC COLLAR": "yaylı kelepçe",
+  "ELASTIC DOWEL": "yaylı merkezleme pimi",
+  "ELECTRIC CLIP-HOLDER": "elektrik klips tutucusu",
+  "ELECTRIC PUMP POWER STEERING": "elektrikli direksiyon pompası (GEP)",
+  "ELECTRIC RELAY": "röle",
+  "ELECTRIC WIRING HARNESS CLIP": "kablo demeti klipsi",
+  "ELECTRO VALVE": "elektrovalf",
+  "ELECTRO-VALVE BRACKET": "elektrovalf braketi",
+  "ELECTRONIC BOX BRACKET": "elektronik kutu braketi",
+  "EM: 4 PSA RR BRAKE PADS": "Muadil: arka fren balatası (4'lü)",
+  "EM: PSA DIESEL FUEL FILTER": "Muadil: mazot filtresi",
+  "EM:2 FR DAMPERS ONLY PSA": "Muadil: ön amortisör (2'li)",
+  "EM:2 RR DAMPERS ONLY PSA": "Muadil: arka amortisör (2'li)",
+  "EM:AIR FILTER ELEMENT PSA": "Muadil: hava filtresi elemanı",
+  "EM:BATTERY PSA": "Muadil: akü",
+  "EM:BRAKE CABLE PSA": "Muadil: el freni teli",
+  "EM:CATALYTIC CONVERTER PSA": "Muadil: katalizör",
+  "EM:COOLANT PUMP PSA": "Muadil: su pompası",
+  "EM:OIL FILTER PSA": "Muadil: yağ filtresi",
+  "EM:POLLEN FILTER PSA": "Muadil: polen filtresi",
+  "EM:PREHEAT PLUG PSA": "Muadil: kızdırma bujisi",
+  "EM:STAB ROD PSA": "Muadil: viraj demiri bağlantı çubuğu",
+  "EM:STEERING BALL JOINT PSA": "Muadil: rot başı",
+  "EM:SUSPENSION BALL JOINT PSA": "Muadil: salıncak rotili",
+  "EM:TIMING BELT PSA": "Muadil: triger kayışı",
+  "EM:TIMING KIT PSA": "Muadil: triger seti",
+  "EM:TIMING KIT+COOLANT PUMP": "Muadil: triger seti + su pompası",
+  "EM:WHEEL BEARING KIT PSA": "Muadil: teker rulmanı seti",
+  "ENGINE CAMSHAFT": "eksantrik mili",
+  "ENGINE CAMSHAFT GEAR": "eksantrik dişlisi",
+  "ENGINE CAMSHAFT SEAL": "eksantrik keçesi",
+  "ENGINE CONNECTING ROD BOLT": "biyel cıvatası",
+  "ENGINE COVER": "motor üst koruma kapağı",
+  "ENGINE CRANKSHAFT": "krank mili",
+  "ENGINE ELASTIC MOUNTING BRACKT": "motor takozu (elastik bağlantı)",
+  "ENGINE EXTRA WIRE-ASSEMBLY": "motor ek kablo demeti",
+  "ENGINE FLEXIBLE-BUSH": "motor takozu burcu",
+  "ENGINE GASKET KIT": "motor conta takımı",
+  "ENGINE HOISTING HOOK": "motor kaldırma kancası",
+  "ENGINE INJECTOR CLIP": "enjektör klipsi",
+  "ENGINE INJECTOR PROTECTOR": "enjektör koruyucusu",
+  "ENGINE INJECTOR SEAL": "enjektör pulu (conta)",
+  "ENGINE MOTOR-DRIVEN FAN": "elektrikli soğutma fanı",
+  "ENGINE MOUNTING BRACKET": "motor bağlantı braketi",
+  "ENGINE OIL DISCHARGE PISTON": "yağ basıncı tahliye pistonu",
+  "ENGINE OIL DRAIN PLUG": "karter boşaltma tapası",
+  "ENGINE OIL GAUGE": "yağ çubuğu",
+  "ENGINE OIL GAUGE GUIDE": "yağ çubuğu kılavuzu",
+  "ENGINE OIL PRESSURE SWITCH": "yağ basınç müşürü",
+  "ENGINE OIL PUMP": "yağ pompası",
+  "ENGINE OIL PUMP CHAIN": "yağ pompası zinciri",
+  "ENGINE OIL PUMP CONTROL PINION": "yağ pompası tahrik dişlisi",
+  "ENGINE OIL SUMP": "yağ karteri",
+  "ENGINE PINKING SENSOR": "vuruntu sensörü",
+  "ENGINE PISTON-PIN SNAP-RING": "piston pimi segmanı (emniyet halkası)",
+  "ENGINE RADIATOR EXCHANGE": "motor radyatörü, yenilenmiş",
+  "ENGINE RADIATOR NEW": "motor radyatörü, yeni",
+  "ENGINE SUSPENSION FIXING NUT": "motor takozu bağlama somunu",
+  "ENGINE SUSPENSION STRUT": "motor askı kolu",
+  "ENGINE TIMING PAD": "triger avara makarası",
+  "ENGINE TIMING PINION": "krank triger dişlisi",
+  "ENGINE VALVE STEM SEAL": "supap lastiği (sap keçesi)",
+  "ENGINE WATER DEGASSING TANK": "genleşme (su) kabı",
+  "ENGINE WATER HOUSING SEAL": "su çıkış gövdesi contası",
+  "ENGINE WATER INTAKE TANK": "su giriş gövdesi",
+  "ENGINE WATER OUTLET TANK": "su çıkış gövdesi",
+  "ENGINE WATER PIPE": "motor su borusu",
+  "ENGINE WATER THERMOSTAT GASKET": "termostat contası",
+  "ENGINE-G/BOX ASSY IMPACTOR": "motor-şanzıman darbe takozu",
+  "ES DIESEL HIGH PRESSURE PUMP": "yüksek basınç yakıt pompası, yenilenmiş",
+  "ES HDI COMPLETE INJECT HOLDER": "HDi enjektör, komple, yenilenmiş",
+  "EVAPORATOR HOUSING": "evaporatör gövdesi (klima ünitesi)",
+  "EXCHANGE AUTOMATIC GEARBOX": "otomatik şanzıman, yenilenmiş",
+  "EXHAUST BRACKET SEAL": "egzoz braketi contası",
+  "EXHAUST FLEXIBLE MOUNTING": "egzoz lastik askısı",
+  "EXHAUST GAS WATER EXCHANGER": "EGR soğutucusu (egzoz gazı-su eşanjörü)",
+  "EXHAUST INTERMEDIATE PIPE": "egzoz ara borusu",
+  "EXHAUST MANIFOLD": "egzoz manifoldu",
+  "EXHAUST MANIFOLD GASKET": "egzoz manifoldu contası",
+  "EXHAUST PIPE BRACKET": "egzoz borusu braketi",
+  "EXHAUST SYSTEM FIXING CLAMP": "egzoz bağlantı kelepçesi",
+  "EXHAUST SYSTEM HEAT SHIELD": "egzoz ısı kalkanı",
+  "EXHAUST SYSTEM PIPE SPACER": "egzoz borusu mesafe burcu",
+  "EXHAUST VALVE": "egzoz supabı",
+  "FILTER CARTRIDGE": "filtre kartuşu",
+  "FILTER CARTRIDGE BRACKET": "filtre kartuşu braketi",
+  "FIXING BOLT": "bağlama cıvatası",
+  "FIXING PLATE": "bağlama plakası",
+  "FLANGE": "flanş",
+  "FLEXIBLE PIN": "esnek pim",
+  "FLEXIBLE WASHER": "yaylı pul",
+  "FLOWMETER": "debimetre (hava kütle ölçer)",
+  "FLOWMETER SEAL": "debimetre contası",
+  "FLYWHEEL NEW": "tahrik plakası (volan), yeni",
+  "FLYWHEEL SCREW": "tahrik plakası (volan) cıvatası",
+  "FRONT ANTI-ROLL BAR": "ön viraj demiri",
+  "FRONT AXLE TRIANGLE FRONT ARM": "ön salıncak ön kolu",
+  "FRONT HUB BEARING": "ön teker rulmanı",
+  "FRONT PIVOT SUPPORT": "ön porya (teker taşıyıcı)",
+  "FRONT SUSPENSION REBOUND STOP": "ön süspansiyon darbe takozu",
+  "FRONT SUSPENSION SHOCK-ABSORB": "ön amortisör",
+  "FRONT SUSPENSION SPRING": "ön helezon yay",
+  "FRONT SWIVEL PIN": "ön salıncak pimi",
+  "FRONT TRIANGLE-ARM WISHBN BUSH": "ön salıncak burcu",
+  "FUEL COOLER": "yakıt soğutucusu",
+  "FUEL FEED PIPE": "yakıt besleme borusu",
+  "FUEL FILTER BLEED VALVE": "yakıt filtresi hava alma valfi",
+  "FUEL FILTER BRACKET": "yakıt filtresi braketi",
+  "FUEL PIPE BRACKET": "yakıt borusu braketi",
+  "FUEL PIPE GASKET": "yakıt borusu contası",
+  "FUEL RETURN PIPE": "yakıt dönüş borusu",
+  "FUEL TANK": "yakıt deposu",
+  "FUEL TANK HEAT SHIELD": "yakıt deposu ısı kalkanı",
+  "FUEL TANK RING": "yakıt deposu kilit halkası",
+  "FUEL TANK SEAL": "yakıt deposu contası",
+  "GAS RECYCLING TUBE": "EGR borusu",
+  "GAS TEMPERATURE SENSOR": "egzoz gazı sıcaklık sondası",
+  "GAUGE WITHOUT PUMP": "yakıt şamandırası (pompasız)",
+  "GEAR-BOX BREATHER COVER": "şanzıman havalandırma kapağı",
+  "GEAR-BOX HOUSING COLUMN SCREW": "şanzıman gövdesi saplaması",
+  "GEAR-BOX OIL PUMP FIXING SCREW": "şanzıman yağ pompası cıvatası",
+  "GEARBOX ELECTR HARNESS BRACKET": "şanzıman kablo demeti braketi",
+  "GLOVE-BOX LID STOP": "torpido kapağı stoperi",
+  "GLOW PLUG PRE-HEATING BOX": "kızdırma kontrol kutusu (ön ısıtma rölesi)",
+  "GUIDE PIN": "kılavuz pimi",
+  "HANDBRAKE CABLE BRACKET": "el freni teli braketi",
+  "HANDBRAKE LEVER": "el freni kolu",
+  "HEAT SHIELD": "ısı kalkanı",
+  "HEATER AIR PULLER": "kabin (kalorifer) fanı",
+  "HEATER BRACKET": "kalorifer braketi",
+  "HEATER HOUSING SEAL": "kalorifer gövdesi contası",
+  "HEATER MATRIX ASSEMBLY": "kalorifer peteği, komple",
+  "HEATER PIPE PERFORATED PLATE": "kalorifer borusu delikli plakası",
+  "HEATER WATER PIPE": "kalorifer su borusu",
+  "HEATSHIELD SECURING BLOCK": "ısı kalkanı bağlama takozu",
+  "HEX HEAD CAPSCREW": "altıgen başlı cıvata",
+  "HEX HEAD TAPPING SCREW": "altıgen başlı sac vidası",
+  "HOG RING": "kelepçe",
+  "HOLDING PIN": "tutma pimi",
+  "HOLLOW HEX HEAD PLUG": "delikli altıgen tapa",
+  "HOLLOW SCREW": "banjo (delikli) cıvata",
+  "HOSE CLIP": "hortum kelepçesi",
+  "HYDRAULIC RESERVOIR CAP": "hidrolik depo kapağı",
+  "IGNITION DETECTOR TARGET": "krank sensörü hedef çarkı",
+  "INJ PIPE ANTI-VIBRATION RING": "enjektör borusu titreşim halkası",
+  "INJECTION ELECTRONIC CALCULATO": "motor beyni (enjeksiyon beyni)",
+  "INJECTION PUMP GASKET": "enjeksiyon pompası contası",
+  "INJECTION PUMP OUTLET PIPE": "yüksek basınç borusu",
+  "INJECTOR GAS-OIL RETURN PIPE": "enjektör mazot dönüş borusu",
+  "INJECTOR HOLDER FIXING NUT": "enjektör bağlama somunu",
+  "INJECTOR HOLDER PILLAR BOLT": "enjektör bağlama saplaması",
+  "INJECTOR SUPPLY MANIF SPACER": "rail mesafe burcu",
+  "INJECTORS SUPPLY RAIL": "common rail (enjektör besleme rampası)",
+  "INLET AIR DEFLECTOR": "hava giriş yönlendiricisi",
+  "INLET MANIFOLD SEAL KIT": "emme manifoldu conta seti",
+  "INSTRUCTION LABEL": "bilgi etiketi",
+  "INTAKE AIR PRESSURE SENSOR": "emme havası basınç sensörü",
+  "INTAKE VALVE": "emme supabı",
+  "KIT TIMING TENSIONER + CHAIN": "zincir gergisi + zincir seti",
+  "LEVER": "kol",
+  "LEVER FIXING YOKE": "külbütör tutma klipsi",
+  "LIFTG JACK HOOK": "kriko kancası",
+  "LIFTING JACK FIXING STRAP": "kriko bağlama kayışı",
+  "LINK WIRE": "ara kablo",
+  "LIQUID LEVEL DETECTOR": "sıvı seviye sensörü",
+  "LOCKING CLIP": "kilit klipsi",
+  "LOCKING NUT": "kilit somunu",
+  "LOCKING PLATE": "kilit plakası",
+  "LONGITUDINAL REAR ARMS": "arka boyuna kol",
+  "M: PSA DIESEL FUEL FILTER": "Muadil: mazot filtresi",
+  "M:4 REAR BRAKE PADS PSA": "Muadil: arka fren balatası (4'lü)",
+  "M:AIR AIR EXCHANGER PSA": "Muadil: intercooler",
+  "M:AIR FILTER PSA": "Muadil: hava filtresi",
+  "M:COOLANT PUMP PSA": "Muadil: su pompası",
+  "M:PASS COMPARTMENT FILTER PSA": "Muadil: polen (kabin) filtresi",
+  "MAINTAINANCE-FREE PRO BATTERY": "bakım gerektirmeyen akü",
+  "MANIFOLD HEAT SHIELD": "manifold ısı kalkanı",
+  "METAL SEAL": "metal conta",
+  "NE DIESEL HIGH PRESSURE PUMP": "yüksek basınç yakıt pompası, yeni",
+  "NE HDI COMPLETE INJECT HOLDER": "HDi enjektör, komple, yeni",
+  "NEW AUT GEARBOX": "otomatik şanzıman, yeni",
+  "NEW COMPRESSOR": "klima kompresörü, yeni",
+  "NON-RETURN VALVE": "çek valf",
+  "NUT SOCKET": "somun burcu",
+  "NUT WITH BASE": "flanşlı somun",
+  "NUT WITH WASHER": "pullu somun",
+  "NUT+CAPTIVE WASHER": "sabit pullu somun",
+  "O-RING": "O-ring conta",
+  "OCTO SQUARE EST PARTICLE FILTE": "partikül filtresi (FAP), octo-square, yenilenmiş",
+  "OCTO SQUARE PARTICULATE FILTER": "partikül filtresi (FAP), octo-square",
+  "OIL DISCHARGE PISTON SPRING": "yağ tahliye pistonu yayı",
+  "OIL FILTER": "yağ filtresi",
+  "OIL FILTER COVER": "yağ filtresi kapağı",
+  "OIL FILTER SEAL POCKET": "yağ filtresi conta takımı",
+  "OIL GAUGE": "yağ çubuğu",
+  "OIL PIPE OBTURATION BALL": "yağ kanalı tapa bilyesi",
+  "OIL PUMP COVER": "yağ pompası kapağı",
+  "OIL RETURN HOSE": "yağ dönüş hortumu",
+  "OIL RETURN TUBE SEAL": "yağ dönüş borusu contası",
+  "OUTLET HOSE": "çıkış hortumu",
+  "PARTIC FILT HARNESS CONN SUPP": "partikül filtresi konnektör tutucusu",
+  "PARTICLE FILTER EL CTRL BOX": "partikül filtresi kontrol kutusu",
+  "PARTICLE FILTER PRESSURE PIPE": "partikül filtresi basınç borusu",
+  "PARTICLES FILTER PLUG": "partikül filtresi tapası",
+  "PASS COMPART ANTI-ALLERG FILT": "kabin anti-alerjik filtresi",
+  "PASSEN COMPART PARTICLE FILTER": "kabin (polen) filtresi",
+  "PASSENG COMPART CARBON FILTER": "kabin aktif karbonlu filtresi",
+  "PEF ADDITIVE RESERVOIR": "FAP katkı deposu",
+  "PIN": "pim",
+  "PIPE FASTENER CLIP": "boru tutma klipsi",
+  "PIPE SUPPORT": "boru tutucusu",
+  "PISTON OIL JET": "piston yağ fıskiyesi",
+  "PISTON OIL JET SCREW": "piston yağ fıskiyesi cıvatası",
+  "PLAIN WASHER": "düz pul",
+  "PLASTIC NUT": "plastik somun",
+  "PLUG": "tapa",
+  "PLUG HEATER MATRIX": "kalorifer peteği tapası",
+  "PLUG PRESENCE DETECT HARNESS": "konnektör algılama kablosu",
+  "POLLUTION CONTROL CIRCUIT SEAL": "emisyon devresi contası",
+  "POWER STEERING PIPE CLAMP": "direksiyon borusu kelepçesi",
+  "POWER STEERING PUMP BRACKET": "direksiyon pompası braketi",
+  "PRE-HEAT PLUG CONNECT LOOM": "kızdırma bujisi kablo demeti",
+  "PRECATALYSEUR PIPING": "ön katalizör (borusuyla)",
+  "PREHEATING PLUG": "kızdırma bujisi",
+  "PRESSURE NUT": "baskı somunu",
+  "PROTECTION SHEATH": "koruma kılıfı",
+  "PULLEY WASHER": "kasnak pulu",
+  "RADIATOR CAP": "radyatör (genleşme kabı) kapağı",
+  "RADIATOR DEGASSING WATER PIPE": "radyatör hava alma borusu",
+  "RADIATOR OUTLET HOSE": "radyatör çıkış hortumu",
+  "RADIATOR POWER-STEERING": "direksiyon yağı soğutucusu",
+  "RADIATOR WATER INLET HOSE": "radyatör su giriş hortumu",
+  "REAR ANTI-ROLL BAR": "arka viraj demiri",
+  "REAR CROSSMEMBER FLEXIB JOINTS": "arka travers takozları",
+  "REAR CROSSMEMBER RETAINER": "arka travers tutucusu",
+  "REAR HUB BEARING": "arka teker rulmanı (göbekli)",
+  "REAR SHOCK ABSORBER EYE": "arka amortisör gözü",
+  "REAR SILENCER": "arka susturucu",
+  "REAR SPRING UPPER CUP": "arka yay üst tablası",
+  "REAR SUSPENSION ARM": "arka süspansiyon kolu",
+  "REAR SUSPENSION CROSSMEMBER": "arka travers (aks şasisi)",
+  "REAR SUSPENSION FLEXIBLE JOINT": "arka süspansiyon burcu",
+  "REAR SUSPENSION LINK": "arka süspansiyon bağlantı kolu",
+  "REAR SUSPENSION SHOCK-ABSORBER": "arka amortisör",
+  "REAR SUSPENSION SPRING": "arka helezon yay",
+  "REAR SUSPENSION SUPPORT PIN": "arka süspansiyon taşıma pimi",
+  "REAR SUSPENSN CROSSMEMBR SCREW": "arka travers cıvatası",
+  "REAR SWIVEL PIN": "arka porya (salıncak pimi)",
+  "REAR WHEEL BEARING NUT": "arka göbek somunu",
+  "REFRIGERAT PRESS RELIEF VALVE": "genleşme valfi (soğutucu basınç düşürücü)",
+  "REPAIR KIT": "tamir takımı",
+  "RETAINING LUG": "tutma tırnağı",
+  "RETRACTOR ROLLER": "avara makarası",
+  "RIVET": "perçin",
+  "RUBBER BUFFER": "lastik takoz",
+  "RUBBER GROMMET": "lastik geçme (gromet)",
+  "RUBBER SEAL": "lastik conta",
+  "SCREW": "vida",
+  "SCREW CBLX": "vida (CBLX baş)",
+  "SCREW CBLX RDL": "pullu vida (CBLX baş)",
+  "SCREW CBX": "vida (CBX baş)",
+  "SCREW CX": "vida (CX baş)",
+  "SCREW CZX RDL": "pullu vida (CZX baş)",
+  "SCREW RLX": "vida (RLX baş)",
+  "SCREW WITH BASE": "flanşlı cıvata",
+  "SCREW WITH WASHER": "pullu cıvata",
+  "SEALED CONNECTOR": "su geçirmez konnektör",
+  "SECONDARY BRAKE CABLE": "el freni teli",
+  "SECONDARY BRAKE CABLE GUIDE": "el freni teli kılavuzu",
+  "SELF LOCKING NUT": "kendinden kilitli somun",
+  "SELF LOCKING SELF-TAP SCREWS": "kendinden kilitli diş açan vida",
+  "SENSOR": "sensör",
+  "SET 8 1/2 CONNECTG BEARING": "biyel yatak zarfı takımı (8 yarım)",
+  "SET COLUMN SCREW": "kılavuz saplama takımı",
+  "SET OF 3 PISTON RING": "segman takımı (3'lü)",
+  "SET OF 4 ASSEMBLY PISTON": "piston takımı (4'lü, komple)",
+  "SET OF 4 ENGINE CONNECTING ROD": "biyel takımı (4'lü)",
+  "SHAFT SCREW": "omuzlu cıvata",
+  "SHEAT RETAINER": "kılıf tutucusu",
+  "SHEATH": "kılıf",
+  "SHOCK-ABSORBER BRACKET": "amortisör braketi",
+  "SHOCK-ABSORBER FIXING SCREW": "amortisör bağlama cıvatası",
+  "SHOCK-ABSORBER ROD PROTECTOR": "amortisör mili körüğü",
+  "SINGLE DAMPING PULLEY": "titreşim sönümleyici kasnak",
+  "SLEEVE": "manşon (burç)",
+  "SOCKET CHEESEHEAD SCREW": "silindirik başlı allen cıvata",
+  "SOCKET TOOL": "merkezleme burcu",
+  "SPACER": "mesafe burcu",
+  "SPEED SENSOR": "hız sensörü",
+  "SPINDLE": "mil (pim)",
+  "STARTER-MOTOR EXCHANGE": "marş motoru, yenilenmiş",
+  "STARTER-MOTOR NEW": "marş motoru, yeni",
+  "STEEL WHEEL": "çelik jant",
+  "STEERING COLUMN": "direksiyon kolonu",
+  "STEERING COLUMN GASKET": "direksiyon kolonu geçiş contası",
+  "STEERING GAITER KIT": "direksiyon körüğü seti",
+  "STEERING GEAR ASSY": "direksiyon kutusu, komple",
+  "STEERING GEAR NUT": "direksiyon kutusu somunu",
+  "STEERING HIGH PRESSURE PIPE": "direksiyon yüksek basınç borusu",
+  "STEERING LOW PRESSURE PIPE": "direksiyon alçak basınç borusu",
+  "STEERING RACK PISTON": "kremayer pistonu",
+  "STEERING ROD": "iç rot",
+  "STEERING ROD BALLJOINT KIT": "rot başı seti",
+  "STEERING UNIVERSAL JOINT SCREW": "direksiyon kardanı cıvatası",
+  "STEERING VALVE KIT": "direksiyon valf seti",
+  "STOP PLATE": "dayama plakası",
+  "STOP-RING": "segman (emniyet halkası)",
+  "STRAINER FILTER": "süzgeç",
+  "STRAP": "bağlama kelepçesi (kablo bağı)",
+  "STUD": "saplama",
+  "SUMMER TYRE GOODYEAR+PIRELLI": "yaz lastiği (Goodyear / Pirelli)",
+  "SUMMER TYRE MICHELIN": "yaz lastiği (Michelin)",
+  "SUMMER TYRE PIRELLI": "yaz lastiği (Pirelli)",
+  "SUPPORT": "taşıyıcı",
+  "SUPPORT CLIP": "tutma klipsi",
+  "SUPPORT LUG": "taşıma kulağı",
+  "SUSPENSION CROSSMEMBER PLUG": "travers tapası",
+  "SWITCH": "müşür (anahtar)",
+  "SWIVEL BALL PIVOT PROTECTOR": "rotil toz körüğü",
+  "SWIVEL CLIP": "döner klips",
+  "TANK PROTECTOR SHIELD": "depo koruma sacı",
+  "TAPER HEADED HEX SCREW": "konik başlı altıgen cıvata",
+  "TEMPERATURE SENSOR": "sıcaklık sensörü",
+  "THREADED CAP": "dişli tapa",
+  "THREADED FLANGE BOLT": "dişli flanş cıvatası",
+  "TIMING BELT": "triger kayışı",
+  "TIMING CHAIN": "eksantrik zinciri",
+  "TIMING TENSION ROLLER": "triger gergi makarası",
+  "TIMING TENSIONER": "zincir gergisi",
+  "TRAILING ARM": "üst salıncak (çeki kolu)",
+  "TUBE COLLAR": "boru kelepçesi",
+  "TURBO CHARGER EXCHANGE": "turbo, yenilenmiş",
+  "TURBO CHARGER NEW": "turbo, yeni",
+  "TURBO LUBRICATION PIPE": "turbo yağ besleme borusu",
+  "TURBO OIL RETURN PIPE": "turbo yağ dönüş borusu",
+  "TURBO SIDE AIR UNION": "turbo tarafı hava rakoru",
+  "TURBO SUPPORT STUD": "turbo bağlama saplaması",
+  "UNION SCREW": "banjo (rakor) cıvatası",
+  "VACUUM PUMP GASKET ASSY": "vakum pompası contası, komple",
+  "VACUUM PUMP VALVE": "vakum pompası çek valfi",
+  "VACUUM RESERVE": "vakum deposu",
+  "VALVE CLEARANCE TAKEUP BALLJNT": "hidrolik boşluk ayarlayıcı (itici)",
+  "VALVE EGR": "EGR valfi",
+  "VALVE GRINDING GASKET KIT": "silindir kapağı conta takımı",
+  "VALVE HALF-CONE": "supap tırnağı (yarım kama)",
+  "VALVE SPRING": "supap yayı",
+  "VALVE SPRING RETAINER": "supap yay tablası",
+  "WATER EVACUATION PIPE": "su tahliye borusu",
+  "WATER HOSE": "su hortumu",
+  "WATER PUMP": "su pompası",
+  "WATER PUMP GASKET": "su pompası contası",
+  "WATER PUMP PIPE CLAMP": "su pompası borusu kelepçesi",
+  "WATER SENSOR IN GASOIL FILTER": "mazot filtresi su sensörü",
+  "WATER TEMP SENSOR RETAINING CL": "su sıcaklık sensörü tutma klipsi",
+  "WATER TEMPERATURE SENSOR": "su sıcaklık sensörü",
+  "WEAR COMPENSATION NOTCH": "aşınma telafi çentiği",
+  "WHEEL ANTI-THEFT REMOV KEY": "bijon kilidi anahtarı",
+  "WHEEL HUB": "teker göbeği",
+  "WHEEL HUB FIXING NUT": "göbek somunu",
+  "WHEEL HUB PLUG": "göbek kapağı",
+  "WHEEL MOUNTING SCREW": "bijon cıvatası",
+  "WHEEL NUT CAP": "bijon kapağı",
+  "WHEEL VALVE ASSEMBLY": "sibop (lastik supabı)",
+  "WHEEL VALVE PLUG": "sibop kapağı",
+  "WIRING HARNESS CLIP": "kablo demeti klipsi",
+  "WIRING HARNESS FIXING CLAMP": "kablo demeti kelepçesi",
+  "WIRING SHEATH": "kablo kılıfı",
+  "WISHBONE FRONT": "ön salıncak",
+  "WORMDRIVE CLAMP": "sonsuz vidalı kelepçe",
+  "ACCELERATOR PEDAL": "gaz pedalı",
+  "ACCELERATOR PEDAL BUFFER": "gaz pedalı tamponu",
+  "ANTI-CLOSENESS BAR": "ayırma çubuğu",
+  "BLANKING CAP": "kör tapa",
+  "BRAKE PEDAL SECURING CLIP": "fren pedalı emniyet klipsi",
+  "COLUMN COWLING IMPACT ABSORBER": "kolon kaplaması darbe emici",
+  "CONTROL CABLE": "kumanda teli",
+  "EM:GEARBOX CONTROL CABLE PSA": "Muadil: şanzıman kumanda teli PSA",
+  "FR SUBFRAME FRAME": "ön aks şasisi çerçevesi",
+  "FRONT CRADLE REAR CROSSMEMBER": "ön aks şasisi arka traversi",
+  "FRONT SUBFRAME BUFFER STOP": "ön aks şasisi tampon takozu",
+  "GEAR KNOB": "vites topuzu",
+  "GEAR SELECTION GRILLE": "vites seçim yuvası kapağı",
+  "GEARSHIFT CONTROL BOOT PLATE": "vites körüğü plakası",
+  "GEARSHIFT CONTROL LEVER": "vites kumanda kolu",
+  "GEARSHIFT SELECTOR CNTRL LEVER": "vites seçici kumanda kolu",
+  "PEDAL SPINDLE": "pedal mili",
+  "PLUG TOWBALL": "küresel tapa",
+  "STEERING COLUMN HALF-JACKET": "direksiyon kolonu yarım kaplaması",
+  "STEERING COLUMN SHROUD": "direksiyon kolonu kaplaması",
+  "STRAP STOP SWITCH KIT": "stop müşürü seti",
+  "TOE BOARD ASSY": "ayak tablası",
+  "WEATHERSTRIP": "conta fitili",
+  "YOKE": "çatal"
+ },
+ "kelime": {
+  "_not": "Yedek sözlük: başı 'bas' içinde olmayan yeni satırlar kelime kelime çevrilir. Liste: [yalın, tamlama eki almış]; tek metin: sıfat / değişmez.",
+  "ABS": "ABS",
+  "ADDITIVE": [
+   "katkı",
+   "katkısı"
+  ],
+  "AIR": [
+   "hava",
+   "havası"
+  ],
+  "ALTERNATOR": [
+   "alternatör",
+   "alternatörü"
+  ],
+  "AMPLIFIER": [
+   "servo",
+   "servosu"
+  ],
+  "ARM": [
+   "kol",
+   "kolu"
+  ],
+  "ASSEMBLY": "komple",
+  "AUTOMATIC": "otomatik",
+  "AXLE": [
+   "aks",
+   "aksı"
+  ],
+  "BALL": [
+   "bilye",
+   "bilyesi"
+  ],
+  "BAR": [
+   "çubuk",
+   "çubuğu"
+  ],
+  "BATTERY": [
+   "akü",
+   "aküsü"
+  ],
+  "BEARING": [
+   "yatak",
+   "yatağı"
+  ],
+  "BELT": [
+   "kayış",
+   "kayışı"
+  ],
+  "BLOCK": [
+   "blok",
+   "bloğu"
+  ],
+  "BOLT": [
+   "cıvata",
+   "cıvatası"
+  ],
+  "BOX": [
+   "kutu",
+   "kutusu"
+  ],
+  "BRACKET": [
+   "braket",
+   "braketi"
+  ],
+  "BRAKE": [
+   "fren",
+   "freni"
+  ],
+  "BUSH": [
+   "burç",
+   "burcu"
+  ],
+  "CABLE": [
+   "kablo",
+   "kablosu"
+  ],
+  "CALIPER": [
+   "kaliper",
+   "kaliperi"
+  ],
+  "CAMSHAFT": [
+   "eksantrik",
+   "eksantriği"
+  ],
+  "CAP": [
+   "kapak",
+   "kapağı"
+  ],
+  "CHAIN": [
+   "zincir",
+   "zinciri"
+  ],
+  "CLAMP": [
+   "kelepçe",
+   "kelepçesi"
+  ],
+  "CLIP": [
+   "klips",
+   "klipsi"
+  ],
+  "COLUMN": [
+   "kolon",
+   "kolonu"
+  ],
+  "COMPRESSOR": [
+   "kompresör",
+   "kompresörü"
+  ],
+  "CONNECTOR": [
+   "konnektör",
+   "konnektörü"
+  ],
+  "COOLANT": [
+   "soğutma suyu",
+   "soğutma suyu"
+  ],
+  "COOLER": [
+   "soğutucu",
+   "soğutucusu"
+  ],
+  "COVER": [
+   "kapak",
+   "kapağı"
+  ],
+  "CRANKSHAFT": [
+   "krank",
+   "krankı"
+  ],
+  "CYLINDER": [
+   "silindir",
+   "silindiri"
+  ],
+  "DIESEL": "dizel",
+  "DISC": [
+   "disk",
+   "diski"
+  ],
+  "ELASTIC": "elastik",
+  "ELECTRIC": "elektrikli",
+  "ELECTRONIC": "elektronik",
+  "ENGINE": [
+   "motor",
+   "motoru"
+  ],
+  "EXHAUST": [
+   "egzoz",
+   "egzozu"
+  ],
+  "FAN": [
+   "fan",
+   "fanı"
+  ],
+  "FILTER": [
+   "filtre",
+   "filtresi"
+  ],
+  "FIXING": [
+   "bağlama",
+   "bağlaması"
+  ],
+  "FLEXIBLE": "esnek",
+  "FLUID": [
+   "sıvı",
+   "sıvısı"
+  ],
+  "FRONT": "ön",
+  "FUEL": [
+   "yakıt",
+   "yakıtı"
+  ],
+  "GASKET": [
+   "conta",
+   "contası"
+  ],
+  "GEAR": [
+   "dişli",
+   "dişlisi"
+  ],
+  "GEARBOX": [
+   "şanzıman",
+   "şanzımanı"
+  ],
+  "GUIDE": [
+   "kılavuz",
+   "kılavuzu"
+  ],
+  "HARNESS": [
+   "kablo demeti",
+   "kablo demeti"
+  ],
+  "HEAD": [
+   "kafa",
+   "kafası"
+  ],
+  "HEAT": [
+   "ısı",
+   "ısısı"
+  ],
+  "HEATER": [
+   "kalorifer",
+   "kaloriferi"
+  ],
+  "HIGH": "yüksek",
+  "HOSE": [
+   "hortum",
+   "hortumu"
+  ],
+  "HOUSING": [
+   "gövde",
+   "gövdesi"
+  ],
+  "HUB": [
+   "göbek",
+   "göbeği"
+  ],
+  "HYDRAULIC": "hidrolik",
+  "INJECTOR": [
+   "enjektör",
+   "enjektörü"
+  ],
+  "INLET": [
+   "giriş",
+   "girişi"
+  ],
+  "INTAKE": [
+   "emme",
+   "emmesi"
+  ],
+  "KIT": [
+   "set",
+   "seti"
+  ],
+  "LEFT": "sol",
+  "LEVER": [
+   "kol",
+   "kolu"
+  ],
+  "LINK": [
+   "bağlantı",
+   "bağlantısı"
+  ],
+  "LOW": "alçak",
+  "MANIFOLD": [
+   "manifold",
+   "manifoldu"
+  ],
+  "MOUNTING": [
+   "bağlantı",
+   "bağlantısı"
+  ],
+  "NEW": "yeni",
+  "NUT": [
+   "somun",
+   "somunu"
+  ],
+  "OIL": [
+   "yağ",
+   "yağı"
+  ],
+  "OUTLET": [
+   "çıkış",
+   "çıkışı"
+  ],
+  "PAD": [
+   "balata",
+   "balatası"
+  ],
+  "PEDAL": [
+   "pedal",
+   "pedalı"
+  ],
+  "PIN": [
+   "pim",
+   "pimi"
+  ],
+  "PIPE": [
+   "boru",
+   "borusu"
+  ],
+  "PISTON": [
+   "piston",
+   "pistonu"
+  ],
+  "PLATE": [
+   "plaka",
+   "plakası"
+  ],
+  "PLUG": [
+   "tapa",
+   "tapası"
+  ],
+  "PRESSURE": [
+   "basınç",
+   "basıncı"
+  ],
+  "PROTECTOR": [
+   "koruyucu",
+   "koruyucusu"
+  ],
+  "PULLEY": [
+   "kasnak",
+   "kasnağı"
+  ],
+  "PUMP": [
+   "pompa",
+   "pompası"
+  ],
+  "RADIATOR": [
+   "radyatör",
+   "radyatörü"
+  ],
+  "REAR": "arka",
+  "RELAY": [
+   "röle",
+   "rölesi"
+  ],
+  "RESERVOIR": [
+   "depo",
+   "deposu"
+  ],
+  "RETURN": [
+   "dönüş",
+   "dönüşü"
+  ],
+  "RIGHT": "sağ",
+  "RING": [
+   "halka",
+   "halkası"
+  ],
+  "ROD": [
+   "çubuk",
+   "çubuğu"
+  ],
+  "ROLLER": [
+   "makara",
+   "makarası"
+  ],
+  "RUBBER": "lastik",
+  "SCREW": [
+   "cıvata",
+   "cıvatası"
+  ],
+  "SEAL": [
+   "conta",
+   "contası"
+  ],
+  "SENSOR": [
+   "sensör",
+   "sensörü"
+  ],
+  "SHIELD": [
+   "kalkan",
+   "kalkanı"
+  ],
+  "SHOCK-ABSORBER": [
+   "amortisör",
+   "amortisörü"
+  ],
+  "SPRING": [
+   "yay",
+   "yayı"
+  ],
+  "STEERING": [
+   "direksiyon",
+   "direksiyonu"
+  ],
+  "STUD": [
+   "saplama",
+   "saplaması"
+  ],
+  "SUPPORT": [
+   "taşıyıcı",
+   "taşıyıcısı"
+  ],
+  "SUSPENSION": [
+   "süspansiyon",
+   "süspansiyonu"
+  ],
+  "SWITCH": [
+   "müşür",
+   "müşürü"
+  ],
+  "TANK": [
+   "depo",
+   "deposu"
+  ],
+  "TEMPERATURE": [
+   "sıcaklık",
+   "sıcaklığı"
+  ],
+  "THERMOSTAT": [
+   "termostat",
+   "termostatı"
+  ],
+  "TIMING": [
+   "triger",
+   "trigeri"
+  ],
+  "TUBE": [
+   "boru",
+   "borusu"
+  ],
+  "TURBO": [
+   "turbo",
+   "turbosu"
+  ],
+  "TYRE": [
+   "lastik",
+   "lastiği"
+  ],
+  "UNION": [
+   "rakor",
+   "rakoru"
+  ],
+  "VACUUM": [
+   "vakum",
+   "vakumu"
+  ],
+  "VALVE": [
+   "valf",
+   "valfi"
+  ],
+  "WASHER": [
+   "pul",
+   "pulu"
+  ],
+  "WATER": [
+   "su",
+   "suyu"
+  ],
+  "WHEEL": [
+   "teker",
+   "tekeri"
+  ],
+  "WIRING": [
+   "kablo",
+   "kablosu"
+  ]
+ },
+ "ek_ifade": {
+  "WITHOUT ASBESTOS": "asbestsiz",
+  "SEE A": "bkz. A",
+  "SMOOTH -FM-": "düz",
+  "GROOVE -FM-": "kanallı",
+  "FR BATTERY VERSION": "ön akü sürümü",
+  "RR BATTERY VERSION": "arka akü sürümü",
+  "HEATER SUPPLY": "ek ısıtıcı beslemesi",
+  "PEF SUPPLY": "FAP katkı beslemesi",
+  "( BLOCK SIDE )": "(blok tarafı)",
+  "( TUBE SIDE )": "(boru tarafı)",
+  "SUPPORT / TIE-DOWN PLATE FIXING": "taşıyıcı / bağlama plakası bağlantısı",
+  "CONTACTOR HARNESS ATTACHMENT / ON AUTOMATIC GEARBOX HOUSING": "kontaktör demeti bağlantısı / otomatik şanzıman gövdesinde",
+  "MULTIFUNCTION SWITCH / SUPPORT CONNECTOR FIXING": "çok işlevli anahtar / konnektör tutucu bağlantısı",
+  "MOUNTING BRACKET HARNESS GEARBOX": "şanzıman demeti braketi bağlantısı",
+  "FINAL DRIVE SIDE GAITER IDENTIFICATION": "şanzıman tarafı körük, kimlik",
+  "WHEEL SIDE GAITER IDENTIFICATION": "teker tarafı körük, kimlik",
+  "ID MARK": "işaret",
+  "MARK": "işaret",
+  "INTM SUP": "ara üst",
+  "INF DIAM": "alt Ø",
+  "DIAM INT": "iç Ø",
+  "H EMB": "flanşlı altıgen baş",
+  "HR EMB": "flanşlı altıgen baş",
+  "CUT": "kesim",
+  "SUP LG": "üst, boy",
+  "FOR BATTERY CABLE": "akü kablosu için,",
+  "NERO MISTRAL": "siyah (Nero Mistral)",
+  "DARK SILVER GREY": "koyu gümüş gri",
+  "BLACK CORNELIE": "siyah (Cornelie)",
+  "ENS": "takım",
+  "HAUT 0,8": "yükseklik 0,8",
+  "SEE IF D6AW4MQ0": "bkz. D6AW4MQ0"
+ },
+ "ek": {
+  "LEFT": "sol",
+  "RIGHT": "sağ",
+  "INF": "alt",
+  "SUP": "üst",
+  "AV": "ön",
+  "AR": "arka",
+  "FR": "ön",
+  "RR": "arka",
+  "ASS": "komple",
+  "ENS": "komple",
+  "ASY": "komple",
+  "ASSY": "komple",
+  "DIAM": "Ø",
+  "DIA": "Ø",
+  "LONG": "boy",
+  "LG": "boy",
+  "LE": "boy",
+  "EP": "kalınlık",
+  "LARG": "genişlik",
+  "HT": "yükseklik",
+  "HAUT": "yükseklik",
+  "H": "yükseklik",
+  "CL": "sınıf",
+  "CLASSE": "sınıf",
+  "CLASS": "sınıf",
+  "AMP": "A",
+  "BAR": "bar",
+  "BARS": "bar",
+  "OHMS": "ohm",
+  "DTS": "diş",
+  "DT": "diş",
+  "DENTS": "diş",
+  "MM": "mm",
+  "BLUE": "mavi",
+  "BLACK": "siyah",
+  "GREEN": "yeşil",
+  "RED": "kırmızı",
+  "YELLOW": "sarı",
+  "GREY": "gri",
+  "WHITE": "beyaz",
+  "AND": "ve",
+  "TO": "–",
+  "A": "–",
+  "CN": "standart",
+  "CU": "bakır",
+  "INT": "iç",
+  "T": "T",
+  "PSA": "PSA",
+  "TR": "tip",
+  "EST": "yenilenmiş",
+  "EXT": "dış",
+  "PREMIUM": "premium"
+ },
+ "uygulama": {
+  "DUSTY ATMOSPHERE": "tozlu ortam",
+  "NORMAL ATMOSPHERE": "normal ortam",
+  "HP AUTOMATIC GEARBOX": "HP otomatik şanzıman",
+  "CONFIGURED PART": "yapılandırılmış parça",
+  "PART TO BE CONFIGURED": "yapılandırılacak parça",
+  "VEHICLE IDENT NO (VIN) TO BE SPECIFIED ON ORDER": "siparişte şase no (VIN) belirtilmeli",
+  "STEEL SUBFRAME WITH FRAME": "çelik aks şasisi (çerçeveli)",
+  "ALUMINIUM SUBFRAME WITH FRAME": "alüminyum aks şasisi (çerçeveli)",
+  "ASSISTED ELECTROHYDRAULIC STEERING": "elektro-hidrolik direksiyon",
+  "ASSISTED MANUAL STEERING": "hidrolik direksiyon",
+  "WITHOUT COMPACT DISC": "CD çalarsız",
+  "FIXED ROOF": "sabit tavan",
+  "VARIABLE SUSPENSION": "değişken süspansiyon",
+  "WITHOUT TYRE DEFLATION INDICATOR": "lastik basınç uyarısız",
+  "ALLOY WHEEL + STANDARD TYRE": "alüminyum jant + standart lastik",
+  "STEEL WHEEL + STANDARD TYRE": "çelik jant + standart lastik",
+  "WITHOUT ADDITIONNAL HEATING": "ek ısıtıcısız",
+  "AUTOMATIC ADDITIONAL HEATING": "otomatik ek ısıtıcılı",
+  "AUTOMATIC AIR CONDITIONNED MONO-ZONE": "otomatik klima, tek bölge",
+  "AUTOMATIC AIR CONDITIONNED BI-ZONE": "otomatik klima, çift bölge",
+  "LEFT HAND DRIVE": "sol direksiyon",
+  "RIGHT HAND DRIVE": "sağ direksiyon",
+  "W/O HEADLAMP WIPER": "far silecesiz",
+  "HEADLAMP WASHWIPE": "far yıkamalı",
+  "SUNROOF SEQUENTIAL ASSISTED CONTROL + ANTI PINCH": "elektrikli sunroof (sıkışma korumalı)",
+  "Except WITHOUT ADDITIONNAL HEATING": "ek ısıtıcılı",
+  "-": "–",
+  "(RC)": "(RC)"
+ }
+}

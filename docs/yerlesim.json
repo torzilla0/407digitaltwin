@@ -1163,7 +1163,7 @@
   ],
   "max": [
    0.6,
-   0.212,
+   0.21,
    0.203
   ]
  },
@@ -1824,6 +1824,230 @@
   ]
  },
  {
+  "id": "ustsalincak",
+  "ad": "Üst salıncaklar ve gövde braketleri",
+  "sistem": "ontakim",
+  "guven": "T",
+  "min": [
+   -0.475,
+   0.167,
+   -0.347
+  ],
+  "max": [
+   0.635,
+   0.276,
+   -0.073
+  ]
+ },
+ {
+  "id": "onakssasisi",
+  "ad": "Ön aks şasisi (beşik) ve ön çerçeve",
+  "sistem": "ontakim",
+  "guven": "T",
+  "min": [
+   -0.39,
+   -0.309,
+   -0.445
+  ],
+  "max": [
+   0.55,
+   -0.132,
+   0.683
+  ]
+ },
+ {
+  "id": "direksiyonkolonu",
+  "ad": "Direksiyon kolonu (üst)",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.37,
+   0.307,
+   -1.098
+  ],
+  "max": [
+   0.516,
+   0.494,
+   -0.714
+  ]
+ },
+ {
+  "id": "direksiyonsimidi",
+  "ad": "Direksiyon simidi, hava yastığı ve kolon kapakları",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.248,
+   0.302,
+   -1.197
+  ],
+  "max": [
+   0.652,
+   0.676,
+   -0.95
+  ]
+ },
+ {
+  "id": "pedalbraketi",
+  "ad": "Pedal braketi, fren itme çubuğu ve stop müşürü",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.375,
+   0.285,
+   -0.885
+  ],
+  "max": [
+   0.525,
+   0.501,
+   -0.556
+  ]
+ },
+ {
+  "id": "frenpedali",
+  "ad": "Fren pedalı",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.327,
+   0.04,
+   -0.821
+  ],
+  "max": [
+   0.466,
+   0.463,
+   -0.642
+  ]
+ },
+ {
+  "id": "gazpedali",
+  "ad": "Gaz pedalı (elektronik)",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.233,
+   -0.161,
+   -0.837
+  ],
+  "max": [
+   0.303,
+   0.331,
+   -0.571
+  ]
+ },
+ {
+  "id": "viteskonsolu",
+  "ad": "Vites kolu konsolu (P-R-N-D / M)",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.01,
+   -0.057,
+   -1.106
+  ],
+  "max": [
+   0.15,
+   0.133,
+   -0.914
+  ]
+ },
+ {
+  "id": "viteskolu",
+  "ad": "Vites kolu ve topuzu",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.056,
+   -0.057,
+   -1.033
+  ],
+  "max": [
+   0.104,
+   0.244,
+   -0.926
+  ]
+ },
+ {
+  "id": "viteskablosu",
+  "ad": "Vites kumanda kablosu ve şanzıman braketi",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.095,
+   -0.043,
+   -0.916
+  ],
+  "max": [
+   0.385,
+   0.214,
+   -0.132
+  ]
+ },
+ {
+  "id": "secicikol",
+  "ad": "Şanzıman vites seçici kolu",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.372,
+   0.18,
+   -0.174
+  ],
+  "max": [
+   0.474,
+   0.212,
+   -0.093
+  ]
+ },
+ {
+  "id": "kabintraversi",
+  "ad": "Kabin traversi (gösterge paneli kirişi)",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   -0.635,
+   0.392,
+   -0.965
+  ],
+  "max": [
+   0.794,
+   0.585,
+   -0.812
+  ]
+ },
+ {
+  "id": "gostergekumesi",
+  "ad": "Gösterge kümesi",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   0.29,
+   0.526,
+   -0.943
+  ],
+  "max": [
+   0.61,
+   0.685,
+   -0.823
+  ]
+ },
+ {
+  "id": "ortakonsol",
+  "ad": "Orta konsol iskeleti",
+  "sistem": "kabin",
+  "guven": "T",
+  "min": [
+   -0.06,
+   -0.161,
+   -1.568
+  ],
+  "max": [
+   0.22,
+   0.44,
+   -0.91
+  ]
+ },
+ {
   "id": "kondenser",
   "ad": "Klima kondenseri ve kurutucu",
   "sistem": "klima",
@@ -1957,14 +2181,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.775,
-   0.418,
-   -0.625
+   -0.756,
+   0.378,
+   -0.426
   ],
   "max": [
-   0.935,
-   1.382,
-   0.501
+   0.916,
+   1.155,
+   0.433
   ]
  },
  {
@@ -1973,14 +2197,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.757,
+   -0.8,
    -0.225,
-   0.709
+   0.206
   ],
   "max": [
-   0.917,
-   0.341,
-   0.904
+   0.96,
+   0.351,
+   0.872
   ]
  },
  {
@@ -1989,14 +2213,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.832,
-   -0.261,
-   -3.551
+   -0.833,
+   -0.265,
+   -3.77
   ],
   "max": [
-   0.992,
-   0.625,
-   0.709
+   0.993,
+   0.613,
+   0.339
   ]
  },
  {
@@ -2005,14 +2229,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   0.889,
-   -0.26,
-   -2.363
+   0.738,
+   -0.133,
+   -2.689
   ],
   "max": [
-   1.089,
-   0.647,
-   -0.651
+   1.131,
+   0.984,
+   -0.443
   ]
  },
  {
@@ -2021,14 +2245,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.929,
-   -0.26,
-   -2.363
+   -0.971,
+   -0.133,
+   -2.689
   ],
   "max": [
-   -0.729,
-   0.647,
-   -0.651
+   -0.578,
+   0.984,
+   -0.443
   ]
  },
  {
@@ -2037,14 +2261,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.791,
-   0.533,
-   -3.071
+   -0.767,
+   0.486,
+   -3.195
   ],
   "max": [
-   0.951,
-   1.03,
-   -0.591
+   0.927,
+   1.141,
+   -0.377
   ]
  },
  {
@@ -2053,14 +2277,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.775,
-   0.571,
-   -3.071
+   -0.659,
+   0.564,
+   -3.183
   ],
   "max": [
-   0.935,
-   0.985,
-   -0.651
+   0.819,
+   0.938,
+   -0.427
   ]
  },
  {
@@ -2069,14 +2293,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.813,
-   -0.144,
-   -3.842
+   -0.815,
+   -0.158,
+   -3.807
   ],
   "max": [
-   0.973,
-   0.643,
-   -3.071
+   0.975,
+   0.702,
+   -3.15
   ]
  },
  {
@@ -2085,14 +2309,14 @@
   "sistem": "kaporta",
   "guven": "T",
   "min": [
-   -0.816,
-   0.127,
-   -3.76
+   -0.844,
+   -0.039,
+   -3.753
   ],
   "max": [
-   0.976,
-   0.603,
-   0.67
+   1.004,
+   0.566,
+   0.821
   ]
  },
  {
@@ -2107,8 +2331,8 @@
   ],
   "max": [
    0.86,
-   0.554,
-   0.795
+   0.55,
+   0.75
   ]
  },
  {

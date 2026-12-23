@@ -44,6 +44,7 @@ SYSTEMS = [
     {'id': 'fren',   'ad': 'Fren hidroliği',      'renk': '#d94848'},
     {'id': 'arkatakim','ad': 'Arka takım',        'renk': '#c9a14a'},
     {'id': 'klima',  'ad': 'Klima ve kalorifer',  'renk': '#5ad1e8'},
+    {'id': 'kabin',  'ad': 'Kabin mekaniği',      'renk': '#b0a4ff'},
     {'id': 'kaporta','ad': 'Kaporta',             'renk': '#8fa3b8'},
     {'id': 'civata', 'ad': 'Cıvatalar',           'renk': '#c8ced6'},
 ]
@@ -267,7 +268,7 @@ part('kizdirma', 'Kızdırma bujileri (4) ve kontrol kutusu', 'elektrik', 'D2F55
 # --- şanzıman ve aktarma ---
 part('sanziman', 'Otomatik şanzıman (ZF 4HP20)', 'aktarma', 'D2F222B05A', ['01'],
      '4 ileri · tork konvertörlü', 'T',
-     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, vites seçici kolu, sensörler.',
+     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, sensörler. Vites seçici kolu ayrı hareketli parça (Şanzıman vites seçici kolu).',
      f'{EPC}, çizimler D2F222B05A, D2F222E01A, D2F222E50A', (0.25, 0, 0))
 part('sanzimanbeyni', 'Şanzıman beyni (TCU)', 'aktarma', 'D2F225C40A', ['01'],
      '—', 'T', 'Vites geçişlerini yönetir. OPR 10800 öncesi sürüm. Yeri temsili.', '', (0.25, 0.10, 0.05))
@@ -295,10 +296,10 @@ part('jant', 'Ön jantlar (6,5J16)', 'ontakim', 'D2F554A20A', ['01', '02', '10',
      'Çelik ya da alüminyum 16 inç; katalogda ikisi de 6,5J16 ET44. Kol deseni temsili. Desen: katalogdaki 16 inç "Univers" alüminyum jant (çağrı 01) varsayıldı; gerçek jant profili (flanş, oturma, hump, kanal) ve supap eklendi (v3.4).', '', (0, 0, 0), '2')
 part('frendiski', 'Ön fren diskleri', 'ontakim', '', [],
      'Ø ≈ 290 mm, havalandırmalı (temsili)', 'T',
-     'Bu motor-gövde için katalogda ön fren sayfası boş ("not found"); numara verilmedi, ölçü temsili.', 'Katalogda sayfa yok', (0, 0, 0), '2')
+     'Bu motor-gövde için katalogda ön fren sayfası boş ("not found"); numara verilmedi, ölçü temsili. Diğer 407 motorlarında: 1.6 HDi, 1.8 ve 2.0 benzinli → Ø283×26 havalandırmalı (4246 P7); 2.2 HDi → Ø330×30. 2.0 HDi 136 için hangisi olduğu doğrulanmadı (docs/sasi_numaralar.md).', 'Katalogda sayfa yok', (0, 0, 0), '2')
 part('kaliper', 'Ön fren kaliperleri ve balatalar', 'ontakim', '', [],
      'Tek pistonlu kayar kaliper (temsili)', 'T',
-     'Disk gibi katalogda sayfası yok. Aksın arkasında, üstte varsayıldı.', 'Katalogda sayfa yok', (0, 0.06, -0.06), '2')
+     'Disk gibi katalogda sayfası yok. Aksın arkasında, üstte varsayıldı. Diğer 407 motorlarında kaliper 4401 H2/H3 (Ø283 disk) ya da 4401 H4/H5 (Ø330 disk); bu araç için doğrulanmadı.', 'Katalogda sayfa yok', (0, 0.06, -0.06), '2')
 part('gobek', 'Ön göbekler ve rulmanlar', 'ontakim', 'D2F550B03A', ['03', '04', '05', '29', '30'],
      'Göbek Ø83 · segman 85,4 × 77,2 × 2,5', 'Y', ONT, '', (0, 0, 0), '2')
 part('porya', 'Porya (aks taşıyıcı) ve salıncak pimi', 'ontakim', 'D2F550B03A', ['01', '02', '27'],
@@ -307,7 +308,7 @@ part('porya', 'Porya (aks taşıyıcı) ve salıncak pimi', 'ontakim', 'D2F550B0
      '', (0, 0, 0), '2')
 part('altsalincak', 'Alt salıncaklar ve burçlar', 'ontakim', 'D2F550B03A', ['06', '08', '10', '11', '13'],
      'Cıvatalar 14×1,5 ve 12×1,25', 'T',
-     'Alt salıncak (06) preslenmiş sac üçgen; iç uçları aks şasisine burçlarla bağlanır. Katalogdaki 07 alt değil, salıncak pimi tepesindeki üst salıncaktır; hava kutusu ve takozla yer çakıştığı için henüz çizilmedi. Aks şasisinin katalog sayfası bu araç için yok.',
+     'Alt salıncak (06) preslenmiş sac üçgen; iç uçları ön aks şasisine (beşik) burçlarla bağlanır. Katalogdaki 07 alt değil, salıncak pimi tepesindeki üst salıncaktır (ayrı parça: Üst salıncaklar). Çizime göre 10 (C braketi + 11 burçları) üst salıncağın gövde braketidir, 13 burçları salıncak piminde (B) durur; bu satırlar burada da listeli. Aks şasisi kaporta grubunda bulundu (D2F335A21A).',
      '', (0, -0.06, 0), '2')
 part('rotiller', 'Rotiller', 'ontakim', 'D2F550B03A', ['12', '14'],
      '—', 'T', 'Alt rotil (14) salıncağı taşıyıcıya, üst mafsal (12) taşıyıcıyı salıncak pimine bağlar. ' + ONT, '', (0, -0.03, 0), '4')
@@ -408,6 +409,78 @@ part('elfreni', 'El freni kolu ve telleri', 'arkatakim', 'D2F447A01A', ['01', '0
      '—', 'T', 'Kol (1) ön koltuklar arasında; dengeleyiciden iki tel (3) arka kaliperlerin kollarına gider. Güzergâh temsili (depo ve egzozun yanından).', '', (0, 0.1, 0))
 # --- /arka takım ---
 
+# --- şasi eksikleri (gece D1-C: üst salıncak, ön aks şasisi) ---
+part('ustsalincak', 'Üst salıncaklar ve gövde braketleri', 'ontakim', 'D2F550B03A', ['07', '10', '19', '21'],
+     'Dış cıvata 12×1,25 – 195 mm (19)', 'T',
+     'Salıncak piminin (B) tepesindeki kulaklara uzun cıvatayla (19), iç uçları gövdeye cıvatalı C braketine (10) burçlarla bağlanır. '
+     'Salıncak pimi direksiyonla dönmediği için bu kol da dönmez. Kol amortisör kelepçesinin iç yanından ve yay tablasının altından geçer; '
+     'hava kutusu, sol takoz ve vites seçici koluyla çakışmasın diye alçakta çizildi (konum temsili, diğer parçalar taşınmadı). ' + ONT,
+     '', (0, 0.10, 0), '2')
+part('onakssasisi', 'Ön aks şasisi (beşik) ve ön çerçeve', 'ontakim', 'D2F335A21A', ['01', '02', '04', '05', '07', '08', '09', '12', '21', '22'],
+     'Gövde cıvataları 14×2,0 – 95 ve 45 mm', 'T',
+     'Alt salıncakları, direksiyon kutusunu ve alt tork kolunu taşır; gövdeye dört esnek takozla (09 arka, 12 ön) bağlanır. '
+     'Katalogda kaporta grubunda ("subframe") bulundu: OPR 11983 öncesi çizim. Arka travers (01) OPR 10181–11346 arası 3502 CQ (daha eskisi 3502 AK), '
+     'ön çerçeve (02) OPR 11318 öncesi 3502 AG. Şekil temsili: bağlantı noktaları mevcut parçalardan (salıncak burçları, kremayer ayakları, tork kolu) alındı; '
+     'viraj demiri, egzoz iniş borusu ve yakıt boruları için boşluk bırakıldı.',
+     f'{EPC}, çizim D2F335A21A (kaporta: subframe)', (0, -0.18, 0))
+# --- /şasi eksikleri ---
+
+# --- kabin mekaniği (gece D1-C: kolon ve simit, pedallar, vites kolu, gösterge paneli iskeleti) ---
+KBN = 'Konum temsili: sol direksiyon, sürücü tarafı solda (+X); torpido duvarı motorun yaklaşık 56 cm arkasında varsayıldı.'
+part('direksiyonkolonu', 'Direksiyon kolonu (üst)', 'kabin', 'D2F441C01A', ['01', '72'],
+     'Kolon eğimi ≈ 23° (temsili) · 4 bağlama somunu 8×1,25', 'T',
+     'Ara milin üst kardanından simide uzanır; taşıyıcı plakasıyla kabin traversine 4 somunla (72) bağlanır. Elle ayarlı: ayar kolu sürücünün solunda, '
+     'kontak kilidi sağ yanda. Otomatik şanzımanlı araçta kolon 4123 ES; ara milde birlikte gelir (motor bölmesindeki kısmı: Direksiyon ara mili ve kardan). '
+     'Çizim OPR 10555 öncesi için. ' + KBN, '', (0, 0.10, -0.12))
+part('direksiyonsimidi', 'Direksiyon simidi, hava yastığı ve kolon kapakları', 'kabin', 'D2F441A01A', ['01', '02', '04', '05', '07'],
+     'Simit Ø ≈ 372 mm (temsili) · simit cıvatası 12×1,75 – 30', 'T',
+     'Bu dönemde simit 4 kollu: kauçuk 4109 HS (OPR 10069 sonrası) ya da deri 4109 HT (OPR 10081–11191); 3 kollu simit OPR 10920 sonrası. '
+     'Hava yastığı modülünün numarası bu çizimde yok; göbek düz bir şekil olarak, amblemsiz çizildi. Simit sabit (dönmesi gerekli değil). Kolon kapakları yarı saydam.',
+     '', (0, 0.16, -0.25))
+part('pedalbraketi', 'Pedal braketi, fren itme çubuğu ve stop müşürü', 'kabin', 'D2F445A10A', ['01', '04', '05', '07', '10', '71', '72'],
+     '4 somun 8×1,25 (servo saplamaları)', 'T',
+     'Otomatik şanzımanlı (BVA4), sol direksiyon, OPR 10577 öncesi çizim (sonrası D2F445A10B). Kutu fren servosunun 4 saplamasıyla torpido duvarına bağlanır, '
+     'üstten kabin traversine destek alır. Servo itme çubuğu pedal pimine (07) bağlı; stop lambası müşürü (10) pedal koluna dayanır. ' + KBN,
+     '', (0, 0.0, -0.12))
+part('frenpedali', 'Fren pedalı', 'kabin', 'D2F445A10A', ['02', '03'],
+     'Otomatikte geniş tek pedal (kapak 4504 13)', 'T',
+     'Pedal kuvveti itme çubuğuyla fren servosuna gider. Kol, direksiyon milinin yanından geçmek için içe (araç ortasına doğru) kıvrılır; şekil temsili.',
+     '', (0, -0.04, -0.18))
+part('gazpedali', 'Gaz pedalı (elektronik)', 'kabin', 'D2F116A01A', ['01', '02', '70', '71'],
+     '—', 'T',
+     'Pedalda tel yok: konum sensörü motor beynine sinyal verir. Hız sabitleyici/sınırlayıcı yoksa 1601 N5, varsa 1601 Q4 (OPR 11559/11561 öncesi). '
+     'Torpido duvarına 3 cıvatayla (70/71) asılı; altında taban tamponu (02). ' + KBN, f'{EPC}, çizim D2F116A01A (hava ve yakıt besleme grubu)', (0, -0.04, -0.15))
+part('viteskonsolu', 'Vites kolu konsolu (P-R-N-D / M)', 'kabin', 'D2F224D55A', ['01', '03', '04', '05', '70'],
+     'Yollar: P-R-N-D, sürücü tarafında M (+/−)', 'T',
+     'HP otomatik şanzıman (4HP20) kumandası. Izgara (03) OPR 10615 öncesi 2461 E3, sonrası 2456 F4. Gövde yarı saydam çizildi: içindeki kol pivotu ve kablo bağlantısı görünür. '
+     'Tünel üstünde, el freninin önünde varsayıldı.', '', (0, 0.10, -0.08))
+part('viteskolu', 'Vites kolu ve topuzu', 'kabin', 'D2F224D55A', ['02'],
+     '—', 'T',
+     'Vites seçilince (P → R → N → D) kol oynar; kablo şanzımandaki seçici kolu da çevirir. M (sıralı) konumunda kol D yolundan sürücü tarafına geçer, '
+     'şanzıman kolu D\'de kalır (+/− vitesler elektrikle). Topuz: deri 2403 Z8 ya da kromlu 2403 EF.', '', (0, 0.20, -0.08))
+part('viteskablosu', 'Vites kumanda kablosu ve şanzıman braketi', 'kabin', 'D2F224D62A', ['02', '03', '71'],
+     'Kılıf Ø11 (temsili)', 'T',
+     'Kabindeki koldan şanzımandaki seçici kola gider. Isıtıcı ünitesinin altından torpido duvarına (lastik geçiş), motor bölmesinde şanzımanın arkasından geçer; '
+     'güzergâh temsili. Kılıf ucu şanzıman braketine (02) klipsle (71) tutturulur. İç tel, iki uçtaki hareketli kollarda çubuk olarak görünür.', '', (0.05, -0.04, -0.06))
+part('secicikol', 'Şanzıman vites seçici kolu', 'aktarma', 'D2F224D62A', ['01', '70'],
+     '—', 'T',
+     'Şanzımanın üstündeki dikey seçici miline sıkılır. Kumanda kablosu bu kolu çevirerek P, R, N, D konumlarını seçer (konum başına ≈ 9°, temsili); '
+     'kabindeki vites koluyla birlikte döner.', '', (0.25, 0, 0))
+part('kabintraversi', 'Kabin traversi (gösterge paneli kirişi)', 'kabin', '', [],
+     'Sürücü tarafı Ø60, yolcu tarafı Ø46 boru (temsili)', 'T',
+     'Ön direkler arasında, torpidonun arkasında enine kiriş: direksiyon kolonu, pedal braketi desteği, gösterge kümesi ve orta konsol buna bağlanır. '
+     'Isıtıcı ünitesinin üstünden ve arkasından geçer. Katalogda bu kirişin sayfası bulunamadı; numara verilmedi.',
+     'Katalogda sayfa yok (equip 10 yalnız anahtarlar; kaporta "crossmember" grubu torpido sacları)', (0, 0.22, -0.05))
+part('gostergekumesi', 'Gösterge kümesi', 'kabin', 'D2F661A01A', [],
+     '≈ 300 × 120 mm (temsili)', 'T',
+     'Hız ve devir kadranları, ortada ekran, iki küçük kadran (yakıt, su sıcaklığı). Katalog çizimi km/h ve standart yağ seviyesi göstergeli, OPR 11556 öncesi; '
+     'bu çizimde numara satırı yok (OPR 11557 sonrası 6103 95). Yazı ve amblem çizilmedi.', '', (0, 0.28, -0.05))
+part('ortakonsol', 'Orta konsol iskeleti', 'kabin', '', [],
+     '—', 'T',
+     'Traversten inen taşıyıcılar, konsol rayları ve tünele/tabana ayaklar; döşeme çizilmedi. Vites konsolu ve el freni kolu rayların arasında. Numara katalogda yok.',
+     'Temsili; katalogda iskelet sayfası bulunamadı', (0, 0.05, -0.22))
+# --- /kabin ---
+
 
 # --- klima ve kalorifer (6. dalga) ---
 KLN = 'Kondenser ve klima borularının kendi numaraları bu araç için katalogda yok; şekil çizimden, konum temsili.'
@@ -448,28 +521,38 @@ part('kaloriferhortumlari', 'Kalorifer hortumları', 'klima', 'D2F667D16A', ['07
 
 
 # --- kaporta (6. dalga) ---
-KAP = 'Gövde kesitleri 407 sedanın genel çizgilerinden (uzun ön çıkıntı, eğik ön cam, kuyruğa inen tavan) yorumlandı; ölçüler gerçek, ara şekil temsili. Varsayılan olarak yarı saydam: seçilince opak olur.'
-KSRC = 'Ölçüler: cararac.com (Peugeot 407 2004–2008 sedan teknik verileri: 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922 mm); kesit şekli genel görünüşten yorum'
-part('kaput', 'Kaput (açık)', 'kaporta', '', [], 'Menteşe torpido tarafında, ~48° açık', 'T',
-     'Kaput önü görünümünde motoru görmek için açık çizildi; iç takviye çerçevesi ve sol öndeki kaput çubuğu var. ' + KAP, KSRC, (0, 0.35, 0))
-part('onpanel', 'Ön tampon ve ızgara', 'kaporta', '', [], 'Ön çıkıntı 1029 mm', 'T',
-     'Büyük ağızlı ön ızgara ve alt spoiler. Amblem çizilmedi. ' + KAP, KSRC, (0, 0, 0.4))
-part('camurluklar', 'Çamurluklar, marşpiyeller ve davlumbazlar', 'kaporta', '', [], 'Kemer yarıçapı ≈ 375 mm', 'T',
-     'Ön ve arka çamurluklar, kapı altı marşpiyeller, tekerlek kemeri dudakları ve plastik iç davlumbazlar. ' + KAP, KSRC, (0, 0.05, 0))
-part('solkapilar', 'Sol kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,50 / −1,27 / −2,20 m (temsili)', 'T',
-     'Sürücü tarafı. Kapı kolları ve dikiz aynası dahil; cam ve çerçeveler "Camlar" ve "Tavan" parçalarında. ' + KAP, KSRC, (0.35, 0, 0), '2')
-part('sagkapilar', 'Sağ kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,50 / −1,27 / −2,20 m (temsili)', 'T',
-     'Yolcu tarafı. Kapı kolları ve dikiz aynası dahil. ' + KAP, KSRC, (-0.35, 0, 0), '2')
-part('tavan', 'Tavan ve direkler', 'kaporta', '', [], 'Tavan yüksekliği 1447 mm', 'T',
-     'Tavan, A–B–C direkleri, cam çerçeveleri ve ön cam altındaki ızgara. ' + KAP, KSRC, (0, 0.4, 0))
-part('camlar', 'Camlar', 'kaporta', '', [], 'Ön cam yaklaşık 60° eğik (temsili)', 'T',
-     'Ön cam, yan camlar ve arka cam; çok saydam çizildi. ' + KAP, KSRC, (0, 0.25, 0))
+KAP = ('Gövde, ölçü çiziminden ve fotoğraflardan ölçülen 30 istasyonluk kesit tablosuyla kuruldu (docs/kaporta_olculer.md). '
+       'Siluet ±2 cm; kapı, far ve cam çizgileri fotoğraftan yorum. Varsayılan gizli, Kaporta düğmesiyle görünür.')
+KSRC = ('Ölçüler: Peugeot 407 sedan (2004–2008) resmî ölçü çizimi — 4676 × 1811 × 1447, aks 2725, ön çıkıntı 1029, arka çıkıntı 922, '
+        'iz 1560/1526 mm — ve Wikimedia Commons fotoğrafları; kesit tablosu docs/kaporta_olculer.md')
+part('kaput', 'Kaput (açık)', 'kaporta', '', [], 'Menteşe ekseni cam altında, ~48° açık', 'T',
+     'Kaput önü görünümünde motoru görmek için açık çizildi. Ön kenarı üstten bakınca V biçiminde, farların üstünden geçer. '
+     'İç takviye çerçevesi, menteşeler ve sol öndeki kaput çubuğu var. ' + KAP, KSRC, (0, 0.35, 0))
+part('onpanel', 'Ön tampon ve ızgara', 'kaporta', '', [], 'Ön çıkıntı 1029 mm; hava girişi ≈ 1,0 × 0,19 m', 'T',
+     'Alçak, trapez büyük hava girişi ("kedi ağzı") ve yatay krom çıtalar, farlar arasında ince üst ızgara yarığı, '
+     'sis farı cepleri, yan yarıklar, plaka yeri ve alt dudak. Amblem çizilmedi. ' + KAP, KSRC, (0, 0, 0.4))
+part('camurluklar', 'Çamurluklar, marşpiyeller ve davlumbazlar', 'kaporta', '', [], 'Kemer açıklığı yarıçapı ≈ 390 mm', 'T',
+     'Ön ve arka çamurluklar, kapı altı marşpiyeller, daire kesimli kemerler, içe kıvrık kemer dudakları ve plastik iç davlumbazlar. '
+     'Sağ arka çamurlukta yakıt kapağı. ' + KAP, KSRC, (0, 0.05, 0))
+part('solkapilar', 'Sol kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)', 'T',
+     'Sürücü tarafı. Her kapı kendi menteşe ekseninde ayrı grup (ileride açılacak). Kapı camları, siyah B direği, alt koruma şeridi, '
+     'gövde renkli kollar ve dikiz aynası dahil. ' + KAP, KSRC, (0.35, 0, 0), '2')
+part('sagkapilar', 'Sağ kapılar (ön ve arka)', 'kaporta', '', [], 'Kapı aralıkları z −0,42 / −1,52 / −2,53 m (araç çerçevesi)', 'T',
+     'Yolcu tarafı. Her kapı kendi menteşe ekseninde ayrı grup. Kapı camları, siyah B direği, alt koruma şeridi, kollar ve dikiz aynası dahil. '
+     + KAP, KSRC, (-0.35, 0, 0), '2')
+part('tavan', 'Tavan ve direkler', 'kaporta', '', [], 'Tavan yüksekliği 1447 mm (z ≈ −1,8 m)', 'T',
+     'Tavan, A ve C direkleri, cam çerçeveleri, cam altı ızgarası, silecekler ve tavandaki anten. ' + KAP, KSRC, (0, 0.4, 0))
+part('camlar', 'Camlar', 'kaporta', '', [], 'Ön cam yandan ≈ 22° yatık', 'T',
+     'Ön cam ve arka cam; koyu saydam, kenarlarında siyah conta. Kapı camları kapı parçalarında. ' + KAP, KSRC, (0, 0.25, 0))
 part('bagaj', 'Bagaj kapağı ve arka tampon', 'kaporta', '', [], 'Arka çıkıntı 922 mm', 'T',
-     'Bagaj kapağı, arka tampon, difüzör ve plaka yeri. ' + KAP, KSRC, (0, 0.1, -0.4))
-part('farlar', 'Farlar ve stop lambaları', 'kaporta', '', [], '—', 'T',
-     '407\'ye özgü uzun, geriye kaçan ön farlar; sinyaller ve stoplar. Şekil temsili. ' + KAP, KSRC, (0, 0.05, 0.15))
+     'Kısa bagaj kapağı (arka cam altındaki menteşe ekseninde ayrı grup, ileride açılacak), arka tampon, koyu şerit, plaka yeri '
+     've alt difüzör. ' + KAP, KSRC, (0, 0.1, -0.4))
+part('farlar', 'Farlar ve stop lambaları', 'kaporta', '', [], 'Ön far boyu ≈ 0,6 m (cam altından çamurluk üstüne)', 'T',
+     '407\'ye özgü uzun, geriye kaçan ön farlar (projektörlü, arka ucunda sinyal), sis farları, yan sinyaller, yatay stop lambaları '
+     've tampon reflektörleri. ' + KAP, KSRC, (0, 0.05, 0.15))
 part('govdeiskeleti', 'Gövde iskeleti', 'kaporta', '', [], 'Torpido duvarı z ≈ −0,41 m (araç çerçevesi)', 'T',
-     'Torpido duvarı, cam altı sacı, amortisör kule tablaları (ön amortisör üst noktasında), egzoz tünelli kabin tabanı, ön ve arka tampon kirişleri. ' + KAP, KSRC, (0, -0.1, 0))
+     'Torpido duvarı, cam altı sacı, amortisör kule tablaları (ön amortisör üst noktasında), egzoz tünelli kabin tabanı, '
+     'ön ve arka tampon kirişleri. ' + KAP, KSRC, (0, -0.1, 0))
 # --- /kaporta ---
 
 
@@ -522,7 +605,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': 'v4.1 · direksiyon dönüşü, klima ve kalorifer, kaporta (135 parça)',
+    'surum': f'v4.2 · gerçekçi kaporta, akış animasyonları, Türkçe katalog adları, kabin mekaniği, şasi ({len(P)} parça)',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,
@@ -531,5 +614,224 @@ out = {
                  'Y': ['Yaklaşık', 'Ölçü bilinen sabitlerden türetildi'],
                  'T': ['Temsili', 'Şekil çizimden yorumlandı, ölçü yok']},
 }
+# --- çeviri ve sistem anlatımları (gece D1-B: tools/ceviri.json → satırlara name_tr; sistemler[].anlatim) ---
+# Faz 2.2: katalog adlarına Türkçe karşılık (name_tr) ve uygulama notuna Türkçe (applicable_tr).
+# Faz 2.3: her sistemin "Bu ne işe yarar?" anlatımı (anlatim) ve turdaki parça sırası (tur).
+import re
+CEV = json.load(open(f'{ROOT}/tools/ceviri.json', encoding='utf-8'))
+C_TAM, C_BAS, C_EKI, C_EK, C_UYG = CEV['tam'], CEV['bas'], CEV['ek_ifade'], CEV['ek'], CEV['uygulama']
+C_KEL = {k: v for k, v in CEV['kelime'].items() if not k.startswith('_')}
+C_KOD = {'RCN', 'HMI', 'HDI', 'OPR', 'PSA', 'EN', 'AH', 'RL', 'CH', 'CP', 'CD'}   # çevrilmeyen kısaltmalar
+C_EKS = sorted(C_EKI, key=len, reverse=True)
+C_MISS = {}
+
+
+def tr_cap(s):                                     # Türkçe büyük harf: i → İ
+    return s and ({'i': 'İ', 'ı': 'I'}.get(s[0]) or s[0].upper()) + s[1:]
+
+
+def _son_soz(n):                                   # sayının okunuşundaki son sözcük (ek uyumu için)
+    n = int(n)
+    if n == 0: return 'sıfır'
+    if n % 10: return ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz'][n % 10]
+    if n % 100: return ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan'][n // 10 % 10]
+    return 'yüz' if n % 1000 else ('bin' if n % 1000000 else 'milyon')
+
+
+def _kalin(w): return [c for c in w if c in 'aeıioöuü'][-1] in 'aıou'
+def tr_e(n): w = _son_soz(n); return f"{n}'{'y' if w[-1] in 'aeıioöuü' else ''}{'a' if _kalin(w) else 'e'}"      # 10534'e
+def tr_den(n): w = _son_soz(n); return f"{n}'{'t' if w[-1] in 'çfhkpsşt' else 'd'}{'a' if _kalin(w) else 'e'}n"   # 10535'ten
+
+
+def tr_bas(h):                                     # baş: önce sözlük, yoksa kelime kelime (son isim tamlama eki alır)
+    if h in C_BAS: return C_BAS[h], True
+    toks, out, ok, i = h.replace('+', ' + ').split(), [], True, 0
+    while i < len(toks):
+        for L in (4, 3, 2, 1):
+            ph = ' '.join(toks[i:i + L])
+            if i + L <= len(toks) and ph in C_KEL: out.append(C_KEL[ph]); i += L; break
+        else:
+            t = toks[i]; i += 1
+            if '-' in t and all(x in C_KEL for x in t.split('-')): out += [C_KEL[x] for x in t.split('-')]
+            elif re.search(r'\d', t) or t == '+' or t in C_KOD: out.append(t)
+            else: out.append(t.lower()); ok = False; C_MISS[t] = C_MISS.get(t, 0) + 1
+    nouns = [j for j, u in enumerate(out) if isinstance(u, list)]
+    return ' '.join((u[1] if j == nouns[-1] and nouns[0] < j else u[0]) if isinstance(u, list) else u for j, u in enumerate(out)), ok
+
+
+def tr_ek(q):                                      # virgülden sonraki ek: ölçü, taraf, sürüm, yenisi…
+    q = q.strip()
+    m = re.match(r'^Replaced by (.+)$', q)
+    if m: return f'yenisi: {m.group(1)}', True
+    m = re.match(r'^Position \(?([^)]*)\)?$', q)
+    if m: return f'ref. {m.group(1)}', True
+    if q in C_EKI: return C_EKI[q], True
+    s = re.sub(r'UP TO O (\d+)', lambda m: f'OPR {tr_e(m.group(1))} kadar', q)
+    s = re.sub(r'FROM O(\d+)', lambda m: f'OPR {tr_den(m.group(1))} itibaren', s)
+    s = re.sub(r'\b(DIAM|DIA|EP|LG|LONG|LARG|HT)(?=\d)', r'\1 ', s)
+    s = re.sub(r'(?<=\d)-(?=(LG|LONG|EP|LARG|HT)\b)', ' ', s)            # 5,97X30-LG 105 → 5,97X30 LG 105
+    s = re.sub(r'\bAMP\b', 'A', s)
+    s = re.sub(r'(\d)(DTS|DT|DENTS|AMP|BARS|BAR|OHMS|MM)\b', r'\1 \2', s)
+    for k in C_EKS: s = re.sub(rf'(?<![A-Za-z]){re.escape(k)}(?![A-Za-z])', C_EKI[k], s)
+    out, ok = [], True
+    for t in re.split(r'(\s+|[(),=/+])', s):
+        if not t or not re.search(r'[A-Za-z]', t) or re.search(r'\d', t) or re.search(r'[a-zçğıöşü]', t): out.append(t); continue
+        sub = []
+        for w in t.split('-'):
+            if not w or w in C_KOD or len(w) <= 2 and w not in C_EK: sub.append(w)
+            elif w in C_EK: sub.append(C_EK[w])
+            else: sub.append(w); ok = False; C_MISS[w] = C_MISS.get(w, 0) + 1
+        out.append(' '.join(x for x in sub if x) if len(sub) > 1 and all(x in C_EK for x in t.split('-') if x) else '-'.join(sub))
+    return re.sub(r'Ø\s+', 'Ø', ''.join(out)).strip(), ok
+
+
+def tr_ad(name):                                   # → (Türkçe ad, baş çevrildi mi, tamamı çevrildi mi)
+    if name in C_TAM: return C_TAM[name], True, True
+    parts = name.split(', ')
+    h, okh = tr_bas(parts[0].strip())
+    qs = [tr_ek(q) for q in parts[1:]]
+    return tr_cap(', '.join([h] + [x for x, _ in qs])), okh, okh and all(o for _, o in qs)
+
+
+def tr_uyg(a):                                     # uygulama notu (OPR aralığı, donanım) → Türkçe; çevrilemeyen parça olduğu gibi kalır
+    out = []
+    for c in (x.strip() for x in a.split(' And ')):
+        if c in C_UYG: out.append(C_UYG[c]); continue
+        m = re.fullmatch(r'Since OPR (\d+) Until OPR (\d+)', c)
+        if m: out.append(f'OPR {m.group(1)}–{m.group(2)} arası'); continue
+        m = re.fullmatch(r'(Until|Since) (OPR|MOTEUR|DATE) (\d+)', c)
+        if m:
+            what = {'OPR': 'OPR', 'MOTEUR': 'motor no', 'DATE': 'tarih'}[m.group(2)]
+            out.append(f'{what} {tr_e(m.group(3))} kadar' if m.group(1) == 'Until' else f'{what} {tr_den(m.group(3))} itibaren'); continue
+        m = re.fullmatch(r'Age >= (\d+)', c)
+        if m: out.append(f'araç yaşı ≥ {m.group(1)}'); continue
+        m = re.fullmatch(r'STARTER MOTOR CL(?:ASS)? (\S+)', c)
+        if m: out.append(f'marş motoru sınıf {m.group(1)}'); continue
+        m = re.fullmatch(r'ALTERNATOR (?:CLASS (\d+) )?(\d+) AMP', c)
+        if m: out.append(f'alternatör{" sınıf " + m.group(1) + "," if m.group(1) else ""} {m.group(2)} A'); continue
+        m = re.fullmatch(r'BATTERY (.+)', c)
+        if m: out.append(f'akü {m.group(1)}'); continue
+        m = re.fullmatch(r'FRONT ANTI ROLL BAR DIAM (\S+)', c)
+        if m: out.append(f'ön viraj demiri Ø{m.group(1)}'); continue
+        m = re.fullmatch(r'TRAVEL MECHANISM STEERING (\d+)', c)
+        if m: out.append(f'kremayer stroku {m.group(1)}'); continue
+        m = re.fullmatch(r'(\d+)X(\d+)X(\d+) (\w) TYRE', c)
+        if m: out.append(f'{m.group(1)}/{m.group(2)} R{m.group(3)} {m.group(4)} lastik'); continue
+        m = re.fullmatch(r'(Except )?(\d+) INCH TYRE FITMENT', c)
+        if m: out.append(f'{m.group(2)} inç lastik' + (' hariç' if m.group(1) else '')); continue
+        m = re.fullmatch(r'DIAMETER (\S+) THICKNESS (\S+)', c)
+        if m: out.append(f'çap {m.group(1)} · kalınlık {m.group(2)}'); continue
+        m = re.fullmatch(r'Auto gearbox (\S+)', c)
+        if m: out.append(f'otomatik şanzıman {m.group(1)}'); continue
+        m = re.fullmatch(r'Except (.+)', c)
+        if m and m.group(1) in C_UYG: out.append(f'{C_UYG[m.group(1)]} hariç'); continue
+        if c in C_UYG: out.append(C_UYG[c]); continue
+        if re.fullmatch(r'[A-Z]*\d[A-Z0-9 ]{0,8}|BVA AM\d|AP\d+|ML\dC', c): out.append(c); continue   # kod (BVA4, BVM6, AP…)
+        out.append(c)
+    return ' · '.join(out)
+
+
+def _ceviri_uygula(rows):
+    n = full = head = 0
+    for r in rows:
+        r['name_tr'], okh, okf = tr_ad(r['name'])
+        if r.get('applicable'): r['applicable_tr'] = tr_uyg(r['applicable'])
+        n += 1; head += okh; full += okf
+    return n, head, full
+
+
+_own = _ceviri_uygula([r for p in out['parcalar'] for r in p['satirlar']])
+_all = _ceviri_uygula([r for d in out['cizimler'].values() for r in d['satirlar']])
+print(f'çeviri: parçaların kendi satırları {_own[1]}/{_own[0]} (%{100 * _own[1] / max(1, _own[0]):.1f}; ekleriyle tam %{100 * _own[2] / max(1, _own[0]):.1f})'
+      f' · tüm çizim satırları {_all[1]}/{_all[0]} (%{100 * _all[1] / max(1, _all[0]):.1f}; tam %{100 * _all[2] / max(1, _all[0]):.1f})')
+if C_MISS: print('  çevrilemeyen kelimeler:', ', '.join(f'{k}×{v}' for k, v in sorted(C_MISS.items(), key=lambda x: -x[1])[:20]))
+
+# "Bu ne işe yarar?" — sade anlatım (3–4 cümle) ve turdaki parça sırası (listede olmayan parçalar sona eklenir)
+ANLATIM = {
+    'govde': ('Motorun iskeleti: silindir bloğu, silindir kapağı ve yağ karteri. Blok, pistonların gidip geldiği dört silindiri ve krank milini taşır; '
+              'kapak ise supapları, enjektörleri ve eksantrik millerini. Aradaki conta yanma basıncını, suyu ve yağı birbirinden ayırır. '
+              'Bu motorda emme odası üst kapağın içine yapılmıştır.'),
+    'krank': ('Yakıt yanınca pistonları aşağı iter; biyeller bu ileri-geri hareketi krank milinde dönmeye çevirir. '
+              'Dört silindir 1-3-4-2 sırasıyla ateşlenir, böylece motor dengeli döner. '
+              'Krankın bir ucundaki kasnak kayışları, öbür ucundaki tahrik plakası otomatik şanzımanı çevirir. "Çalıştır" ile hareketi yavaşça izleyebilirsin.'),
+    'supap': ('Supaplar silindirin kapılarıdır: emme supapları havayı içeri alır, egzoz supapları yanmış gazı dışarı bırakır. '
+              'Eksantrik milindeki kamlar makaralı külbütörlere basıp supapları tam zamanında açar, yaylar geri kapatır. '
+              'Hidrolik iticiler supap boşluğunu yağ basıncıyla kendiliğinden ayarlar. Her silindirde 4, toplam 16 supap var.'),
+    'triger': ('Triger kayışı krank milini eksantrik miline bağlar; supaplar pistonlarla tam uyumlu açılır. '
+               'Aynı kayış yüksek basınç yakıt pompasını ve su pompasını da çevirir. '
+               'Kayış koparsa supaplar pistona çarpar ve motor ağır hasar görür. Bu yüzden belirli kilometrede gergi ve avara makaralarıyla birlikte değişir.'),
+    'sogutma': ('Motorun fazla ısısını soğutma suyu (antifriz) taşır. Su pompası suyu bloğa ve silindir kapağına basar; ısınan su termostattan radyatöre gider, '
+                'orada havayla soğuyup geri döner. Motor soğukken termostat kapalı kalır, motor çabuk ısınır. '
+                'Fan araç dururken radyatöre hava çeker; genleşme kabı suyun ısınınca artan hacmini karşılar.'),
+    'hava': ('Motor yakıtı yakabilmek için temiz ve bol hava ister. Hava filtreden geçer, debimetre miktarını ölçer, turbo sıkıştırır; '
+             'sıkışınca ısınan hava intercooler\'da soğutulur. Hava kelebeğinden geçen hava emme odasıyla silindirlere dağılır. '
+             'Turbo, egzoz gazının çevirdiği bir türbinle aynı mile bağlı bir kompresördür.'),
+    'egzoz': ('Yanmış gaz egzoz manifoldunda toplanır ve turbonun türbinini çevirir. Sonra ön katalizör ve katalizör zararlı gazları temizler, '
+              'partikül filtresi (FAP) isi tutar. FAP dolunca motor beyni onu yüksek sıcaklıkta yakarak temizler (rejenerasyon). '
+              'Gaz en sonunda susturucudan sessizce dışarı çıkar.'),
+    'egr': ('EGR, egzoz gazının bir kısmını yeniden emme tarafına gönderir. Bu gaz yanma sıcaklığını düşürür ve zararlı NOx gazını azaltır. '
+            'Geri dönen gaz önce motor suyuyla soğutulur; miktarını vakumla çalışan EGR valfi ayarlar. '
+            'EGR valfinin isle tıkanması dizellerde sık görülen bir arızadır.'),
+    'yakit': ('Mazot depodan yakıt filtresine gelir; filtre kiri ve suyu ayırır. Triger kayışıyla dönen yüksek basınç pompası mazotu yaklaşık 1600 bara kadar '
+              'sıkıştırıp rail\'e (yakıt rampası) basar. Motor beyni her enjektörü elektrikle tam zamanında açar, mazot silindire püskürür. '
+              'Enjektörlerden artan yakıt dönüş hattıyla depoya geri gider.'),
+    'yag': ('Yağ pompası karterdeki yağı süzgeçten emer, filtreden geçirip motorun kanallarına basar. '
+            'Yağ krank yataklarını, eksantrik millerini ve turboyu yağlar ve soğutur; fıskiyeler pistonların altına yağ püskürtür. '
+            'Sonra yağ kendi ağırlığıyla kartere geri akar. Seviyesini yağ çubuğundan kontrol edersin.'),
+    'aksesuar': ('Krank kasnağından dönen V kayışı alternatörü ve klima kompresörünü çevirir. Alternatör aküyü şarj eder ve aracın elektriğini sağlar. '
+                 'Otomatik gergi makarası kayışı hep doğru gerginlikte tutar. Bu araçta direksiyon pompası elektrikli olduğu için kayışta yer almaz.'),
+    'elektrik': ('Akü, motoru çalıştırmak için gereken elektriği depolar. Marş motoru tahrik plakasının dişlisini çevirip motoru ilk kez döndürür. '
+                 'Dizelde buji yoktur; soğukta kızdırma bujileri yanma odasını ısıtıp ilk çalışmayı kolaylaştırır. Motor çalışınca akü alternatörle yeniden dolar.'),
+    'aktarma': ('Motorun gücü tork konvertörü üzerinden 4 ileri otomatik şanzımana (ZF 4HP20) geçer. Şanzıman beyni hıza ve gaz pedalına göre vitesleri kendisi değiştirir. '
+                'Diferansiyel gücü iki aks miline böler, aks milleri ön tekerlekleri çevirir. Takozlar motoru ve şanzımanı gövdeye titreşimi azaltarak bağlar.'),
+    'ontakim': ('Ön tekerlekler göbek ve rulmanla poryaya bağlıdır; salıncaklar ve rotiller poryayı gövdeye bağlar. '
+                'Yay aracın ağırlığını taşır, amortisör yaylanmayı sönümler, viraj demiri virajda gövdenin yatmasını azaltır. '
+                'Frene basınca kaliper balataları diske sıkıştırır ve teker yavaşlar.'),
+    'direksiyon': ('Simidi çevirince ara mil direksiyon kutusundaki pinyonu döndürür, pinyon kremayeri sağa sola iter. '
+                   'Kremayerin uçlarındaki rotlar tekerlekleri çevirir. Direksiyonu hafifleten hidrolik basıncı elektrikli bir pompa (GEP) üretir; '
+                   'pompa araç hızına göre daha az ya da daha çok destek verir. "Direksiyon" kaydırıcısıyla deneyebilirsin.'),
+    'fren': ('Fren pedalına basınca fren servosu ayak kuvvetini vakum yardımıyla büyütür. Ana merkez bu kuvveti hidroliğe basınç olarak verir; '
+             'basınç borulardan dört tekerleğin kaliperine gider. ABS bloğu sert frende teker kilitlenecek olursa basıncı çok hızlı azaltıp artırır. '
+             'Dizelde emme vakumu olmadığı için vakumu ayrı bir vakum pompası üretir.'),
+    'arkatakim': ('Arka tekerlekler çok kollu bir süspansiyonla traversten gövdeye bağlıdır. Kollar tekerleği doğru açıda tutar; yay ve amortisör yolu sönümler. '
+                  'Arka kaliperlerin içinde el freni mekanizması vardır, el freni kolu bunları tellerle çeker. Arka viraj demiri virajda yatmayı azaltır.'),
+    'klima': ('Klima kompresörü soğutucu gazı sıkıştırır; ısınan gaz öndeki kondenserde soğuyup sıvılaşır. Sıvı genleşme valfinden geçince basıncı düşer '
+              've kabindeki evaporatörde buharlaşırken havayı soğutur. Kalorifer ise motorun sıcak suyunu kalorifer peteğinden geçirip kabini ısıtır. '
+              'Kabin fanı havayı polen filtresinden geçirip bu peteklere üfler.'),
+    'kabin': ('Sürücünün araca komut verdiği mekanik parçalar: direksiyon simidi ve kolonu, fren ve gaz pedalları, vites kolu. '
+              'Simit, kolon ve ara mil üzerinden direksiyon kutusunu çevirir; fren pedalı servoyu bir itme çubuğuyla iter. '
+              'Vites kolu şanzımandaki seçici kolu bir kabloyla hareket ettirir. Gösterge paneli iskeleti bunları ve göstergeleri taşır.'),
+    'kaporta': ('Kaporta aracın dış gövdesidir: kaput, çamurluklar, kapılar, tavan, bagaj ve tamponlar. Gövde iskeleti hepsini taşır ve kazada yolcuları korur. '
+                'Burada varsayılan olarak gizlidir; üstteki "Kaporta" düğmesiyle açılır. Ölçüler gerçek, ara şekiller temsilidir.'),
+    'civata': ('Motoru bir arada tutan önemli cıvatalar: silindir kapağı, ana yatak ve biyel cıvataları. Belirli bir torkla ve sırayla sıkılırlar. '
+               'Bazıları sıkınca uzar ve tek kullanımlıktır; söküldüğünde yenisi takılır. Yanlış sıkılan kapak cıvatası conta yakabilir.'),
+}
+TUR = {
+    'govde': ['blok', 'kepler', 'karter', 'conta', 'kafa', 'kamyatagi', 'kapak', 'motorkapagi'],
+    'krank': ['pistonlar', 'segmanlar', 'biyeller', 'krank', 'flexplate', 'kasnak', 'krankdisli', 'hedef'],
+    'supap': ['kamlar', 'kamzincir', 'kulbutor', 'itici', 'emmesupap', 'egzozsupap', 'yaylar'],
+    'triger': ['kayis', 'kamdisli', 'pompadisli', 'gergi', 'avara', 'kapaklar'],
+    'sogutma': ['supompasi', 'sucikis', 'hortumlar', 'radyator', 'fan', 'genlesme'],
+    'hava': ['havakutusu', 'debimetre', 'turbogiris', 'turbo', 'ichortum', 'intercooler', 'dozaj', 'turboyag'],
+    'egzoz': ['egzozman', 'isikalkani', 'oncat', 'fap', 'fapsensor', 'arkaegzoz'],
+    'egr': ['egrsogutucu', 'egrvalf', 'egrvakum'],
+    'yakit': ['depo', 'yakithatti', 'yakitfiltre', 'ybpompa', 'ybborular', 'rail', 'enjektorler', 'donus', 'beyin'],
+    'yag': ['yagpompasi', 'yagfiltresi', 'fiskiyeler', 'yagcubugu'],
+    'aksesuar': ['akskayis', 'alternator', 'kompresor', 'akgergi'],
+    'elektrik': ['aku', 'mars', 'kizdirma'],
+    'aktarma': ['sanziman', 'sanzimanbeyni', 'sanzimansogutucu', 'akslar', 'takozsag', 'takozsol', 'torkkolu'],
+    'ontakim': ['lastik', 'jant', 'gobek', 'frendiski', 'kaliper', 'porya', 'altsalincak', 'rotiller', 'yay', 'amortisor', 'virajdemiri'],
+    'direksiyon': ['direksiyonmili', 'direksiyonkutusu', 'rotkollari', 'gep', 'direksiyonboru'],
+    'fren': ['vakumpompasi', 'vakumhortumu', 'frenservosu', 'anamerkez', 'hidrolikdeposu', 'absblogu', 'frenborulari'],
+    'klima': ['kondenser', 'klimaborulari', 'genlesmevalfi', 'isiticiunitesi', 'kaloriferpetegi', 'kaloriferhortumlari', 'kabinfani', 'polenfiltresi'],
+}
+for s in out['sistemler']:
+    if s['id'] in ANLATIM: s['anlatim'] = ANLATIM[s['id']]
+    ids = [p['id'] for p in out['parcalar'] if p['sistem'] == s['id']]
+    s['tur'] = [i for i in TUR.get(s['id'], []) if i in ids] + [i for i in ids if i not in TUR.get(s['id'], [])]
+_eks = [s['id'] for s in out['sistemler'] if not s.get('anlatim')]
+print(f"anlatım: {len(out['sistemler']) - len(_eks)}/{len(out['sistemler'])} sistem" + (f" (eksik: {', '.join(_eks)})" if _eks else ''))
+# --- /çeviri ---
+
 json.dump(out, open(f'{SITE}/parts.json', 'w'), ensure_ascii=False, indent=1)
 print(len(P), 'parça', len(refs), 'çizim', os.path.getsize(f'{SITE}/parts.json'), 'bayt')

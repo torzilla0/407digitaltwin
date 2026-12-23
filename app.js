@@ -4,6 +4,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { BUILD, slider, C, steerInfo } from './builders.js';
+import { Akis } from './akis.js';   // akış animasyonları (Faz 2.1)
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -86,7 +87,7 @@ const LS = {
   get(k, d) { try { const v = localStorage.getItem('atlas407.' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem('atlas407.' + k, JSON.stringify(v)); } catch { /* depolama kapalı olabilir */ } },
 };
-const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false };
+const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false, vites: 0 };
 
 function applyLook() {
   for (const { p, mats, obj } of entries) {
@@ -127,16 +128,18 @@ chips.addEventListener('click', ev => {
   const b = ev.target.closest('button'); if (!b) return;
   S.focus = b.dataset.s || null;
   if (S.sel && S.focus && S.sel.sistem !== S.focus) closeInfo();
-  renderChips(); applyLook(); save();
+  renderChips(); applyLook(); kartGoster(S.focus); save();
 });
 
 // ---- bilgi paneli ----
 const info = $('info');
-function rowsHtml(rows) {
+// Türkçe katalog adı (Faz 2.2: name_tr), altında küçük gri harfle katalogdaki özgün ad
+function rowsHtml(rows, code = false) {
   if (!rows.length) return '';
-  return `<table class="pn">${rows.map(r => `<tr><td>${esc(r.pn)}</td><td>${esc(r.name)}${r.qty && r.qty !== '01' ? ` <small>× ${esc(+r.qty)}</small>` : ''}${r.applicable ? `<br><small>${esc(r.applicable)}</small>` : ''}</td></tr>`).join('')}</table>`;
+  return `<table class="pn">${rows.map(r => `<tr><td>${esc(r.pn)}</td><td>${code ? `${esc(r.code)} · ` : ''}${esc(r.name_tr || r.name)}${r.qty && r.qty !== '01' ? ` <small>× ${esc(+r.qty)}</small>` : ''}${r.name_tr ? `<small class="en" lang="en">${esc(r.name)}</small>` : ''}${r.applicable ? `<small class="ap">${esc(r.applicable_tr || r.applicable)}</small>` : ''}</td></tr>`).join('')}</table>`;
 }
 function showInfo(p, fly = false) {
+  if (tur && !turAdim) turDur();          // kullanıcı başka parça seçti: tur durur (Faz 2.3)
   S.sel = p;
   const d = p.ref ? DATA.cizimler[p.ref] : null;
   const [gAd, gAc] = GUVEN[p.guven];
@@ -145,11 +148,11 @@ function showInfo(p, fly = false) {
     <div class="meta"><i style="background:${esc(SYS[p.sistem].renk)}"></i>${esc(SYS[p.sistem].ad)}
       <span class="badge b-${esc(p.guven)}" title="${esc(gAc)}">${esc(gAd)}</span>${p.adet ? `<span>${esc(p.adet)} adet</span>` : ''}</div>
     <dl><dt>Ölçü</dt><dd>${esc(p.olcu)}</dd>${p.arac ? `<dt>Araçta</dt><dd>${esc(p.arac)}</dd>` : ''}${p.not ? `<dt>Not</dt><dd>${esc(p.not)}</dd>` : ''}</dl>
-    ${p.satirlar.length ? `<div class="src">PSA parça numaraları (katalogdaki adıyla)</div>${rowsHtml(p.satirlar)}` : ''}
+    ${p.satirlar.length ? `<div class="src">PSA parça numaraları (Türkçe ad; altında katalogdaki adı)</div>${rowsHtml(p.satirlar)}` : ''}
     <div class="acts"><button id="bFocus">Odakla</button><button id="bIso">${S.xray ? 'Hepsini göster' : 'Yalnız bunu göster'}</button></div>
     ${d ? `<figure><img src="${esc(d.img)}" alt="PSA çizimi ${esc(d.baslik)}" loading="lazy">
       <figcaption>Çizim ${esc(p.ref)} · ${esc(d.baslik)}${p.cagri.length ? ` · çizimdeki no: ${esc(p.cagri.join(', '))}` : ''}${d.uygulama ? ` · ${esc(d.uygulama)}` : ''}</figcaption></figure>
-      <details><summary>Bu çizimdeki tüm parçalar (${d.satirlar.length})</summary>${rowsHtml(d.satirlar.map(r => ({ ...r, name: `${r.code} · ${r.name}` })))}</details>` : ''}
+      <details><summary>Bu çizimdeki tüm parçalar (${d.satirlar.length})</summary>${rowsHtml(d.satirlar, true)}</details>` : ''}
     <div class="src">Kaynak: ${esc(p.kaynak)}</div>`;
   info.classList.add('show'); $('list').classList.remove('show'); $('help').classList.remove('show'); frame();
   $('bFocus').onclick = () => flyTo(p);
@@ -157,16 +160,18 @@ function showInfo(p, fly = false) {
   markList(); applyLook(); save();
   if (fly) flyTo(p);
 }
-function closeInfo() { S.sel = null; info.classList.remove('show'); frame(); markList(); applyLook(); save(); }
+function closeInfo() { if (tur) turDur(); S.sel = null; info.classList.remove('show'); frame(); markList(); applyLook(); save(); }
 document.addEventListener('click', ev => { const c = ev.target.closest('[data-close]'); if (!c) return;
   if (c.dataset.close === 'info') closeInfo(); else { $(c.dataset.close).classList.remove('show'); frame(); } });
 
 // ---- parça listesi ----
+// arama: parça adı, Türkçe/özgün katalog adı ya da PSA no; Türkçe harfler olmadan da eşleşir (soğutma = sogutma)
+const norm = t => String(t ?? '').toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' })[c]);
 function renderList() {
-  const q = $('q').value.trim().toLocaleLowerCase('tr');
+  const q = norm($('q').value.trim()), qn = q.replace(/\s/g, '');
   $('items').innerHTML = DATA.sistemler.map(s => {
-    const ps = DATA.parcalar.filter(p => p.sistem === s.id && (!q || p.ad.toLocaleLowerCase('tr').includes(q) ||
-      p.satirlar.some(r => r.pn.toLowerCase().replace(/\s/g, '').includes(q.replace(/\s/g, '')))));
+    const ps = DATA.parcalar.filter(p => p.sistem === s.id && (!q || norm(p.ad).includes(q) ||
+      p.satirlar.some(r => r.pn.toLowerCase().replace(/\s/g, '').includes(qn) || norm(r.name_tr).includes(q) || norm(r.name).includes(q))));
     if (!ps.length) return '';
     return `<h3><i style="background:${esc(s.renk)}"></i>${esc(s.ad)}</h3>` + ps.map(p =>
       `<button class="it${S.sel === p ? ' on' : ''}" data-p="${esc(p.id)}">${esc(p.ad)}<small>${p.gizli ? 'araçta takılı değil' : esc(p.satirlar[0]?.pn || '')}</small></button>`).join('');
@@ -227,22 +232,105 @@ $('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('
 $('bBody').onclick = e => { S.body = !S.body; e.currentTarget.classList.toggle('on', S.body); LS.set('body', S.body); applyLook(); save(); };
 $('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList.toggle('on', S.sysColor); applyLook(); save(); };
 $('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
-$('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); save(); });
+$('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); if (akis.acik) renderAkis(); save(); });
 // direksiyon: −1…1 (artı = sola); ortaya yakınsa sıfıra oturt, çift dokunuşta düzle
 $('rSteer').addEventListener('input', e => { let v = -e.target.value; if (Math.abs(v) < 0.04) v = 0; S.steer = v; pose(); save(); });
 $('rSteer').addEventListener('dblclick', e => { e.target.value = 0; S.steer = 0; pose(); save(); });
+// ---- vites kolu (Faz 3.3): P-R-N-D-M; kabindeki kol ve şanzıman seçici kolu S.vites'i okur ----
+const VITES = ['P', 'R', 'N', 'D', 'M'];
+function renderVites() { $('bVites').textContent = `Vites: ${VITES[S.vites | 0]}`; }
+$('bVites').onclick = () => { S.vites = ((S.vites | 0) + 1) % VITES.length; renderVites(); pose(); save(); };
+
+// ---- akış (Faz 2.1) ----
+// "Akışlar" düğmesi alttaki ikinci çip satırını açar; her akış kendi çipiyle aç/kapa. Mantık akis.js'te.
+const akis = new Akis(motor, entries, S);
+const akisOf = sid => akis.defs.find(d => d.sistem === sid);
+let akisSon = null;                                       // açıklama satırında gösterilen akış
+function renderAkis() {
+  $('akisBar').hidden = !akis.acik; $('bAkis').classList.toggle('on', akis.acik); $('bAkis').setAttribute('aria-expanded', String(akis.acik));
+  const hepsi = akis.defs.every(d => akis.on.has(d.id));
+  $('akisChips').innerHTML = `<button data-a="*" class="${hepsi ? 'on' : ''}">Hepsi</button>` + akis.defs.map(d =>
+    `<button data-a="${esc(d.id)}" class="${akis.on.has(d.id) ? 'on' : ''}" aria-pressed="${akis.on.has(d.id)}"><i style="background:${esc(d.renk)}"></i>${esc(d.ad)}</button>`).join('');
+  const son = akis.defs.find(d => d.id === akisSon && akis.on.has(d.id)) || akis.defs.find(d => akis.on.has(d.id));
+  $('akisYol').innerHTML = S.exp > 0.25 && akis.on.size ? 'Patlatmada akışlar gizlenir; görmek için Patlat\'ı sıfıra al.'
+    : son ? `<b style="color:${esc(son.renk)}">${esc(son.ad)}:</b> ${esc(son.yol)}` : 'Bir akış seç: renkli çizgi, o sıvının ya da havanın parçaların içinden geçtiği yolu gösterir.';
+}
+function akisAc(v) { akis.setAcik(v); renderAkis(); }
+$('bAkis').onclick = () => {
+  const v = !akis.acik;
+  if (v && !akis.on.size) { const f = akisOf(S.focus); if (f) { akis.show(f.id); akisSon = f.id; } }   // odaktaki sistemin akışıyla aç
+  akisAc(v); kartCiz(); save();
+};
+$('akisChips').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-a]'); if (!b) return;
+  const id = b.dataset.a;
+  if (id === '*') { const hepsi = akis.defs.every(d => akis.on.has(d.id)); for (const d of akis.defs) akis.show(d.id, !hepsi); }
+  else { akis.toggle(id); if (akis.on.has(id)) akisSon = id; }
+  renderAkis(); kartCiz(); save();
+});
+
+// ---- sistem kartı ve tur (Faz 2.3) ----
+// Sistem çipi seçilince "Bu ne işe yarar?" kartı açılır. "Tur" o sistemde o an var olan parçaları sırayla gösterir
+// (gizli parçalar başka parça yoksa), ≈4 sn'de bir kendiliğinden ilerler; Önceki / Sonraki / Durdur.
+const kart = $('kart'), TUR_MS = 4000;
+let kartSys = null, tur = null, turAdim = false, turBitti = false;
+function turListesi(sid) {
+  const ids = SYS[sid]?.tur || [], var_ = entries.map(e => e.p).filter(p => p.sistem === sid);
+  const sirali = [...ids.map(id => var_.find(p => p.id === id)).filter(Boolean), ...var_.filter(p => !ids.includes(p.id))];
+  const acik = sirali.filter(p => !p.gizli);
+  return acik.length ? acik : sirali;
+}
+function kartCiz() {
+  kart.hidden = !kartSys; if (!kartSys) return;
+  const s = SYS[kartSys], n = turListesi(kartSys).length, f = akisOf(kartSys), p = tur && tur.list[tur.i];
+  kart.classList.toggle('tur', !!tur);
+  kart.innerHTML = `<button class="x" data-kart="kapat" aria-label="Kartı kapat">×</button>
+    <h3><i style="background:${esc(s.renk)}"></i>${esc(s.ad)}</h3>
+    <p>${esc(s.anlatim || 'Bu sistem için kısa anlatım henüz yazılmadı.')}</p>
+    ${tur ? `<div class="tn">Tur: ${tur.i + 1} / ${tur.list.length} · <b>${esc(p.ad)}</b></div>
+      <div class="ka"><button data-kart="onceki" ${tur.i ? '' : 'disabled'}>‹ Önceki</button><button data-kart="sonraki">${tur.i + 1 < tur.list.length ? 'Sonraki ›' : 'Bitir'}</button><button data-kart="dur">■ Durdur</button></div>`
+    : `<div class="ka"><button data-kart="tur" ${n ? '' : 'disabled'}>${n ? `${turBitti ? '↻ Turu tekrarla' : '▶ Tur'} <small>${n} parça</small>` : 'Bu sistemde henüz parça yok'}</button>${f ? `<button data-kart="akis" class="${akis.acik && akis.on.has(f.id) ? 'on' : ''}"><i style="background:${esc(f.renk)}"></i>Akışı göster</button>` : ''}</div>`}`;
+}
+function kartGoster(sid) { if (sid !== kartSys) { turDur(); turBitti = false; } kartSys = sid && SYS[sid] ? sid : null; kartCiz(); }
+function turBaslat() { const list = turListesi(kartSys); if (!list.length) return; tur = { list, i: 0, timer: 0 }; turBitti = false; turGit(0); }
+function turGit(i) {
+  if (!tur) return;
+  clearTimeout(tur.timer);
+  if (i >= tur.list.length) { turDur(); turBitti = true; kartCiz(); return; }
+  tur.i = Math.max(0, i);
+  turAdim = true; try { showInfo(tur.list[tur.i], true); } finally { turAdim = false; }
+  kartCiz();
+  tur.timer = setTimeout(() => turGit(tur ? tur.i + 1 : 0), TUR_MS);
+}
+function turDur() { if (!tur) return; clearTimeout(tur.timer); tur = null; kartCiz(); }
+kart.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-kart]'); if (!b) return;
+  const a = b.dataset.kart;
+  if (a === 'kapat') { turDur(); kartSys = null; kartCiz(); save(); }
+  else if (a === 'tur') turBaslat();
+  else if (a === 'dur') turDur();
+  else if (a === 'onceki') turGit(tur.i - 1);
+  else if (a === 'sonraki') turGit(tur.i + 1);
+  else if (a === 'akis') { const f = akisOf(kartSys), on = !(akis.acik && akis.on.has(f.id)); akis.show(f.id, on); if (on) { akisSon = f.id; akisAc(true); } else renderAkis(); kartCiz(); save(); }
+});
+// alt çubuğun yüksekliği değişince (akış satırı açılınca) paneller ve kart onun üstünde kalsın
+const dock = document.querySelector('.dock');
+new ResizeObserver(() => { document.documentElement.style.setProperty('--dock-h', dock.offsetHeight + 'px'); frame(); }).observe(dock);
 
 // ---- yeniden yüklemede durumu koru ----
 function save() {
-  window.claude?.hot?.snapshot?.(() => ({ sel: S.sel?.id ?? null, focus: S.focus, xray: S.xray, sysColor: S.sysColor, exp: S.exp, th: S.th, steer: S.steer, body: S.body,
-    cam: camera.position.toArray(), tgt: controls.target.toArray() }));
+  window.claude?.hot?.snapshot?.(() => ({ sel: S.sel?.id ?? null, focus: S.focus, xray: S.xray, sysColor: S.sysColor, exp: S.exp, th: S.th, steer: S.steer, body: S.body, vites: S.vites,
+    cam: camera.position.toArray(), tgt: controls.target.toArray(), akis: akis.active(), akisAcik: akis.acik, kart: kartSys }));
 }
 function start(d = {}) {
   if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
-  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false) });
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false), vites: d.vites ?? 0 });
+  renderVites();
   $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer; $('bBody').classList.toggle('on', S.body);
   renderChips(); pose(); applyLook();
+  for (const id of d.akis || []) akis.show(id);
+  akis.setAcik(!!d.akisAcik); renderAkis(); kartGoster(d.kart && d.kart === S.focus ? d.kart : null);
   if (d.sel && byId[d.sel]) showInfo(byId[d.sel]);
   save();
 }
@@ -272,8 +360,12 @@ renderer.setAnimationLoop(now => {
     camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
     if (k === 1) { fly = null; save(); }
   }
+  akis.tick(dt);
   controls.update(); renderer.render(scene, camera);
 });
 
 // test için
-window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook, pose, byId, THREE, scene, renderer, slider, C };
+window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook, pose, byId, THREE, scene, renderer, slider, C,
+  akis, akisAc, renderAkis,                                                     // akış (Faz 2.1): __atlas.akis.show('hava'), akisAc(true)
+  kart: { goster: kartGoster, turBaslat, turGit, turDur, get tur() { return tur && { i: tur.i, n: tur.list.length, id: tur.list[tur.i]?.id }; } },   // Faz 2.3
+  flyNow() { if (fly) { camera.position.copy(fly.p1); controls.target.copy(fly.t1); fly = null; controls.update(); } } };   // test: uçuşu bitir

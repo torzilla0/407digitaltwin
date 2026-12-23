@@ -1,0 +1,80 @@
+{
+ "info": {
+  "Code": "D2F224D55A",
+  "Name": "AUTOMATIC GEARBOX CONTROL LEVER",
+  "Date": "21.02.2012",
+  "Application": "HP AUTOMATIC GEARBOX"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/85/00017485.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2400 X4",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL LEVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2403 Z8",
+   "qty": "01",
+   "name": "GEAR KNOB, DARK SILVER GREY",
+   "applicable": "LEATHER GEAR LEVER KNOB",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2403 EF",
+   "qty": "01",
+   "name": "GEAR KNOB, BLACK CORNELIE",
+   "applicable": "GEAR LEVER KNOB CHROME INSERT",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2461 E3",
+   "qty": "01",
+   "name": "GEAR SELECTION GRILLE",
+   "applicable": "Until OPR 10615",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2456 F4",
+   "qty": "01",
+   "name": "GEAR SELECTION GRILLE, DARK SILVER GREY",
+   "applicable": "Since OPR 10616",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2406 F4",
+   "qty": "01",
+   "name": "WEATHERSTRIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2408 81",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL BOOT PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 74",
+   "qty": "04",
+   "name": "SELF LOCKING NUT, 6X100-6",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox controls",
+ "title": "AUTOMATIC GEARBOX CONTROL LEVER",
+ "refdoc": "D2F224D55A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IGNvbnRyb2xzIiwiODAiOiJBVVRPTUFUSUMgR0VBUkJPWCBDT05UUk9MIExFVkVSIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxOHx8cmVmZG9jcz09RDJGMjI0RDU1QXx8cmVmZG9jPT1EMkYyMjRENTVBfHxzdWJHcnBOYW1lPT1BVVRPTUFUSUMgR0VBUkJPWCBDT05UUk9MIExFVkVSfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_C/data/catcar/gearbox_controls/D2F224D55A_00017485.jpg"
+}

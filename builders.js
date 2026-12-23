@@ -19,6 +19,7 @@ import './builders/direksiyon.js';
 import './builders/fren.js';
 import './builders/arkatakim.js';
 import './builders/klima.js';
+import './builders/kabin.js';
 import './builders/kaporta.js';
 import './builders/civata.js';
 export { C, beltPath, PULLEYS, BUILD, slider } from './builders/ortak.js';

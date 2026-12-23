@@ -1,0 +1,88 @@
+{
+ "info": {
+  "Code": "D2F224D60A",
+  "Name": "AUTOMATIC GEARBOX CONTROL CABLE",
+  "Date": "11.06.2012",
+  "Application": "Auto gearbox AL4"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/85/00013085.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2416 42",
+   "qty": "01",
+   "name": "AGB SELECTING LEVER, + UP TO O 11129 0250 59 (1) + 6936 A0 (1)",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2437 54",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2444 Z3",
+   "qty": "01",
+   "name": "CONTROL CABLE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "16082848 80",
+   "qty": "01",
+   "name": "EM:GEARBOX CONTROL CABLE PSA",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2579 55",
+   "qty": "01",
+   "name": "GEAR-BOX HOUSING COLLAR SCREW, DIAM 6X100-35",
+   "applicable": "Until OPR 11129",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "0250 59",
+   "qty": "01",
+   "name": "SCREW WITH BASE, DIAM 6X100-36",
+   "applicable": "Since OPR 11130",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6913 T6",
+   "qty": "02",
+   "name": "SCREW CBLX RDL, 8X125-25, Replaced by 6913 W4",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6979 C1",
+   "qty": "01",
+   "name": "STOP-RING, 22X2,5",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6936 A0",
+   "qty": "01",
+   "name": "BASE NUT, 6X100-6-10",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox controls",
+ "title": "AUTOMATIC GEARBOX CONTROL CABLE",
+ "refdoc": "D2F224D60A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IGNvbnRyb2xzIiwiODAiOiJBVVRPTUFUSUMgR0VBUkJPWCBDT05UUk9MIENBQkxFIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDAxOHx8cmVmZG9jcz09RDJGMjI0RDYwQXx8cmVmZG9jPT1EMkYyMjRENjBBfHxzdWJHcnBOYW1lPT1BVVRPTUFUSUMgR0VBUkJPWCBDT05UUk9MIENBQkxFfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_C/data/catcar/gearbox_controls/D2F224D60A_00013085.jpg"
+}

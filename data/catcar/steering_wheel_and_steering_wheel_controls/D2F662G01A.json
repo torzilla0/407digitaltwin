@@ -1,0 +1,72 @@
+{
+ "info": {
+  "Code": "D2F662G01A",
+  "Name": "SWITCHING BLOCK REMOTE CONTROL",
+  "Date": "23.07.2011",
+  "Application": "WITHOUT NAVIGATION SYSTEM Except BSI EVOLUTION + COM 2008"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/89/00017689.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6242 T0",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT",
+   "applicable": "W/O REAR SCREEN WASH WIPE And Until OPR 10394",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6242 T0",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT",
+   "applicable": "WITHOUT HANDS-FREE TELEPHONE KIT And W/O REAR SCREEN WASH WIPE And Since OPR 10395",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6242 S6",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT",
+   "applicable": "WITH HANDS-FREE TELEPHONE KIT And W/O REAR SCREEN WASH WIPE And Since OPR 10565",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6242 Z6",
+   "qty": "01",
+   "name": "CAR RADIO REMOTE CONTROL",
+   "applicable": "Until OPR 10919",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6242 Z6",
+   "qty": "01",
+   "name": "CAR RADIO REMOTE CONTROL",
+   "applicable": "REMOTE RADIO CONTROL And Since OPR 10920 Except JAPAN RADIO FREQUENCY",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6242 Z9",
+   "qty": "01",
+   "name": "CDE REGULAT",
+   "applicable": "SPEED CONTROL",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6242 Z8",
+   "qty": "01",
+   "name": "CDE REGULAT",
+   "applicable": "REGULATOR OR SPEED LIMIT",
+   "supplier": ""
+  }
+ ],
+ "group": "steering wheel and steering wheel controls",
+ "title": "SWITCHING BLOCK REMOTE CONTROL",
+ "refdoc": "D2F662G01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJzdGVlcmluZyB3aGVlbCBhbmQgc3RlZXJpbmcgd2hlZWwgY29udHJvbHMiLCI4MCI6IlNXSVRDSElORyBCTE9DSyBSRU1PVEUgQ09OVFJPTCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMzR8fHJlZmRvY3M9PUQyRjY2MkcwMUF8fHJlZmRvYz09RDJGNjYyRzAxQXx8c3ViR3JwTmFtZT09U1dJVENISU5HIEJMT0NLIFJFTU9URSBDT05UUk9MfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_C/data/catcar/steering_wheel_and_steering_wheel_controls/D2F662G01A_00017689.jpg"
+}

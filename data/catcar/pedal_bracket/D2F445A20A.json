@@ -1,0 +1,80 @@
+{
+ "info": {
+  "Code": "D2F445A20A",
+  "Name": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+  "Date": "23.07.2011",
+  "Application": "BVM5 And RIGHT HAND DRIVE And Until OPR 10117"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/74/00086974.jpg",
+ "rows": [
+  {
+   "code": "02",
+   "pn": "4501 T3",
+   "qty": "01",
+   "name": "BRAKE PEDAL, ASS",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "4504 17",
+   "qty": "01",
+   "name": "PEDAL COVER",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "4503 18",
+   "qty": "01",
+   "name": "PEDAL SPINDLE, 8X125-85",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "4503 19",
+   "qty": "02",
+   "name": "NUT WITH WASHER, 8X125",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "4533 49",
+   "qty": "01",
+   "name": "BRAKE PEDAL PUSH-ROD PIN",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "7518 E8",
+   "qty": "02",
+   "name": "PLUG TOWBALL, DIAM 25",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "15",
+   "pn": "4534 67",
+   "qty": "01",
+   "name": "STRAP STOP SWITCH KIT, SEE IF D6AW34Q0",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 70",
+   "qty": "08",
+   "name": "NUT WITH BASE, 8X125-8-13, Replaced by 4503 43",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "pedal bracket",
+ "title": "BRAKE PEDAL TOE BOARD ASSY CONTACT SWITC",
+ "refdoc": "D2F445A20A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJwZWRhbCBicmFja2V0IiwiODAiOiJCUkFLRSBQRURBTCBUT0UgQk9BUkQgQVNTWSBDT05UQUNUIFNXSVRDIn18fGNvZGU9PTFQRDJ8fGJvZHk9PUIwREE0fHxlbmdpbmU9PUIwRjlRfHxjYXRfaWQ9PUZDVDAwMDF8fHN1YkdycF9pZD09RkNUMDA0N3x8cmVmZG9jcz09RDJGNDQ1QTIwQXx8cmVmZG9jPT1EMkY0NDVBMjBBfHxzdWJHcnBOYW1lPT1CUkFLRSBQRURBTCBUT0UgQk9BUkQgQVNTWSBDT05UQUNUIFNXSVRDfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_C/data/catcar/pedal_bracket/D2F445A20A_00086974.jpg"
+}

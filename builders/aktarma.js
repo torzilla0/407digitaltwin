@@ -2,9 +2,14 @@
 // Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
 import * as THREE from 'three';
 import { AXLE, BUILD, HUB, PI, TAU, TYRE, box, circHole, circlePts, cylX, cylY, cylZ, extX, gearX, holeZY, hull,
-  latheX, latheY, mesh, rbox, shapeZY, tube, v2 } from './ortak.js';
+  latheX, latheY, mergeGeos, mesh, rbox, shapeZY, tube, v2 } from './ortak.js';
 
 const DIFF = { y: -0.10, z: -0.16 };
+// Vites seçici mili (şanzıman üstünde, dikey) ve kablo mafsalı; kabin kolu (builders/kabin.js) kabloyla buna bağlı.
+export const SEL = { x: 0.46, z: -0.1, ball: [0.46, 0.204, -0.163], end: [0.372, 0.204, -0.163] };   // end: kablo kılıfı ucu (braket 02)
+// S.vites: 0 P, 1 R, 2 N, 3 D, 4 M (sıralı mod: şanzıman kolu D'de kalır, +/− elektrikle). Açı: dikey mil etrafında (rad).
+export const SEL_ANG = [0, 0.15, 0.30, 0.45, 0.45];
+export const selAngle = S => SEL_ANG[Math.max(0, Math.min(4, Math.round((S && S.vites) || 0)))];
 
 // ---- şanzıman ve aktarma ----
 // Şanzıman (ZF 4HP20) — katalog çizimleri D2F222B05A (komple) ve D2F222E01A (gövde, çan, filtre) bakılarak:
@@ -69,17 +74,38 @@ BUILD.sanziman = ({ mat }) => {
   mesh(latheX([[0.026, 0.56], [0.036, 0.56], [0.036, 0.59], [0.032, 0.6], [0.026, 0.6]], 28).translate(0, DIFF.y, DIFF.z), m, g);
   mesh(latheX([[0.026, 0.27], [0.032, 0.27], [0.036, 0.28], [0.036, 0.30], [0.026, 0.30]], 28).translate(0, DIFF.y, DIFF.z), m, g);
   for (const x of [0.596, 0.27]) mesh(latheX([[0.016, x], [0.027, x], [0.027, x + 0.004], [0.016, x + 0.004]], 28).translate(0, DIFF.y, DIFF.z), rb, g); // keçeler
-  // vites seçici mili + kolu, konum anahtarı
-  mesh(cylY(0.016, 0.163, 0.18, 20).translate(0.46, 0, -0.1), m, g);
-  mesh(cylY(0.006, 0.18, 0.2, 10).translate(0.46, 0, -0.1), st, g);
-  mesh(rbox(0.016, 0.008, 0.075, 0.003, 0.46, 0.196, -0.13), st, g);
-  mesh(new THREE.SphereGeometry(0.008, 12, 10).translate(0.46, 0.204, -0.163), st, g);                   // kablo mafsalı
+  // vites seçici mili yuvası, konum anahtarı (mil, kol ve kablo mafsalı ayrı hareketli parça: BUILD.secicikol)
+  mesh(cylY(0.016, 0.163, 0.18, 20).translate(SEL.x, 0, SEL.z), m, g);
   mesh(rbox(0.05, 0.05, 0.018, 0.006, 0.5, 0.11, -0.14), pl, g);                                         // konum anahtarı
   mesh(rbox(0.022, 0.016, 0.014, 0.003, 0.52, 0.14, -0.142), pl, g);
   // soğutucu rakorları, devir sensörleri, havalandırma
   for (const y of [-0.08, -0.02]) mesh(cylZ(0.009, 0.13, 0.146, 6).translate(0.455, y, 0), st, g);
   for (const x of [0.38, 0.43]) { mesh(cylY(0.01, 0.163, 0.185, 12).translate(x, 0, -0.06), pl, g); mesh(rbox(0.016, 0.012, 0.02, 0.003, x, 0.19, -0.06), pl, g); }
   mesh(cylY(0.004, 0.163, 0.2, 8).translate(0.41, 0, 0.0), rb, g); mesh(cylY(0.008, 0.2, 0.21, 10).translate(0.41, 0, 0.0), rb, g);
+  return g;
+};
+// Vites seçici kolu (D2F224D62A, 01 + sıkma cıvatası 70): şanzıman üstündeki dikey mile sıkılan kol ve kablo mafsalı.
+// Hareketli: S.vites'e göre mil etrafında döner; kablonun iç teli (çubuk) kılıf ucundan mafsala uzanır. Küçük tutuldu
+// (2 çizim çağrısı) çünkü hareketli parçalar birleştirilmez.
+BUILD.secicikol = ({ mat }) => {
+  const g = new THREE.Group(), st = mat('#c3c8cd', { roughness: 0.35, metalness: 0.85 }), dk = mat('#3a3e44', { roughness: 0.5, metalness: 0.6 });
+  const p = new THREE.Group(), q = new THREE.Group(); p.position.set(SEL.x, 0, SEL.z); q.position.set(-SEL.x, 0, -SEL.z); p.add(q); g.add(p);
+  const hex = new THREE.CylinderGeometry(0.0055, 0.0055, 0.005, 6); hex.rotateZ(PI / 2); hex.translate(SEL.x + 0.011, 0.196, SEL.z - 0.012);
+  mesh(mergeGeos([cylY(0.006, 0.18, 0.2, 10).translate(SEL.x, 0, SEL.z),                                  // mil
+    rbox(0.016, 0.008, 0.075, 0.003, SEL.x, 0.196, -0.13),                                                // kol
+    new THREE.SphereGeometry(0.008, 12, 10).translate(...SEL.ball), hex]), st, q);                        // kablo mafsalı + sıkma cıvatası
+  const rodGeo = new THREE.CylinderGeometry(0.0028, 0.0028, 1, 8); rodGeo.translate(0, 0.5, 0);
+  const eye = new THREE.TorusGeometry(0.0085, 0.0022, 6, 16); eye.rotateY(PI / 2); eye.translate(0, 1, 0);   // mafsal yuvası (çubuğun ucunda)
+  const rod = mesh(mergeGeos([rodGeo, eye]), dk, g);
+  const E = new THREE.Vector3(...SEL.end), B = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0);
+  g.userData.anim = (th, S) => {
+    const a = selAngle(S); p.rotation.y = a;
+    const bx = SEL.ball[0] - SEL.x, bz = SEL.ball[2] - SEL.z;                                             // mafsalın mile göre konumu, döndür
+    B.set(SEL.x + bx * Math.cos(a) + bz * Math.sin(a), SEL.ball[1], SEL.z - bx * Math.sin(a) + bz * Math.cos(a));
+    const d = B.clone().sub(E), L = d.length();
+    rod.position.copy(E); rod.quaternion.setFromUnitVectors(up, d.normalize()); rod.scale.set(1, L, 1);
+  };
+  g.userData.anim(0, {});
   return g;
 };
 // Şanzıman beyni: kanatlı alüminyum kasa, bağlama kulakları, konnektör ve kablo demeti

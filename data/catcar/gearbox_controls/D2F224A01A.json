@@ -1,0 +1,120 @@
+{
+ "info": {
+  "Code": "D2F224A01A",
+  "Name": "GEAR CHANGE CONTROL BINACLE SIDE",
+  "Date": "23.07.2011",
+  "Application": "GEARBOX BE4R And Until OPR 10485"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/96/00090196.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "2400 CG",
+   "qty": "01",
+   "name": "GEARSHIFT CONTROL LEVER, Replaced by 2437 F1",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2403 AJ",
+   "qty": "01",
+   "name": "GEAR KNOB, Replaced by 2403 CN",
+   "applicable": "GEAR LEVER KNOB CHROME INSERT",
+   "supplier": ""
+  },
+  {
+   "code": "02",
+   "pn": "2403 P2",
+   "qty": "01",
+   "name": "GEAR KNOB, CUIR, MEDIUM GREY",
+   "applicable": "LEATHER GEAR LEVER KNOB",
+   "supplier": ""
+  },
+  {
+   "code": "03",
+   "pn": "2437 86",
+   "qty": "01",
+   "name": "BRACKET",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "04",
+   "pn": "2444 CJ",
+   "qty": "01",
+   "name": "CONTROL CABLE, PASSAGE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "2444 CP",
+   "qty": "01",
+   "name": "CONTROL CABLE, SELECTION",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "2407 79",
+   "qty": "01",
+   "name": "GEARSHIFT CNTRL FEEDBACK PLATE",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "07",
+   "pn": "2452 A5",
+   "qty": "01",
+   "name": "GEARSHIFT LINK",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "08",
+   "pn": "2438 25",
+   "qty": "02",
+   "name": "CONTROL CABLE RETAINING CLIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "09",
+   "pn": "2406 F4",
+   "qty": "01",
+   "name": "WEATHERSTRIP",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "70",
+   "pn": "6936 74",
+   "qty": "04",
+   "name": "SELF LOCKING NUT, 6X100-6",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "71",
+   "pn": "6922 76",
+   "qty": "02",
+   "name": "SELF LOCKING SELF-TAP SCREWS, DIAM 8X125-30, Replaced by 6922 F0",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "72",
+   "pn": "6936 64",
+   "qty": "01",
+   "name": "NUT WITH BASE, 7X100-7-11",
+   "applicable": "",
+   "supplier": ""
+  }
+ ],
+ "group": "gearbox controls",
+ "title": "GEAR CHANGE CONTROL BINACLE SIDE",
+ "refdoc": "D2F224A01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJnZWFyYm94IGNvbnRyb2xzIiwiODAiOiJHRUFSIENIQU5HRSBDT05UUk9MIEJJTkFDTEUgU0lERSJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMTh8fHJlZmRvY3M9PUQyRjIyNEEwMUF8fHJlZmRvYz09RDJGMjI0QTAxQXx8c3ViR3JwTmFtZT09R0VBUiBDSEFOR0UgQ09OVFJPTCBCSU5BQ0xFIFNJREV8fHN1cHBsaWVyPT0%3D",
+ "img_file": "/root/wt_C/data/catcar/gearbox_controls/D2F224A01A_00090196.jpg"
+}

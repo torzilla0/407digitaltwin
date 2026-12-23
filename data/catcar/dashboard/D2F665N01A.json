@@ -1,0 +1,87 @@
+{
+ "info": {
+  "Code": "D2F665N01A",
+  "Name": "FASCIA PANEL SWITCHES AND PLUGS",
+  "Date": "23.07.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/21/00017721.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6554 EA",
+   "qty": "01",
+   "name": "WARNING SWITCH",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6554 EX",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "WITHOUT THEFT PROTECTION ALARM And WITHOUT OBSTACLE DETECTOR",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6554 EY",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "WITHOUT THEFT PROTECTION ALARM And OBSTACLE DETECTOR",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6554 EZ",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "ALARM ULTRASONIC+PERIMETER STD And WITHOUT OBSTACLE DETECTOR",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6554 FA",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "ALARM ULTRASONIC+PERIMETER STD And OBSTACLE DETECTOR",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6554 FE",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "MANUAL REAR CHILD LOCK And WITHOUT VARIABLE SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6554 FF",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "MANUAL REAR CHILD LOCK And VARIABLE SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6554 FJ",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "ELECTRIC REAR CHILD LOCK And WITHOUT VARIABLE SUSPENSION",
+   "supplier": ""
+  },
+  {
+   "code": "06",
+   "pn": "6554 FK",
+   "qty": "01",
+   "name": "MULTIFUNCTION SWITCH BLOCK",
+   "applicable": "ELECTRIC REAR CHILD LOCK And VARIABLE SUSPENSION",
+   "supplier": ""
+  }
+ ],
+ "group": "dashboard",
+ "title": "FASCIA PANEL SWITCHES AND PLUGS",
+ "refdoc": "D2F665N01A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJlcXVpcG1lbnQiLCI3MCI6ImRhc2hib2FyZCIsIjgwIjoiRkFTQ0lBIFBBTkVMIFNXSVRDSEVTIEFORCBQTFVHUyJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMjAwfHxzdWJHcnBfaWQ9PUZDVDAyMTJ8fHJlZmRvY3M9PUQyRjY2NU4wMUF8fHJlZmRvYz09RDJGNjY1TjAxQXx8c3ViR3JwTmFtZT09RkFTQ0lBIFBBTkVMIFNXSVRDSEVTIEFORCBQTFVHU3x8c3VwcGxpZXI9PQ%3D%3D",
+ "img_file": "/root/wt_C/data/catcar/dashboard/D2F665N01A_00017721.jpg"
+}

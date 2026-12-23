@@ -1,0 +1,87 @@
+{
+ "info": {
+  "Code": "D2F662G06A",
+  "Name": "SWITCHING BLOCK REMOTE CONTROL",
+  "Date": "07.09.2011"
+ },
+ "img": "http://ci.catcar.info/peugeot/img/pr/54/00073554.jpg",
+ "rows": [
+  {
+   "code": "01",
+   "pn": "6242 NC",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT, Replaced by 96773905 ZD",
+   "applicable": "FRONT WIPER BLADE WITH RAIN SENSOR And BSI EVOLUTION + COM 2008 And Until OPR 12181",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6243 86",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT, Replaced by 96773905 ZD",
+   "applicable": "FRONT WIPER BLADE WITH RAIN SENSOR And Since OPR 12182 Until OPR 12746",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "96773905 XT",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT, Replaced by 96773905 ZD",
+   "applicable": "FRONT WIPER BLADE WITH RAIN SENSOR And Since OPR 12747",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6242 TA",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT, Replaced by 96773901 ZD",
+   "applicable": "FRONT WIPER BLADE W/O RAIN SENSOR And BSI EVOLUTION + COM 2008 And Until OPR 12186",
+   "supplier": ""
+  },
+  {
+   "code": "01",
+   "pn": "6243 87",
+   "qty": "01",
+   "name": "MULTI-FUNCTION CONTROL UNIT, Replaced by 96773901 ZD",
+   "applicable": "FRONT WIPER BLADE W/O RAIN SENSOR And Since OPR 12187",
+   "supplier": ""
+  },
+  {
+   "code": "05",
+   "pn": "6242 Z6",
+   "qty": "01",
+   "name": "CAR RADIO REMOTE CONTROL",
+   "applicable": "",
+   "supplier": ""
+  },
+  {
+   "code": "10",
+   "pn": "6242 Z8",
+   "qty": "01",
+   "name": "CDE REGULAT",
+   "applicable": "REGULATOR OR SPEED LIMIT",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6556 H9",
+   "qty": "01",
+   "name": "CONNECTOR BRACKET STRENGTHENER",
+   "applicable": "Until OPR 11892",
+   "supplier": ""
+  },
+  {
+   "code": "20",
+   "pn": "6490 FL",
+   "qty": "01",
+   "name": "CONNECTOR BRACKET STRENGTHENER",
+   "applicable": "REMOTE RADIO CONTROL And Since OPR 12026",
+   "supplier": ""
+  }
+ ],
+ "group": "steering wheel and steering wheel controls",
+ "title": "SWITCHING BLOCK REMOTE CONTROL",
+ "refdoc": "D2F662G06A",
+ "url": "https://www.catcar.info/peugeot/?lang=en&l=c3Q9PTgwfHxzdHM9PXsiMTAiOiJNb2RlbCIsIjIwIjoiNDA3IiwiNDAiOiJCb2R5OiA0IERPT1IgU0FMT09OIFwvIEVuZ2luZTogMi4wIEhEaSAxMzggcGFydGljbGUgZW1pc3Npb24gZmlsdGVyIiwiNTAiOiJtZWNoYW5pY2FsIiwiNzAiOiJzdGVlcmluZyB3aGVlbCBhbmQgc3RlZXJpbmcgd2hlZWwgY29udHJvbHMiLCI4MCI6IlNXSVRDSElORyBCTE9DSyBSRU1PVEUgQ09OVFJPTCJ9fHxjb2RlPT0xUEQyfHxib2R5PT1CMERBNHx8ZW5naW5lPT1CMEY5UXx8Y2F0X2lkPT1GQ1QwMDAxfHxzdWJHcnBfaWQ9PUZDVDAwMzR8fHJlZmRvY3M9PUQyRjY2MkcwNkF8fHJlZmRvYz09RDJGNjYyRzA2QXx8c3ViR3JwTmFtZT09U1dJVENISU5HIEJMT0NLIFJFTU9URSBDT05UUk9MfHxzdXBwbGllcj09",
+ "img_file": "/root/wt_C/data/catcar/steering_wheel_and_steering_wheel_controls/D2F662G06A_00073554.jpg"
+}
