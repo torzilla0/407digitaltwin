@@ -1,10 +1,10 @@
 # Gece çalışması durumu
 
-Henüz başlamadı. (Görev her dalganın başında ve sonunda bu dosyayı günceller.)
+Gece çalışması 23 Ara 2026 04:05'te başladı. (Görev her dalganın başında ve sonunda bu dosyayı günceller.)
 
 | Dalga | Durum |
 |---|---|
-| D0 | bekliyor |
+| D0 | başladı |
 | D1 | bekliyor |
 | D2 | bekliyor |
 | D3 | bekliyor |
