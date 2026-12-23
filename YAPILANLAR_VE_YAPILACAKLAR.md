@@ -4,8 +4,8 @@
 
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
-Son güncelleme: 22 Aralık 2026 · Sürüm: **v4.1** (135 parça, 21 sistem)
-Canlı sayfa: https://torzilla0.github.io/407digitaltwin/
+Son güncelleme: 23 Aralık 2026 (gece çalışması sonu) · Sürüm: **v5.0** (159 parça, 22 sistem)
+Canlı sayfa: https://torzilla0.github.io/407digitaltwin/ · Gece çalışması raporu: [docs/gece_raporu.md](docs/gece_raporu.md)
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
 Şase no'nun 6–8. haneleri motor kodunu **RHR** olarak doğruladı.
@@ -90,8 +90,8 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [x] Kinematik (Çalıştır, patlatma) korundu; 93 parçanın hepsi hatasız oluşuyor (≈1 milyon köşe, ≈1 870 mesh).
 - [x] Katalog düzeltmesi: ön aks çizimindeki 07 alt değil **üst salıncak**; notu düzeltildi, parça henüz çizilmedi.
 - Bilinen: delikler gerçek oyuk değil; alternatör triger kapağına ~1 cm yakın; tek başına gösterilen karterde cıvata gövdeleri flanşın üstünde görünüyor.
-- [ ] **Performans (C4) artık önemli:** aynı malzemeli küçük parçalar birleştirilmeli; tablette akıcılık kontrol edilmeli.
-- [ ] Üst salıncak (07) çizilecek.
+- [x] ~~**Performans (C4) artık önemli:** aynı malzemeli küçük parçalar birleştirilmeli~~ — v4.0'da `mergeStatic`, gece D2'de `birlestir.js` (bölüm 16). Gerçek tablette ölçüm hâlâ yapılmadı.
+- [x] ~~Üst salıncak (07) çizilecek.~~ — gece D1 (bölüm 15).
 
 ### 10. Performans
 - [x] Hareketsiz parçalarda aynı görünümlü meshler yüklemede birleştiriliyor (`mergeStatic`, app.js): çizim çağrısı 1858 → 707 (v4.0'da 117 parçayla 792), yazılım GPU'sunda kare süresi 26 → 7 ms.
@@ -110,24 +110,109 @@ Kaput açıkken önden çekilen 18 saniyelik video (gece, el feneriyle) karelere
 - [x] **Kaporta** (10): açık kaput, ön tampon ve ızgara, çamurluklar, sol/sağ kapılar, tavan ve direkler, camlar, bagaj ve arka tampon, farlar ve stoplar, gövde iskeleti (torpido duvarı, kuleler, taban). Ölçüler: boy 4676, en 1811, yükseklik 1447, aks 2725, ön çıkıntı 1029, arka 922 mm (cararac.com). Yarı saydam; üstte **Kaporta** düğmesiyle gizlenebilir.
 - [x] Dokunarak seçmede yarı saydam kabuklar içteki parçaların önüne geçmiyor. Tablette üst düğmeler tek satır.
 - Bilinen: kaporta şekli temsili, kapılar açılmıyor, katalog numarası yok; klima boru güzergâhları doğrulanmadı.
+  (Kaporta şekli ve açılan kapılar gece D1–D2'de yapıldı; bölüm 15–16.)
 
 ### 13. Yayın
 - [x] Claude'da paylaşılabilir sayfa (artifact) olarak güncel.
 - [x] GitHub reposu: kod, veri, araçlar, README.
 - [x] GitHub Pages açıldı.
 
+### 14. Gece çalışması D0 — bakım (Faz 0.1 + 0.3)
+23 Aralık 2026 gecesi bütün yol haritası paralel ajanlarla yapıldı. Plan: [docs/GECE_CALISMASI.md](docs/GECE_CALISMASI.md) ·
+rapor: [docs/gece_raporu.md](docs/gece_raporu.md).
+- [x] `builders.js` → `builders/` altında 20+ sistem dosyası, ortak yardımcılar `builders/ortak.js`. Bölmeden önce/sonra bütün
+  parçaların sınır kutuları ve görüntüleri birebir aynı.
+- [x] Kaporta varsayılan gizli; üstteki **Kaporta** düğmesiyle gelir, durum hatırlanır.
+
+### 15. Gece D1 — kaporta, öğrenme, kabin, şasi (149 parça)
+- [x] **Kaporta (Faz 1.0–1.4):** 30 istasyonlu ölçü tablosu (`docs/kaporta_olculer.md`), ~270 kesitli yeni gövde, gerçek kemer
+  kesimi, panel boşlukları, karakter çizgileri, ayna/kol/silecek/sis farı; gümüş metalik, amblem yok.
+- [x] **Akışlar (Faz 2.1):** 7 akış animasyonu (hava, egzoz, yakıt, soğutma suyu, yağ, fren hidroliği, klima gazı), **Akışlar**
+  düğmesi ve çipler; Çalıştır'da hızlanır (`akis.js`).
+- [x] **Türkçe katalog adları (Faz 2.2):** `tools/ceviri.json`; panelde Türkçe ad, altında katalogdaki özgün ad.
+- [x] **Sistem kartları ve Tur (Faz 2.3):** her sistem için "Bu ne işe yarar?" anlatımı; Tur parçaları sırayla gösterir.
+- [x] **Kabin mekaniği (Faz 3, yeni sistem, 11 parça):** direksiyon kolonu ve simidi (sabit), pedal braketi, fren ve gaz pedalı,
+  vites konsolu, kolu ve kablosu (şanzımandaki seçici kol birlikte döner; **Vites** düğmesi P-R-N-D-M), kabin traversi,
+  gösterge kümesi, orta konsol.
+- [x] **Şasi (Faz 5):** üst salıncaklar, ön aks şasisi (beşik, D2F335A21A — kaporta grubunda bulundu), ön fren için diğer 407
+  varyantlarının numaraları ve belirsiz numaralar listesi (`docs/sasi_numaralar.md`).
+
+### 16. Gece D2 — kaporta açma, çağrı numaraları, elektrik, kontrol, performans (157 parça)
+- [x] **Kapılar, bagaj ve kaput açılır (Faz 1.5):** ilk dokunuş bilgi panelini açar, ikinci dokunuş açar/kapatır; panelde
+  "Kapıyı aç / Kaputu kapat", altta "Kapıları aç". Kaput varsayılan açık (`kapilar.js`).
+- [x] **Kaporta kontrolü (Faz 1.6):** 30/30 istasyon, 97/97 ölçü ±2 cm içinde (en büyük fark 1,4 cm); açık kapılar kabin ve
+  şasiye girmiyor (`tools/kaporta_kontrol.mjs`). Görseller `docs/medya/kaporta_{yan,on,arka,34,acik}.jpg`.
+- [x] **Çizimde çağrı numarası halkası (Faz 2.4):** OCR (`tools/ocr_cagri.py`) motor parçalarında %87 doğru; elle düzeltme
+  tablosuyla (`tools/cagrilar.json` → `_elle`) motor sistemlerinde 191/191. 9 kod çizimde yok (panelde "bulunamadı").
+- [x] **Elektrik tesisatı (Faz 4, yeni sistem, 8 parça):** akü kabloları, BSM, motor/ön/kabin/arka demetleri, BSI, bagaj sigorta
+  kutusu. Sigorta kutusuna dokununca sigorta haritası (`sigortalar.json`: üç bağımsız kaynak + katalog); motor beyni, fan,
+  GEP, akü, marş, alternatör, şanzıman beyni, ABS ve enjektörlerde sigorta/röle/beyin bilgisi ve demet vurgusu (`elektrik.js`).
+  Kaynak değerlendirmesi `docs/elektrik_kaynaklar.md`.
+  - Karar: tam devre şeması (4.2a) yapılamadı — PSA devre şemaları açık değil. Temsili demet (4.2b) + verinin izin verdiği
+    kadar 4.2a (sigorta haritası, parça → sigorta/beyin).
+- [x] **Otomatik kontrol (Faz 0.2):** `tools/check.py` — parça oluşturma/NaN/anim, sayfa + 15 etkileşim, 8 mm voksel çakışma
+  (beyaz liste `tools/check_beyaz.json`), sayılar; ≈ 90 sn. Bilerek bozulan parçayı yakaladı.
+- [x] **Performans (Faz 0.4):** `birlestir.js` — kaput önü çizim çağrısı **953 → 270** (kaportalı 985 → 293), kare süresi
+  yazılım GPU'sunda ≈ 4 → 1,3 ms. 22 durumda piksel karşılaştırmasıyla görsel eşdeğerlik. InstancedMesh/LOD gerekmedi.
+- [x] **Ölç (Faz 2.5):** iki dokunuş → mm; noktalar parçaya bağlı, patlatmada güncellenir (`olcum.js`).
+
+### 17. Gece D3 — fotoğrafla doğrulama, Harita, Rehber (159 parça)
+- [x] **Fotoğrafla doğrulama (Faz F, ilk fotoğraf):** motor bölmesinin önden-üstten fotoğrafıyla kamera eşleştirme (7 yer işareti,
+  en küçük kareler; sapma enjektörlerde ve aküde ±15 px). Görseller `docs/arac_foto/karsilastirma_{once,sonra,yanyana}.jpg`.
+  - Düzeltmeler: genleşme kabı 6 cm sağa, daha geniş ve sarımsı; fren hidroliği deposu ve yağ çubuğu alçaldı; BSM kapağı kapandı.
+  - Güven T → Y: genleşme kabı, BSM, emme odası kapağı, enjektörler. Fotoğrafla örtüşen 10 parçaya "Araçta" notu.
+  - Yeni parçalar (katalog satırı yok, Temsili): **cam suyu deposu** ve **radyatör üst örtüsü**.
+  - **📷 Fotoğraf** düğmesi: kamera fotoğrafın bakışına uçar, fotoğraf saydamlık kaydırıcısıyla üste biner (`foto.js`).
+- [x] **Sistem akış haritası (Faz 2.6):** **Harita** düğmesi; 88 kutu, 110 ok, 10 akış türü; her kutu gerçek parçalara bağlı,
+  "3D'de göster" / "Haritada göster", Çalıştır'da oklar akar (`harita.js`, `harita.json`). Görseller `docs/medya/harita_*.jpg`.
+- [x] **Belirti rehberi + bakım modu (Faz 2.7–2.8):** **Rehber** düğmesi; 14 belirti (her biri 3–6 parça, neden, kontrol sırası),
+  12 bakım kalemi (aralık + kaynak), 33 kaynak; parça numaraları parts.json'dan okunur (`rehber.js`, `rehber.json`).
+  Görseller `docs/medya/rehber_*.jpg`.
+- Yarım: kaput kapatılınca 8 parça kaput sacından > 1 cm taşıyor (bkz. Yapılacaklar · Öncelik 1).
+
+### 18. Gece D4 — portfolyo (Faz 6)
+- [x] Demo videosu, GIF ve seslendirme senaryosu ✔ (gece D4) — `docs/medya/demo.*`, `docs/video_senaryo.md`.
+- [x] README vitrini: GIF, canlı link, 6 ekran görüntüsü (`docs/medya/ekran_*.jpg` yeni), özellik listesi, "nasıl yapıldı".
+- [x] Teknik yazı ve LinkedIn gönderisi ✔ (gece D4) — `docs/yazi_medium.md`, `docs/linkedin.md`.
+- [x] YAPILANLAR, AI_DEVIR ve ROADMAP güncellendi (biten fazlar ✔).
+
+### Performans özeti (yazılım GPU'su, kaput önü)
+
+| Ölçüm | D1 sonu | D2 sonu | D3 sonu |
+|---|---|---|---|
+| Çizim çağrısı, kaportasız | 953 | 270 | 274 |
+| Çizim çağrısı, kaportalı | 985 | 293 | 297 |
+| Kare süresi | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,3–2,3 ms |
+| Yükleme | ≈ 7 sn | ≈ 7,5 sn | ≈ 9,4 sn |
+
 ---
 
 ## Yapılacaklar
+
+### Gece çalışmasından kalanlar (öncelikli)
+- [ ] **Kapalı kaput taşmaları / motor yüksekliği:** kaput kapatılınca 8 parça kaput sacından > 1 cm taşıyor (motor beyni +9,7 cm,
+  motor demeti +7,1, sağ takoz +6,8, intercooler hortumu +5,6, hava kelebeği +5,5, emme odası kapağı +3,7, ön demet +2,6,
+  EGR valfi +1,1). Öneri: motor grubunu ~4–5 cm alçaltmak (`motor.position.y` 0,42 → ~0,375) ya da motor beynini fotoğraftaki
+  gibi hava kutusunun altına/akü yanına taşımak. Bütün şasi bağlantılarını etkiler; ikinci açıdan fotoğrafla karar verilmeli.
+- [ ] **Intercooler hortumunun güzergâhı ve motor beyninin yeri:** fotoğrafla henüz değiştirilmedi.
+- [ ] **İkinci açıdan fotoğraflar** (aşağıda Öncelik 1): ilk fotoğraf (önden üstten) kullanıldı; diğer açılar bekleniyor.
+- [ ] **OPR (üretim numarası):** tarihe göre bölünen numaralar kesinleşsin (`docs/sasi_numaralar.md`).
+- [ ] **Gerçek tablette ölçüm:** performans yalnız yazılım GPU'sunda ölçüldü (kaput önü 274 çizim çağrısı, ≈ 1,3–2,3 ms); orta
+  seviye tablette akıcılık denenmedi.
+- [ ] **Eksik Türkçe terimler:** bazı elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) `tools/ceviri.json`'da yok; panelde İngilizce kalıyor.
+- [ ] **Tam devre şeması (Faz 4.2a) yok:** PSA devre şemaları açık kaynakta yok; demet güzergâhları Temsili. Veri bulunursa yeniden bakılır.
+- [ ] **Ön fren numarası:** bu araç için katalog sayfası boş; aday numaralar (Ø283 × 26, 4246 P7 …) `docs/sasi_numaralar.md`'de,
+  disk ölçülünce seçilecek.
 
 ### Öncelik 1 — Doğrulama (senin arabanla)
 Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey kaput açıkken tabletle fotoğraf.
 
 - [x] **Önden video** (v3.1): hava kutusu, debimetre, akü, yakıt filtresi, yağ çubuğu ve doldurma kapağı doğrulandı/düzeltildi.
-- [ ] **Gündüz fotoğrafları:** üstten, sağdan (triger tarafı), soldan (şanzıman tarafı) ve torpido tarafından. Bunlarla şunlar düzeltilecek:
-  - [ ] Motor beyninin yeri (videoda seçilemedi)
+- [x] **İlk fotoğraf** (motor bölmesi, önden üstten; gece D3): kamera eşleştirme, karşılaştırma görselleri, konum ve güven düzeltmeleri, 📷 Fotoğraf düğmesi.
+- [ ] **Diğer gündüz fotoğrafları:** tam üstten, sağdan (triger tarafı), soldan (şanzıman tarafı) ve torpido tarafından. Bunlarla şunlar düzeltilecek:
+  - [ ] Motor beyninin yeri (ilk fotoğrafta hava kutusunun altında/akü yanında görünüyor; model henüz taşınmadı)
   - [ ] Turbonun tam yeri ve yönü, EGR soğutucusunun yeri
-  - [ ] Sağ öndeki silindirik kabın genleşme kabı mı, başka bir şey mi olduğu
+  - [x] ~~Sağ öndeki silindirik kabın genleşme kabı mı, başka bir şey mi olduğu~~ — genleşme kabı; fotoğrafla yeri ve şekli düzeltildi (D3)
   - [ ] Triger kapağının şekli, sağ motor takozunun yeri
 - [ ] **Üretim tarihi (OPR):** motor beyni 13.10.2004, şanzıman beyni 27.07.2004 tarihli. Bagajdaki ya da kapı direğindeki etiketten ya da servisten OPR öğrenilirse tarihe göre değişen parçalar kesinleşir.
 - [ ] **Şanzıman:** ZF 4HP20 olduğunu etiketten doğrula.
@@ -137,38 +222,42 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 Çizimlerin bir kısmı indirildi (`data/catcar/`).
 
 - [x] ~~Soğutma, yağlama, takozlar, aksesuar kayışı, şanzıman, akslar~~ (v3'te yapıldı)
-- [ ] **Klima devresi:** kondenser, kurutucu, evaporatör, borular (çizimler indirildi).
-- [ ] **Kalorifer:** ısıtıcı peteği ve su hortumları (çizimler indirildi).
+- [x] ~~**Klima devresi:** kondenser, kurutucu, evaporatör, borular~~ (v4.1)
+- [x] ~~**Kalorifer:** ısıtıcı peteği ve su hortumları~~ (v4.1)
 - [ ] **Şanzımanın içi:** tork konvertörü, planet dişli takımı, valf gövdesi (HP20 çizimleri indirildi).
-- [x] ~~**Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler~~ (v3.2)
+- [x] ~~**Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler~~ (v3.2); üst salıncak (gece D1)
 - [ ] **Lastik ebadı:** lastik yanağı fotoğrafıyla doğrula (şu an 205/60 R16).
-- [ ] **Ön fren numaraları ve aks şasisi:** katalogda bu araç için boş; başka bir 407 varyantının sayfasından ya da diskin üstündeki yazıdan bulunacak.
+- [x] ~~**Aks şasisi**~~ (gece D1, D2F335A21A) · [ ] **ön fren numaraları** (yukarıda, kalanlar)
 - [x] ~~**Direksiyon**~~ (v4.0)
-- [ ] **Arka fren borularını** arka kaliperlere bağla; **direksiyon dönüşünü** canlandır (kremayer + rotlar + porya).
-- [ ] **Kablo demetleri ve sigorta kutusu** (elektrik grupları listelendi, indirilmedi).
+- [x] ~~**Arka fren borularını** arka kaliperlere bağla; **direksiyon dönüşünü** canlandır~~ (v4.1)
+- [x] ~~**Kablo demetleri ve sigorta kutusu**~~ (gece D2: Elektrik tesisatı sistemi, sigorta haritası)
+- [x] ~~**Kabin mekaniği**~~ (gece D1: kolon, simit, pedallar, vites, gösterge iskeleti)
 
 ### Öncelik 3 — Görüntüleyici
-- [ ] Katalogdaki İngilizce parça adlarını Türkçeye çevir (en azından parçaların kendi satırları).
-- [ ] Bilgi panelindeki PSA çiziminde parçanın çağrı numarasını işaretle (görsel üstünde daire).
-- [ ] "Odakla" sonrası kamerayı parçanın etrafında otomatik döndürme seçeneği.
-- [ ] Akış yolları (Roadster gibi): emme havası, egzoz gazı, yakıt, soğutma suyu, yağ.
-- [ ] Tablet performansı: aynı malzemeli parçaları birleştir, gölge ve ışık ayarı.
-- [ ] Ölçüm aracı: iki noktaya dokunup mesafeyi gösterme.
+- [x] ~~Katalogdaki İngilizce parça adlarını Türkçeye çevir~~ (gece D1; eksik elektrik terimleri yukarıda)
+- [x] ~~Bilgi panelindeki PSA çiziminde parçanın çağrı numarasını işaretle~~ (gece D2)
+- [ ] "Odakla" sonrası kamerayı parçanın etrafında otomatik döndürme seçeneği (C6).
+- [x] ~~Akış yolları: emme havası, egzoz gazı, yakıt, soğutma suyu, yağ~~ (gece D1; 7 akış, fren hidroliği ve klima gazı dahil)
+- [x] ~~Tablet performansı: aynı malzemeli parçaları birleştir~~ (gece D2, `birlestir.js`) · [ ] gerçek tablette ölçüm (yukarıda)
+- [x] ~~Ölçüm aracı: iki noktaya dokunup mesafeyi gösterme~~ (gece D2, 📏 Ölç)
+- [x] ~~Sistem akış haritası, belirti rehberi, bakım modu~~ (gece D3)
 - [ ] Gece/gündüz görünümü.
 
 ### Öncelik 4 — Araç gövdesi
-- [ ] 407 gövdesi için lisansı uygun bir model bul; yoksa basit gövde kabuğunu kodla üret (4676 × 1811 × 1447 mm, aks 2725).
-- [ ] Gerçek "kaput önü" görünümü: kaput açık, motor bölmesi gövdenin içinde.
-- [ ] Gövde X-ray'i: motora odaklanınca gövde saydamlaşsın (ilk hedefteki gibi).
+- [x] ~~Basit gövde kabuğunu kodla üret~~ (v4.1) → gerçekçi 407 kaportası (gece D1), kapılar/bagaj/kaput açılır (gece D2)
+- [x] ~~Gerçek "kaput önü" görünümü: kaput açık, motor bölmesi gövdenin içinde~~ (v4.1)
+- [x] ~~Gövde X-ray'i: motora odaklanınca gövde saydamlaşsın~~ (v4.1)
+- [ ] Kaportayı aracın kendi fotoğraflarına oturt (tam yan/ön/arka/3/4 fotoğraflar gelince).
 
-### Öncelik 5 — OBD bağlantısı (OBDKayit ile)
+### Öncelik 5 — OBD bağlantısı (OBDKayit ile) · *rafta (karar: şimdilik yok)*
 - [ ] OBDKayit kayıt dosyasını (CSV) atlasa yükle: devir → çalıştırma hızı, sensör değerleri ilgili parçanın üstünde (debimetre, turbo basıncı, rail basıncı, su sıcaklığı, FAP fark basıncı).
 - [ ] Arıza kodu (DTC) gelince ilgili parçayı kırmızı vurgula ve bilgi panelinde açıkla.
 
 ### Teknik borç
-- [ ] `builders.js` büyüdü (~900 satır): sistemlere göre dosyalara böl (`builders/govde.js`, `builders/turbo.js` …).
+- [x] ~~`builders.js`'i sistemlere göre dosyalara böl~~ (gece D0, `builders/`)
 - [ ] Turbo, EGR, yakıt borularındaki güzergâh noktaları sabit kodlu; fotoğraflardan sonra tek yerde (`yerlesim.json`) topla.
-- [ ] Otomatik test: her parçanın oluştuğunu ve sahnede çakışma olmadığını kontrol eden betik.
+- [x] ~~Otomatik test: her parçanın oluştuğunu ve sahnede çakışma olmadığını kontrol eden betik~~ (gece D2, `tools/check.py`)
+- [ ] `tools/shoot2.py` adımları birbirinden bağımsız olsun (her adım temiz durumdan; Faz 0.5).
 - [ ] Çizimler PSA'ya ait; repo herkese açık. Gerekirse `img/` çizimlerini kaldırıp yalnız parça numaralarını bırak.
 
 ---
@@ -182,3 +271,8 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 - Fan için katalogda 150 W ve 160 W iki sürüm var; hangisi olduğu donanıma bağlı.
 - Akü sürümü (L1–L3) donanıma bağlı; L3 boyutu gösteriliyor.
 - Şanzıman gövdesi, marş motoru, alternatör ve kompresörün şekilleri ve yerleri temsili.
+- Kaput kapatılınca motorun üstündeki 8 parça kaput sacından taşıyor (yukarıda, kalanlar).
+- Elektrik demetlerinin güzergâhları temsili; sigorta tablolarında kaynaklar arasında birkaç satırda fark var (panelde belirtiliyor).
+- Rehberdeki bazı kaynaklar başka PSA araçlarına ait (C5, 406, 308 …); kaynak adında yazıyor. Ön fren balata/disk numarası katalogda yok.
+- Cam suyu deposu ve radyatör üst örtüsünün katalog satırı bulunamadı (Temsili, numarasız).
+- Test ortamı notu: yazılım GPU'sunda Playwright'ın gerçek `click()` beklemesi zaman aşımına uğruyor; testler JS tıklamasıyla yapılıyor.

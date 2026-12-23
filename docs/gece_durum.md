@@ -8,4 +8,6 @@ Gece çalışması 23 Ara 2026 04:05'te başladı. (Görev her dalganın başın
 | D1 | bitti | gerçekçi kaporta (ölçü tablosu), 7 akış, %100 Türkçe katalog adı, sistem kartları + tur, kabin (11 parça) + vites, üst salıncak, ön aks şasisi; 149 parça |
 | D2 | bitti | ilk oturum yarıda kesildi (≈05:50); 10:11'de devam. Kapı/bagaj/kaput açılıyor, çağrı numaraları, elektrik tesisatı (8 parça, sigorta haritası), check.py, birlestir.js (953 → 270 çizim çağrısı), Ölç; 157 parça |
 | D3 | bitti | fotoğraf kamera eşleştirmesi + karşılaştırma görselleri + 📷 Fotoğraf düğmesi, cam suyu deposu ve radyatör örtüsü, konum/güven düzeltmeleri (kapalı kaput taşmaları yarım); Harita (88 kutu, 10 akış türü); Rehber (14 belirti, 12 bakım kalemi, 33 kaynak); 159 parça |
-| D4 | başladı | 3 ajan: A demo videosu + GIF + seslendirme senaryosu, B Medium yazısı + LinkedIn, C README vitrini + YAPILANLAR/AI_DEVIR/ROADMAP |
+| D4 | bitti | demo videosu (36 sn, 30 fps; 60 fps yarım) + GIF + seslendirme senaryosu, Medium yazısı + LinkedIn, README vitrini, YAPILANLAR/AI_DEVIR/ROADMAP güncel; sürüm v5.0 |
+
+Gece çalışması bitti (23 Ara 2026). Rapor: [gece_raporu.md](gece_raporu.md).
