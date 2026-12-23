@@ -18,8 +18,7 @@ Açınca kaputun önünde duruyormuş gibi motora bakarsın. Parmağınla etraf�
 **v5.0 · 159 parça · 22 sistem.** Bütün parçalar kodla üretildi; parça numaraları PSA kataloğundan, uydurma numara yok.
 
 Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol haritası](ROADMAP.md) ·
-[AI'a devir (mimari, kurallar)](AI_DEVIR.md) · [Gece çalışması raporu](docs/gece_raporu.md) ·
-**[Teknik yazı: nasıl yapıldı](docs/yazi_medium.md)**
+[AI'a devir (mimari, kurallar)](AI_DEVIR.md) · [Gece çalışması raporu](docs/gece_raporu.md)
 
 ## Ekran görüntüleri
 
@@ -93,8 +92,6 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 | Cıvatalar | 3 | silindir kapağı, ana yatak ve biyel cıvataları |
 
 ## Nasıl yapıldı
-
-Ayrıntılı anlatım: **[docs/yazi_medium.md](docs/yazi_medium.md)**.
 
 1. **Katalog verisi** — `tools/ccb.py` ve `tools/crawl.py`, catcar.info'daki PSA parça kataloğundan "407 · 4 kapı sedan ·
    2.0 HDi 138 FAP" gruplarının çizimlerini ve parça satırlarını indirir (`data/catcar/`). Varyant seçimi: 4 ileri otomatik

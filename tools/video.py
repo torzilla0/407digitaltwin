@@ -14,7 +14,7 @@ Yöntem
 
 Kullanım: PORT=8871 THREE_DIR=node_modules/three CHROME=/usr/bin/google-chrome python3 tools/video.py
 Ortam: FPS (60), DSF (1), KAREDIR (ara kareler), ORNEK=n (her n. kareyi çek: hızlı deneme), SON (sn, erken dur),
-       CIKTI (docs/medya), CRF (26). Çıktı: <CIKTI>/demo.mp4 ve demo.gif. Senaryo: docs/video_senaryo.md.
+       CIKTI (docs/medya), CRF (26). Çıktı: <CIKTI>/demo.mp4 ve demo.gif. Senaryo: seslendirme taslağı (repoda tutulmuyor).
 """
 import os, sys, subprocess, time, shutil, pathlib
 from playwright.sync_api import sync_playwright
@@ -31,7 +31,7 @@ CRF = os.environ.get('CRF', '26')
 FFMPEG = os.environ.get('FFMPEG', shutil.which('ffmpeg') or '/usr/local/bin/ffmpeg')
 W, H = 1280, 720
 
-# (ad, başlangıç sn, bitiş sn) — docs/video_senaryo.md tablosuyla aynı
+# (ad, başlangıç sn, bitiş sn) — seslendirme senaryosu tablosuyla aynı
 SAHNELER = [
     ('Açılış: fotoğraftan 3D modele', 0.0, 4.0),
     ('X-ray: turbo', 4.0, 8.0),

@@ -80,15 +80,15 @@ Başlangıç 23 Ara 2026 04:05. İlk oturum D2'nin ortasında (≈05:50) kesildi
 - **A · Demo videosu (Faz 6.1):** `docs/medya/demo.mp4` (36 sn, 1280×720, **30 fps**, sessiz, H.264, 6 MB) ve
   `docs/medya/demo.gif` (8,6 sn: X-ray + patlatma + Çalıştır, 640 px, 12 fps, 6,6 MB). Sahneler: fotoğraftan 3D'ye geçiş →
   X-ray turbo → patlatma → Çalıştır (krank, supaplar) → hava akışı → Harita → Rehber "Turbo basmıyor" → kaporta, kapılar ve
-  bagaj açılıp kapanır → kapanış başlığı. Seslendirme metni ve zaman kodları `docs/video_senaryo.md` (76 kelime, her sahne
-  ≤ süre × 2,5 kelime). Üretim betiği `tools/video.py` (sayfanın kare döngüsü durdurulup betikten sabit adımla sürülür;
+  bagaj açılıp kapanır → kapanış başlığı. Seslendirme metni ve zaman kodları ayrı bir taslakta (76 kelime, her sahne
+  ≤ süre × 2,5 kelime; repoda tutulmuyor, sana ayrıca verildi). Üretim betiği `tools/video.py` (sayfanın kare döngüsü durdurulup betikten sabit adımla sürülür;
   `page.clock` ile sanal saat).
   - **Yarım:** 60 fps yerine 30 fps çekildi (yazılım GPU'sunda kare başı ~0,9 sn; 60 fps ≈ 35 dk daha). Yeniden çekmek için:
     `FPS=60 python3 tools/video.py`. Kenar yumuşatma hız için kapalı (hafif tırtık). Direksiyon ayrı sahne olmadı, kaporta
     sahnesinde tekerlekler dönerken görünüyor. Kaput hep açık (kapalı kaput taşması yüzünden). Videodaki alt başlık "v4.2"
     yazıyor (sürüm yazısı video çekildikten sonra v5.0 yapıldı).
-- **B · Teknik yazı (Faz 6.3):** `docs/yazi_medium.md` (Türkçe, ~2.900 kelime, 8 bölüm, 7 kısa kod parçası, 10 görsel; yeni
-  görseller `docs/medya/yazi_*.jpg`) ve `docs/linkedin.md` (6 satır + `[Medium linki]` yer tutucusu + etiketler + alternatif açılış).
+- **B · Teknik yazı (Faz 6.3):** Medium yazısı (Türkçe, ~2.900 kelime, 8 bölüm, 7 kısa kod parçası, 10 görsel) ve LinkedIn
+  gönderisi (6 satır + `[Medium linki]` yer tutucusu + etiketler + alternatif açılış). Taslaklar repoda tutulmuyor, sana ayrıca verildi.
   Birinci tekil kişiyle, senin ağzından yazıldı; yapay zekâyla yapıldığı açıkça söyleniyor; sınırlar (temsili kam profili,
   kaput taşması, ölçümlerin yazılım GPU'sunda alınması) dürüstçe yazıldı.
 - **C · README vitrini + belgeler (Faz 6.2):** README baştan yazıldı (en üstte GIF, büyük canlı link, 6 ekran görüntüsü,
@@ -127,7 +127,7 @@ Gerçek tablette ölçüm yapılmadı.
 - `docs/medya/demo.mp4`, `docs/medya/demo.gif` — demo videosu ve GIF.
 - `docs/medya/kaporta_{yan,on,arka,34,acik}.jpg` — kaporta 4 açı + açık hâl.
 - `docs/medya/harita_{yatay,dikey}.jpg`, `docs/medya/rehber_{belirti,bakim}.jpg` — Harita ve Rehber.
-- `docs/medya/ekran_{xray,patlatma,akis}.jpg` — README görüntüleri; `docs/medya/yazi_*.jpg` — teknik yazı görselleri.
+- `docs/medya/ekran_{xray,patlatma,akis}.jpg` — README görüntüleri.
 - `docs/arac_foto/karsilastirma_{once,sonra,yanyana}.jpg` — senin fotoğrafınla model karşılaştırması.
 
 ## Senin bakman gerekenler
@@ -135,11 +135,11 @@ Gerçek tablette ölçüm yapılmadı.
    Rehber → "Turbo basmıyor"; 📷 Fotoğraf; Ölç. Tablette akıcılık ve yükleme süresi (burada yalnız yazılım GPU'su ile ölçüldü).
 2. **Kaput kapalıyken** motor beyni, sağ takoz, intercooler hortumu vb. kaputtan taşıyor. Karar senin: motoru ~4–5 cm
    alçaltmak mı, motor beynini fotoğraftaki gibi hava kutusunun altına taşımak mı? İkinci açıdan (yandan) fotoğraf çok yardımcı olur.
-3. **Teknik yazı ve LinkedIn** (`docs/yazi_medium.md`, `docs/linkedin.md`) senin ağzından yazıldı: iddiaları kontrol et
+3. **Teknik yazı ve LinkedIn** (taslaklar repoda değil, sana ayrıca verildi) senin ağzından yazıldı: iddiaları kontrol et
    ("kodun tamamına yakını yapay zekâ ajanları", "tablette ölçüm yapmadım" vb.). **Motor bölmesi fotoğrafının Medium'da da
    yayımlanmasına** izin veriyor musun? (Repo için izin vermiştin.) Medium göreli görsel yollarını göstermez; görselleri
    elle yüklemen gerekecek.
-4. **Video:** `docs/video_senaryo.md`'deki seslendirme metni; istersen 60 fps sürüm (`FPS=60 python3 tools/video.py`, ~1 saat).
+4. **Video:** seslendirme metni (taslaklarla birlikte verildi); istersen 60 fps sürüm (`FPS=60 python3 tools/video.py`, ~1 saat).
 5. **Rehber** bilgi amaçlıdır; bazı kaynaklar başka PSA araçlarına ait (kaynak adında yazıyor). Bakım aralıklarını kendi
    bakım kitapçığınla karşılaştır.
 6. Fotoğraflar (ROADMAP Faz F listesi): yandan ve torpido tarafından motor bölmesi, OPR etiketi, şanzıman etiketi, lastik yanağı.

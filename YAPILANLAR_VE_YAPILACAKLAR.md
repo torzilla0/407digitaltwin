@@ -171,9 +171,9 @@ rapor: [docs/gece_raporu.md](docs/gece_raporu.md).
 - Yarım: kaput kapatılınca 8 parça kaput sacından > 1 cm taşıyor (bkz. Yapılacaklar · Öncelik 1).
 
 ### 18. Gece D4 — portfolyo (Faz 6)
-- [x] Demo videosu, GIF ve seslendirme senaryosu ✔ (gece D4) — `docs/medya/demo.*`, `docs/video_senaryo.md`.
+- [x] Demo videosu, GIF ve seslendirme senaryosu ✔ (gece D4) — `docs/medya/demo.*` (seslendirme senaryosu repoda tutulmuyor).
 - [x] README vitrini: GIF, canlı link, 6 ekran görüntüsü (`docs/medya/ekran_*.jpg` yeni), özellik listesi, "nasıl yapıldı".
-- [x] Teknik yazı ve LinkedIn gönderisi ✔ (gece D4) — `docs/yazi_medium.md`, `docs/linkedin.md`.
+- [x] Teknik yazı ve LinkedIn gönderisi ✔ (gece D4) — taslaklar repoda tutulmuyor (kullanıcıya ayrıca verildi).
 - [x] YAPILANLAR, AI_DEVIR ve ROADMAP güncellendi (biten fazlar ✔).
 
 ### Performans özeti (yazılım GPU'su, kaput önü)

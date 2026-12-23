@@ -7,3 +7,8 @@ __pycache__/
 .DS_Store
 *.orig
 *.rej
+# yayımlanmamış taslaklar (Medium, LinkedIn, seslendirme) repoya girmez
+docs/yazi_medium.md
+docs/linkedin.md
+docs/video_senaryo.md
+docs/medya/yazi_*.jpg

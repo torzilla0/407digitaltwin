@@ -187,7 +187,7 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   8. Kapanış.
 
   Ekran kayıt aracıyla değil, sayfanın saatini adım adım ilerleterek kare kare çekilir: akıcı 60 fps.
-  *Çıktı:* 30–45 sn **sessiz** MP4 (LinkedIn) + 8–10 sn GIF (README) + **`docs/video_senaryo.md`**: sahne sahne
+  *Çıktı:* 30–45 sn **sessiz** MP4 (LinkedIn) + 8–10 sn GIF (README) + seslendirme senaryosu (repoda tutulmaz): sahne sahne
   zaman kodlu seslendirme metni (Türkçe; kullanıcı seslendirecek), her sahnede ekranda ne göründüğü ve süre.
   Seslendirme süresine uysun diye sahne süreleri metnin okunma süresine göre ayarlanır (~2,5 kelime/sn).
 - ✔ **6.2 README vitrini** (gece D4: GIF, canlı link, 6 ekran görüntüsü + fotoğraf karşılaştırması, özellik listesi, sistem tablosu, "nasıl yapıldı") — üstte GIF, 4–6 ekran görüntüsü, özellik listesi, canlı link, "nasıl yapıldı" özeti.
@@ -201,8 +201,8 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   7. Doğruluk etiketleri (Doğrulanmış / Yaklaşık / Temsili).
   8. Öğrendiklerim.
 
-  **Türkçe**, Medium için biçimlendirilmiş (`docs/yazi_medium.md`, görseller ayrı klasörde) + LinkedIn için 4–6
-  satırlık kısa gönderi metni (`docs/linkedin.md`) ve Medium linki için yer tutucu.
+  **Türkçe**, Medium için biçimlendirilmiş yazı + LinkedIn için 4–6 satırlık kısa gönderi metni ve Medium linki için
+  yer tutucu. Taslaklar repoda tutulmaz (yayımlanmamış metinler; kullanıcıya ayrıca verilir).
 - *Kabul:* video ve GIF hazır, README güncel, yazı taslağı onayına sunulmuş.
 
 ## Faz F · Fotoğraflarla doğrulama · ◐
