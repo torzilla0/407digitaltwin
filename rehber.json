@@ -1,0 +1,331 @@
+{
+  "surum": "Gece D3-C · Faz 2.7 belirti rehberi + Faz 2.8 bakım modu",
+  "uyari": "Bilgi amaçlıdır, tavsiye değildir; ustanıza danışın.",
+  "bakimUyari": "Kesin aralık için aracın bakım kitapçığına bakın.",
+  "not": "Parça numaraları burada yazılmaz: rehber.js her parçanın numarasını parts.json satırlarından okur ('ara' yalnız satır adında süzgeçtir). Kaynakların hepsi web'de açılıp okundu (Aralık 2026).",
+  "kaynaklar": {
+    "haynes": { "kisa": "Haynes", "ad": "Haynes — Peugeot 407 (2004–2012) bakım planları; 2.0 HDiF (DW10BTED4 RHR), OEM planı 02/2005–12/2007", "url": "https://uk.haynes.com/pages/maintenance-plans-car-peugeot-407-2004-2012" },
+    "hj_eolys": { "kisa": "Honest John", "ad": "Honest John — 407 dizel katkı (Eolys) gerçekten gerekli mi?", "url": "https://good-garage-guide.honestjohn.co.uk/askhj/answer/8729/does-my-peugeot-407-really-need-diesel-fuel-additive-" },
+    "fcf_atf": { "kisa": "French Car Forum", "ad": "French Car Forum — 407 otomatik şanzıman yağ değişimi (BVA4 HP20)", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=687856" },
+    "fcf_c5guc": { "kisa": "French Car Forum", "ad": "French Car Forum — C5 2.0 DW10BTED4: güç yok, turbo basmıyor", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=848669" },
+    "fcf_gucdusuk": { "kisa": "French Car Forum", "ad": "French Car Forum — 2.0 HDi 136 güç kaybı (vakum, elektrovalf)", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=820358" },
+    "fcf_gep": { "kisa": "French Car Forum", "ad": "French Car Forum — 407 HDi elektrikli direksiyon pompası", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=520034" },
+    "tat_gep": { "kisa": "TaT", "ad": "TaT — 2006 Peugeot 407: 'direksiyon arızası' uyarısı, ağır direksiyon", "url": "https://www.tat.net.au/tatsafact/3277" },
+    "hj_vakum": { "kisa": "Honest John", "ad": "Honest John — 407 SW fren vakum pompası arızası mı?", "url": "https://honestjohn.co.uk/askhj/answer/7769/does-my-peugeot-407-sw-have-a-brake-vacuum-pump-fault-" },
+    "delphi_mars": { "kisa": "Delphi", "ad": "Delphi — 2.0 HDi'de yakıt sistemi kaynaklı zor / hiç çalışmama", "url": "https://www.delphiautoparts.com/en-gb/mom/how-to/article/hard-or-non-start-problems-due-to-fuel-injection-system" },
+    "fcf_calismiyor": { "kisa": "French Car Forum", "ad": "French Car Forum — 407 2.0 16v HDi çalışmıyor (çözüm: eksantrik sensörü)", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=633914" },
+    "delphi_katki": { "kisa": "Delphi", "ad": "Delphi — FAP katkı seviyesini sıfırlama (servis talimatı: 120 000 km)", "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-reset-the-dpf-additive-level" },
+    "hella_aku": { "kisa": "Hella", "ad": "Hella teknik bülteni — 407 2.0 HDi çalışmıyor, akü boşalmış", "url": "https://techtips.ie/Hella-Ireland/peugeot-407-20hdi---engine-wont-start-battery-discharged.pdf" },
+    "ms_turbo": { "kisa": "MS Motorservice", "ad": "MS Motorservice — turbonun yağ kaçırma nedenleri", "url": "https://www.ms-motorservice.com/en/technipedia/post/oil-consumption-caused-by-unfavourable-operating-conditions-for-turbocharger/" },
+    "fcf_4hp20": { "kisa": "French Car Forum", "ad": "French Car Forum — 2006 407 2.0 HDi otomatik şanzıman (4HP20, yağ)", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=216238" },
+    "gbl_4hp20": { "kisa": "gearboxlist", "ad": "gearboxlist — ZF 4HP20 (servis aralığı, yağ, sık arızalar)", "url": "https://gearboxlist.com/zf/4hp20/" },
+    "ad_yakit": { "kisa": "Autodoc", "ad": "Autodoc Club — 407 yakıt filtresi değişimi", "url": "https://club.autodoc.co.uk/manuals/how-to-change-fuel-filter-on-peugeot-407-saloon-replacement-guide-16101" },
+    "ad_kayis": { "kisa": "Autodoc", "ad": "Autodoc Club — 407 V kayışı değişimi", "url": "https://club.autodoc.co.uk/manuals/how-to-change-serpentine-belt-on-peugeot-407-saloon-replacement-guide-34404" },
+    "ad_kizdirma": { "kisa": "Autodoc", "ad": "Autodoc Club — 407 kızdırma bujileri", "url": "https://club.autodoc.co.uk/manuals/engine/glow-plugs/peugeot/407" },
+    "ad_balata": { "kisa": "Autodoc", "ad": "Autodoc Club — 407 ön fren balatası değişimi", "url": "https://club.autodoc.co.uk/manuals/how-to-change-front-brake-pads-on-peugeot-407-saloon-replacement-guide-10970" },
+    "ad_antifriz": { "kisa": "Autodoc", "ad": "Autodoc Club — 407 antifriz değişimi", "url": "https://club.autodoc.co.uk/manuals/oils-and-fluids/antifreeze/peugeot/407" },
+    "fcf_triger": { "kisa": "French Car Forum", "ad": "French Car Forum — 2.0 HDi triger kayışı ne sıklıkla?", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=634976" },
+    "boards_beyaz": { "kisa": "boards.ie", "ad": "boards.ie — 2.0 HDi çalıştırmada beyaz duman", "url": "https://www.boards.ie/discussion/2057528038/2003-2-0hdi-white-smoke-start-up-start-issue" },
+    "fcf_beyaz": { "kisa": "French Car Forum", "ad": "French Car Forum — 2.0 HDi ısınınca beyaz duman", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=772913" },
+    "hj_conta": { "kisa": "Honest John", "ad": "Honest John forum — beyaz duman ve su eksiltme: conta mı?", "url": "https://honestjohn.co.uk/forum/post/162607/citroen-ds3-1-6-ehdi" },
+    "ag_klima": { "kisa": "AutoGuru", "ad": "AutoGuru — 407 klima alçak basınç hortumu (belirtiler)", "url": "https://www.autoguru.com.au/repairs/air-conditioning-low-pressure-hose-replacement/peugeot/407" },
+    "hj_tekleme": { "kisa": "Honest John", "ad": "Honest John — 407 2.0 dizel tekliyor", "url": "https://www.honestjohn.co.uk/askhj/answer/29796/peugeot-407-running-rough" },
+    "cp_fap": { "kisa": "2CarPros", "ad": "2CarPros — 2005 407: partikül filtresi katkı seviyesi düşük uyarısı", "url": "https://www.2carpros.com/questions/peugeot-407-2005-peugeot-407-particle-filter-additive-level-too-low" },
+    "gp_p1437": { "kisa": "go-parts", "ad": "go-parts — P1437, Peugeot 407 2.0 HDi (FAP katkı sistemi)", "url": "https://www.go-parts.com/garage/obd-p1437-peugeot-407-2004-2011-2-0-hdi" },
+    "fcf_fan": { "kisa": "French Car Forum", "ad": "French Car Forum — 2006 407 2.0 HDi soğutma fanı çalışmıyor", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=704465" },
+    "fcf_termostat": { "kisa": "French Car Forum", "ad": "French Car Forum — 407 SW 2.0 HDi 136 termostat değişimi", "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=632611" },
+    "bf_egr": { "kisa": "Berlingo Forum", "ad": "Berlingo Forum — 2.0 HDi: EGR elektrovalfi ve debimetre", "url": "https://www.berlingoforum.com/thread-12575.html" },
+    "oc406_siyah": { "kisa": "406 Owners Club", "ad": "406 Owners Club — 2.0 HDi aşırı siyah duman (intercooler)", "url": "https://www.406oc.co.uk/viewtopic.php?p=149982" },
+    "hj_siyah": { "kisa": "Honest John", "ad": "Honest John — hızlanırken siyah duman", "url": "https://vans.honestjohn.co.uk/askhj/answer/183114/i-get-black-smoke-when-accelerating---what-s-wrong-" }
+  },
+  "belirtiler": [
+    {
+      "id": "turbo", "ad": "Turbo basmıyor / güç düşük",
+      "ozet": "Hızlanma zayıf, turbo devreye girmiyor gibi. Çoğu zaman bir vakum ya da hava kaçağıdır.",
+      "parcalar": [
+        { "id": "egrvakum", "ara": "elektrovalf", "neden": "Turbo kanatçıklarını vakumla süren elektrovalf ya da çatlak vakum hortumu: turbo açık kalır, basınç yükselmez." },
+        { "id": "turbogiris", "neden": "Emiş tarafındaki hortum ya da dirsek çatlarsa hava kaçağı ve vakum kaybı olur." },
+        { "id": "ichortum", "neden": "Turbo basınç (intercooler) hortumu gazda yassılır, yırtılır ya da kelepçesi gevşer." },
+        { "id": "turbo", "neden": "Değişken geometri kanatçıkları ya da kumanda kapsülü takılırsa basınç ayarlanamaz." },
+        { "id": "debimetre", "neden": "Forumlarda değiştirilip denenen parçalardan; yanlış hava ölçümü güç kaybı yapabilir." },
+        { "id": "egrvalf", "neden": "Takılan ya da tıkanan EGR valfi; forumda sökülüp temizlenerek elendi." }
+      ],
+      "kontrol": [
+        "Arıza kodlarını okut (OBD / Diagbox).",
+        "Vakum hortumlarını ve emiş dirseklerini gözle: çatlak, çıkık var mı?",
+        "Turbo basınç hortumlarını ve kelepçeleri kontrol et (yassılma, yağlı iz).",
+        "Elektrovalfleri teşhis cihazıyla test ettir; vakum pompasıyla kaçak ara.",
+        "Turbo kumanda kolu vakumla hareket ediyor mu bak.",
+        "En son debimetre ve EGR valfini kontrol ettir."
+      ],
+      "kaynak": ["fcf_gucdusuk", "fcf_c5guc"]
+    },
+    {
+      "id": "zor", "ad": "İlk çalıştırmada zor çalışıyor",
+      "ozet": "Marş uzun basıyor, motor geç ya da hiç çalışmıyor; özellikle soğukta.",
+      "parcalar": [
+        { "id": "yakitfiltre", "ara": "filtre", "neden": "Tıkalı filtre ya da hattaki hava, pompaya giden besleme basıncını düşürür." },
+        { "id": "ybpompa", "neden": "Pompa yeterli rail basıncı üretemezse motor çalışmaz (marşta en az ~117 bar gerekir)." },
+        { "id": "enjektorler", "neden": "Enjektörlerden fazla geri kaçak ya da sızıntı rail basıncını düşürür." },
+        { "id": "rail", "neden": "Rail kaçağı ya da basınç sensörü; sensör arıza kodu vermeden yanlış ölçebilir." },
+        { "id": "kizdirma", "ara": "buji", "neden": "Soğuk çalıştırmaya yardım eder. Bir 407 örneğinde 3 buji kopuk çıktı, ama asıl neden başkaydı." },
+        { "id": "kamlar", "neden": "Eksantrik konum sensörü (modelde ayrı değil, eksantrik ucunda) arızalanınca motor ateşlemez; aynı örnekte çözüm buydu." }
+      ],
+      "kontrol": [
+        "Arıza kodlarını okut; basınç kodları yolu gösterir.",
+        "Yakıt hattında hava kabarcığı var mı bak, filtreyi kontrol et.",
+        "Pompa girişinde besleme basıncını ölçtür (marşta en az 2,5 bar).",
+        "Marşta rail basıncını okut (en az ~117 bar).",
+        "Enjektör geri kaçak testini yaptır.",
+        "Kızdırma bujilerini ve eksantrik sensörünü test ettir."
+      ],
+      "kaynak": ["delphi_mars", "fcf_calismiyor"]
+    },
+    {
+      "id": "siyah", "ad": "Siyah duman",
+      "ozet": "Gaza basınca egzozdan siyah duman: yakıt-hava dengesi bozuk. Çoğu zaman güç kaybıyla birlikte.",
+      "parcalar": [
+        { "id": "havakutusu", "ara": "filtre", "neden": "Tıkalı hava filtresi; ilk bakılacak yer." },
+        { "id": "intercooler", "neden": "Delik ya da yağlı intercooler basınç kaçırır; bir 2.0 HDi örneğinde değişince duman kesildi." },
+        { "id": "ichortum", "neden": "Intercooler hortum ve bağlantılarından basınç kaçağı." },
+        { "id": "debimetre", "neden": "Kirli ya da bozuk debimetre; fiş ve temizliği kontrol edilir." },
+        { "id": "egrvalf", "neden": "Tıkalı ya da takılı EGR valfi ve onu süren elektrovalf." },
+        { "id": "enjektorler", "neden": "Sızdıran enjektör fazla yakıt verir." }
+      ],
+      "kontrol": [
+        "Hava filtresine bak.",
+        "Motor lambası yanıyorsa arıza kodunu okut.",
+        "Intercooler ve hortumlarında yağ izi, çatlak, gevşek kelepçe ara.",
+        "Debimetre fişini ve temizliğini kontrol et.",
+        "EGR valfi ve vakum borularını kontrol ettir (kurumla tıkalı boru).",
+        "Enjektörleri test ettir."
+      ],
+      "kaynak": ["hj_siyah", "oc406_siyah", "bf_egr"]
+    },
+    {
+      "id": "beyaz", "ad": "Beyaz duman",
+      "ozet": "Çalıştırmada ya da ısınınca beyaz duman. Su eksiltiyorsa durum ciddidir.",
+      "parcalar": [
+        { "id": "enjektorler", "neden": "Motor dururken silindire sızdıran enjektör, çalıştırmada beyaz duman yapar." },
+        { "id": "sucikis", "neden": "Termostat bu gövdede; açık kalan termostat aşırı dumana yol açabilir." },
+        { "id": "conta", "neden": "Beyaz duman + su eksiltme: silindir kapağı contası şüphesi." },
+        { "id": "turbo", "neden": "Turbo arızası da sayılan nedenlerden." }
+      ],
+      "kontrol": [
+        "Genleşme kabında su seviyesini izle: eksiliyor mu?",
+        "Yağ kapağında ve çubukta mayonez benzeri iz ara.",
+        "Motor normal ısıya geliyor mu bak (termostat).",
+        "Enjektörlerin canlı verisine ve kaçak testine baktır.",
+        "Su eksiltiyorsa conta için usta testi yaptır."
+      ],
+      "kaynak": ["boards_beyaz", "fcf_beyaz", "hj_conta"]
+    },
+    {
+      "id": "mavi", "ad": "Mavi duman / yağ eksiltiyor",
+      "ozet": "Egzozdan mavimsi duman ve yağ seviyesi düşüyor.",
+      "parcalar": [
+        { "id": "turboyag", "ara": "dönüş", "neden": "Tıkalı, ezik ya da karbonlaşmış yağ dönüş borusu, yağı turbodan emmeye ya da egzoza iter." },
+        { "id": "turbo", "neden": "Turboda lastik keçe yok, labirent conta var; dönüş ya da basınç sorunu yağ kaçırtır." },
+        { "id": "yagcubugu", "ara": "çubuğu", "neden": "Fazla doldurulmuş yağ da yağ kaçırmaya yol açar." },
+        { "id": "segmanlar", "neden": "Aşınmış segman ve silindir karter basıncını (blow-by) artırır." }
+      ],
+      "kontrol": [
+        "Yağ seviyesini çubukla kontrol et; fazla da olmamalı.",
+        "Turbo yağ dönüş borusunda ezik ya da tıkanma ara.",
+        "Karter havalandırmasını kontrol ettir.",
+        "Kompresyon / blow-by testi yaptır (segman aşınması)."
+      ],
+      "kaynak": ["ms_turbo"]
+    },
+    {
+      "id": "titreme", "ad": "Rölantide titreme / tekleme",
+      "ozet": "Motor sarsılıyor ya da birkaç saniye tekleyip düzeliyor.",
+      "parcalar": [
+        { "id": "yakitfiltre", "ara": "filtre", "neden": "Tıkalı filtre motoru yakıtsız bırakır; ama bir 407 örneğinde değiştirmek çözmedi." },
+        { "id": "yakithatti", "neden": "Depodan gelen hatta tıkanma ya da hava kaçağı aralıklı yakıtsızlık yapar." },
+        { "id": "depo", "ara": "yakıt", "neden": "Depodaki tortu ya da donmuş yakıt besleme borusunu kısmen tıkayabilir." },
+        { "id": "enjektorler", "neden": "Sızdıran ya da fazla geri kaçak yapan enjektör." }
+      ],
+      "kontrol": [
+        "Arıza kodunu okut (bir örnekte kod yoktu).",
+        "Yakıt filtresinde ve hatlarda hava kabarcığı ara.",
+        "Depo besleme borusunu ve tortuyu kontrol ettir.",
+        "Enjektör geri kaçak testini yaptır."
+      ],
+      "kaynak": ["hj_tekleme", "delphi_mars"]
+    },
+    {
+      "id": "hararet", "ad": "Hararet",
+      "ozet": "Hararet göstergesi yükseliyor, uyarı yanıyor ya da fan dönmüyor.",
+      "parcalar": [
+        { "id": "fan", "neden": "Fan dönmezse motor ısınır; beyin fanı arızalı görünce klimayı da keser (P0495, P0692)." },
+        { "id": "sucikis", "neden": "Termostat bu gövdede: 83 °C'de açmaya başlar, 95 °C'de tam açık; uyarı 118 °C." },
+        { "id": "genlesme", "neden": "Su seviyesi ve antifriz oranı her bakımda kontrol edilir." },
+        { "id": "supompasi", "neden": "Triger işinde sökülen su pompası sonradan sızdırabilir." }
+      ],
+      "kontrol": [
+        "Motor soğukken genleşme kabında su seviyesine bak.",
+        "Klimayı aç: fan dönüyor mu?",
+        "Arıza kodunu okut (P0495 / P0692: fan).",
+        "Termostatı kontrol ettir (üst hortum sıcaklığı).",
+        "Su pompası çevresinde sızıntı ara."
+      ],
+      "kaynak": ["fcf_fan", "fcf_termostat", "haynes", "fcf_triger"]
+    },
+    {
+      "id": "fren", "ad": "Fren pedalı sert",
+      "ozet": "Pedal taş gibi, fren az tutuyor; özellikle sabah ilk çalıştırmada.",
+      "parcalar": [
+        { "id": "vakumpompasi", "neden": "Dizelde servonun vakumu ayrı bir vakum pompasından gelir." },
+        { "id": "vakumhortumu", "neden": "Hortum ya da çek valf kaçırırsa servo gece vakumunu kaybeder." },
+        { "id": "frenservosu", "neden": "Servodaki küçük bir kaçak da vakumu bekletmez." }
+      ],
+      "kontrol": [
+        "Motor çalışınca pedal yumuşuyor mu dene.",
+        "Vakum hortumunu ve çek valfi kontrol et.",
+        "Vakum pompasının ürettiği vakumu ölçtür.",
+        "Servoya kaçak testi yaptır."
+      ],
+      "kaynak": ["hj_vakum"]
+    },
+    {
+      "id": "direksiyon", "ad": "Direksiyon ağır / direksiyon uyarısı",
+      "ozet": "Direksiyon ağırlaşıyor ya da gidip geliyor; ekranda direksiyon arızası yazabilir.",
+      "parcalar": [
+        { "id": "gep", "ara": "pompası", "neden": "Elektrikli pompa (kendi beyni var) aralıklı ya da tamamen durabilir." },
+        { "id": "direksiyonboru", "neden": "Borulardaki kaçak hava emer; yağ köpürür, depodan taşar." },
+        { "id": "direksiyonkutusu", "neden": "Pompa ve borular sağlamsa sıradaki parça; kaynaklarda doğrulanmış örnek yok, usta bakmalı." }
+      ],
+      "kontrol": [
+        "Motor soğukken hidrolik depo seviyesine ve köpüğe bak.",
+        "Boru ve rakorlarda kaçak ara.",
+        "Arıza kodunu okut (pompanın kendi beyni var).",
+        "Pompayı test ettir."
+      ],
+      "kaynak": ["fcf_gep", "tat_gep"]
+    },
+    {
+      "id": "klima", "ad": "Klima soğutmuyor",
+      "ozet": "Klima açık ama dışarıdaki hava gibi esiyor.",
+      "parcalar": [
+        { "id": "klimaborulari", "neden": "Yaşlanan hortum delinir; gaz kaçınca sistem soğutmaz." },
+        { "id": "fan", "neden": "Beyin fanı arızalı görürse kompresörü çalıştırmaz; fan onarılınca klima döner." },
+        { "id": "kompresor", "neden": "Gaz azken çalıştırmak devre parçalarına zarar verebilir; kaçak bulunmadan doldurtma." },
+        { "id": "kondenser", "neden": "Kaçak testinde bakılacak devre parçalarından." }
+      ],
+      "kontrol": [
+        "Klima açıkken fan dönüyor mu bak.",
+        "Hortumlarda yağlı iz, hasar, tıslama sesi ara.",
+        "Arıza kodunu okut.",
+        "Kaçak testi yaptır, sonra gaz doldurt."
+      ],
+      "kaynak": ["ag_klima", "fcf_fan"]
+    },
+    {
+      "id": "fap", "ad": "FAP uyarısı / katkı seviyesi",
+      "ozet": "'Partikül filtresi' ya da 'katkı seviyesi düşük' uyarısı; güç kısılabilir.",
+      "parcalar": [
+        { "id": "depo", "ara": "katkı", "neden": "FAP katkı (Eolys) deposu ve pompası. Seviye sensörü yok; beyin sayaçla hesaplar, dolumdan sonra sıfırlanmalı." },
+        { "id": "fap", "ara": "partikül", "neden": "Kurumla dolan FAP uyarı verir; 65–80 km/s üstünde ~50 km yol temizleyebilir." },
+        { "id": "arkademet", "neden": "Katkı pompasının fişi ve kablosu yol tuzu ve nemle oksitlenebilir." }
+      ],
+      "kontrol": [
+        "Arıza kodunu okut (ör. P1437: katkı sistemi).",
+        "Uzun yolda sürerek FAP'ın kendini temizlemesine fırsat ver.",
+        "Katkı deposunu doldurt, sayacı teşhis cihazıyla sıfırlat.",
+        "Katkı pompasının fiş ve kablolarını kontrol ettir.",
+        "FAP tıkalıysa temizlik ya da değişim."
+      ],
+      "kaynak": ["gp_p1437", "cp_fap", "hj_eolys", "delphi_katki"]
+    },
+    {
+      "id": "vites", "ad": "Vites geçişleri sert / acil modu",
+      "ozet": "P-R-D geçişinde vuruntu, sert geçiş ya da şanzıman tek viteste kalıyor.",
+      "parcalar": [
+        { "id": "sanziman", "neden": "Eski ya da yanlış yağ (Dexron değil, LT 71141) geçişleri sertleştirir; değişimden sonra vuruntu azaldı." },
+        { "id": "sanzimanbeyni", "neden": "Yağ değişimi teşhis cihazıyla şanzıman beynine kaydedilmeli." },
+        { "id": "sanzimansogutucu", "ara": "soğutucu", "neden": "Soğutma ihmal edilirse iç pistonların kauçuğu ayrılır." },
+        { "id": "secicikol", "neden": "4HP20'de vites konum sensörü en sık değişen parçalardan." }
+      ],
+      "kontrol": [
+        "Arıza kodunu okut.",
+        "Yağ seviyesini kontrol ettir (yağ 60 °C, kol P'de).",
+        "Yağ yaşlıysa LT 71141 ile değiştir (bir seferde ~3–4 L çıkar).",
+        "Değişimi şanzıman beynine kaydettir.",
+        "Sensörleri ve yağ soğutucusunu kontrol ettir."
+      ],
+      "kaynak": ["fcf_atf", "fcf_4hp20", "gbl_4hp20"]
+    },
+    {
+      "id": "aku", "ad": "Akü çabuk bitiyor",
+      "ozet": "Araç birkaç gün durunca çalışmıyor, akü boş.",
+      "parcalar": [
+        { "id": "sucikis", "ara": "sensör", "neden": "Sıcaklık sensörünün takıldığı su rakorundan sızan antifriz, kablo boyunca motor beyni fişine ilerler." },
+        { "id": "beyin", "neden": "Fişte (E1, F1 uçları) oksitlenme ön ısıtmayı sürekli açık tutar." },
+        { "id": "kizdirma", "ara": "kutusu", "neden": "Sürekli çalışan ön ısıtma kutusu aküyü boşaltır." },
+        { "id": "motordemeti", "neden": "Oksitlenme ilerlemişse demet komple değişir." },
+        { "id": "aku", "neden": "Belirtinin görüldüğü parça." }
+      ],
+      "kontrol": [
+        "Sıcaklık sensörü çevresinde antifriz sızıntısı ara.",
+        "Motor beyni fişinde yeşil oksit ara.",
+        "Kontak kapalıyken ön ısıtma kutusu çalışıyor mu ölçtür.",
+        "Rakoru değiştir, fişi temizle; gerekirse demeti değiştir."
+      ],
+      "kaynak": ["hella_aku"]
+    },
+    {
+      "id": "egr", "ad": "Motor arıza lambası + EGR",
+      "ozet": "Motor lambası yanıyor, motor tekliyor ya da devir almıyor; kodlarda EGR / debimetre.",
+      "parcalar": [
+        { "id": "egrvalf", "neden": "Tıkalı ya da takılı EGR valfi." },
+        { "id": "egrvakum", "neden": "EGR elektrovalfi ve vakum boruları: takılmayan iki boru motoru bozdu." },
+        { "id": "debimetre", "neden": "Debimetre kodu da birlikte çıkabilir; bir örnekte değiştirilince düzeldi." }
+      ],
+      "kontrol": [
+        "Arıza kodunu okut.",
+        "Vakum boruları doğru ve takılı mı bak (akü kutusu söküldüyse özellikle).",
+        "Debimetre fişini ve temizliğini kontrol et.",
+        "EGR valfini kontrol ettir ya da temizlet."
+      ],
+      "kaynak": ["bf_egr", "oc406_siyah", "hj_siyah"]
+    }
+  ],
+  "bakim": [
+    { "id": "yag", "ad": "Motor yağı ve filtresi", "aralik": "30 000 km / 24 ay",
+      "parcalar": [ { "id": "yagfiltresi", "ara": "filtresi" }, { "id": "karter", "ara": "tapa" }, { "id": "yagcubugu", "ara": "çubuğu" } ],
+      "not": "Haynes OEM planında her 30 000 km / 24 ay servisinde yağ ve filtre değişir.", "kaynak": ["haynes"] },
+    { "id": "hava", "ad": "Hava filtresi", "aralik": "60 000 km / 48 ay",
+      "parcalar": [ { "id": "havakutusu", "ara": "filtre" } ], "kaynak": ["haynes"] },
+    { "id": "yakit", "ad": "Yakıt (mazot) filtresi", "aralik": "40 000 km",
+      "parcalar": [ { "id": "yakitfiltre", "ara": "filtre" } ],
+      "not": "Haynes planının görünen kısmında yakıt filtresi yok; bu değer Autodoc önerisi.", "kaynak": ["ad_yakit"] },
+    { "id": "polen", "ad": "Polen filtresi", "aralik": "24 ay",
+      "parcalar": [ { "id": "polenfiltresi", "ara": "filtre" } ],
+      "not": "Haynes: 24 ayda bir (başka dönemlerde 30 000 km / 24 ay).", "kaynak": ["haynes"] },
+    { "id": "triger", "ad": "Triger seti + su pompası", "aralik": "240 000 km / 120 ay",
+      "parcalar": [ { "id": "kayis", "ara": "set" }, { "id": "gergi", "ara": "makara" }, { "id": "avara", "ara": "makara" }, { "id": "supompasi", "ara": "pompası" } ],
+      "not": "Forumda daha erken öneriler de var (8 yıl ya da ~120–130 bin km). Su pompasının kayışla birlikte değişmesi önerilir.", "kaynak": ["haynes", "fcf_triger"] },
+    { "id": "akskayis", "ad": "Aksesuar (V) kayışı", "aralik": "2 yıl / 20 000 km",
+      "parcalar": [ { "id": "akskayis" }, { "id": "akgergi" } ],
+      "not": "Autodoc önerisi; Haynes planının görünen kısmında yok.", "kaynak": ["ad_kayis"] },
+    { "id": "fren", "ad": "Fren balataları / diskleri", "aralik": "Balata ~30 000 km",
+      "parcalar": [ { "id": "kaliper" }, { "id": "frendiski" }, { "id": "arkakaliper", "ara": "balata" }, { "id": "arkadisk" } ],
+      "not": "Aşınmaya göre değişir. Diskler için kaynakta sabit aralık yok: kalınlık ölçülür. Ön fren numaraları katalogda bu araç için boş.", "kaynak": ["ad_balata"] },
+    { "id": "hidrolik", "ad": "Fren hidroliği", "aralik": "24 ay",
+      "parcalar": [ { "id": "hidrolikdeposu", "ara": "depo" }, { "id": "anamerkez" } ],
+      "not": "Seviye her bakımda kontrol edilir.", "kaynak": ["haynes"] },
+    { "id": "atf", "ad": "Şanzıman yağı (ZF 4HP20)", "aralik": "75 000 km",
+      "parcalar": [ { "id": "sanziman" }, { "id": "sanzimansogutucu", "ara": "soğutucu" } ],
+      "not": "Yağ: LT 71141 (Dexron değil). Kısmi değişimde ~3–4 L çıkar; değişim şanzıman beynine kaydedilir. Kutu 'ömürlük' sayılsa da yağ zamanla bozulur.", "kaynak": ["gbl_4hp20", "fcf_atf", "fcf_4hp20"] },
+    { "id": "antifriz", "ad": "Antifriz (soğutma suyu)", "aralik": "Her bakımda kontrol",
+      "parcalar": [ { "id": "genlesme" }, { "id": "radyator", "ara": "radyatörü" }, { "id": "hortumlar" } ],
+      "not": "Haynes: her bakımda seviye ve antifriz oranı kontrolü. Autodoc değişim için 50 000 km / 24 ay yazıyor; aynı sayfada 'ilk 120 000 km / 4 yıl' da geçiyor.", "kaynak": ["haynes", "ad_antifriz"] },
+    { "id": "kizdirma", "ad": "Kızdırma bujileri", "aralik": "30 000 km (genel öneri)",
+      "parcalar": [ { "id": "kizdirma", "ara": "buji" } ],
+      "not": "Autodoc genel önerisi; Haynes planının görünen kısmında kızdırma bujisi yok.", "kaynak": ["ad_kizdirma"] },
+    { "id": "fap", "ad": "FAP + Eolys katkı", "aralik": "Katkı ~120 000 km",
+      "parcalar": [ { "id": "depo", "ara": "katkı" }, { "id": "fap", "ara": "partikül" } ],
+      "not": "Delphi: servis talimatında katkı dolumu/sayaç sıfırlama 120 000 km. Honest John: 407'de katkı ~112 000 km'de (70 000 mil) kontrol edilmeli; FAP ömrü ~190 000 km.", "kaynak": ["delphi_katki", "hj_eolys", "gp_p1437"] }
+  ]
+}

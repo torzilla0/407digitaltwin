@@ -1,5 +1,5 @@
 {
- "surum": "v4.2 · gerçekçi kaporta, akış animasyonları, Türkçe katalog adları, kabin mekaniği, şasi (157 parça)",
+ "surum": "v4.2 · gerçekçi kaporta, akış animasyonları, Türkçe katalog adları, kabin mekaniği, şasi (159 parça)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -75,7 +75,8 @@
     "hortumlar",
     "radyator",
     "fan",
-    "genlesme"
+    "genlesme",
+    "radyatorortu"
    ]
   },
   {
@@ -168,7 +169,8 @@
    "tur": [
     "aku",
     "mars",
-    "kizdirma"
+    "kizdirma",
+    "camsuyu"
    ]
   },
   {
@@ -573,7 +575,7 @@
     }
    ],
    "olcu": "—",
-   "guven": "T",
+   "guven": "Y",
    "not": "Bu motorda emme manifoldu üst kapağın içine entegre. Yağ doldurma kapağı bunun üstünde.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F002A72A",
    "patlat": [
@@ -582,7 +584,7 @@
     0
    ],
    "adet": "",
-   "arac": "Videodan düzeltildi: yağ doldurma kapağı önde, şanzıman tarafında, yağ çubuğunun yanında."
+   "arac": "Videodan düzeltildi: yağ doldurma kapağı önde, şanzıman tarafında, yağ çubuğunun yanında. Fotoğrafta doğrulandı: siyah plastik emme odası motorun üstünde, enjektörlerin önünde; plastik motor üst kapağı yok."
   },
   {
    "id": "motorkapagi",
@@ -624,7 +626,7 @@
    ],
    "adet": "",
    "gizli": true,
-   "arac": "Videodaki araçta bu plastik kapak takılı değil."
+   "arac": "Videodaki araçta bu plastik kapak takılı değil. Fotoğrafta da yok: bu araçta plastik motor üst kapağı takılı değil."
   },
   {
    "id": "krank",
@@ -1895,7 +1897,7 @@
     0
    ],
    "adet": "",
-   "arac": "Videoda görüldü: şanzıman tarafında, üstte, torpidodan öne uzanan büyük kutu."
+   "arac": "Videoda görüldü: şanzıman tarafında, üstte, torpidodan öne uzanan büyük kutu. Fotoğrafta doğrulandı: aracın sol arkasında, torpidodan öne uzanan büyük siyah kutu; debimetre önde-altta."
   },
   {
    "id": "debimetre",
@@ -1997,7 +1999,7 @@
     -0.15
    ],
    "adet": "",
-   "arac": "Videoda görüldü: debimetreden arkaya, torpido tarafındaki turboya giden körüklü hortum."
+   "arac": "Videoda görüldü: debimetreden arkaya, torpido tarafındaki turboya giden körüklü hortum. Fotoğrafta doğrulandı: körüklü siyah hortum debimetreden arkaya, torpido tarafındaki turboya gider."
   },
   {
    "id": "intercooler",
@@ -2913,7 +2915,7 @@
     }
    ],
    "olcu": "Sınıf 4 / 5 / 6",
-   "guven": "T",
+   "guven": "Y",
    "not": "Her silindirin tam ortasında dik durur. Sınıf numarası enjektörün akış sınıfıdır, değişimde aynısı takılır.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F114N87K",
    "patlat": [
@@ -2922,7 +2924,7 @@
     0
    ],
    "adet": "4",
-   "arac": "Videoda görüldü: 4 enjektör ve üstlerindeki dönüş hattı, motorun torpido tarafına yakın."
+   "arac": "Videoda görüldü: 4 enjektör ve üstlerindeki dönüş hattı, motorun torpido tarafına yakın. Fotoğrafta doğrulandı: 4 enjektör emme odasının torpido tarafında, rail ve dönüş hatları üstte."
   },
   {
    "id": "ybborular",
@@ -3071,7 +3073,7 @@
     0.12
    ],
    "adet": "",
-   "arac": "Videodan düzeltildi: önde, triger tarafında; siyah el pompası ve bej hızlı bağlantı görünüyor."
+   "arac": "Videodan düzeltildi: önde, triger tarafında; siyah el pompası ve bej hızlı bağlantı görünüyor. Fotoğrafta doğrulandı: yuvarlak bej gövde, siyah kapak ve el pompası motorun önünde, triger tarafına yakın."
   },
   {
    "id": "yakithatti",
@@ -3439,7 +3441,7 @@
     }
    ],
    "olcu": "Kapak 1,4 bar",
-   "guven": "T",
+   "guven": "Y",
    "not": "Soğutma suyu buradan eklenir; seviye sensörü var. Yeri temsili.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113G72A",
    "patlat": [
@@ -3448,7 +3450,7 @@
     0.05
    ],
    "adet": "",
-   "arac": "Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu."
+   "arac": "Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu. Fotoğrafla düzeltildi (Faz F): aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş kap, siyah kapak dış tarafta."
   },
   {
    "id": "sucikis",
@@ -3768,7 +3770,7 @@
     0.06
    ],
    "adet": "",
-   "arac": "Videodan düzeltildi: önde, şanzıman tarafında; sap sarı."
+   "arac": "Videodan düzeltildi: önde, şanzıman tarafında; sap sarı. Fotoğrafla düzeltildi (Faz F): sarı halka emme odasının önünde, yağ doldurma kapağının yanında; ağız 4,5 cm alçaltıldı."
   },
   {
    "id": "fiskiyeler",
@@ -4336,7 +4338,7 @@
     0.08
    ],
    "adet": "",
-   "arac": "Videoda görüldü: sol önde, hava kutusunun önünde."
+   "arac": "Videoda görüldü: sol önde, hava kutusunun önünde. Fotoğrafta doğrulandı: sol önde, hava kutusunun önünde; artı kutbu kırmızı kapaklı, motor tarafında."
   },
   {
    "id": "kizdirma",
@@ -5331,7 +5333,8 @@
     0.1,
     0
    ],
-   "adet": "2"
+   "adet": "2",
+   "arac": "Fotoğrafta sağ amortisör kulesi genleşme kabının arkasında görülüyor; konum uyumlu."
   },
   {
    "id": "yay",
@@ -6336,7 +6339,8 @@
     0.22,
     0.06
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Fotoğrafla düzeltildi (Faz F): sol arkada, torpido dibinde, cam altı ızgarasının hemen önünde; depo basıklaştırıldı (kapak 3,8 cm alçak)."
   },
   {
    "id": "vakumpompasi",
@@ -8760,8 +8764,8 @@
     }
    ],
    "olcu": "≈ 100 × 130 × 170 mm (temsili) · 9 mini + 5 maxi sigorta",
-   "guven": "T",
-   "not": "BSM (\"Boîtier de Servitude Moteur\"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067'ye kadar ve 10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak açık çizildi. Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
+   "guven": "Y",
+   "not": "BSM (\"Boîtier de Servitude Moteur\"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067'ye kadar ve 10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak kapalı çizildi (araç fotoğrafındaki gibi). Güzergâh ve konnektör yerleri temsili: PSA devre şeması herkese açık değil (docs/elektrik_kaynaklar.md). ",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F665H01A",
    "patlat": [
     0.06,
@@ -8769,7 +8773,7 @@
     0.04
    ],
    "adet": "",
-   "arac": "Fotoğrafta görüldü: akünün yanında siyah sigorta kutusu (sol ön). Tam yeri ve biçimi temsili."
+   "arac": "Fotoğrafta görüldü: akünün arka-dış köşesinde kapağı kapalı siyah kutu (Faz F: kapak kapatıldı). Tam biçimi temsili."
   },
   {
    "id": "motordemeti",
@@ -10046,6 +10050,42 @@
     0
    ],
    "adet": "8"
+  },
+  {
+   "id": "radyatorortu",
+   "ad": "Radyatör üst örtüsü",
+   "sistem": "sogutma",
+   "ref": "",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "≈ 1,3 m × 10 cm plastik örtü (temsili)",
+   "guven": "T",
+   "not": "Izgaranın arkasında, radyatörün ve ön traversin üstünü boydan boya kapatan siyah plastik örtü; ön hava girişinin kamburu üstünde. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.",
+   "kaynak": "Kullanıcının araç fotoğrafı (Faz F)",
+   "patlat": [
+    0,
+    0.12,
+    0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "camsuyu",
+   "ad": "Cam suyu deposu",
+   "sistem": "elektrik",
+   "ref": "",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Gövde ≈ 90 × 200 × 160 mm (temsili)",
+   "guven": "T",
+   "not": "Ön cam yıkama suyu buradan eklenir (sarı kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.",
+   "kaynak": "Kullanıcının araç fotoğrafı (Faz F)",
+   "patlat": [
+    -0.1,
+    0.1,
+    0.1
+   ],
+   "adet": ""
   }
  ],
  "cizimler": {

@@ -517,7 +517,7 @@ part_tes('bsm', 'Motor bölmesi sigorta kutusu (BSM)', 'tesisat', 'D2F665H01A', 
      'BSM ("Boîtier de Servitude Moteur"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, '
      'şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067\'ye kadar ve '
      '10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve '
-     'dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak açık çizildi. ' + TES_T, '', (0.06, 0.12, 0.04),
+     'dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak kapalı çizildi (araç fotoğrafındaki gibi). ' + TES_T, '', (0.06, 0.12, 0.04),
      arac='Fotoğrafta görüldü: akünün yanında siyah sigorta kutusu (sol ön). Tam yeri ve biçimi temsili.')
 part_tes('motordemeti', 'Motor kablo demeti', 'tesisat', 'D2F660D55A', ['01', '02', '15', '16', '17'],
      'Ana demet Ø ≈ 20 mm (temsili)', 'T',
@@ -663,6 +663,36 @@ for p in P:
     if p['id'] in ARAC:
         p['arac'] = ARAC[p['id']]
         if p['id'] in ('havakutusu', 'debimetre', 'turbogiris', 'aku', 'yakitfiltre', 'yagcubugu', 'kapaklar') and p['guven'] == 'T':
+            p['guven'] = 'Y'
+
+# ---- Faz F (gece D3-A): kullanıcının araç fotoğrafı (docs/arac_foto/motor_bolmesi_on_ust.jpg) ile doğrulama ----
+# Yeni parçalar: katalogdan satırı indirilmedi (data/catcar'da yok) → satırsız, temsili (T)
+part('radyatorortu', 'Radyatör üst örtüsü', 'sogutma', '', [],
+     '≈ 1,3 m × 10 cm plastik örtü (temsili)', 'T',
+     'Izgaranın arkasında, radyatörün ve ön traversin üstünü boydan boya kapatan siyah plastik örtü; ön hava girişinin kamburu üstünde. '
+     'Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (0, 0.12, 0.10))
+part('camsuyu', 'Cam suyu deposu', 'elektrik', '', [],
+     'Gövde ≈ 90 × 200 × 160 mm (temsili)', 'T',
+     'Ön cam yıkama suyu buradan eklenir (sarı kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. '
+     'Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (-0.10, 0.10, 0.10))
+FOTO = {   # fotoğrafla örtüşen parçalar: arac notuna eklenir; T → Y
+    'genlesme': 'Fotoğrafla düzeltildi (Faz F): aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş kap, siyah kapak dış tarafta.',
+    'enjektorler': 'Fotoğrafta doğrulandı: 4 enjektör emme odasının torpido tarafında, rail ve dönüş hatları üstte.',
+    'kapak': 'Fotoğrafta doğrulandı: siyah plastik emme odası motorun üstünde, enjektörlerin önünde; plastik motor üst kapağı yok.',
+    'yakitfiltre': 'Fotoğrafta doğrulandı: yuvarlak bej gövde, siyah kapak ve el pompası motorun önünde, triger tarafına yakın.',
+    'yagcubugu': 'Fotoğrafla düzeltildi (Faz F): sarı halka emme odasının önünde, yağ doldurma kapağının yanında; ağız 4,5 cm alçaltıldı.',
+    'hidrolikdeposu': 'Fotoğrafla düzeltildi (Faz F): sol arkada, torpido dibinde, cam altı ızgarasının hemen önünde; depo basıklaştırıldı (kapak 3,8 cm alçak).',
+    'bsm': 'Fotoğrafta görüldü: akünün arka-dış köşesinde kapağı kapalı siyah kutu (Faz F: kapak kapatıldı). Tam biçimi temsili.',
+    'aku': 'Fotoğrafta doğrulandı: sol önde, hava kutusunun önünde; artı kutbu kırmızı kapaklı, motor tarafında.',
+    'havakutusu': 'Fotoğrafta doğrulandı: aracın sol arkasında, torpidodan öne uzanan büyük siyah kutu; debimetre önde-altta.',
+    'turbogiris': 'Fotoğrafta doğrulandı: körüklü siyah hortum debimetreden arkaya, torpido tarafındaki turboya gider.',
+    'motorkapagi': 'Fotoğrafta da yok: bu araçta plastik motor üst kapağı takılı değil.',
+    'amortisor': 'Fotoğrafta sağ amortisör kulesi genleşme kabının arkasında görülüyor; konum uyumlu.',
+}
+for p in P:
+    if p['id'] in FOTO:
+        p['arac'] = (p.get('arac', '') + ' ' if p.get('arac') and p['id'] != 'bsm' else '') + FOTO[p['id']]
+        if p['guven'] == 'T' and p['id'] not in ('amortisor', 'motorkapagi'):
             p['guven'] = 'Y'
 
 refs = sorted({p['ref'] for p in P if p['ref']})

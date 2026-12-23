@@ -40,15 +40,16 @@ BUILD.yagfiltresi = ({ mat }) => {
 BUILD.yagcubugu = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#c9b16a', { roughness: 0.5, metalness: 0.4 }), t = mat('#3a3e43', { roughness: 0.6, metalness: 0.5 }),
     y = mat('#f2d21b', { roughness: 0.55 }), st = mat('#8a9096', { roughness: 0.4, metalness: 0.8 });
-  mesh(tube([[0.155, -0.03, 0.14], [0.156, 0.15, 0.149], [0.155, 0.40, 0.15]], 0.0075, 10), t, g);       // kılavuz boru
-  mesh(latheY([[0.0075, 0], [0.011, 0], [0.011, 0.012], [0.0075, 0.016]], 16).translate(0.155, 0.40, 0.15), t, g); // ağız
-  mesh(tube([[0.155, 0.41, 0.15], [0.155, 0.445, 0.15]], 0.0035, 6), m, g);                              // çubuk
+  // Faz F (araç fotoğrafı): sarı halka emme odasının önünde, kapak üst yüzünün altında → ağız 4,5 cm alçaltıldı (kapalı kaputa değmesin)
+  mesh(tube([[0.155, -0.03, 0.14], [0.156, 0.15, 0.149], [0.155, 0.355, 0.15]], 0.0075, 10), t, g);      // kılavuz boru
+  mesh(latheY([[0.0075, 0], [0.011, 0], [0.011, 0.012], [0.0075, 0.016]], 16).translate(0.155, 0.355, 0.15), t, g); // ağız
+  mesh(tube([[0.155, 0.365, 0.15], [0.155, 0.40, 0.15]], 0.0035, 6), m, g);                              // çubuk
   // kılavuz boru kelepçesi (72) — silindir kapağına
   mesh(rbox(0.012, 0.016, 0.04, 0.003, 0.155, 0.36, 0.132), st, g);
   mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.005, 6).rotateX(PI / 2).translate(0.155, 0.36, 0.114), st, g);
   // sarı halka sap (videodan)
-  mesh(latheY([[0.004, 0], [0.012, 0], [0.012, 0.012], [0.006, 0.016]], 16).translate(0.155, 0.445, 0.15), y, g);
-  const ring = new THREE.TorusGeometry(0.014, 0.0045, 10, 28); ring.rotateY(PI / 2); ring.translate(0.155, 0.474, 0.15); mesh(ring, y, g);
+  mesh(latheY([[0.004, 0], [0.012, 0], [0.012, 0.012], [0.006, 0.016]], 16).translate(0.155, 0.40, 0.15), y, g);
+  const ring = new THREE.TorusGeometry(0.014, 0.0045, 10, 28); ring.rotateY(PI / 2); ring.translate(0.155, 0.429, 0.15); mesh(ring, y, g);
   return g;
 };
 BUILD.fiskiyeler = ({ mat }) => {

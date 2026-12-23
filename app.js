@@ -391,14 +391,20 @@ olcumInit(api);
 //
 //
 // ==== [D3-A] fotoğraf karşılaştırması ====
+import { init as fotoInit } from './foto.js';   // Faz F: "📷 Fotoğraf" düğmesi, aracın fotoğrafı yarı saydam üstte
+fotoInit(api);
 // ==== [/D3-A] ====
 //
 //
 //
 // ==== [D3-B] sistem akış haritası ====
+import { init as haritaInit } from './harita.js';   // Faz 2.6: "Harita" düğmesi, büyük SVG akış haritası, 3D ile iki yönlü bağlantı
+haritaInit(api);
 // ==== [/D3-B] ====
 //
 //
 //
 // ==== [D3-C] belirti rehberi ve bakım modu ====
+import { init as rehberInit } from './rehber.js';   // Faz 2.7–2.8: "Rehber" düğmesi (Belirtiler / Bakım), parlatma ve bakım modu
+rehberInit(api);
 // ==== [/D3-C] ====

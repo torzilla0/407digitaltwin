@@ -70,19 +70,38 @@ BUILD.fan = ({ mat }) => {
   return g;
 };
 // Genleşme kabı (D2F113G72A, 1): iki kademeli gövde, alt kısımda dikey kaburgalar, MIN/MAX işaretleri, tırtıllı kapak (2), çıkış memesi, seviye sensörü (3)
+// Faz F (araç fotoğrafı): kap aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş, üstü kule hizasında.
+// Eski merkez (−0.40, 0.33, 0.25) → (−0.46, 0.328, 0.26), üst kısım 17 → 21 cm geniş.
 BUILD.genlesme = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#d9d4c4', { roughness: 0.6, metalness: 0.0, kabuk: 0.7 }), k = mat('#2b2e33'), C0 = [-0.40, 0.33, 0.25];
-  mesh(rbox(0.17, 0.075, 0.12, 0.02, C0[0], C0[1] + 0.025, C0[2]), m, g);                                  // üst geniş kısım
-  mesh(rbox(0.13, 0.07, 0.1, 0.018, C0[0] + 0.01, C0[1] - 0.03, C0[2]), m, g);                              // alt dar kısım
-  const r = []; for (let i = 0; i < 4; i++) for (const s of [-1, 1]) r.push(box(0.008, 0.06, 0.006, C0[0] - 0.04 + i * 0.03, C0[1] - 0.03, C0[2] + s * 0.051));
+  const g = new THREE.Group(), m = mat('#e2d6a8', { roughness: 0.6, metalness: 0.0, kabuk: 0.7 }), k = mat('#2b2e33'), C0 = [-0.46, 0.328, 0.26];
+  const KX = C0[0] - 0.045;                                                                                  // kapak x (dış tarafta)
+  mesh(rbox(0.21, 0.075, 0.13, 0.02, C0[0], C0[1] + 0.025, C0[2]), m, g);                                  // üst geniş kısım
+  mesh(rbox(0.15, 0.07, 0.1, 0.018, C0[0] + 0.02, C0[1] - 0.03, C0[2]), m, g);                              // alt dar kısım
+  const r = []; for (let i = 0; i < 5; i++) for (const s of [-1, 1]) r.push(box(0.008, 0.06, 0.006, C0[0] - 0.04 + i * 0.03, C0[1] - 0.03, C0[2] + s * 0.051));
   mesh(b_merge(r), m, g);                                                                                    // kaburgalar
-  for (const dy of [-0.05, -0.012]) mesh(box(0.03, 0.002, 0.0015, C0[0] + 0.03, C0[1] + dy, C0[2] + 0.0505), mat('#6b6a63'), g);   // MIN / MAX
-  mesh(latheY([[0, 0], [0.03, 0], [0.032, 0.004], [0.032, 0.022], [0.026, 0.028], [0, 0.028]], 24).translate(-0.44, 0.39, 0.25), k, g);  // kapak
-  const kn = []; for (let i = 0; i < 14; i++) { const a = i * TAU / 14; kn.push(box(0.004, 0.016, 0.004, -0.44 + 0.033 * Math.cos(a), 0.402, 0.25 + 0.033 * Math.sin(a))); }
+  for (const dy of [-0.05, -0.012]) mesh(box(0.03, 0.002, 0.0015, C0[0] + 0.05, C0[1] + dy, C0[2] + 0.0505), mat('#6b6a63'), g);   // MIN / MAX
+  mesh(latheY([[0, 0], [0.03, 0], [0.032, 0.004], [0.032, 0.022], [0.026, 0.028], [0, 0.028]], 24).translate(KX, C0[1] + 0.06, C0[2]), k, g);  // kapak
+  const kn = []; for (let i = 0; i < 14; i++) { const a = i * TAU / 14; kn.push(box(0.004, 0.016, 0.004, KX + 0.033 * Math.cos(a), C0[1] + 0.072, C0[2] + 0.033 * Math.sin(a))); }
   mesh(b_merge(kn), k, g);
-  mesh(b_at(new THREE.CylinderGeometry(0.007, 0.007, 0.028, 12), [C0[0] + 0.05, C0[1] - 0.075, C0[2]], [0.4, -1, 0]), m, g);   // alt çıkış memesi
-  mesh(rbox(0.02, 0.016, 0.018, 0.003, C0[0] + 0.07, C0[1] + 0.07, C0[2] - 0.03), k, g);                    // seviye sensörü
-  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.37, 0.24, 0.45], [-0.40, 0.27, 0.32]], 0.006, 8), mat('#1f2226', { roughness: 0.8 }), g);
+  mesh(b_at(new THREE.CylinderGeometry(0.007, 0.007, 0.028, 12), [C0[0] + 0.07, C0[1] - 0.075, C0[2]], [0.4, -1, 0]), m, g);   // alt çıkış memesi
+  mesh(rbox(0.02, 0.016, 0.018, 0.003, C0[0] + 0.09, C0[1] + 0.07, C0[2] - 0.03), k, g);                    // seviye sensörü
+  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.37, 0.24, 0.45], [C0[0] + 0.06, 0.285, 0.33]], 0.006, 8), mat('#1f2226', { roughness: 0.8 }), g);
+  return g;
+};
+
+// ---- Radyatör üst örtüsü (Faz F, araç fotoğrafı): ızgaranın arkasında boydan boya siyah plastik örtü; radyatörün ve ön
+//      traversin üstünü kapatır, arka kenarında ön hava girişi kambuuru. Katalog satırı indirilmedi → temsili (T). ----
+BUILD.radyatorortu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#2a2c2f', { roughness: 0.85, metalness: 0.02 }), k = mat('#1c1d20', { roughness: 0.7 });
+  const Y0 = 0.262, Z0 = 0.605, Z1 = 0.70;                                                                   // alt yüz, arka ve ön kenar (motor çerçevesi)
+  const pts = [[-0.60, Z0 + 0.03], [0.70, Z0], [0.72, Z1], [-0.62, Z1]];                                       // üstten görünüş (x, z)
+  const sh = new THREE.Shape(pts.map(([x, z]) => new THREE.Vector2(x, -z)));
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: 0.006, bevelEnabled: false }); geo.rotateX(-PI / 2); geo.translate(0, Y0, 0);
+  mesh(geo, m, g);                                                                                           // örtü plakası
+  mesh(box(1.30, 0.022, 0.006, 0.05, Y0 - 0.008, Z0 + 0.003), m, g);                                        // arka dudak (aşağı kıvrık)
+  for (const x of [-0.45, -0.15, 0.15, 0.45]) mesh(cylY(0.007, Y0 + 0.006, Y0 + 0.011, 12).translate(x, 0, Z0 + 0.05), k, g);   // tıpalı perçinler
+  const hump = new THREE.SphereGeometry(1, 20, 10, 0, TAU, 0, PI / 2); hump.scale(0.13, 0.035, 0.045); hump.translate(0.10, Y0 + 0.006, Z0 + 0.05);
+  mesh(hump, m, g);                                                                                          // hava girişi kamburu
   return g;
 };
 // Su çıkış gövdesi + termostat (D2F113E95B): bağlantı flanşı ve saplamaları (9, 70), boncuklu çıkışlar, ikinci sensör, hava alma vidası (4)

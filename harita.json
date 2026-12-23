@@ -1,0 +1,1761 @@
+{
+ "surum": "Faz 2.6 · sistem akış haritası (gece D3-B)",
+ "not": "Kutular şematik: yerleri motordaki gerçek yerleri değil, akışın sırasını gösterir.",
+ "izgara": {
+  "px": 250,
+  "py": 130,
+  "gx": 50,
+  "gy": 46
+ },
+ "turler": [
+  {
+   "id": "yakit",
+   "ad": "Yakıt",
+   "renk": "#d8e83c"
+  },
+  {
+   "id": "hava",
+   "ad": "Hava",
+   "renk": "#5fb4ff"
+  },
+  {
+   "id": "egzoz",
+   "ad": "Egzoz",
+   "renk": "#ff6a3d"
+  },
+  {
+   "id": "guc",
+   "ad": "Güç (mekanik)",
+   "renk": "#e2e7ee",
+   "kalin": 5
+  },
+  {
+   "id": "yag",
+   "ad": "Yağ",
+   "renk": "#ffb43b"
+  },
+  {
+   "id": "su",
+   "ad": "Soğutma suyu",
+   "renk": "#29e0c6"
+  },
+  {
+   "id": "sinyal",
+   "ad": "Elektrik sinyali",
+   "renk": "#ffd166",
+   "kesik": "7 6",
+   "kalin": 2.2
+  },
+  {
+   "id": "vakum",
+   "ad": "Vakum",
+   "renk": "#a9b4c2",
+   "kesik": "12 5 3 5"
+  },
+  {
+   "id": "elektrik",
+   "ad": "Elektrik gücü",
+   "renk": "#ffd166"
+  },
+  {
+   "id": "fren",
+   "ad": "Fren hidroliği",
+   "renk": "#ff4f9a"
+  }
+ ],
+ "kutular": [
+  {
+   "id": "fren_pedal",
+   "baslik": "Fren pedalı",
+   "aciklama": "Ayağının kuvveti itme çubuğuyla fren servosuna gider.",
+   "x": 0,
+   "y": 0,
+   "parca": [
+    "frenpedali"
+   ]
+  },
+  {
+   "id": "fren_servo",
+   "baslik": "Fren servosu",
+   "aciklama": "Vakumla pedal kuvvetini birkaç kat artırır. Motor dururken vakum biter, pedal sertleşir.",
+   "x": 1,
+   "y": 0,
+   "parca": [
+    "frenservosu"
+   ]
+  },
+  {
+   "id": "ana_merkez",
+   "baslik": "Fren ana merkezi",
+   "aciklama": "Pedal kuvvetini hidrolik basınca çevirir; iki ayrı fren devresini besler.",
+   "x": 2,
+   "y": 0,
+   "parca": [
+    "anamerkez"
+   ]
+  },
+  {
+   "id": "abs",
+   "baslik": "ABS bloğu",
+   "aciklama": "Teker kilitlenecekken basıncı kısa kısa bırakır; direksiyon hâkimiyeti kalır.",
+   "x": 3,
+   "y": 0,
+   "parca": [
+    "absblogu"
+   ]
+  },
+  {
+   "id": "kaliper",
+   "baslik": "Kaliperler ve diskler",
+   "aciklama": "Basınçla balatalar diske sıkışır, tekerlek yavaşlar.",
+   "x": 4,
+   "y": 0,
+   "parca": [
+    "kaliper",
+    "frendiski",
+    "arkakaliper",
+    "arkadisk",
+    "frenborulari"
+   ]
+  },
+  {
+   "id": "vakum_hortum",
+   "baslik": "Vakum hortumu, çek valf",
+   "aciklama": "Servoya vakum taşır; çek valf vakumun geri kaçmasını önler.",
+   "x": 1,
+   "y": 1,
+   "parca": [
+    "vakumhortumu"
+   ]
+  },
+  {
+   "id": "hidrolik_depo",
+   "baslik": "Hidrolik deposu",
+   "aciklama": "Ana merkezi fren hidroliğiyle besler. Seviye düşerse balata ya da kaçak kontrol edilir.",
+   "x": 2,
+   "y": 1,
+   "parca": [
+    "hidrolikdeposu"
+   ]
+  },
+  {
+   "id": "hava_filtre",
+   "baslik": "Hava filtresi",
+   "aciklama": "Dış havayı tozdan temizler. Tıkanırsa motor güç kaybeder.",
+   "x": 5,
+   "y": 0,
+   "parca": [
+    "havakutusu"
+   ]
+  },
+  {
+   "id": "debimetre",
+   "baslik": "Debimetre (MAF)",
+   "aciklama": "Motora giren havanın miktarını ölçer, motor beynine bildirir.",
+   "x": 6,
+   "y": 0,
+   "parca": [
+    "debimetre"
+   ]
+  },
+  {
+   "id": "emis",
+   "baslik": "Turbo emiş hortumu",
+   "aciklama": "Temiz havayı debimetreden turbonun kompresörüne götürür.",
+   "x": 7,
+   "y": 0,
+   "parca": [
+    "turbogiris"
+   ]
+  },
+  {
+   "id": "vgt",
+   "baslik": "Turbo VGT kapsülü",
+   "aciklama": "Vakum kapsülü, türbindeki kanatçıkların açısını değiştirir; turbo düşük devirde de basar.",
+   "x": 8,
+   "y": 0,
+   "parca": [
+    "turbo"
+   ]
+  },
+  {
+   "id": "elektrovalf",
+   "baslik": "Vakum elektrovalfleri",
+   "aciklama": "Motor beyninin emriyle vakumu VGT kapsülüne ve EGR valfine verir ya da keser.",
+   "x": 9,
+   "y": 0,
+   "parca": [
+    "egrvakum"
+   ]
+  },
+  {
+   "id": "fap_sens",
+   "baslik": "FAP fark basınç sensörü",
+   "aciklama": "FAP öncesi ve sonrası basınç farkından filtrenin dolduğunu anlar.",
+   "x": 10,
+   "y": 0,
+   "parca": [
+    "fapsensor"
+   ]
+  },
+  {
+   "id": "kelebek",
+   "baslik": "Hava kelebeği",
+   "aciklama": "Dozaj valfi. Motor dururken havayı keser; EGR oranının ayarına yardım eder.",
+   "x": 5,
+   "y": 1,
+   "parca": [
+    "dozaj"
+   ]
+  },
+  {
+   "id": "intercooler",
+   "baslik": "Intercooler",
+   "aciklama": "Turbonun ısıttığı basınçlı havayı soğutur; soğuk hava daha yoğundur.",
+   "x": 6,
+   "y": 1,
+   "parca": [
+    "intercooler",
+    "ichortum"
+   ]
+  },
+  {
+   "id": "kompresor",
+   "baslik": "Turbo kompresörü",
+   "aciklama": "Türbinle aynı mil üstünde döner; havayı sıkıştırıp motora basar.",
+   "x": 7,
+   "y": 1,
+   "parca": [
+    "turbo"
+   ],
+   "on": 1
+  },
+  {
+   "id": "turbin",
+   "baslik": "Turbo türbini",
+   "aciklama": "Sıcak egzoz gazı türbini çevirir; bu güç mil ile kompresöre gider.",
+   "x": 8,
+   "y": 1,
+   "parca": [
+    "turbo"
+   ]
+  },
+  {
+   "id": "oncat",
+   "baslik": "Ön katalizör",
+   "aciklama": "Turbo çıkışındaki ilk temizleyici; zararlı gazları yakar.",
+   "x": 9,
+   "y": 1,
+   "parca": [
+    "oncat"
+   ]
+  },
+  {
+   "id": "fap",
+   "baslik": "Katalizör + FAP",
+   "aciklama": "Partikül filtresi kurumu (isi) tutar; dolunca yüksek sıcaklıkta yakarak temizlenir.",
+   "x": 10,
+   "y": 1,
+   "parca": [
+    "fap"
+   ]
+  },
+  {
+   "id": "susturucu",
+   "baslik": "Ara boru, susturucu",
+   "aciklama": "Egzoz sesini azaltır, gazı arabanın arkasından dışarı verir.",
+   "x": 11,
+   "y": 1,
+   "parca": [
+    "arkaegzoz"
+   ]
+  },
+  {
+   "id": "emme",
+   "baslik": "Emme odası",
+   "aciklama": "Temiz hava ile geri gelen egzoz gazı burada karışır, silindirlere dağılır.",
+   "x": 5,
+   "y": 2,
+   "parca": [
+    "kapak"
+   ]
+  },
+  {
+   "id": "egr_valf",
+   "baslik": "EGR valfi",
+   "aciklama": "Egzozun bir kısmını emmeye geri verir; yanma sıcaklığı ve NOx düşer. Vakumla açılır.",
+   "x": 6,
+   "y": 2,
+   "parca": [
+    "egrvalf"
+   ]
+  },
+  {
+   "id": "egr_sog",
+   "baslik": "EGR soğutucusu",
+   "aciklama": "Geri dönen sıcak egzoz gazını soğutma suyuyla soğutur.",
+   "x": 7,
+   "y": 2,
+   "parca": [
+    "egrsogutucu"
+   ]
+  },
+  {
+   "id": "manifold",
+   "baslik": "Egzoz manifoldu",
+   "aciklama": "Dört silindirin egzozunu toplayıp turboya gönderir.",
+   "x": 8,
+   "y": 2,
+   "parca": [
+    "egzozman",
+    "isikalkani"
+   ]
+  },
+  {
+   "id": "yanma",
+   "baslik": "Yanma odası (4 silindir)",
+   "aciklama": "Sıkışan sıcak havaya mazot püskürtülür, kendiliğinden yanar. Genişleyen gaz pistonu iter. Ateşleme sırası 1-3-4-2.",
+   "x": 5,
+   "y": 3,
+   "parca": [
+    "blok",
+    "kafa",
+    "conta"
+   ],
+   "w": 4
+  },
+  {
+   "id": "gidis",
+   "baslik": "Yakıt gidiş hattı",
+   "aciklama": "Depodan motora giden düşük basınçlı yakıt borusu (araç altında).",
+   "x": 0,
+   "y": 2,
+   "parca": [
+    "yakithatti"
+   ]
+  },
+  {
+   "id": "depo",
+   "baslik": "Yakıt deposu",
+   "aciklama": "Mazot burada. Yanında FAP katkı sıvısı deposu var.",
+   "x": 1,
+   "y": 2,
+   "parca": [
+    "depo"
+   ],
+   "w": 2
+  },
+  {
+   "id": "yakit_sog",
+   "baslik": "Yakıt soğutucusu",
+   "aciklama": "Dönüşte ısınan yakıt araç altında soğuyup depoya döner.",
+   "x": 3,
+   "y": 2,
+   "parca": [
+    "yakithatti"
+   ]
+  },
+  {
+   "id": "donus",
+   "baslik": "Enjektör dönüş hattı",
+   "aciklama": "Enjektörlerin fazla yakıtı depoya geri gider.",
+   "x": 4,
+   "y": 2,
+   "parca": [
+    "donus"
+   ]
+  },
+  {
+   "id": "filtre",
+   "baslik": "Yakıt filtresi",
+   "aciklama": "Mazottaki kiri ve suyu ayırır; altında su sensörü var.",
+   "x": 0,
+   "y": 3,
+   "parca": [
+    "yakitfiltre"
+   ]
+  },
+  {
+   "id": "besleme",
+   "baslik": "Besleme pompası",
+   "aciklama": "Yakıtı depodan çekip YB pompasına verir. Burada YB pompasının içinde varsayıldı (temsili).",
+   "x": 1,
+   "y": 3,
+   "parca": [
+    "ybpompa"
+   ]
+  },
+  {
+   "id": "ybpompa",
+   "baslik": "YB pompası",
+   "aciklama": "Yüksek basınç pompası: yakıtı ~1600 bara kadar basar. Üstündeki regülatörü motor beyni yönetir.",
+   "x": 2,
+   "y": 3,
+   "parca": [
+    "ybpompa"
+   ],
+   "on": 1
+  },
+  {
+   "id": "rail",
+   "baslik": "Common rail",
+   "aciklama": "Basınçlı yakıtı biriktirir, dört enjektöre eşit dağıtır.",
+   "x": 3,
+   "y": 3,
+   "parca": [
+    "rail",
+    "ybborular"
+   ]
+  },
+  {
+   "id": "enjektor",
+   "baslik": "Enjektörler (4)",
+   "aciklama": "Motor beyninin emriyle çok kısa süre açılıp mazotu yanma odasına püskürtür.",
+   "x": 4,
+   "y": 3,
+   "parca": [
+    "enjektorler"
+   ]
+  },
+  {
+   "id": "pompadisli",
+   "baslik": "YB pompası dişlisi",
+   "aciklama": "Triger kayışı YB pompasını bu dişliyle döndürür.",
+   "x": 2,
+   "y": 4,
+   "parca": [
+    "pompadisli"
+   ]
+  },
+  {
+   "id": "vakum_pompa",
+   "baslik": "Vakum pompası",
+   "aciklama": "Eksantrik çevirir. Dizelde emme vakumu yok; fren servosu ve vakum valfleri için vakumu bu üretir.",
+   "x": 3,
+   "y": 4,
+   "parca": [
+    "vakumpompasi"
+   ]
+  },
+  {
+   "id": "eksantrik",
+   "baslik": "Eksantrik milleri",
+   "aciklama": "Kamlar supapları sırayla iter. Kayış egzoz milini, zincir emme milini çevirir; krankın yarı hızında dönerler.",
+   "x": 4,
+   "y": 4,
+   "parca": [
+    "kamlar",
+    "kamzincir"
+   ]
+  },
+  {
+   "id": "supaplar",
+   "baslik": "Supaplar, külbütörler",
+   "aciklama": "Külbütör kamın hareketini supaba iletir. Emme supabı havayı alır, egzoz supabı yanmış gazı çıkarır.",
+   "x": 5,
+   "y": 4,
+   "parca": [
+    "emmesupap",
+    "egzozsupap",
+    "kulbutor",
+    "itici",
+    "yaylar"
+   ]
+  },
+  {
+   "id": "piston",
+   "baslik": "Pistonlar ve segmanlar",
+   "aciklama": "Yanan gazın basıncı pistonu aşağı iter; segmanlar sızdırmazlık sağlar.",
+   "x": 6,
+   "y": 4,
+   "parca": [
+    "pistonlar",
+    "segmanlar"
+   ]
+  },
+  {
+   "id": "kizdirma",
+   "baslik": "Kızdırma bujileri",
+   "aciklama": "Soğuk çalıştırmada yanma odasını ısıtır; panelde helezon lambası yanar.",
+   "x": 7,
+   "y": 4,
+   "parca": [
+    "kizdirma"
+   ]
+  },
+  {
+   "id": "gergi",
+   "baslik": "Gergi, avara makarası",
+   "aciklama": "Triger kayışını gergin tutar ve doğru yoldan geçirir.",
+   "x": 3,
+   "y": 5,
+   "parca": [
+    "gergi",
+    "avara"
+   ]
+  },
+  {
+   "id": "kamdisli",
+   "baslik": "Eksantrik dişlisi",
+   "aciklama": "Triger kayışı eksantrik milini bu 42 dişli dişliyle çevirir.",
+   "x": 4,
+   "y": 5,
+   "parca": [
+    "kamdisli"
+   ]
+  },
+  {
+   "id": "krankdisli",
+   "baslik": "Krank triger dişlisi",
+   "aciklama": "Krank ucundaki 21 dişli dişli; triger kayışını çeker.",
+   "x": 5,
+   "y": 5,
+   "parca": [
+    "krankdisli"
+   ]
+  },
+  {
+   "id": "biyel",
+   "baslik": "Biyeller",
+   "aciklama": "Pistonun aşağı-yukarı hareketini krankta dönme hareketine çevirir.",
+   "x": 6,
+   "y": 5,
+   "parca": [
+    "biyeller"
+   ]
+  },
+  {
+   "id": "klima_komp",
+   "baslik": "Klima kompresörü",
+   "aciklama": "Klima gazını sıkıştırır; kayıştan döner, kavramayla devreye girer.",
+   "x": 8,
+   "y": 5,
+   "parca": [
+    "kompresor"
+   ]
+  },
+  {
+   "id": "akgergi",
+   "baslik": "Kayış gergisi",
+   "aciklama": "Aksesuar kayışını kendiliğinden gergin tutar.",
+   "x": 9,
+   "y": 5,
+   "parca": [
+    "akgergi"
+   ]
+  },
+  {
+   "id": "kayis",
+   "baslik": "Triger kayışı (116 diş)",
+   "aciklama": "Krank ile eksantrikleri, YB pompasını ve su pompasını aynı zamanlamayla döndürür. Koparsa motor ağır hasar görür.",
+   "x": 1,
+   "y": 6,
+   "parca": [
+    "kayis",
+    "kapaklar"
+   ],
+   "w": 5
+  },
+  {
+   "id": "krank",
+   "baslik": "Krank mili",
+   "aciklama": "Pistonların itişini dönme gücüne çevirir; motorun ana mili.",
+   "x": 6,
+   "y": 6,
+   "parca": [
+    "krank",
+    "kepler"
+   ]
+  },
+  {
+   "id": "kasnak",
+   "baslik": "Krank kasnağı",
+   "aciklama": "Titreşim sönümleyicili kasnak; aksesuar kayışını çevirir.",
+   "x": 7,
+   "y": 6,
+   "parca": [
+    "kasnak"
+   ]
+  },
+  {
+   "id": "akskayis",
+   "baslik": "Aksesuar kayışı",
+   "aciklama": "Krank kasnağından alternatörü ve klima kompresörünü döndürür.",
+   "x": 8,
+   "y": 6,
+   "parca": [
+    "akskayis"
+   ]
+  },
+  {
+   "id": "alternator",
+   "baslik": "Alternatör",
+   "aciklama": "Motor çalışırken elektrik üretir, aküyü şarj eder.",
+   "x": 9,
+   "y": 6,
+   "parca": [
+    "alternator"
+   ]
+  },
+  {
+   "id": "mars",
+   "baslik": "Marş motoru",
+   "aciklama": "Çalıştırırken tahrik plakasının dişlisini çevirip motoru döndürür.",
+   "x": 5,
+   "y": 7,
+   "parca": [
+    "mars"
+   ]
+  },
+  {
+   "id": "flexplate",
+   "baslik": "Tahrik plakası",
+   "aciklama": "Otomatikte volan yerine ince plaka; krankı tork konvertörüne bağlar.",
+   "x": 6,
+   "y": 7,
+   "parca": [
+    "flexplate"
+   ]
+  },
+  {
+   "id": "tork",
+   "baslik": "Tork konvertörü",
+   "aciklama": "Yağla güç aktaran kaplin: araç dururken motor stop etmez, kalkışta torku artırır.",
+   "x": 7,
+   "y": 7,
+   "parca": [
+    "sanziman"
+   ]
+  },
+  {
+   "id": "sanziman",
+   "baslik": "Otomatik şanzıman",
+   "aciklama": "ZF 4HP20, 4 ileri. Dişli takımları ve hidrolik blokla vitesi kendisi değiştirir.",
+   "x": 8,
+   "y": 7,
+   "parca": [
+    "sanziman"
+   ],
+   "on": 1
+  },
+  {
+   "id": "dif",
+   "baslik": "Diferansiyel",
+   "aciklama": "Şanzımanın içinde. Virajda iç ve dış tekerin farklı hızla dönmesini sağlar.",
+   "x": 9,
+   "y": 7,
+   "parca": [
+    "sanziman"
+   ]
+  },
+  {
+   "id": "akslar",
+   "baslik": "Aks milleri",
+   "aciklama": "Gücü diferansiyelden ön tekerleklere taşır; uçlarında mafsal var.",
+   "x": 10,
+   "y": 7,
+   "parca": [
+    "akslar"
+   ]
+  },
+  {
+   "id": "tekerlek",
+   "baslik": "Ön tekerlekler",
+   "aciklama": "Göbek ve rulmanla döner; güç burada yola aktarılır.",
+   "x": 11,
+   "y": 7,
+   "parca": [
+    "lastik",
+    "jant",
+    "gobek"
+   ]
+  },
+  {
+   "id": "sanz_sog",
+   "baslik": "Şanzıman yağ soğutucu",
+   "aciklama": "Şanzıman yağını (ATF) soğutur.",
+   "x": 7,
+   "y": 8,
+   "parca": [
+    "sanzimansogutucu"
+   ]
+  },
+  {
+   "id": "sanz_beyni",
+   "baslik": "Şanzıman beyni",
+   "aciklama": "Hıza ve gaz konumuna göre vites değiştirme anını seçer.",
+   "x": 8,
+   "y": 8,
+   "parca": [
+    "sanzimanbeyni"
+   ]
+  },
+  {
+   "id": "kalorifer",
+   "baslik": "Kalorifer peteği",
+   "aciklama": "Sıcak su kabini ısıtır; motor ısınınca kalorifer sıcak üfler.",
+   "x": 0,
+   "y": 7,
+   "parca": [
+    "kaloriferpetegi",
+    "kaloriferhortumlari"
+   ]
+  },
+  {
+   "id": "su_pompa",
+   "baslik": "Su pompası",
+   "aciklama": "Triger kayışıyla döner; suyu motorda dolaştırır.",
+   "x": 1,
+   "y": 7,
+   "parca": [
+    "supompasi"
+   ]
+  },
+  {
+   "id": "blok_su",
+   "baslik": "Blok su kanalları",
+   "aciklama": "Su silindirlerin çevresinden geçip ısıyı alır.",
+   "x": 2,
+   "y": 7,
+   "parca": [
+    "blok"
+   ]
+  },
+  {
+   "id": "kafa_su",
+   "baslik": "Kapak su kanalları",
+   "aciklama": "En sıcak bölge: su, silindir kapağında yanma odalarının üstünü soğutur.",
+   "x": 3,
+   "y": 7,
+   "parca": [
+    "kafa"
+   ]
+  },
+  {
+   "id": "termostat",
+   "baslik": "Termostat, su çıkışı",
+   "aciklama": "Motor soğukken kapalıdır; ısınınca açılıp suyu radyatöre yollar. Su sıcaklık sensörü burada.",
+   "x": 4,
+   "y": 7,
+   "parca": [
+    "sucikis"
+   ]
+  },
+  {
+   "id": "genlesme",
+   "baslik": "Genleşme kabı",
+   "aciklama": "Isınıp genleşen su ve hava kabarcıkları buraya gelir; su buradan eklenir.",
+   "x": 0,
+   "y": 8,
+   "parca": [
+    "genlesme"
+   ]
+  },
+  {
+   "id": "radyator",
+   "baslik": "Radyatör",
+   "aciklama": "Sıcak su ince kanallardan geçerken havayla soğur, pompaya döner.",
+   "x": 1,
+   "y": 8,
+   "parca": [
+    "radyator",
+    "hortumlar"
+   ],
+   "w": 4
+  },
+  {
+   "id": "fan",
+   "baslik": "Soğutma fanı",
+   "aciklama": "Araç yavaşken ya da su çok ısınınca radyatörden hava çeker.",
+   "x": 5,
+   "y": 8,
+   "parca": [
+    "fan"
+   ]
+  },
+  {
+   "id": "yag_pompa",
+   "baslik": "Yağ pompası",
+   "aciklama": "Krank zincirle çevirir; yağı karterden emip basınçla yollar.",
+   "x": 0,
+   "y": 9,
+   "parca": [
+    "yagpompasi"
+   ]
+  },
+  {
+   "id": "yag_filtre",
+   "baslik": "Yağ filtresi",
+   "aciklama": "Yağdaki metal tozunu ve kiri tutar; yağla birlikte değişir.",
+   "x": 1,
+   "y": 9,
+   "parca": [
+    "yagfiltresi"
+   ]
+  },
+  {
+   "id": "galeri",
+   "baslik": "Ana yağ kanalı",
+   "aciklama": "Blok içindeki kanal; yağı yataklara, fıskiyelere, kafaya ve turboya dağıtır.",
+   "x": 2,
+   "y": 9,
+   "parca": [
+    "blok"
+   ]
+  },
+  {
+   "id": "yataklar",
+   "baslik": "Ana, biyel yatakları",
+   "aciklama": "Krank bu yataklarda ince yağ filmi üstünde döner; metal metale değmez.",
+   "x": 3,
+   "y": 9,
+   "parca": [
+    "kepler",
+    "krank"
+   ]
+  },
+  {
+   "id": "fiskiye",
+   "baslik": "Piston fıskiyeleri",
+   "aciklama": "Pistonların altına yağ püskürtüp soğutur.",
+   "x": 4,
+   "y": 9,
+   "parca": [
+    "fiskiyeler"
+   ]
+  },
+  {
+   "id": "kam_yatak",
+   "baslik": "Eksantrik yatakları",
+   "aciklama": "Silindir kapağındaki eksantrikleri ve külbütörleri yağlar.",
+   "x": 5,
+   "y": 9,
+   "parca": [
+    "kamyatagi"
+   ]
+  },
+  {
+   "id": "turbo_yag",
+   "baslik": "Turbo yağlaması",
+   "aciklama": "Turbo mili çok yüksek devirde döner; yağla hem yağlanır hem soğur.",
+   "x": 6,
+   "y": 9,
+   "parca": [
+    "turboyag"
+   ]
+  },
+  {
+   "id": "karter",
+   "baslik": "Yağ karteri",
+   "aciklama": "Motor yağı burada toplanır; yağ çubuğu seviyeyi gösterir.",
+   "x": 0,
+   "y": 10,
+   "parca": [
+    "karter",
+    "yagcubugu"
+   ],
+   "w": 7
+  },
+  {
+   "id": "sens_turbo",
+   "baslik": "Turbo basınç sensörü",
+   "aciklama": "Emme tarafındaki basıncı ölçer; beyin turbo basıncını buna göre ayarlar (yeri temsili).",
+   "x": 10,
+   "y": 2,
+   "parca": [
+    "kapak"
+   ]
+  },
+  {
+   "id": "sens_rail",
+   "baslik": "Rail basınç sensörü",
+   "aciklama": "Rail içindeki yakıt basıncını ölçer.",
+   "x": 11,
+   "y": 2,
+   "parca": [
+    "rail"
+   ]
+  },
+  {
+   "id": "sens_su",
+   "baslik": "Su sıcaklık sensörü",
+   "aciklama": "Motor sıcaklığını ölçer; kızdırma, rölanti ve fan buna göre çalışır.",
+   "x": 12,
+   "y": 2,
+   "parca": [
+    "sucikis"
+   ]
+  },
+  {
+   "id": "sens_krank",
+   "baslik": "Krank devir sensörü",
+   "aciklama": "Krank göbeğindeki dişli halkayı okur: devir ve piston konumu.",
+   "x": 10,
+   "y": 3,
+   "parca": [
+    "hedef"
+   ]
+  },
+  {
+   "id": "sens_kam",
+   "baslik": "Kam konum sensörü",
+   "aciklama": "Hangi silindirin sırada olduğunu beyne bildirir.",
+   "x": 10,
+   "y": 4,
+   "parca": [
+    "kamlar"
+   ]
+  },
+  {
+   "id": "beyin",
+   "baslik": "Motor beyni (ECU)",
+   "aciklama": "Sensörleri okur; enjeksiyonu, turboyu, EGR'yi ve kızdırmayı yönetir. OBD cihazı bununla konuşur.",
+   "x": 11,
+   "y": 3,
+   "parca": [
+    "beyin"
+   ],
+   "w": 2,
+   "h": 2
+  },
+  {
+   "id": "sens_gaz",
+   "baslik": "Gaz pedalı",
+   "aciklama": "Pedalda tel yok: konum sensörü ne kadar gaz istediğini beyne bildirir.",
+   "x": 13,
+   "y": 3,
+   "parca": [
+    "gazpedali"
+   ]
+  },
+  {
+   "id": "sens_fren",
+   "baslik": "Fren müşürü",
+   "aciklama": "Fren pedalına basılınca stop lambasını yakar, beyne de bildirir.",
+   "x": 13,
+   "y": 4,
+   "parca": [
+    "pedalbraketi"
+   ]
+  },
+  {
+   "id": "bsm",
+   "baslik": "BSM sigorta kutusu",
+   "aciklama": "Motor bölmesinde. Akü gücünü sigorta ve rölelerle dağıtır: beyin, fan, kızdırma…",
+   "x": 11,
+   "y": 5,
+   "parca": [
+    "bsm"
+   ]
+  },
+  {
+   "id": "bsi",
+   "baslik": "BSI akıllı kutu",
+   "aciklama": "Kabin sigortaları ve araç ağı (CAN): beyinler birbirleriyle bunun üzerinden konuşur.",
+   "x": 12,
+   "y": 5,
+   "parca": [
+    "bsi"
+   ]
+  },
+  {
+   "id": "gosterge",
+   "baslik": "Gösterge kümesi",
+   "aciklama": "Devir, hız, sıcaklık ve uyarı lambaları.",
+   "x": 13,
+   "y": 5,
+   "parca": [
+    "gostergekumesi"
+   ]
+  },
+  {
+   "id": "aku",
+   "baslik": "Akü",
+   "aciklama": "Marş için güç verir; motor çalışınca alternatör onu şarj eder.",
+   "x": 10,
+   "y": 6,
+   "parca": [
+    "aku",
+    "akukablolari"
+   ]
+  }
+ ],
+ "oklar": [
+  {
+   "k": "hava_filtre",
+   "h": "debimetre",
+   "tur": "hava"
+  },
+  {
+   "k": "debimetre",
+   "h": "emis",
+   "tur": "hava"
+  },
+  {
+   "k": "emis",
+   "h": "kompresor",
+   "tur": "hava"
+  },
+  {
+   "k": "kompresor",
+   "h": "intercooler",
+   "tur": "hava"
+  },
+  {
+   "k": "intercooler",
+   "h": "kelebek",
+   "tur": "hava"
+  },
+  {
+   "k": "kelebek",
+   "h": "emme",
+   "tur": "hava"
+  },
+  {
+   "k": "emme",
+   "h": "yanma",
+   "tur": "hava"
+  },
+  {
+   "k": "fan",
+   "h": "radyator",
+   "tur": "hava",
+   "et": "hava üfler"
+  },
+  {
+   "k": "yanma",
+   "h": "manifold",
+   "tur": "egzoz"
+  },
+  {
+   "k": "manifold",
+   "h": "turbin",
+   "tur": "egzoz"
+  },
+  {
+   "k": "turbin",
+   "h": "oncat",
+   "tur": "egzoz"
+  },
+  {
+   "k": "oncat",
+   "h": "fap",
+   "tur": "egzoz"
+  },
+  {
+   "k": "fap",
+   "h": "susturucu",
+   "tur": "egzoz"
+  },
+  {
+   "k": "manifold",
+   "h": "egr_sog",
+   "tur": "egzoz"
+  },
+  {
+   "k": "egr_sog",
+   "h": "egr_valf",
+   "tur": "egzoz"
+  },
+  {
+   "k": "egr_valf",
+   "h": "emme",
+   "tur": "egzoz"
+  },
+  {
+   "k": "fap",
+   "h": "fap_sens",
+   "tur": "egzoz",
+   "et": "basınç boruları"
+  },
+  {
+   "k": "depo",
+   "h": "gidis",
+   "tur": "yakit"
+  },
+  {
+   "k": "gidis",
+   "h": "filtre",
+   "tur": "yakit"
+  },
+  {
+   "k": "filtre",
+   "h": "besleme",
+   "tur": "yakit"
+  },
+  {
+   "k": "besleme",
+   "h": "ybpompa",
+   "tur": "yakit"
+  },
+  {
+   "k": "ybpompa",
+   "h": "rail",
+   "tur": "yakit"
+  },
+  {
+   "k": "rail",
+   "h": "enjektor",
+   "tur": "yakit"
+  },
+  {
+   "k": "enjektor",
+   "h": "yanma",
+   "tur": "yakit"
+  },
+  {
+   "k": "enjektor",
+   "h": "donus",
+   "tur": "yakit"
+  },
+  {
+   "k": "donus",
+   "h": "yakit_sog",
+   "tur": "yakit"
+  },
+  {
+   "k": "yakit_sog",
+   "h": "depo",
+   "tur": "yakit"
+  },
+  {
+   "k": "turbin",
+   "h": "kompresor",
+   "tur": "guc",
+   "et": "turbo mili"
+  },
+  {
+   "k": "vgt",
+   "h": "turbin",
+   "tur": "guc",
+   "et": "kanatçık çubuğu"
+  },
+  {
+   "k": "yanma",
+   "h": "piston",
+   "tur": "guc"
+  },
+  {
+   "k": "piston",
+   "h": "biyel",
+   "tur": "guc"
+  },
+  {
+   "k": "biyel",
+   "h": "krank",
+   "tur": "guc"
+  },
+  {
+   "k": "krank",
+   "h": "flexplate",
+   "tur": "guc"
+  },
+  {
+   "k": "flexplate",
+   "h": "tork",
+   "tur": "guc"
+  },
+  {
+   "k": "tork",
+   "h": "sanziman",
+   "tur": "guc"
+  },
+  {
+   "k": "sanziman",
+   "h": "dif",
+   "tur": "guc"
+  },
+  {
+   "k": "dif",
+   "h": "akslar",
+   "tur": "guc"
+  },
+  {
+   "k": "akslar",
+   "h": "tekerlek",
+   "tur": "guc"
+  },
+  {
+   "k": "mars",
+   "h": "flexplate",
+   "tur": "guc"
+  },
+  {
+   "k": "krank",
+   "h": "krankdisli",
+   "tur": "guc"
+  },
+  {
+   "k": "krankdisli",
+   "h": "kayis",
+   "tur": "guc"
+  },
+  {
+   "k": "kayis",
+   "h": "kamdisli",
+   "tur": "guc"
+  },
+  {
+   "k": "kamdisli",
+   "h": "eksantrik",
+   "tur": "guc"
+  },
+  {
+   "k": "eksantrik",
+   "h": "supaplar",
+   "tur": "guc"
+  },
+  {
+   "k": "supaplar",
+   "h": "yanma",
+   "tur": "guc"
+  },
+  {
+   "k": "eksantrik",
+   "h": "vakum_pompa",
+   "tur": "guc"
+  },
+  {
+   "k": "kayis",
+   "h": "pompadisli",
+   "tur": "guc"
+  },
+  {
+   "k": "pompadisli",
+   "h": "ybpompa",
+   "tur": "guc"
+  },
+  {
+   "k": "kayis",
+   "h": "gergi",
+   "tur": "guc"
+  },
+  {
+   "k": "kayis",
+   "h": "su_pompa",
+   "tur": "guc"
+  },
+  {
+   "k": "krank",
+   "h": "kasnak",
+   "tur": "guc"
+  },
+  {
+   "k": "kasnak",
+   "h": "akskayis",
+   "tur": "guc"
+  },
+  {
+   "k": "akskayis",
+   "h": "alternator",
+   "tur": "guc"
+  },
+  {
+   "k": "akskayis",
+   "h": "klima_komp",
+   "tur": "guc"
+  },
+  {
+   "k": "akskayis",
+   "h": "akgergi",
+   "tur": "guc"
+  },
+  {
+   "k": "fren_pedal",
+   "h": "fren_servo",
+   "tur": "guc"
+  },
+  {
+   "k": "fren_servo",
+   "h": "ana_merkez",
+   "tur": "guc"
+  },
+  {
+   "k": "karter",
+   "h": "yag_pompa",
+   "tur": "yag"
+  },
+  {
+   "k": "yag_pompa",
+   "h": "yag_filtre",
+   "tur": "yag"
+  },
+  {
+   "k": "yag_filtre",
+   "h": "galeri",
+   "tur": "yag"
+  },
+  {
+   "k": "galeri",
+   "h": "yataklar",
+   "tur": "yag"
+  },
+  {
+   "k": "yataklar",
+   "h": "karter",
+   "tur": "yag"
+  },
+  {
+   "k": "fiskiye",
+   "h": "karter",
+   "tur": "yag"
+  },
+  {
+   "k": "kam_yatak",
+   "h": "karter",
+   "tur": "yag"
+  },
+  {
+   "k": "turbo_yag",
+   "h": "karter",
+   "tur": "yag"
+  },
+  {
+   "k": "galeri",
+   "h": "fiskiye",
+   "tur": "yag",
+   "via": [
+    [
+     2,
+     8.5
+    ],
+    [
+     4,
+     8.5
+    ]
+   ],
+   "kk": "t",
+   "hk": "t"
+  },
+  {
+   "k": "galeri",
+   "h": "kam_yatak",
+   "tur": "yag",
+   "via": [
+    [
+     2,
+     8.5
+    ],
+    [
+     5,
+     8.5
+    ]
+   ],
+   "kk": "t",
+   "hk": "t"
+  },
+  {
+   "k": "galeri",
+   "h": "turbo_yag",
+   "tur": "yag",
+   "via": [
+    [
+     2,
+     8.5
+    ],
+    [
+     6,
+     8.5
+    ]
+   ],
+   "kk": "t",
+   "hk": "t"
+  },
+  {
+   "k": "sanziman",
+   "h": "sanz_sog",
+   "tur": "yag",
+   "et": "ATF"
+  },
+  {
+   "k": "su_pompa",
+   "h": "blok_su",
+   "tur": "su"
+  },
+  {
+   "k": "blok_su",
+   "h": "kafa_su",
+   "tur": "su"
+  },
+  {
+   "k": "kafa_su",
+   "h": "termostat",
+   "tur": "su"
+  },
+  {
+   "k": "termostat",
+   "h": "radyator",
+   "tur": "su"
+  },
+  {
+   "k": "radyator",
+   "h": "su_pompa",
+   "tur": "su"
+  },
+  {
+   "k": "kalorifer",
+   "h": "su_pompa",
+   "tur": "su"
+  },
+  {
+   "k": "genlesme",
+   "h": "su_pompa",
+   "tur": "su"
+  },
+  {
+   "k": "termostat",
+   "h": "kalorifer",
+   "tur": "su",
+   "via": [
+    [
+     4,
+     6.5
+    ],
+    [
+     0,
+     6.5
+    ]
+   ],
+   "kk": "t",
+   "hk": "t"
+  },
+  {
+   "k": "vakum_pompa",
+   "h": "vakum_hortum",
+   "tur": "vakum",
+   "via": [
+    [
+     2.5,
+     4
+    ],
+    [
+     2.5,
+     1.5
+    ],
+    [
+     1,
+     1.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "b"
+  },
+  {
+   "k": "vakum_hortum",
+   "h": "fren_servo",
+   "tur": "vakum"
+  },
+  {
+   "k": "vakum_pompa",
+   "h": "elektrovalf",
+   "tur": "vakum",
+   "via": [
+    [
+     3,
+     4.5
+    ],
+    [
+     8.5,
+     4.5
+    ],
+    [
+     8.5,
+     0
+    ]
+   ],
+   "kk": "b",
+   "hk": "l"
+  },
+  {
+   "k": "elektrovalf",
+   "h": "vgt",
+   "tur": "vakum"
+  },
+  {
+   "k": "elektrovalf",
+   "h": "egr_valf",
+   "tur": "vakum",
+   "via": [
+    [
+     9,
+     0.5
+    ],
+    [
+     6.5,
+     0.5
+    ],
+    [
+     6.5,
+     1.5
+    ],
+    [
+     6,
+     1.5
+    ]
+   ],
+   "kk": "b",
+   "hk": "t"
+  },
+  {
+   "k": "hidrolik_depo",
+   "h": "ana_merkez",
+   "tur": "fren"
+  },
+  {
+   "k": "ana_merkez",
+   "h": "abs",
+   "tur": "fren"
+  },
+  {
+   "k": "abs",
+   "h": "kaliper",
+   "tur": "fren"
+  },
+  {
+   "k": "alternator",
+   "h": "aku",
+   "tur": "elektrik",
+   "et": "şarj"
+  },
+  {
+   "k": "aku",
+   "h": "bsm",
+   "tur": "elektrik"
+  },
+  {
+   "k": "bsm",
+   "h": "beyin",
+   "tur": "elektrik"
+  },
+  {
+   "k": "bsm",
+   "h": "bsi",
+   "tur": "elektrik"
+  },
+  {
+   "k": "aku",
+   "h": "mars",
+   "tur": "elektrik",
+   "via": [
+    [
+     10,
+     6.5
+    ],
+    [
+     5,
+     6.5
+    ]
+   ],
+   "kk": "b",
+   "hk": "t"
+  },
+  {
+   "k": "kizdirma",
+   "h": "yanma",
+   "tur": "elektrik",
+   "et": "ısıtır"
+  },
+  {
+   "k": "sens_turbo",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_rail",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_su",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_krank",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_kam",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_gaz",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "sens_fren",
+   "h": "beyin",
+   "tur": "sinyal"
+  },
+  {
+   "k": "debimetre",
+   "h": "beyin",
+   "tur": "sinyal",
+   "via": [
+    [
+     6,
+     -0.5
+    ],
+    [
+     10.5,
+     -0.5
+    ]
+   ],
+   "kk": "t",
+   "hk": "l"
+  },
+  {
+   "k": "fap_sens",
+   "h": "beyin",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     0
+    ]
+   ],
+   "kk": "r",
+   "hk": "l"
+  },
+  {
+   "k": "beyin",
+   "h": "enjektor",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     3.5
+    ],
+    [
+     4,
+     3.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "b"
+  },
+  {
+   "k": "beyin",
+   "h": "ybpompa",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     3.5
+    ],
+    [
+     2,
+     3.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "b",
+   "et": "basınç regülatörü"
+  },
+  {
+   "k": "beyin",
+   "h": "kizdirma",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     3.5
+    ],
+    [
+     7,
+     3.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "b"
+  },
+  {
+   "k": "beyin",
+   "h": "kelebek",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     0.5
+    ],
+    [
+     5,
+     0.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "t"
+  },
+  {
+   "k": "beyin",
+   "h": "elektrovalf",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     0.5
+    ],
+    [
+     9,
+     0.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "b"
+  },
+  {
+   "k": "beyin",
+   "h": "fan",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     7.5
+    ],
+    [
+     5,
+     7.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "t"
+  },
+  {
+   "k": "beyin",
+   "h": "sanz_beyni",
+   "tur": "sinyal",
+   "via": [
+    [
+     10.5,
+     7.5
+    ],
+    [
+     8,
+     7.5
+    ]
+   ],
+   "kk": "l",
+   "hk": "t",
+   "et": "CAN"
+  },
+  {
+   "k": "sanz_beyni",
+   "h": "sanziman",
+   "tur": "sinyal"
+  },
+  {
+   "k": "bsi",
+   "h": "beyin",
+   "tur": "sinyal",
+   "et": "CAN"
+  },
+  {
+   "k": "bsi",
+   "h": "gosterge",
+   "tur": "sinyal"
+  }
+ ]
+}

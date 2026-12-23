@@ -195,11 +195,14 @@ Pozitif = parça kaput sacının iç yüzeyinden yukarı taşar (kaput kapalıyk
 - arka-sag: yok
 - bagaj: yok
 
-**Kapalı kaput yorumu.** Kaput varsayılan açık; kapatılınca 10 parça kaput sacının içinden geçer (en çok motor beyni +9,7 cm,
-sağ motor takozu +6,8 cm, turbo basınç hortumu +5,6 cm, hava kelebeği +5,5 cm, üst kapak +3,7 cm). Kaputun yüksekliği ölçü
-tablosuyla ±2 cm uyumlu olduğundan kaput yükseltilmedi: taşan parçaların konumu temsili (T) ve motor grubunun yüksekliği
-(krank zeminden 42 cm) bir varsayım. Öneri: Faz F'de fotoğrafla motor yüksekliği ve beyin/takoz konumları düzeltilsin
-(gerekirse motor ~5 cm alçaltılsın); bu dosyalar kaporta işinin dışında.
+**Kapalı kaput yorumu (gece D3, Faz F sonrası güncel ölçü).** Kaput varsayılan açık; kapatılınca 10 parça kaput sacının iç
+yüzeyinden 1 cm'den fazla taşar: motor beyni +9,7 cm, motor kablo demeti +7,1, sağ motor takozu +6,8, turbo basınç hortumu +5,6,
+hava kelebeği +5,5, üst kapak +3,7, ön demet +2,6, EGR valfi +1,1 (yüksek basınç boruları +0,9, akü +0,7, BSM 0,0 sınırda).
+Faz F'de fotoğrafla düzeltilenler: BSM +13,6 → 0,0 (kapak kapalı), fren hidroliği deposu +2,8 → −1,0, yağ çubuğu +3,2 → −1,3;
+genleşme kabı fotoğraftaki yerine taşındı (−0,5). Kaputun yüksekliği ölçü tablosuyla ±2 cm uyumlu olduğundan kaput yükseltilmedi.
+Kalan taşmaların çoğu motorun üstüne bağlı parçalar: tek tek alçaltmak bağlantıları koparır. Öneri: motor grubunu ~4–5 cm
+alçaltmak (krank zeminden 42 → ~37,5 cm; app.js çekirdeği) ve motor beynini fotoğraftaki gibi hava kutusunun altına/akünün yanına
+taşımak (motor demeti güzergâhıyla birlikte). Ayrıntı: [foto_gozlemleri.md](foto_gozlemleri.md) "Sonuç (gece D3)".
 
 **Açık kapı ve bagaj.** Dört kapı ~65°, bagaj ~70° açıkken kabin, ön/arka takım, fren ve direksiyon parçalarının kutularına
 giren köşe yok. Menteşe eksenleri kapının en geniş yerinde dış yüzeyin 2 mm dışında: kapı açılırken çamurluğa girmez.

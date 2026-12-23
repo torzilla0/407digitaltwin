@@ -75,3 +75,16 @@ BUILD.kizdirma = ({ mat }) => {
   mesh(cylX(0.0055, -0.272, -0.266, 6).translate(0, 0.345, -0.10), st, g);
   return g;
 };
+
+// ---- Cam suyu deposu (Faz F, araç fotoğrafı): aracın sağ ön köşesinde, alçakta; yalnız sarı kapaklı dolum boynu yukarıda görünür.
+//      Depo gövdesi çamurluk içinde, far arkasında (temsili). Katalog satırı indirilmedi → T. Pompası ve hortumları yok. ----
+BUILD.camsuyu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#d8d6cf', { roughness: 0.65, metalness: 0.0, kabuk: 0.6 }), y = mat('#f0d21a', { roughness: 0.5 }),
+    k = mat('#2b2e33', { roughness: 0.7 });
+  const X = -0.585, Z = 0.43;                                                                                // depo merkezi (motor çerçevesi)
+  mesh(rbox(0.09, 0.20, 0.16, 0.02, X, -0.02, Z), m, g);                                                      // depo gövdesi
+  mesh(tube([[X + 0.01, 0.08, Z + 0.04], [X + 0.025, 0.16, Z + 0.07], [X + 0.035, 0.215, Z + 0.09]], 0.016, 12), m, g);   // dolum boynu
+  mesh(latheY([[0, 0], [0.024, 0], [0.026, 0.004], [0.026, 0.02], [0.02, 0.026], [0, 0.026]], 24).translate(X + 0.035, 0.215, Z + 0.09), y, g);   // sarı kapak
+  mesh(rbox(0.026, 0.03, 0.02, 0.004, X + 0.03, -0.09, Z - 0.05), k, g);                                     // pompa yuvası (temsili)
+  return g;
+};

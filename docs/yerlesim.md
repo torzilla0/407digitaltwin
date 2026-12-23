@@ -10,7 +10,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Silindir kapağı | `kafa` | govde | D | -0.217 / +0.237 / -0.142 | +0.221 / +0.401 / +0.119 |
 | Silindir kapağı contası | `conta` | govde | D | -0.215 / +0.235 / -0.106 | +0.215 / +0.237 / +0.119 |
 | Eksantrik yatak gövdesi | `kamyatagi` | govde | T | -0.219 / +0.359 / -0.102 | +0.216 / +0.405 / +0.102 |
-| Üst kapak (emme odası dahil) | `kapak` | govde | T | -0.218 / +0.401 / -0.122 | +0.264 / +0.506 / +0.219 |
+| Üst kapak (emme odası dahil) | `kapak` | govde | Y | -0.218 / +0.401 / -0.122 | +0.264 / +0.506 / +0.219 |
 | Motor üst koruma kapağı | `motorkapagi` | govde | T | -0.212 / +0.470 / -0.127 | +0.237 / +0.529 / +0.162 |
 | Krank mili | `krank` | krank | Y | -0.301 / -0.100 / -0.095 | +0.233 / +0.100 / +0.095 |
 | Pistonlar (4) | `pistonlar` | krank | Y | -0.182 / +0.070 / -0.043 | +0.182 / +0.232 / +0.043 |
@@ -53,7 +53,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Vakum elektrovalfleri ve vakum deposu | `egrvakum` | egr | T | -0.045 / -0.080 / -0.297 | +0.307 / +0.411 / +0.203 |
 | Yüksek basınç pompası (Siemens) | `ybpompa` | yakit | T | -0.222 / +0.112 / +0.095 | -0.112 / +0.245 / +0.217 |
 | Common rail (yakıt rampası) | `rail` | yakit | T | -0.212 / +0.325 / +0.103 | +0.240 / +0.362 / +0.140 |
-| Enjektörler (4) | `enjektorler` | yakit | T | -0.153 / +0.243 / -0.022 | +0.153 / +0.483 / +0.031 |
+| Enjektörler (4) | `enjektorler` | yakit | Y | -0.153 / +0.243 / -0.022 | +0.153 / +0.483 / +0.031 |
 | Yüksek basınç boruları | `ybborular` | yakit | T | -0.206 / +0.210 / +0.018 | +0.151 / +0.481 / +0.154 |
 | Enjektör dönüş hattı | `donus` | yakit | T | -0.273 / +0.200 / -0.025 | +0.148 / +0.488 / +0.003 |
 | Yakıt filtresi (su sensörlü) | `yakitfiltre` | yakit | Y | -0.221 / +0.184 / +0.161 | -0.120 / +0.370 / +0.291 |
@@ -62,12 +62,12 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Motor beyni (enjeksiyon kontrol ünitesi) | `beyin` | yakit | T | +0.408 / +0.380 / +0.205 | +0.632 / +0.509 / +0.467 |
 | Radyatör | `radyator` | sogutma | Y | -0.373 / -0.242 / +0.520 | +0.280 / +0.202 / +0.586 |
 | Elektrikli soğutma fanı | `fan` | sogutma | T | -0.320 / -0.257 / +0.441 | +0.220 / +0.217 / +0.542 |
-| Genleşme (su) kabı | `genlesme` | sogutma | T | -0.485 / +0.156 / +0.190 | -0.315 / +0.418 / +0.534 |
+| Genleşme (su) kabı | `genlesme` | sogutma | Y | -0.565 / +0.156 / +0.195 | -0.343 / +0.416 / +0.534 |
 | Su çıkış gövdesi ve termostat | `sucikis` | sogutma | T | +0.215 / +0.210 / -0.065 | +0.310 / +0.310 / +0.080 |
 | Radyatör hortumları | `hortumlar` | sogutma | T | -0.368 / -0.189 / +0.066 | +0.344 / +0.318 / +0.528 |
 | Yağ pompası ve zinciri | `yagpompasi` | yag | T | -0.213 / -0.213 / -0.050 | +0.098 / +0.023 / +0.050 |
 | Yağ filtresi gövdesi ve kartuşu | `yagfiltresi` | yag | T | -0.147 / -0.025 / +0.098 | -0.035 / +0.148 / +0.203 |
-| Yağ çubuğu ve kılavuzu | `yagcubugu` | yag | Y | +0.143 / -0.030 / +0.112 | +0.167 / +0.493 / +0.169 |
+| Yağ çubuğu ve kılavuzu | `yagcubugu` | yag | Y | +0.143 / -0.030 / +0.112 | +0.167 / +0.447 / +0.169 |
 | Piston yağ fıskiyeleri (4) | `fiskiyeler` | yag | T | -0.146 / +0.043 / -0.056 | +0.146 / +0.088 / -0.018 |
 | Alternatör (şarj dinamosu) | `alternator` | aksesuar | T | -0.302 / +0.040 / +0.185 | -0.100 / +0.200 / +0.350 |
 | Klima kompresörü | `kompresor` | aksesuar | T | -0.306 / -0.224 / +0.146 | -0.114 / -0.035 / +0.294 |
@@ -101,7 +101,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Direksiyon ara mili ve kardan | `direksiyonmili` | direksiyon | T | +0.270 / -0.050 / -0.752 | +0.491 / +0.342 / -0.356 |
 | Fren servosu (Ø250) | `frenservosu` | fren | Y | +0.321 / +0.231 / -0.570 | +0.579 / +0.489 / -0.352 |
 | Fren ana merkezi | `anamerkez` | fren | T | +0.391 / +0.322 / -0.372 | +0.509 / +0.396 / -0.190 |
-| Fren hidroliği deposu | `hidrolikdeposu` | fren | Y | +0.378 / +0.396 / -0.355 | +0.515 / +0.548 / -0.225 |
+| Fren hidroliği deposu | `hidrolikdeposu` | fren | Y | +0.378 / +0.396 / -0.355 | +0.515 / +0.510 / -0.225 |
 | Vakum pompası | `vakumpompasi` | fren | T | +0.216 / +0.329 / -0.074 | +0.238 / +0.431 / -0.000 |
 | Servo vakum hortumu ve çek valf | `vakumhortumu` | fren | T | +0.219 / +0.427 / -0.356 | +0.391 / +0.475 / -0.037 |
 | ABS hidrolik bloğu ve beyni | `absblogu` | fren | T | +0.297 / +0.051 / -0.560 | +0.516 / +0.181 / -0.345 |
@@ -133,7 +133,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Gösterge kümesi | `gostergekumesi` | kabin | T | +0.290 / +0.526 / -0.943 | +0.610 / +0.685 / -0.823 |
 | Orta konsol iskeleti | `ortakonsol` | kabin | T | -0.060 / -0.161 / -1.568 | +0.220 / +0.440 / -0.910 |
 | Akü kabloları (+ ve şase) | `akukablolari` | tesisat | T | +0.394 / +0.117 / -0.209 | +0.886 / +0.369 / +0.428 |
-| Motor bölmesi sigorta kutusu (BSM) | `bsm` | tesisat | T | +0.727 / +0.233 / -0.048 | +0.834 / +0.596 / +0.136 |
+| Motor bölmesi sigorta kutusu (BSM) | `bsm` | tesisat | Y | +0.727 / +0.233 / -0.048 | +0.834 / +0.453 / +0.136 |
 | Motor kablo demeti | `motordemeti` | tesisat | T | -0.290 / +0.161 / -0.104 | +0.760 / +0.538 / +0.486 |
 | Ön demet (motor bölmesi ana demeti) | `ondemet` | tesisat | T | -0.596 / +0.018 / -0.840 | +0.855 / +0.533 / +0.693 |
 | BSI (kabin sigorta kutusu ve akıllı ara birim) | `bsi` | tesisat | T | +0.585 / +0.235 / -0.925 | +0.741 / +0.383 / -0.810 |
@@ -161,3 +161,5 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Silindir kapağı cıvataları (10) | `kafacivata` | civata | D | -0.198 / +0.192 / -0.087 | +0.198 / +0.327 / +0.087 |
 | Ana yatak cıvataları (10) | `kepcivata` | civata | D | -0.198 / -0.051 / -0.057 | +0.198 / +0.039 / +0.057 |
 | Biyel cıvataları (8) | `biyelcivata` | civata | D | -0.149 / -0.081 / -0.061 | +0.149 / +0.068 / +0.061 |
+| Radyatör üst örtüsü | `radyatorortu` | sogutma | T | -0.620 / +0.243 / +0.605 | +0.720 / +0.303 / +0.700 |
+| Cam suyu deposu | `camsuyu` | elektrik | T | -0.630 / -0.120 / +0.350 | -0.524 / +0.241 / +0.546 |

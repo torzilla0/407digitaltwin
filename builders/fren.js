@@ -82,12 +82,13 @@ BUILD.hidrolikdeposu = ({ mat }) => {
     k = mat('#2c3036', { roughness: 0.6 }), ln = mat('#5d5a50', { roughness: 0.7 });
   const { x, y } = F_SV, yb = y + 0.036;
   for (const z of [-0.33, -0.25]) mesh(cylY(0.01, yb, yb + 0.012, 16).translate(x, 0, z), p, g);                  // memeler
-  mesh(rbox(0.07, 0.05, 0.13, 0.012, x, yb + 0.037, -0.29), p, g);                                                // alt hazne
-  mesh(rbox(0.1, 0.06, 0.11, 0.016, x + 0.012, yb + 0.085, -0.295), p, g);                                        // üst hazne
-  for (const dy of [0.065, 0.095]) mesh(box(0.003, 0.0025, 0.08, x + 0.0635, yb + dy, -0.295), ln, g);            // MIN / MAX
-  mesh(cylY(0.024, yb + 0.112, yb + 0.13, 32).translate(x + 0.01, 0, -0.27), p, g);                               // dolum boynu
-  mesh(cylY(0.03, yb + 0.13, yb + 0.152, 40).translate(x + 0.01, 0, -0.27), c, g);                                // kapak (3)
-  for (let i = 0; i < 18; i++) { const a = i * TAU / 18; mesh(box(0.004, 0.018, 0.006, x + 0.01 + 0.031 * Math.cos(a), yb + 0.141, -0.27 + 0.031 * Math.sin(a)).rotateY(0), c, g); }
+  // Faz F (araç fotoğrafı): depo torpido dibinde, kapağı cam altı ızgarasının altında → hazneler basıklaştırıldı (üst 3,8 cm alçak)
+  mesh(rbox(0.07, 0.04, 0.13, 0.012, x, yb + 0.032, -0.29), p, g);                                                // alt hazne
+  mesh(rbox(0.1, 0.045, 0.11, 0.014, x + 0.012, yb + 0.07, -0.295), p, g);                                       // üst hazne
+  for (const dy of [0.056, 0.08]) mesh(box(0.003, 0.0025, 0.08, x + 0.0635, yb + dy, -0.295), ln, g);            // MIN / MAX
+  mesh(cylY(0.024, yb + 0.09, yb + 0.1, 32).translate(x + 0.01, 0, -0.27), p, g);                                 // dolum boynu
+  mesh(cylY(0.03, yb + 0.1, yb + 0.114, 40).translate(x + 0.01, 0, -0.27), c, g);                                 // kapak (3)
+  for (let i = 0; i < 18; i++) { const a = i * TAU / 18; mesh(box(0.004, 0.012, 0.006, x + 0.01 + 0.031 * Math.cos(a), yb + 0.107, -0.27 + 0.031 * Math.sin(a)).rotateY(0), c, g); }
   mesh(rbox(0.028, 0.022, 0.03, 0.004, x - 0.05, yb + 0.07, -0.33), k, g);                                        // seviye anahtarı konnektörü
   mesh(box(0.012, 0.008, 0.016, x - 0.066, yb + 0.07, -0.33), mat('#3d5f86', { roughness: 0.5 }), g);
   return g;

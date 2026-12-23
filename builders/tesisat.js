@@ -102,8 +102,10 @@ BUILD.bsm = ({ mat }) => {
   mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.02, 8).translate(x + 0.017, y - 0.035, z + 0.09), rl, g);   // + saplaması (akü kablosu)
   mesh(rbox(0.024, 0.03, 0.018, 0.004, x - 0.03, y - 0.06, z + 0.07), rl, g);                               // demet konnektörleri (alt; aküye değmesin)
   mesh(rbox(0.024, 0.03, 0.018, 0.004, x + 0.005, y - 0.06, z + 0.07), rl, g);
-  const lid = mesh(rbox(0.104, 0.008, 0.17, 0.004, 0, 0, 0.085), m, g);                                     // kapak: arka kenarından açık
-  lid.position.set(x, top + 0.004, z - 0.085); lid.rotation.x = -1.25;
+  // Faz F (araç fotoğrafı): kapak kapalı, akünün arka-dış köşesinde siyah kutu. Açık kapak kapalı kaputun 13 cm dışına taşıyordu.
+  mesh(rbox(0.106, 0.008, 0.176, 0.004, x, top + 0.01, z), m, g);                                             // kapak (kapalı; röleler içinde kalır)
+  mesh(rbox(0.106, 0.014, 0.006, 0.002, x, top + 0.003, z - 0.085), m, g);                                  // kapak etekleri (ön/arka)
+  mesh(rbox(0.106, 0.014, 0.006, 0.002, x, top + 0.003, z + 0.085), m, g);
   mesh(tube([[x + 0.03, y - 0.06, z - 0.05], [x + 0.035, y - 0.095, z - 0.06], [x + 0.03, y - 0.13, z - 0.035]], 0.004, 6), m, g);   // havalandırma borusu (12; motor takozundan uzakta)
   return g;
 };

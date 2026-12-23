@@ -42,11 +42,45 @@ Başlangıç 23 Ara 2026 04:05. İlk oturum D2'nin ortasında (≈05:50) kesildi
 - **Bilinen:** kaput kapatılınca 10 parça kaput sacından taşıyor (motor beyni +9,7 cm, sağ takoz +6,8 cm …) → D3-A'ya verildi.
   Bazı elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) `tools/ceviri.json`'da yok.
 
+## Dalga 3 · bitti (159 parça)
+- **A · Fotoğrafla doğrulama (Faz F):**
+  - Kamera eşleştirme: 7 yer işaretine en küçük kareler uydurması; kamera (0,189; 1,639; 1,026), hedef (−0,025; 0,747; 0,251),
+    dikey fov 55,2° (araç çerçevesi). Sapma: enjektör sırası ve akü ±15 px, fren deposu 25 px, yakıt filtresi 55 px.
+  - Görseller: `docs/arac_foto/karsilastirma_once.jpg`, `karsilastirma_sonra.jpg`, `karsilastirma_yanyana.jpg`.
+  - Düzeltmeler: genleşme kabı 6 cm sağa (araç), daha geniş ve sarımsı; fren hidroliği deposu ve yağ çubuğu alçaltıldı;
+    BSM kapağı kapatıldı. Güven T → Y: genleşme kabı, BSM, emme odası kapağı, enjektörler. Fotoğrafla örtüşen 10 parçaya "Araçta" notu.
+  - Yeni parçalar (satırsız, Temsili): **cam suyu deposu** (`camsuyu`, sarı kapak, sağ ön köşe) ve **radyatör üst örtüsü**
+    (`radyatorortu`). Katalogda bu araç için satır bulunamadı.
+  - Uygulamada **📷 Fotoğraf** düğmesi (alt satır): kamera fotoğrafın bakışına uçar, kaporta/kaput açılır, fotoğraf saydamlık
+    kaydırıcısıyla üste biner (dikey ekranda fov ayarlanır, örtüşme korunur).
+  - **Yarım:** kaput kapatılınca hâlâ 8 parça > 1 cm taşıyor (motor beyni +9,7 cm, motor demeti +7,1, sağ takoz +6,8, intercooler
+    hortumu +5,6, hava kelebeği +5,5, emme odası kapağı +3,7, ön demet +2,6, EGR valfi +1,1). Bunlar motorun üstüne bağlı;
+    tek tek alçaltmak bağlantıları koparır. Öneri: motor grubunu ~4–5 cm alçaltmak (`motor.position.y` 0,42 → ~0,375) ya da
+    motor beynini fotoğraftaki gibi hava kutusunun altına/akü yanına taşımak. Bu gece yapılmadı (bütün şasi bağlantılarını
+    etkiler; ikinci açıdan fotoğrafla karar verilmeli). Intercooler hortumu güzergâhı ve motor beyninin yeri de fotoğrafla
+    değiştirilmedi.
+- **B · Sistem akış haritası (Faz 2.6):** üst çubukta **Harita**. 88 kutu, 110 ok, 10 akış türü (yakıt, hava, egzoz, güç,
+  yağ, soğutma suyu, elektrik sinyali, vakum, elektrik gücü, fren hidroliği); her kutu gerçek parçalara bağlı. Sürükle,
+  iki parmakla yakınlaştır, Sığdır; kutuya dokununca açıklama kartı + "3D'de göster"; bilgi panelinde "Haritada göster";
+  Çalıştır'da oklar akar; lejanttan tür aç/kapa. Görseller `docs/medya/harita_{yatay,dikey}.jpg`.
+- **C · Belirti rehberi + bakım modu (Faz 2.7–2.8):** üst çubukta **Rehber** (Belirtiler / Bakım). 14 belirti (her biri 3–6
+  parça, nedeni, basitten zora kontrol sırası), 12 bakım kalemi (aralık + kaynak + "bakım kitapçığına bakın"), 33 kaynak
+  (hepsi açılıp okundu: Haynes 407 bakım planı, Delphi, Hella, gearboxlist 4HP20, Autodoc, forumlar). Parça numaraları
+  elle yazılmadı, parts.json satırlarından okunur. Belirti seçilince parçalar 3D'de sırayla parlar; bakım modu tüm bakım
+  parçalarını yeşil gösterir; bilgi panelinde "İlgili belirtiler" ve "Bakım" satırı. Görseller `docs/medya/rehber_*.jpg`.
+  - Not: bazı kaynaklar başka PSA araçlarına ait (C5, 406, 308 …), kaynak adında yazıyor; ön fren balata/disk numarası
+    katalogda yok.
+- Ana ajan: akış çizgilerinin referans kutuları (genleşme kabı, fren deposu) yeni konumlara göre güncellendi; Harita/Rehber
+  düğme sırası sabitlendi; `__atlas.foto.ac()` 0–1 kesri de kabul ediyor.
+- **Kapı:** 159 parça hatasız, check.py TEMİZ (yeni çakışma 0), konsol hatası yok; üst çubuk 1280 px ve 820 px'te tek satır.
+- **Not (test ortamı):** yazılım GPU'sunda Playwright'ın gerçek `click()` beklemesi zaman aşımına uğruyor (D2 tabanında da
+  aynı); testler JS tıklamasıyla yapıldı. Gerçek tarayıcıda sorun beklenmiyor.
+
 ## Performans
 
-| Ölçüm (yazılım GPU'su, kaput önü) | D1 sonu | D2 sonu |
-|---|---|---|
-| Çizim çağrısı, kaportasız | 953 | 270 |
-| Çizim çağrısı, kaportalı | 985 | 293 |
-| Kare süresi | ≈ 4 ms | ≈ 1,3 ms |
-| Yükleme | ≈ 7 sn | ≈ 7 sn |
+| Ölçüm (yazılım GPU'su, kaput önü) | D1 sonu | D2 sonu | D3 sonu |
+|---|---|---|---|
+| Çizim çağrısı, kaportasız | 953 | 270 | 274 |
+| Çizim çağrısı, kaportalı | 985 | 293 | 297 |
+| Kare süresi | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,3–2,3 ms |
+| Yükleme | ≈ 7 sn | ≈ 7,5 sn | ≈ 9,4 sn |
