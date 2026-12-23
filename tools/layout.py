@@ -7,7 +7,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 THREE = os.environ.get('THREE_DIR', 'node_modules/three')
-srv = subprocess.Popen([sys.executable, '-m', 'http.server', '8766', '--bind', '127.0.0.1'], cwd=ROOT,
+PORT = str(int(os.environ.get('PORT', '8765')) + 1)   # paralel çalışma: shoot2'nin PORT'unun bir fazlası
+srv = subprocess.Popen([sys.executable, '-m', 'http.server', PORT, '--bind', '127.0.0.1'], cwd=ROOT,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
 JS = """() => {
@@ -36,7 +37,7 @@ try:
                 return r.abort()
             return r.continue_()
         ctx.route('**/*', route)
-        pg = ctx.new_page(); pg.goto('http://127.0.0.1:8766/index.html')
+        pg = ctx.new_page(); pg.goto(f'http://127.0.0.1:{PORT}/index.html')
         pg.wait_for_function('window.__atlas', timeout=60000)
         boxes = pg.evaluate(JS)
         b.close()

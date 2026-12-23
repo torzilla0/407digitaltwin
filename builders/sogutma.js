@@ -1,0 +1,113 @@
+// Soğutma — parça şekil üreticileri (BUILD.<id>). Ortak yardımcılar ./ortak.js'te.
+// Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
+import * as THREE from 'three';
+import { BUILD, C, PI, PULLEYS, RAD, TAU, b_at, b_clampsOn, b_hexAt, b_merge, b_ringsOn, box, circHole, cylX, cylY,
+  earsX, gearX, latheX, latheY, mesh, rbox, tube } from './ortak.js';
+
+// Su pompası (D2F112A72A): 3 kulaklı gövde flanşı, salyangoz şişkinliği, cıvatalar, dişli kasnak (dönüyor)
+BUILD.supompasi = ({ mat }) => {
+  const g = new THREE.Group(), P = PULLEYS.supompasi, m = mat('#a3a9af', { roughness: 0.5, metalness: 0.6 }), st = mat('#8d9399', { roughness: 0.4, metalness: 0.8 });
+  mesh(latheX([[0, -0.008], [0.045, -0.008], [0.045, 0.004], [0, 0.004]], 36).translate(-0.211, P.v, P.u), m, g);
+  mesh(earsX(0.047, 3, 0.012, -0.2155, -0.2115, 0.6).translate(0, P.v, P.u), m, g);                         // gövde flanşı (kulaklar)
+  mesh(latheX([[0.012, 0], [0.03, 0], [0.034, 0.006], [0.02, 0.012], [0.012, 0.012]], 28).translate(-0.226, P.v, P.u), m, g); // mil yatağı göbeği
+  mesh(new THREE.SphereGeometry(0.028, 18, 12, 0, PI).scale(0.35, 1, 1).rotateY(-PI / 2).translate(-0.207, P.v - 0.012, P.u + 0.02), m, g); // salyangoz şişkinliği
+  for (let k = 0; k < 3; k++) { const a = 0.6 + k * TAU / 3; mesh(cylX(0.0045, -0.2195, -0.2155, 6).translate(0, P.v + 0.053 * Math.sin(a), P.u - 0.053 * Math.cos(a)), st, g); }
+  const pul = mesh(gearX(19, P.r - 0.0034, P.r - 0.0006, C.tX, 0.027, [circHole(0, 0, 0.008)]), mat('#9ba1a7', { roughness: 0.4, metalness: 0.8 }), g);
+  pul.position.set(0, P.v, P.u);
+  const ratio = PULLEYS.krankdisli.r / P.r;
+  g.userData.anim = th => { pul.rotation.x = th * ratio; };
+  return g;
+};
+
+// Radyatör (D2F113A73A, 1): yassı borular + dalgalı kanat dokusu (tek birleşik geometri), kaburgalı yan depolar, boncuklu ağızlar, kauçuk takozlar (2), tahliye tapası
+BUILD.radyator = ({ mat }) => {
+  const g = new THREE.Group(), core = mat('#5a6168', { roughness: 0.7, metalness: 0.5 }), tank = mat('#2c2f34', { roughness: 0.8, metalness: 0.05 }), al = mat('#9aa0a6', { metalness: 0.7, roughness: 0.4 });
+  const W = 0.557, H = 0.38, D = 0.027;
+  mesh(box(W, H, D, RAD.x, RAD.y, RAD.z), core, g);
+  const t = [];
+  for (let i = 0; i < 38; i++) { const y = RAD.y - H / 2 + 0.005 + i * (H - 0.01) / 37; for (const s of [-1, 1]) t.push(box(W, 0.0022, 0.0012, RAD.x, y, RAD.z + s * (D / 2 + 0.0006))); }   // yassı borular
+  for (let i = 0; i < 110; i++) for (const s of [-1, 1]) t.push(box(0.0007, H - 0.006, 0.0008, RAD.x - W / 2 + 0.003 + i * (W - 0.006) / 109, RAD.y, RAD.z + s * (D / 2 + 0.0004)));         // kanat çizgileri
+  mesh(b_merge(t), al, g);
+  for (const s of [-1, 1]) {
+    mesh(rbox(0.04, 0.4, 0.05, 0.01, RAD.x + s * 0.2985, RAD.y, RAD.z), tank, g);
+    const r = []; for (let i = 0; i < 7; i++) r.push(box(0.044, 0.004, 0.052, RAD.x + s * 0.2985, RAD.y - 0.17 + i * 0.057, RAD.z)); mesh(b_merge(r), tank, g);
+    mesh(box(0.008, 0.4, 0.004, RAD.x + s * 0.2985 + s * 0.02, RAD.y, RAD.z - 0.028), tank, g);              // sıkma dudağı
+    for (const sy of [-1, 1]) mesh(cylY(0.007, 0, 0.022).translate(RAD.x + s * 0.27, RAD.y + sy * (0.2 + 0.011) - 0.011, RAD.z), mat('#1f2226', { roughness: 0.9 }), g); // takozlar
+  }
+  mesh(cylY(0.02, 0, 0.03).rotateX(PI / 2).translate(0.249, 0.14, RAD.z - 0.04), tank, g);           // giriş
+  mesh(cylY(0.02, 0, 0.03).rotateX(PI / 2).translate(-0.349, -0.17, RAD.z - 0.04), tank, g);          // çıkış
+  for (const [x, y] of [[0.249, 0.14], [-0.349, -0.17]]) mesh(new THREE.TorusGeometry(0.0205, 0.0025, 6, 24).translate(x, y, RAD.z - 0.036), tank, g);   // boncuklar
+  mesh(cylX(0.006, 0.0, 0.012).translate(RAD.x + 0.3185, RAD.y - 0.18, RAD.z + 0.015), mat('#c7a63a', { roughness: 0.6 }), g); // tahliye tapası
+  return g;
+};
+// Fan ve davlumbaz (D2F112C75A, 1): radyatöre oturan davlumbaz plakası, kavisli kanatlar + uç halkası, kanatlı motor gövdesi, rezistans ve konnektör (4)
+BUILD.fan = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#26292d', { roughness: 0.75, metalness: 0.1 }), mo = mat('#3a3e44', { roughness: 0.5, metalness: 0.6 });
+  const z = RAD.z - 0.045;
+  const sh = new THREE.Shape(); const w = 0.27, h = 0.185, cx = RAD.x, cy = RAD.y;
+  sh.moveTo(cx - w, cy - h); sh.lineTo(cx + w, cy - h); sh.lineTo(cx + w, cy + h); sh.lineTo(cx - w, cy + h); sh.lineTo(cx - w, cy - h);
+  const hole = new THREE.Path(); hole.absarc(cx, cy, 0.182, 0, TAU, true); sh.holes.push(hole);
+  const pl = new THREE.ExtrudeGeometry(sh, { depth: 0.006, bevelEnabled: false, curveSegments: 48 }); pl.translate(0, 0, RAD.z - 0.024); mesh(pl, m, g); // davlumbaz plakası
+  mesh(latheY([[0.182, 0], [0.188, 0], [0.19, -0.018], [0.184, -0.018]], 64).rotateX(PI / 2).translate(cx, cy, RAD.z - 0.024), m, g);   // ağız halkası
+  const ring = new THREE.TorusGeometry(0.19, 0.012, 8, 64); ring.translate(RAD.x, RAD.y, z); mesh(ring, m, g);
+  for (let i = 0; i < 4; i++) {
+    const a = i * PI / 2 + PI / 4, st = mesh(new THREE.BoxGeometry(0.008, 0.18, 0.008), m, g);
+    st.position.set(RAD.x + 0.1 * Math.cos(a), RAD.y + 0.1 * Math.sin(a), z); st.rotation.z = a - PI / 2;
+  }
+  const rotor = new THREE.Group(); rotor.position.set(RAD.x, RAD.y, z - 0.01); g.add(rotor);
+  mesh(cylY(0.05, -0.03, 0.03, 28).rotateX(PI / 2), m, rotor);
+  const bl = new THREE.Shape();                                                                              // kavisli kanat (orak biçimli)
+  bl.moveTo(0.05, -0.018); bl.quadraticCurveTo(0.11, -0.04, 0.172, -0.012); bl.lineTo(0.172, 0.03); bl.quadraticCurveTo(0.11, 0.02, 0.05, 0.022); bl.lineTo(0.05, -0.018);
+  const bg = new THREE.ExtrudeGeometry(bl, { depth: 0.003, bevelEnabled: false, curveSegments: 10 }); bg.translate(0, 0, -0.0015); bg.rotateX(0.38);
+  for (let i = 0; i < 7; i++) { const b = mesh(bg, m, rotor); b.rotation.z = i * TAU / 7; }
+  mesh(new THREE.TorusGeometry(0.173, 0.004, 6, 64), m, rotor);                                              // kanat uç halkası
+  mesh(cylY(0.038, 0.0, 0.05, 28).rotateX(PI / 2).translate(RAD.x, RAD.y, z - 0.072), mo, g);              // motor
+  const fins = []; for (let i = 0; i < 12; i++) { const a = i * TAU / 12; fins.push(box(0.003, 0.012, 0.04, RAD.x + 0.04 * Math.cos(a), RAD.y + 0.04 * Math.sin(a), z - 0.047).rotateZ(0)); }
+  mesh(b_merge(fins), mo, g);
+  mesh(rbox(0.05, 0.03, 0.02, 0.004, RAD.x + 0.2, RAD.y - 0.15, RAD.z - 0.032), m, g);                      // rezistans + konnektör
+  mesh(tube([[RAD.x + 0.03, RAD.y - 0.03, z - 0.07], [RAD.x + 0.12, RAD.y - 0.12, z - 0.03], [RAD.x + 0.18, RAD.y - 0.15, RAD.z - 0.032]], 0.004, 6), m, g);
+  g.userData.anim = th => { rotor.rotation.z = -th * 1.3; };
+  return g;
+};
+// Genleşme kabı (D2F113G72A, 1): iki kademeli gövde, alt kısımda dikey kaburgalar, MIN/MAX işaretleri, tırtıllı kapak (2), çıkış memesi, seviye sensörü (3)
+BUILD.genlesme = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#d9d4c4', { roughness: 0.6, metalness: 0.0, kabuk: 0.7 }), k = mat('#2b2e33'), C0 = [-0.40, 0.33, 0.25];
+  mesh(rbox(0.17, 0.075, 0.12, 0.02, C0[0], C0[1] + 0.025, C0[2]), m, g);                                  // üst geniş kısım
+  mesh(rbox(0.13, 0.07, 0.1, 0.018, C0[0] + 0.01, C0[1] - 0.03, C0[2]), m, g);                              // alt dar kısım
+  const r = []; for (let i = 0; i < 4; i++) for (const s of [-1, 1]) r.push(box(0.008, 0.06, 0.006, C0[0] - 0.04 + i * 0.03, C0[1] - 0.03, C0[2] + s * 0.051));
+  mesh(b_merge(r), m, g);                                                                                    // kaburgalar
+  for (const dy of [-0.05, -0.012]) mesh(box(0.03, 0.002, 0.0015, C0[0] + 0.03, C0[1] + dy, C0[2] + 0.0505), mat('#6b6a63'), g);   // MIN / MAX
+  mesh(latheY([[0, 0], [0.03, 0], [0.032, 0.004], [0.032, 0.022], [0.026, 0.028], [0, 0.028]], 24).translate(-0.44, 0.39, 0.25), k, g);  // kapak
+  const kn = []; for (let i = 0; i < 14; i++) { const a = i * TAU / 14; kn.push(box(0.004, 0.016, 0.004, -0.44 + 0.033 * Math.cos(a), 0.402, 0.25 + 0.033 * Math.sin(a))); }
+  mesh(b_merge(kn), k, g);
+  mesh(b_at(new THREE.CylinderGeometry(0.007, 0.007, 0.028, 12), [C0[0] + 0.05, C0[1] - 0.075, C0[2]], [0.4, -1, 0]), m, g);   // alt çıkış memesi
+  mesh(rbox(0.02, 0.016, 0.018, 0.003, C0[0] + 0.07, C0[1] + 0.07, C0[2] - 0.03), k, g);                    // seviye sensörü
+  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.37, 0.24, 0.45], [-0.40, 0.27, 0.32]], 0.006, 8), mat('#1f2226', { roughness: 0.8 }), g);
+  return g;
+};
+// Su çıkış gövdesi + termostat (D2F113E95B): bağlantı flanşı ve saplamaları (9, 70), boncuklu çıkışlar, ikinci sensör, hava alma vidası (4)
+BUILD.sucikis = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#8f969d', { roughness: 0.6, metalness: 0.4 }), st = mat('#b0b5ba', { roughness: 0.35, metalness: 0.85 });
+  mesh(rbox(0.06, 0.07, 0.08, 0.012, 0.245, 0.255, 0.0), m, g);
+  mesh(rbox(0.008, 0.085, 0.095, 0.004, 0.219, 0.255, 0.0), m, g);                                          // kafaya oturan flanş
+  for (const [y, z] of [[0.215, -0.04], [0.295, -0.04], [0.215, 0.04], [0.295, 0.04]]) mesh(b_hexAt([0.226, y, z], [1, 0, 0], 0.0055, 0.006), st, g);  // somunlar
+  mesh(cylY(0.018, 0, 0.04).rotateX(PI / 2).translate(0.25, 0.255, 0.04), m, g);
+  mesh(new THREE.TorusGeometry(0.0185, 0.0022, 6, 22).translate(0.25, 0.255, 0.074), m, g);                 // boncuk
+  mesh(cylY(0.012, 0, 0.035).rotateZ(-PI / 2).translate(0.275, 0.24, -0.02), m, g);
+  mesh(new THREE.TorusGeometry(0.0125, 0.0018, 6, 20).rotateY(PI / 2).translate(0.305, 0.24, -0.02), m, g);
+  mesh(cylY(0.009, 0, 0.03).rotateX(-PI / 2).translate(0.255, 0.225, -0.035), m, g);                       // kalorifer çıkışı
+  mesh(cylY(0.007, 0.29, 0.31).translate(0.235, 0, -0.025), mat('#3c9a4b', { roughness: 0.6 }), g);     // yeşil sıcaklık sensörü
+  mesh(cylY(0.006, 0.29, 0.305).translate(0.258, 0, 0.02), mat('#5f7fa8', { roughness: 0.6 }), g);       // ikinci sensör (gösterge)
+  mesh(cylY(0.004, 0.29, 0.298).translate(0.25, 0, -0.005), st, g);                                         // hava alma vidası
+  return g;
+};
+// Soğutma hortumları (D2F113E67B): uç kelepçeleri (73–81), ara bağlantı klipsleri
+BUILD.hortumlar = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#1f2226', { roughness: 0.85, metalness: 0.05 }), st = mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 });
+  const U = [[0.25, 0.255, 0.075], [0.32, 0.3, 0.22], [0.3, 0.22, 0.42], [0.249, 0.14, RAD.z - 0.045]];
+  const A = [[-0.349, -0.17, RAD.z - 0.045], [-0.33, -0.15, 0.35], [-0.33, -0.06, 0.2], [-0.25, -0.03, 0.12]];
+  mesh(tube(U, 0.018), m, g); mesh(tube(A, 0.018), m, g);
+  mesh(b_clampsOn(U, [0.025, 0.975], 0.019, 0.009), st, g); mesh(b_clampsOn(A, [0.025, 0.975], 0.019, 0.009), st, g);
+  mesh(b_ringsOn(U, [0.5], 0.0195, 0.003), mat('#3a3e44', { roughness: 0.6 }), g); mesh(b_ringsOn(A, [0.55], 0.0195, 0.003), mat('#3a3e44', { roughness: 0.6 }), g);  // yazı/işaret bantları
+  return g;
+};

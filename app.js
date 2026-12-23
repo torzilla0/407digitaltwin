@@ -81,7 +81,12 @@ for (const p of DATA.parcalar) {
 const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
 
 // ---- durum ----
-const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: true };
+// Kaporta varsayılan gizli (Faz 0.1); Kaporta düğmesinin durumu tarayıcıda hatırlanır.
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('atlas407.' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('atlas407.' + k, JSON.stringify(v)); } catch { /* depolama kapalı olabilir */ } },
+};
+const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false };
 
 function applyLook() {
   for (const { p, mats, obj } of entries) {
@@ -219,7 +224,7 @@ $('bFront').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());
 
 // ---- düğmeler ----
 $('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('on', S.xray); if (S.sel) showInfo(S.sel); else applyLook(); save(); };
-$('bBody').onclick = e => { S.body = !S.body; e.currentTarget.classList.toggle('on', S.body); applyLook(); save(); };
+$('bBody').onclick = e => { S.body = !S.body; e.currentTarget.classList.toggle('on', S.body); LS.set('body', S.body); applyLook(); save(); };
 $('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList.toggle('on', S.sysColor); applyLook(); save(); };
 $('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
 $('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); save(); });
@@ -235,7 +240,7 @@ function save() {
 function start(d = {}) {
   if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
-  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? true });
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false) });
   $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer; $('bBody').classList.toggle('on', S.body);
   renderChips(); pose(); applyLook();
   if (d.sel && byId[d.sel]) showInfo(byId[d.sel]);

@@ -43,7 +43,10 @@ Canlı: https://torzilla0.github.io/407digitaltwin/
 ```
 index.html        arayüz (Türkçe), importmap: three@0.170.0 jsDelivr'dan
 app.js            sahne, seçim, X-ray, patlatma, çalıştırma, parça listesi, bilgi paneli
-builders.js       her parçanın kodla üretilen şekli (BUILD[id]) + yerleşim sabitleri
+builders.js       dizin: builders/*.js'i yükler, BUILD, C, slider, steerInfo… dışa aktarır (app.js yalnız bunu içe aktarır)
+builders/ortak.js ortak sabitler (C, PULLEYS, TB, AXLE, HUB, RAD…), yardımcılar (extX, latheY, tube, …) ve BUILD kaydı
+builders/<sistem>.js  her sistemin parça şekilleri (govde, krank, supap, triger, sogutma, hava, egzoz, egr, yakit, yag,
+                  aksesuar, elektrik, aktarma, ontakim, direksiyon, fren, arkatakim, klima, kaporta, civata)
 parts.json        tools/make_parts.py çıktısı (elle düzenleme!)
 img/<çizim>.jpg   bilgi panelinde gösterilen PSA çizimleri
 data/catcar/      indirilmiş katalog: <grup>/<çizim>.json (çizim görselleri .gitignore'da)
@@ -59,7 +62,7 @@ Derleme adımı yok; dosyalar düz ES modülü. Yayın: `main` dalına push → 
   (1. silindir bu uçta, PSA numaralandırması); **+Y** yukarı; **+Z** aracın önü (emme önde, egzoz arkada).
 - **Araç çerçevesi:** orijin zeminde ön aks ortası. Motor grubu araçta `(-0.08, 0.42, 0.16)` noktasında
   (krank zeminden 42 cm, aksın 16 cm önünde). Tekerlek izleri x ±0.78, z 0 ve −2.725.
-- Ölçek sabitleri (`builders.js` içindeki `C`): çap 85, strok 88, silindir aralığı 93, biyel 145, kafa 134 mm,
+- Ölçek sabitleri (`builders/ortak.js` içindeki `C`): çap 85, strok 88, silindir aralığı 93, biyel 145, kafa 134 mm,
   silindir x konumları `[0.1395, 0.0465, -0.0465, -0.1395]` (1→4), ateşleme 1-3-4-2, triger düzlemi x = −0.236,
   aksesuar kayışı düzlemi x = −0.282.
 - Diğer yerleşim sabitleri: `PULLEYS` (triger makaraları), `TB` (turbo), `AB` (hava kutusu), `ICP` (intercooler),
@@ -83,7 +86,9 @@ Derleme adımı yok; dosyalar düz ES modülü. Yayın: `main` dalına push → 
 1. **Katalog:** gerekiyorsa grubu indir (bölüm 5.2), uygun varyant çizimini seç (bölüm 7).
 2. **Veri:** `tools/make_parts.py` içinde `part(id, ad, sistem, ref, ['çağrı no'...], olcu, guven, not, kaynak, patlat, adet)`
    ekle; yeni sistemse `SYSTEMS`'e ekle. Sonra `python3 tools/make_parts.py` (parts.json + img/ üretir).
-3. **Şekil:** `builders.js` sonuna `BUILD.<id> = ({ mat }) => { ... return Object3D; }` yaz.
+3. **Şekil:** parçanın sistem dosyasına (`builders/<sistem>.js`) `BUILD.<id> = ({ mat }) => { ... return Object3D; }` yaz.
+   Yeni sistemse yeni dosya aç ve `builders.js`'e `import './builders/<sistem>.js';` satırı ekle. Gereken yardımcıları
+   `./ortak.js`'ten içe aktar; birden çok sistemin kullandığı yeni yardımcıyı `ortak.js`'e koy.
    - **Her malzeme** `mat(renk, { roughness, metalness, kabuk })` ile alınmalı; yoksa X-ray çalışmaz.
      `kabuk` > 0 → varsayılan yarı saydam kabuk (ör. triger kapağı 0.22).
    - Hareketli parça: `g.userData.anim = th => { ... }` (th = krank açısı, radyan). Eksantrikler `th/2`,
@@ -91,7 +96,7 @@ Derleme adımı yok; dosyalar düz ES modülü. Yayın: `main` dalına push → 
    - Konumu geometriye ya da nesneye **dönüşten önce** ver; `app.js` nesnenin `position`'ını patlatma için
      her karede `taban + patlat × k` ile yeniden yazar.
 
-### 4.4 `builders.js` yardımcıları
+### 4.4 `builders/ortak.js` yardımcıları
 | Yardımcı | Ne yapar |
 |---|---|
 | `shapeZY(pts[[z,y]])` + `extX(shape, x0, derinlik, pah)` | YZ profilini +X boyunca uzatır (blok duvarları, kafa, krank kolları) |
@@ -221,7 +226,7 @@ bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ek
 - **Kabul:** örnek CSV yüklenince değerler parçaların üstünde görünür; dosya cihazdan çıkmaz.
 
 ### F — Teknik borç
-- **F1** `builders.js`'i sistem dosyalarına böl (`builders/govde.js` …), `BUILD` kaydı aynı kalsın.
+- ~~**F1** `builders.js`'i sistem dosyalarına böl~~ — gece D0'da yapıldı (`builders/`, görüntüler birebir aynı).
 - **F2** Temsili konumları tek dosyada topla (`yerlesim.json`), fotoğraf düzeltmeleri oradan yapılsın.
 - **F3** `tools/check.py`: tüm parçalar oluşuyor mu, konsol hatası var mı, beklenmeyen kutu çakışmaları
   (ebeveyn-çocuk ilişkili olanlar hariç) — rapor üretir.

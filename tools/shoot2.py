@@ -32,11 +32,15 @@ try:
             pg.goto(f"http://127.0.0.1:{os.environ.get('PORT', '8765')}/index.html")
             pg.wait_for_function('window.__atlas', timeout=60000)
             pg.wait_for_timeout(1200)
+            # yazılım GPU'sunda sürekli döngü ekran görüntüsünü yavaşlatır: döngüyü durdur, her çekimde elle çiz
+            pg.evaluate('window.__atlas.renderer.setAnimationLoop(null)')
             return pg, logs
         pg, logs = page(1280, 820)
         A = 'window.__atlas'
+        RENDER = '(()=>{const a=window.__atlas; a.controls.update(); a.renderer.render(a.scene, a.camera);})()'
         def snap(name):
-            pg.wait_for_timeout(700); pg.screenshot(path=f'{OUT}/{name}.png'); print('shot', name)
+            pg.wait_for_timeout(150); pg.evaluate(RENDER); pg.wait_for_timeout(100)
+            pg.screenshot(path=f'{OUT}/{name}.png'); print('shot', name)
         if 'front' in steps:
             snap('1_front')
         if 'krank' in steps:
@@ -93,13 +97,14 @@ try:
             pg.evaluate(f'document.querySelector("[data-close=info]")?.click()')
             pg.evaluate('document.querySelector(\'#chips button[data-s=""]\').click()')
             pg.evaluate(f'''(()=>{{const a={A}; a.camera.position.set(0.05,1.42,1.38); a.controls.target.set(-0.06,0.6,0.06); a.controls.update();}})()''')
-            pg.wait_for_timeout(300)
+            pg.wait_for_timeout(300); pg.evaluate(RENDER)
             pg.mouse.click(640, 430); snap('8_tap')
             print('selected', pg.evaluate(f'{A}.S.sel && {A}.S.sel.id'))
         print('\n'.join(logs[:30]))
         if 'portrait' in steps:
+            pg.context.close()
             pg2, logs2 = page(820, 1180)
-            pg2.evaluate(f'{A}.showInfo({A}.byId.kayis)'); pg2.wait_for_timeout(900)
+            pg2.evaluate(f'{A}.showInfo({A}.byId.kayis)'); pg2.wait_for_timeout(300); pg2.evaluate(RENDER); pg2.wait_for_timeout(100)
             pg2.screenshot(path=f'{OUT}/9_portrait.png'); print('shot portrait')
             print('\n'.join(logs2[:20]))
         b.close()
