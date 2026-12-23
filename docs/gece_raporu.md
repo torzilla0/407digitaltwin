@@ -76,11 +76,70 @@ Başlangıç 23 Ara 2026 04:05. İlk oturum D2'nin ortasında (≈05:50) kesildi
 - **Not (test ortamı):** yazılım GPU'sunda Playwright'ın gerçek `click()` beklemesi zaman aşımına uğruyor (D2 tabanında da
   aynı); testler JS tıklamasıyla yapıldı. Gerçek tarayıcıda sorun beklenmiyor.
 
+## Dalga 4 · bitti (portfolyo)
+- **A · Demo videosu (Faz 6.1):** `docs/medya/demo.mp4` (36 sn, 1280×720, **30 fps**, sessiz, H.264, 6 MB) ve
+  `docs/medya/demo.gif` (8,6 sn: X-ray + patlatma + Çalıştır, 640 px, 12 fps, 6,6 MB). Sahneler: fotoğraftan 3D'ye geçiş →
+  X-ray turbo → patlatma → Çalıştır (krank, supaplar) → hava akışı → Harita → Rehber "Turbo basmıyor" → kaporta, kapılar ve
+  bagaj açılıp kapanır → kapanış başlığı. Seslendirme metni ve zaman kodları `docs/video_senaryo.md` (76 kelime, her sahne
+  ≤ süre × 2,5 kelime). Üretim betiği `tools/video.py` (sayfanın kare döngüsü durdurulup betikten sabit adımla sürülür;
+  `page.clock` ile sanal saat).
+  - **Yarım:** 60 fps yerine 30 fps çekildi (yazılım GPU'sunda kare başı ~0,9 sn; 60 fps ≈ 35 dk daha). Yeniden çekmek için:
+    `FPS=60 python3 tools/video.py`. Kenar yumuşatma hız için kapalı (hafif tırtık). Direksiyon ayrı sahne olmadı, kaporta
+    sahnesinde tekerlekler dönerken görünüyor. Kaput hep açık (kapalı kaput taşması yüzünden). Videodaki alt başlık "v4.2"
+    yazıyor (sürüm yazısı video çekildikten sonra v5.0 yapıldı).
+- **B · Teknik yazı (Faz 6.3):** `docs/yazi_medium.md` (Türkçe, ~2.900 kelime, 8 bölüm, 7 kısa kod parçası, 10 görsel; yeni
+  görseller `docs/medya/yazi_*.jpg`) ve `docs/linkedin.md` (6 satır + `[Medium linki]` yer tutucusu + etiketler + alternatif açılış).
+  Birinci tekil kişiyle, senin ağzından yazıldı; yapay zekâyla yapıldığı açıkça söyleniyor; sınırlar (temsili kam profili,
+  kaput taşması, ölçümlerin yazılım GPU'sunda alınması) dürüstçe yazıldı.
+- **C · README vitrini + belgeler (Faz 6.2):** README baştan yazıldı (en üstte GIF, büyük canlı link, 6 ekran görüntüsü,
+  15 maddelik özellik listesi, 22 sistemlik tablo, "Nasıl yapıldı"); yeni görseller `docs/medya/ekran_*.jpg`.
+  YAPILANLAR (v5.0, bölüm 14–18), AI_DEVIR (durum, mimari ağaç, `__atlas` API'si, test komutları, kalan işler) ve ROADMAP
+  (her fazda ✔/◐/☐, kalan işler tablosu) güncellendi.
+- Ana ajan: sürüm yazısı v5.0 (index.html alt başlığı ve parts.json `surum`); tüm belge bağlantıları kontrol edildi (kırık yok).
+
 ## Performans
 
-| Ölçüm (yazılım GPU'su, kaput önü) | D1 sonu | D2 sonu | D3 sonu |
-|---|---|---|---|
-| Çizim çağrısı, kaportasız | 953 | 270 | 274 |
-| Çizim çağrısı, kaportalı | 985 | 293 | 297 |
-| Kare süresi | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,3–2,3 ms |
-| Yükleme | ≈ 7 sn | ≈ 7,5 sn | ≈ 9,4 sn |
+| Ölçüm (yazılım GPU'su, kaput önü) | Gece başı (v4.1) | D1 sonu | D2 sonu | D3–D4 sonu |
+|---|---|---|---|---|
+| Çizim çağrısı, kaportasız | ≈ 960 | 953 | 270 | 274 |
+| Çizim çağrısı, kaportalı | — | 985 | 293 | 297 |
+| Kare süresi | — | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,2–2,3 ms |
+| Yükleme | — | ≈ 7 sn | ≈ 7,5 sn | ≈ 9–12 sn |
+
+Ölçümler bulut makinesinde yazılım GPU'suyla (swiftshader, 2 çekirdek) alındı; kare süresi ve yükleme süresi gürültülü.
+Yükleme süresi D3'te ~%20 arttı (Harita, Rehber, Fotoğraf modülleri ve 2 parça); çizim çağrısı bütçesi (< 400) rahat.
+Gerçek tablette ölçüm yapılmadı.
+
+## Alınan kararlar (soru sorulmadan)
+- İlk oturum D2 ortasında kesildi; kopyalardaki yarım işler atılmadı, ajanlar kaldığı yerden bitirdi.
+- Elektrik: tam devre şeması (4.2a) yerine **temsili demet + sigorta haritası** (PSA devre şemaları açık değil). Sistem id'si
+  `tesisat` (`elektrik` id'si zaten vardı).
+- Performans: InstancedMesh/LOD eklenmedi; `birlestir.js` tek başına bütçenin çok altına indirdi (270 < 400).
+- Kapı/bagaj: ilk dokunuş bilgi panelini açar, ikinci dokunuş açar/kapatır (yanlışlıkla açılmasın diye).
+- Çağrı numaraları: OCR'nin bulamadığı/yanlış bulduğu 30 konum elle düzeltildi (`tools/cagrilar.json` → `_elle`).
+- Yeni parçalar `camsuyu` → Elektrik, `radyatorortu` → Soğutma sistemine kondu (kaporta sistemi kaporta kapalıyken gizlendiği için).
+- Kapalı kaput taşmaları için motor grubu alçaltılmadı (tüm şasi bağlantılarını etkiler); öneri olarak bırakıldı.
+- Ölç ve Fotoğraf düğmeleri alt satırda, Harita ve Rehber üst çubukta (820 px dikeyde üst çubuk tek satır).
+- Video 30 fps çekildi (60 fps süresi yetmedi); GIF 6,6 MB'a küçültüldü.
+- Sürüm **v5.0** (159 parça, 22 sistem).
+
+## Görsellerin yerleri
+- `docs/medya/demo.mp4`, `docs/medya/demo.gif` — demo videosu ve GIF.
+- `docs/medya/kaporta_{yan,on,arka,34,acik}.jpg` — kaporta 4 açı + açık hâl.
+- `docs/medya/harita_{yatay,dikey}.jpg`, `docs/medya/rehber_{belirti,bakim}.jpg` — Harita ve Rehber.
+- `docs/medya/ekran_{xray,patlatma,akis}.jpg` — README görüntüleri; `docs/medya/yazi_*.jpg` — teknik yazı görselleri.
+- `docs/arac_foto/karsilastirma_{once,sonra,yanyana}.jpg` — senin fotoğrafınla model karşılaştırması.
+
+## Senin bakman gerekenler
+1. **Canlı sayfa:** https://torzilla0.github.io/407digitaltwin/ — tablette açıp dene: Kaporta → kapıya iki kez dokun; Harita;
+   Rehber → "Turbo basmıyor"; 📷 Fotoğraf; Ölç. Tablette akıcılık ve yükleme süresi (burada yalnız yazılım GPU'su ile ölçüldü).
+2. **Kaput kapalıyken** motor beyni, sağ takoz, intercooler hortumu vb. kaputtan taşıyor. Karar senin: motoru ~4–5 cm
+   alçaltmak mı, motor beynini fotoğraftaki gibi hava kutusunun altına taşımak mı? İkinci açıdan (yandan) fotoğraf çok yardımcı olur.
+3. **Teknik yazı ve LinkedIn** (`docs/yazi_medium.md`, `docs/linkedin.md`) senin ağzından yazıldı: iddiaları kontrol et
+   ("kodun tamamına yakını yapay zekâ ajanları", "tablette ölçüm yapmadım" vb.). **Motor bölmesi fotoğrafının Medium'da da
+   yayımlanmasına** izin veriyor musun? (Repo için izin vermiştin.) Medium göreli görsel yollarını göstermez; görselleri
+   elle yüklemen gerekecek.
+4. **Video:** `docs/video_senaryo.md`'deki seslendirme metni; istersen 60 fps sürüm (`FPS=60 python3 tools/video.py`, ~1 saat).
+5. **Rehber** bilgi amaçlıdır; bazı kaynaklar başka PSA araçlarına ait (kaynak adında yazıyor). Bakım aralıklarını kendi
+   bakım kitapçığınla karşılaştır.
+6. Fotoğraflar (ROADMAP Faz F listesi): yandan ve torpido tarafından motor bölmesi, OPR etiketi, şanzıman etiketi, lastik yanağı.
