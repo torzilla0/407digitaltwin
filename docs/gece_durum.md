@@ -11,3 +11,12 @@ Gece çalışması 23 Ara 2026 04:05'te başladı. (Görev her dalganın başın
 | D4 | bitti | demo videosu (36 sn, 30 fps; 60 fps yarım) + GIF + seslendirme senaryosu, Medium yazısı + LinkedIn (taslaklar repoda değil), README vitrini, YAPILANLAR/AI_DEVIR/ROADMAP güncel; sürüm v5.0 |
 
 Gece çalışması bitti (23 Ara 2026). Rapor: [gece_raporu.md](gece_raporu.md).
+
+## İkinci gece (25 Ara 2026, 04:00) · plan: [GECE_CALISMASI_2.md](GECE_CALISMASI_2.md)
+
+| Dalga | Durum | Not |
+|---|---|---|
+| D1 (şanzıman içi · dersler · devir) | bekliyor | |
+| D2a (işlem altyapısı) | bekliyor | |
+| D2b (triger · yağ · yakıt) | bekliyor | |
+| D3 (bitiş, v5.1) | bekliyor | |

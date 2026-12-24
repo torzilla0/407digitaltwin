@@ -205,6 +205,19 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   yer tutucu. Taslaklar repoda tutulmaz (yayımlanmamış metinler; kullanıcıya ayrıca verilir).
 - *Kabul:* video ve GIF hazır, README güncel, yazı taslağı onayına sunulmuş.
 
+## Faz 7 · Derinlemesine öğrenme · ☐ (ikinci gece, 25 Ara 04:00)
+Kullanıcı 25 Ara'da önerilen listeden 1–4'ü seçti. Plan: [docs/GECE_CALISMASI_2.md](docs/GECE_CALISMASI_2.md).
+- **7.1 Şanzıman içi ve vites geçişleri:** ZF 4HP20 tork konvertörü, planet dişliler, debriyaj ve fren paketleri.
+  P R N D 1–4; oranlar ve kapalı elemanlar.
+- **7.2 "Nasıl çalışır" dersleri** (Rehber → Dersler): 4 zamanlı çevrim + p-V diyagramı, common rail enjeksiyon,
+  değişken kanatlı turbo, FAP rejenerasyonu.
+- **7.3 Devir kaydırıcısı ve motor eğrileri:** 800–4500 dev/dk; tork/güç eğrisi, yaklaşık turbo basıncı.
+  Çalıştır, akışlar ve turbo kanatları devirle değişir.
+- **7.4 Adım adım işlem rehberleri** (Rehber → İşlemler): triger seti ve su pompası, yağ ve filtre (+ hava filtresi),
+  yakıt filtresi ve elcikle hava basma.
+- Önerilip seçilmeyenler (ileride): servis defteri, "sanayiye götür" PDF'i, paylaşılabilir link, çevrimdışı kurulum,
+  AR, A3 posterler, araç holteri görüntüleyicisi.
+
 ## Faz F · Fotoğraflarla doğrulama · ◐
 
 **İlk fotoğraf geldi (23 Ara):** motor bölmesi, önden üstten → [docs/foto_gozlemleri.md](docs/foto_gozlemleri.md). Diğer fotoğraflar
