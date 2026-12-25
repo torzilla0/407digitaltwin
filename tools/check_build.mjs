@@ -23,9 +23,10 @@ function states(kapiNames) {
   const named = v => Object.fromEntries(kapiNames.map(k => [k, v]));
   const base = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, run: false, body: true, doors: {}, kaput: true };
   const out = [];
-  [0, 1.0, 2.5, 4.0, 6.0, 9.3].forEach((th, i) => out.push({ ...base, th, steer: [-1, 0, 1][i % 3], vites: i % 5, kapi: {} }));
-  for (let v = 0; v <= 4; v++) out.push({ ...base, th: 0.35, steer: v % 2 ? 1 : -1, vites: v, kapi: named(1) });
-  out.push({ ...base, th: 0.35, steer: 0, vites: 0, kapi: named(0.5) }, { ...base, th: 0.35, steer: 0, vites: 0, kapi: anyKey(1) });
+  const V = ['P', 'R', 'N', 'D', '1', '2', '3', '4'], RPM = [800, 1500, 2000, 3000, 4000, 4500];
+  [0, 1.0, 2.5, 4.0, 6.0, 9.3].forEach((th, i) => out.push({ ...base, th, steer: [-1, 0, 1][i % 3], vites: V[i % 8], rpm: RPM[i], vgt: i / 5, kapi: {} }));
+  V.forEach((v, i) => out.push({ ...base, th: 0.35 + i, steer: i % 2 ? 1 : -1, vites: v, rpm: RPM[i % 6], vgt: (i % 3) / 2, kapi: named(1) }));
+  out.push({ ...base, th: 0.35, steer: 0, vites: 0, kapi: named(0.5) }, { ...base, th: 0.35, steer: 0, vites: 4, kapi: anyKey(1) });   // eski sayısal vites de çalışmalı
   return out;
 }
 const runAnims = (root, S) => { root.userData.anim?.(S.th, S); root.traverse(o => { if (o !== root && o.userData.anim) o.userData.anim(S.th, S); }); };
@@ -114,7 +115,7 @@ for (const p of DATA.parcalar) {
       let bad = false; root.traverse(o => { if (!finite(o)) bad = true; });
       if (bad) { err(p.id, 'anim-NaN', `th=${S.th} steer=${S.steer} vites=${S.vites}: dönüşümde NaN`); break; }
     }
-    try { runAnims(root, { th: 0.35, steer: 0, vites: 0, kapi: {}, doors: {}, kaput: true, exp: 0 }); } catch { /* yukarıda raporlandı */ }
+    try { runAnims(root, { th: 0.35, steer: 0, vites: 'P', rpm: 800, vgt: 0, kapi: {}, doors: {}, kaput: true, exp: 0 }); } catch { /* yukarıda raporlandı */ }
   }
   root.updateMatrixWorld(true);
   // çakışma için vokseller (varsayılan poz, patlatma 0); gizli parçalar hariç
@@ -129,7 +130,7 @@ for (const p of DATA.parcalar) {
   try { const r2 = birlestir(b(mkCtx())); c1 = countMesh(r2);
     if (c1.nan) err(p.id, 'birlestir-NaN', 'birleşik geometride NaN');
     if (c1.verts !== c0.verts) err(p.id, 'birlestir', `köşe sayısı değişti ${c0.verts} → ${c1.verts}`);
-    if (animN) runAnims(r2, { th: 1.3, steer: 1, vites: 2, kapi: {}, doors: {}, kaput: true, exp: 0 });
+    if (animN) runAnims(r2, { th: 1.3, steer: 1, vites: 'N', rpm: 2000, vgt: 0.5, kapi: {}, doors: {}, kaput: true, exp: 0 });
   } catch (e) { err(p.id, 'birlestir', e.stack || e); }
   stats[p.id] = { m: c0.meshes, v: c0.verts, t: c0.tris, mb: c1?.meshes ?? null, anim: animN };
 }

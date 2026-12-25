@@ -27,6 +27,15 @@ export const C = {
 };
 export const PI = Math.PI, TAU = PI * 2;
 export const v2 = (x, y) => new THREE.Vector2(x, y);
+// ---- vites (ikinci gece): S.vites = 'P' | 'R' | 'N' | 'D' | '1'..'4' (1–4: kol M konumunda, sıralı +/−) ----
+// Kabindeki kol ve şanzıman seçici kolu yalnız kol konumunu (0 P, 1 R, 2 N, 3 D, 4 M) bilir. Eski sayısal değer (0–4) de okunur.
+export const VITESLER = ['P', 'R', 'N', 'D', '1', '2', '3', '4'];
+export function kolKonumu(S) {
+  const v = S && S.vites;
+  if (typeof v === 'number' && Number.isFinite(v)) return Math.max(0, Math.min(4, Math.round(v)));
+  const i = VITESLER.indexOf(String(v ?? 'P'));
+  return i < 0 ? 0 : Math.min(i, 4);
+}
 
 // ---- yardımcılar ----
 // (z, y) düzleminde çizilen şekli X boyunca uzatır: x0 → x0 + depth

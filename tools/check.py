@@ -18,7 +18,7 @@ BEYAZ LİSTE (--guncelle) — ANA AJAN İÇİN:
   --guncelle istisna/NaN/konsol hatalarını ve çizim çağrısı bütçesini gizlemez; yalnız çakışma karşılaştırmasını sıfırlar.
 
 Bölümler:
- a) Her parça oluşuyor mu: istisna, NaN, boş parça; anim'ler birkaç durumda (krank açıları, S.steer ±1, S.vites 0–4,
+ a) Her parça oluşuyor mu: istisna, NaN, boş parça; anim'ler birkaç durumda (krank açıları, S.steer ±1, S.vites P…4, S.rpm, S.vgt,
     S.kapi kapalı/yarım/açık) hatasız ve NaN'sız; birlestir.js aynı köşe sayısını koruyor mu.  (tools/check_build.mjs)
  b) Sayfa konsol hatası / sayfa hatası olmadan açılıyor mu; temel etkileşimler (dokun, patlat, çalıştır, direksiyon,
     vites, kaporta, renkler, akışlar, tur, ölç) hata üretiyor mu.
@@ -108,7 +108,7 @@ if not HIZLI:
       step('patlat', () => { S.exp = 1; a.pose(); draw(); S.exp = 0; a.pose(); draw(); });
       step('çalıştır', () => { for (const th of [0, 1.7, 3.3, 5.1, 7.9]) { S.th = th; a.pose(); draw(); } });
       step('direksiyon', () => { for (const s of [-1, 1, 0]) { S.steer = s; a.pose(); draw(); } });
-      step('vites', () => { for (let i = 0; i < 5; i++) { document.getElementById('bVites').click(); draw(); } });
+      step('vites', () => { for (let i = 0; i < 8; i++) { document.getElementById('bVites').click(); a.pose(); draw(); } a.vitesSec?.('P'); });
       step('sistem çipi', () => { const b = document.querySelector('#chips button[data-s="krank"]'); b && b.click(); draw(); document.querySelector('#chips button[data-s=""]')?.click(); });
       step('akışlar', () => { a.akisAc(true); for (const d of a.akis.defs) a.akis.show(d.id, true); a.renderAkis(); a.akis.tick(0.1); draw(); a.akisAc(false); });
       step('tur', () => { a.kart.goster('krank'); a.kart.turBaslat(); a.kart.turGit(1); a.kart.turDur(); a.kart.goster(null); });
@@ -116,12 +116,29 @@ if not HIZLI:
       step('ölç', () => { const b = document.getElementById('bOlc'); if (!b) return; b.click();
         const c = r.domElement.getBoundingClientRect(); a.pick(c.left + c.width / 2, c.top + c.height * 0.5); a.pick(c.left + c.width * 0.45, c.top + c.height * 0.55); draw(); b.click(); });
       step('liste', () => { document.getElementById('bList').click(); document.getElementById('bList').click(); });
+      // ---- [G2-A] şanzıman içi / vites adımları ----
+      // ---- [/G2-A] ----
+      //
+      //
+      //
+      // ---- [G2-B] ders adımları ----
+      // ---- [/G2-B] ----
+      //
+      //
+      //
+      // ---- [G2-C] devir / eğri adımları ----
+      // ---- [/G2-C] ----
+      //
+      //
+      //
+      // ---- [G2-D2] işlem adımları ----
+      // ---- [/G2-D2] ----
       return steps; }"""
     MEAS = """async () => {
       const a = window.__atlas, r = a.renderer, gl = r.getContext(), S = a.S, res = {};
       r.setAnimationLoop(null);
       document.querySelector('[data-close=info]')?.click();
-      Object.assign(S, { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, steer: 0, vites: 0 });
+      Object.assign(S, { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, steer: 0, vites: 'P', rpm: 800, ders: null });
       a.camera.clearViewOffset(); a.camera.position.set(0.15, 1.38, 1.3); a.controls.target.set(0, 0.6, 0.14); a.controls.update(); a.camera.updateProjectionMatrix();
       const meas = (name) => { r.render(a.scene, a.camera); const calls = r.info.render.calls, tris = r.info.render.triangles, ts = [];
         for (let i = 0; i < 9; i++) { const t = performance.now(); r.render(a.scene, a.camera); gl.finish(); ts.push(performance.now() - t); }

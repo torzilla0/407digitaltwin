@@ -5,7 +5,7 @@
 // arkasından, altından ve sürücü tarafından geçer. Konum ve şekiller temsili (ölçü katalogda yok); numaralar mech 31/32/43/17
 // ve equip 11 çizimlerinden. Yardımcı öneki: kb_.
 import * as THREE from 'three';
-import { BUILD, F_FW, PI, V, box, cylX, cylY, cylZ, extX, latheY, mergeGeos, mesh, rbox, shapeZY, tube } from './ortak.js';
+import { BUILD, F_FW, PI, V, box, kolKonumu, cylX, cylY, cylZ, extX, latheY, mergeGeos, mesh, rbox, shapeZY, tube } from './ortak.js';
 import { SEL } from './aktarma.js';
 
 // ---- ortak konumlar ----
@@ -190,7 +190,7 @@ BUILD.viteskonsolu = ({ mat }) => {
   return g;
 };
 
-// Vites kolu (D2F224D55A, 01 kol + 02 topuz): S.vites'e göre hareket eder — 0 P (öne), 1 R, 2 N, 3 D, 4 M (D'den sürücü
+// Vites kolu (D2F224D55A, 01 kol + 02 topuz): S.vites'e göre (ortak.js kolKonumu) — 0 P (öne), 1 R, 2 N, 3 D, 4 M ('1'–'4'; D'den sürücü
 // tarafına, sıralı +/−). Pivotun altındaki kol kablonun iç telini iter/çeker; tel kılıfı gövdenin ön ucunda sabit.
 export const KB_LEV = { pitch: [0.25, 0.10, -0.03, -0.16, -0.16], roll: [0, 0, 0, 0, -0.22] };
 BUILD.viteskolu = ({ mat }) => {
@@ -201,7 +201,7 @@ BUILD.viteskolu = ({ mat }) => {
   mesh(latheY([[0.006, 0], [0.017, 0.004], [0.02, 0.03], [0.024, 0.06], [0.023, 0.072], [0.014, 0.08], [0, 0.081]], 28).translate(x, y + 0.165, z), kn, q);   // topuz (02)
   const rod = mesh(kb_rod(0.0025), st, g), E = V(x, y - 0.05, z + 0.068), up = V(0, 1, 0), lo = new THREE.Vector3();
   g.userData.anim = (th, S) => {
-    const k = Math.max(0, Math.min(4, Math.round((S && S.vites) || 0)));
+    const k = kolKonumu(S);
     p.rotation.set(KB_LEV.pitch[k], 0, KB_LEV.roll[k]);
     p.updateMatrix(); lo.set(0, -0.05, 0).applyMatrix4(p.matrix);                                            // alt ucun yeni yeri
     const d = lo.clone().sub(E), L = d.length();

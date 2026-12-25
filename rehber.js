@@ -13,6 +13,7 @@ const CSS = `
 .rh .x{position:sticky;float:right;top:0;margin:-6px -8px 0 0;background:none;border:0;font-size:24px;padding:4px 12px}
 .rh-tabs{display:flex;gap:6px;margin:0 0 10px}
 .rh-tabs button{flex:1;min-height:42px;padding:6px 10px}
+.rh-tabs.cok button{padding:6px 6px;font-size:14.5px}
 .rh-tabs button[aria-selected=true]{border-color:var(--acc);background:#3a1d17}
 .rh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:6px}
 .rh-grid button{text-align:left;min-height:50px;padding:7px 10px;font-size:14.5px;line-height:1.25}
@@ -54,6 +55,20 @@ body:has(#rehber:not([hidden])) .kart{display:none}
   .rh{top:auto;left:10px;right:10px;width:auto;bottom:calc(var(--dock-h,110px) + 18px);max-height:min(54%,640px)}
 }`;
 
+// ---- ek sekmeler (ikinci gece): Dersler (dersler.js), İşlemler (islemler.js) ----
+// Modül, rehber.js'ten sekmeEkle'yi içe aktarıp kendi sekmesini kaydeder (init sırası önemli değil; panel sonra kurulsa da olur):
+//   sekmeEkle({ id, ad, ciz(body) → html | void, tikla?(ev, düğme) → true (işlendi), birak?(), pill?() → kısa ad })
+//   ciz: sekme açıkken panel her çizildiğinde çağrılır (html dönerse body'ye yazılır, dönmezse body'yi kendisi doldurur).
+//   tikla: paneldeki düğme tıklamaları (sekme düğmeleri ve × hariç) önce buraya gelir.
+//   birak: sekmeden çıkılınca ya da panel kapanınca (oynayan dersi/işlemi durdurmak için).
+// rehberCiz() paneli yeniden çizer; rehberAc(id) paneli o sekmede açar (rehber henüz kurulmadıysa kurulunca açılır).
+const EK = [];
+let _ciz = null, _ac = null, _bekleyen = null;
+export function sekmeEkle(def) { if (!def?.id || EK.some(d => d.id === def.id)) return; EK.push(def); _ciz?.(true); }
+export function rehberCiz() { _ciz?.(); }
+export function rehberAc(id) { if (_ac) _ac(id); else _bekleyen = id; }
+export function rehberKapat() { window.__atlas?.rehber?.kapat?.(); }
+
 const ADIM = 1.5;                                        // belirti parlatmasında parça başına süre (sn)
 const RENK_B = 0xffa23a, RENK_K = 0x3ccf8e;              // belirti (turuncu), bakım (yeşil)
 
@@ -89,10 +104,17 @@ export async function init(api) {
   const panel = document.createElement('aside');
   panel.id = 'rehber'; panel.className = 'rh'; panel.hidden = true; panel.setAttribute('aria-label', 'Rehber: belirtiler ve bakım');
   panel.innerHTML = `<button class="x" data-rh="kapat" aria-label="Kapat">×</button><h2>Rehber</h2>
-    <div class="rh-tabs" role="tablist"><button role="tab" data-tab="belirti">Belirtiler</button><button role="tab" data-tab="bakim">Bakım</button></div>
+    <div class="rh-tabs" role="tablist"></div>
     <div class="rh-body"></div>`;
   document.body.appendChild(panel);
-  const body = panel.querySelector('.rh-body');
+  const body = panel.querySelector('.rh-body'), tabs = panel.querySelector('.rh-tabs');
+  const ekOf = id => EK.find(d => d.id === id);
+  function sekmeler() {
+    tabs.innerHTML = [['belirti', 'Belirtiler'], ['bakim', 'Bakım'], ...EK.map(d => [d.id, d.ad])]
+      .map(([id, ad]) => `<button role="tab" data-tab="${esc(id)}">${esc(ad)}</button>`).join('');
+    tabs.classList.toggle('cok', EK.length > 0);
+  }
+  sekmeler();
   const pill = document.createElement('button');
   pill.className = 'rh-pill'; pill.type = 'button'; pill.hidden = true; pill.dataset.rh = 'geri';
   document.body.appendChild(pill);
@@ -212,11 +234,13 @@ export async function init(api) {
     btn.classList.toggle('on', R.acik); btn.setAttribute('aria-expanded', String(R.acik && !R.kucuk));
     panel.hidden = !R.acik || R.kucuk;
     pill.hidden = !(R.acik && R.kucuk);
-    pill.textContent = `‹ Rehber${R.sekme === 'belirti' && BEL[R.belirti] ? ': ' + BEL[R.belirti].ad : R.sekme === 'bakim' ? ': Bakım' : ''}`;
+    const ek = ekOf(R.sekme);
+    pill.textContent = `‹ Rehber${R.sekme === 'belirti' && BEL[R.belirti] ? ': ' + BEL[R.belirti].ad : R.sekme === 'bakim' ? ': Bakım' : ek ? ': ' + (ek.pill?.() || ek.ad) : ''}`;
     panel.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === R.sekme)));
     if (!R.acik) return;
     const y = panel.scrollTop;
-    body.innerHTML = R.sekme === 'bakim' ? bakimHtml() : (BEL[R.belirti] ? belirtiDetay(BEL[R.belirti]) : belirtiListe());
+    if (ek) { const h = ek.ciz(body); if (typeof h === 'string') body.innerHTML = h; }
+    else body.innerHTML = R.sekme === 'bakim' ? bakimHtml() : (BEL[R.belirti] ? belirtiDetay(BEL[R.belirti]) : belirtiListe());
     panel.scrollTop = y;
   }
   function isaretle() {                                    // döngü adımında yalnız satır vurgusu ve "Parlayan" yazısı (panel yeniden çizilmez)
@@ -228,8 +252,9 @@ export async function init(api) {
 
   // ---- aç / kapat / küçült ----
   function ac(sekme = R.sekme) {
-    if (sekme === 'belirti' || sekme === 'bakim') {
+    if (sekme === 'belirti' || sekme === 'bakim' || ekOf(sekme)) {
       if (sekme !== R.sekme && (R.parlat || R.bakim)) { R.parlat = false; R.bakim = false; R.cur = null; api.applyLook(); }
+      if (sekme !== R.sekme) ekOf(R.sekme)?.birak?.();
       R.sekme = sekme;
     }
     R.acik = true; R.kucuk = false;
@@ -239,6 +264,7 @@ export async function init(api) {
   }
   function kapat() {
     const vardi = R.parlat || R.bakim;
+    if (R.acik) ekOf(R.sekme)?.birak?.();
     R.acik = false; R.kucuk = false; R.parlat = false; R.bakim = false; R.cur = null; R.devam = null;
     ciz(); camera.clearViewOffset(); api.frame();
     if (vardi) api.applyLook();
@@ -264,6 +290,9 @@ export async function init(api) {
   panel.addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b || !panel.contains(b)) return;
     if (b.dataset.tab) { ac(b.dataset.tab); return; }
+    if (b.dataset.rh === 'kapat') { kapat(); return; }
+    const ek = ekOf(R.sekme);
+    if (ek) { if (ek.tikla?.(ev, b)) return; }
     if (b.dataset.b) { belirti(b.dataset.b); return; }
     if (b.dataset.p) { parcayaGit(b.dataset.p); return; }
     if (b.dataset.bk) { const k = BAK[b.dataset.bk], p = k?.parcalar.map(r => byId[r.id]).find(gorunur); if (p) parcayaGit(p.id); return; }
@@ -295,6 +324,9 @@ export async function init(api) {
     if (R.acik && !R.kucuk) kucult();
   });
 
-  window.__atlas.rehber = { ac, belirti, kapat, bakimModu, durdur, geriAc, D,
+  _ciz = (yeniSekme) => { if (yeniSekme) sekmeler(); ciz(); };
+  _ac = id => ac(id);
+  if (_bekleyen) { const id = _bekleyen; _bekleyen = null; ac(id); }
+  window.__atlas.rehber = { ac, belirti, kapat, bakimModu, durdur, geriAc, D, sekmeEkle, ciz: () => ciz(), kucult,
     get durum() { return { acik: R.acik, kucuk: R.kucuk, sekme: R.sekme, belirti: R.belirti, parlat: R.parlat, bakim: R.bakim, i: R.i, cur: R.cur?.id ?? null }; } };
 }

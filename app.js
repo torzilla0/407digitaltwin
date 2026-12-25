@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { BUILD, slider, C, steerInfo } from './builders.js';
+import { BUILD, slider, C, steerInfo, VITESLER } from './builders.js';
 import { Akis } from './akis.js';   // akış animasyonları (Faz 2.1)
 import { birlestir } from './birlestir.js';   // çizim çağrısı azaltma (Faz 0.4)
 
@@ -63,7 +63,13 @@ const LS = {
   get(k, d) { try { const v = localStorage.getItem('atlas407.' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem('atlas407.' + k, JSON.stringify(v)); } catch { /* depolama kapalı olabilir */ } },
 };
-const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false, vites: 0 };
+const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false, vites: 'P',
+  rpm: 800, vgt: 0, ders: null };
+// İkinci gece paylaşılan alanları (docs/GECE_CALISMASI_2.md):
+//   S.vites 'P' | 'R' | 'N' | 'D' | '1'..'4' (sahibi vites.js; kol konumu builders/ortak.js kolKonumu)
+//   S.rpm   motor devri, dev/dk (sahibi devir.js; varsayılan 800 rölanti)
+//   S.vgt   turbo kanat açıklığı 0 kapalı … 1 açık (devir.js S.rpm'den yazar; S.ders doluyken yazmaz)
+//   S.ders  oynayan ders (dersler.js) ya da null
 // ---- eklenti kancaları (gece D2+): ayrı modüller app.js'in çekirdeğine dokunmadan bağlanır ----
 // Modül init(api) içinde api.hooks.<ad>.push(fn) yapar (api = window.__atlas + yardımcılar, dosyanın sonunda).
 //   info(p, el)            bilgi paneli çizildikten sonra (el = #info)
@@ -228,10 +234,11 @@ $('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); if (
 // direksiyon: −1…1 (artı = sola); ortaya yakınsa sıfıra oturt, çift dokunuşta düzle
 $('rSteer').addEventListener('input', e => { let v = -e.target.value; if (Math.abs(v) < 0.04) v = 0; S.steer = v; pose(); save(); });
 $('rSteer').addEventListener('dblclick', e => { e.target.value = 0; S.steer = 0; pose(); save(); });
-// ---- vites kolu (Faz 3.3): P-R-N-D-M; kabindeki kol ve şanzıman seçici kolu S.vites'i okur ----
-const VITES = ['P', 'R', 'N', 'D', 'M'];
-function renderVites() { $('bVites').textContent = `Vites: ${VITES[S.vites | 0]}`; }
-$('bVites').onclick = () => { S.vites = ((S.vites | 0) + 1) % VITES.length; renderVites(); pose(); save(); };
+// ---- vites kolu (Faz 3.3): P → R → N → D → 1 → 2 → 3 → 4 (1–4: kol M'de, sıralı mod); kabindeki kol ve şanzıman seçici kolu S.vites'i okur ----
+const vitesOku = v => typeof v === 'number' ? (['P', 'R', 'N', 'D', 'D'][Math.max(0, Math.min(4, Math.round(v)))]) : (VITESLER.includes(String(v)) ? String(v) : 'P');
+function renderVites() { $('bVites').textContent = `Vites: ${S.vites}`; }
+function vitesSec(v) { S.vites = vitesOku(v); renderVites(); pose(); save(); }
+$('bVites').onclick = () => vitesSec(VITESLER[(VITESLER.indexOf(S.vites) + 1) % VITESLER.length]);
 
 // ---- akış (Faz 2.1) ----
 // "Akışlar" düğmesi alttaki ikinci çip satırını açar; her akış kendi çipiyle aç/kapa. Mantık akis.js'te.
@@ -317,7 +324,7 @@ function save() {
 function start(d = {}) {
   if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
-  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false), vites: d.vites ?? 0 });
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false), vites: vitesOku(d.vites ?? 'P') });
   renderVites();
   $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer; $('bBody').classList.toggle('on', S.body);
   renderChips(); pose(); applyLook();
@@ -360,6 +367,7 @@ renderer.setAnimationLoop(now => {
 // test için
 window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook, pose, byId, THREE, scene, renderer, slider, C,
   akis, akisAc, renderAkis,                                                     // akış (Faz 2.1): __atlas.akis.show('hava'), akisAc(true)
+  vitesSec, renderVites,                                                        // vites: __atlas.vitesSec('D')
   kart: { goster: kartGoster, turBaslat, turGit, turDur, get tur() { return tur && { i: tur.i, n: tur.list.length, id: tur.list[tur.i]?.id }; } },   // Faz 2.3
   flyNow() { if (fly) { camera.position.copy(fly.p1); controls.target.copy(fly.t1); fly = null; controls.update(); } } };   // test: uçuşu bitir
 
@@ -408,3 +416,23 @@ haritaInit(api);
 import { init as rehberInit } from './rehber.js';   // Faz 2.7–2.8: "Rehber" düğmesi (Belirtiler / Bakım), parlatma ve bakım modu
 rehberInit(api);
 // ==== [/D3-C] ====
+//
+//
+//
+// ==== [G2-A] şanzıman içi ve vites geçişleri (ikinci gece D1-A) ====
+// ==== [/G2-A] ====
+//
+//
+//
+// ==== [G2-B] "nasıl çalışır" dersleri (ikinci gece D1-B) ====
+// ==== [/G2-B] ====
+//
+//
+//
+// ==== [G2-C] devir kaydırıcısı ve motor eğrileri (ikinci gece D1-C) ====
+// ==== [/G2-C] ====
+//
+//
+//
+// ==== [G2-D2] işlem rehberleri (ikinci gece D2a) ====
+// ==== [/G2-D2] ====

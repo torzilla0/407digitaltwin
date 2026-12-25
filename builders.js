@@ -23,6 +23,6 @@ import './builders/tesisat.js';
 import './builders/kabin.js';
 import './builders/kaporta.js';
 import './builders/civata.js';
-export { C, beltPath, PULLEYS, BUILD, slider } from './builders/ortak.js';
+export { C, beltPath, PULLEYS, BUILD, slider, VITESLER, kolKonumu } from './builders/ortak.js';
 export { camLift } from './builders/supap.js';
 export { steerInfo } from './builders/ontakim.js';

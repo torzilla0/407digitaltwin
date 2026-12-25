@@ -16,7 +16,7 @@ Gece çalışması bitti (23 Ara 2026). Rapor: [gece_raporu.md](gece_raporu.md).
 
 | Dalga | Durum | Not |
 |---|---|---|
-| D1 (şanzıman içi · dersler · devir) | bekliyor | |
+| D1 (şanzıman içi · dersler · devir) | başladı | 25 Ara 04:00. Hazırlık: S.vites dizgesi ('P'…'4'), S.rpm/vgt/ders alanları, Rehber'e sekme ekleme API'si (rehber.js sekmeEkle), işaretli bloklar |
 | D2a (işlem altyapısı) | bekliyor | |
 | D2b (triger · yağ · yakıt) | bekliyor | |
 | D3 (bitiş, v5.1) | bekliyor | |

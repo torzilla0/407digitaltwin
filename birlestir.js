@@ -3,7 +3,7 @@
 // SÖZLEŞME (diğer modüller ve yeni parçalar için):
 //  - Parçanın kökü her zaman gerçek nesne olarak kalır (pose() kökün position'ını yazar).
 //  - "Hareketli düğüm" = userData.anim / userData.kapi / userData.keep taşıyan alt nesne YA DA bir anim'in
-//    deneme durumlarında (krank açısı, S.steer ±1, S.vites 0–4, S.kapi/S.doors) konumunu, dönüşünü, ölçeğini,
+//    deneme durumlarında (krank açısı, S.steer ±1, S.vites P…4, S.rpm, S.vgt, S.kapi/S.doors) konumunu, dönüşünü, ölçeğini,
 //    görünürlüğünü, geometrisini ya da malzemesini değiştirdiği alt nesne. Hareketli düğümler ve kökle aralarındaki
 //    ata zinciri aynen korunur (kapanışlardaki başvurular çalışmaya devam eder).
 //  - Hareketsiz meshler en yakın hareketli atanın (yoksa kökün) yerel çerçevesinde TEK mesh'te birleşir: bütün
@@ -27,13 +27,15 @@ const KEEP = ['anim', 'kapi', 'keep'];
 const anyKey = v => new Proxy({}, { get: (t, k) => (k === Symbol.toPrimitive || k === 'valueOf') ? () => v : v });
 // anim deneme durumları (yalnız hangi düğümün oynadığını bulmak için)
 export const PROBES = [
-  { th: 1.1, steer: 1, vites: 1, kapi: anyKey(1), doors: anyKey(1), kaput: true },
-  { th: 2.3, steer: -1, vites: 2, kapi: anyKey(0.5), doors: anyKey(0.5), kaput: false },
-  { th: 3.7, steer: 0.5, vites: 3, kapi: anyKey(0), doors: anyKey(0), kaput: true },
-  { th: 5.2, steer: -0.5, vites: 4, kapi: 1, doors: {}, kaput: true },
-  { th: 8.9, steer: 0, vites: 0, kapi: 0, doors: {}, kaput: false },
-  { th: 10.4, steer: 0.25, vites: 3, kapi: anyKey(1), doors: anyKey(1), kaput: true },
-].map(s => ({ sel: null, focus: null, xray: true, sysColor: false, exp: 0, run: false, body: true, ...s }));
+  { th: 1.1, steer: 1, vites: 'R', rpm: 2000, vgt: 0.4, kapi: anyKey(1), doors: anyKey(1), kaput: true },
+  { th: 2.3, steer: -1, vites: 'N', rpm: 4500, vgt: 1, kapi: anyKey(0.5), doors: anyKey(0.5), kaput: false },
+  { th: 3.7, steer: 0.5, vites: 'D', rpm: 1500, vgt: 0.1, kapi: anyKey(0), doors: anyKey(0), kaput: true },
+  { th: 5.2, steer: -0.5, vites: '2', rpm: 3000, vgt: 0.7, kapi: 1, doors: {}, kaput: true },
+  { th: 8.9, steer: 0, vites: 'P', rpm: 800, vgt: 0, kapi: 0, doors: {}, kaput: false },
+  { th: 10.4, steer: 0.25, vites: '4', rpm: 2500, vgt: 0.55, kapi: anyKey(1), doors: anyKey(1), kaput: true },
+  { th: 6.1, steer: 0, vites: '1', rpm: 1200, vgt: 0.25, kapi: 0, doors: {}, kaput: true },
+  { th: 4.4, steer: 0, vites: '3', rpm: 3500, vgt: 0.85, kapi: 0, doors: {}, kaput: true },
+].map(s => ({ sel: null, focus: null, xray: true, sysColor: false, exp: 0, run: false, body: true, ders: null, ...s }));
 
 const snap = o => [o.position.x, o.position.y, o.position.z, o.quaternion.x, o.quaternion.y, o.quaternion.z, o.quaternion.w,
   o.scale.x, o.scale.y, o.scale.z, o.visible, o.geometry, o.geometry?.attributes?.position?.version, o.material,

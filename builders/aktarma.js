@@ -1,15 +1,16 @@
 // Şanzıman ve aktarma — parça şekil üreticileri (BUILD.<id>). Ortak yardımcılar ./ortak.js'te.
 // Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
 import * as THREE from 'three';
-import { AXLE, BUILD, HUB, PI, TAU, TYRE, box, circHole, circlePts, cylX, cylY, cylZ, extX, gearX, holeZY, hull,
+import { AXLE, BUILD, HUB, PI, TAU, TYRE, box, kolKonumu, circHole, circlePts, cylX, cylY, cylZ, extX, gearX, holeZY, hull,
   latheX, latheY, mergeGeos, mesh, rbox, shapeZY, tube, v2 } from './ortak.js';
 
 const DIFF = { y: -0.10, z: -0.16 };
 // Vites seçici mili (şanzıman üstünde, dikey) ve kablo mafsalı; kabin kolu (builders/kabin.js) kabloyla buna bağlı.
 export const SEL = { x: 0.46, z: -0.1, ball: [0.46, 0.204, -0.163], end: [0.372, 0.204, -0.163] };   // end: kablo kılıfı ucu (braket 02)
-// S.vites: 0 P, 1 R, 2 N, 3 D, 4 M (sıralı mod: şanzıman kolu D'de kalır, +/− elektrikle). Açı: dikey mil etrafında (rad).
+// Kol konumu (ortak.js kolKonumu): 0 P, 1 R, 2 N, 3 D, 4 M ('1'–'4' sıralı mod: şanzıman kolu D'de kalır, +/− elektrikle).
+// Açı: dikey mil etrafında (rad).
 export const SEL_ANG = [0, 0.15, 0.30, 0.45, 0.45];
-export const selAngle = S => SEL_ANG[Math.max(0, Math.min(4, Math.round((S && S.vites) || 0)))];
+export const selAngle = S => SEL_ANG[kolKonumu(S)];
 
 // ---- şanzıman ve aktarma ----
 // Şanzıman (ZF 4HP20) — katalog çizimleri D2F222B05A (komple) ve D2F222E01A (gövde, çan, filtre) bakılarak:
