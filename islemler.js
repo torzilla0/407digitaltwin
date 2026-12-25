@@ -10,7 +10,8 @@
 //   Adım:  { baslik, metin, kamera?{ konum[x,y,z], hedef[x,y,z], cerceve?: 'motor' | 'dunya' }, sure?,
 //            vurgula[], goster[], gizle[], yerine[],                       // parça id'leri (gizle/goster ve hareketler birikir)
 //            hareket[{ parca, vektor?[dx,dy,dz] (m, motor çerçevesi) | aci?[ax,ay,az] (derece), pivot?[x,y,z], sure?, gecikme? }],
-//            alt?{ '<parça.alt>': 0…1 },                                  // builder kancaları: S.islem.alt['karter.tapa'] (birikir)
+//            alt?{ '<parça.alt>': sayı }, altSure?,                         // builder kancaları: S.islem.alt['karter.tapa'] (birikir); değer
+//                                                                           önceki adımdaki değerden altSure sn'de (yoksa 1,2) doğrusal geçer
 //            isaret?[{ ad, konum?[x,y,z] | parca }], akis?['yakit'…], anim?{ th: [başlangıç°, bitiş°] | sayı, sure },
 //            tork?{ deger, birim?, kaynak?, not? } | [...], uyari?, soluk?: false, pn?[{ id, ara? }] }
 //   hareket/yerine/gizle/goster/alt adım adım birikir: adım i'nin durumu = 0…i adımlarının toplamı. Geri adımda fark geri oynar.
@@ -149,7 +150,9 @@ export async function init(api) {
     for (const h of (a && !geri ? a.hareket || [] : [])) sure.set(h.parca, [h.gecikme || 0, h.sure ?? HAREKET_SN]);
     let toplam = 0;
     for (const id of new Set([...R.from.keys(), ...R.to.keys()])) { if (!sure.has(id)) sure.set(id, [0, HAREKET_SN]); const [g, s] = sure.get(id); toplam = Math.max(toplam, g + s); }
-    gecis = { sure, t: 0, toplam };
+    const altVar = Object.keys(R.alt0).length || Object.keys(R.alt1).length;
+    const altT = altVar ? (a && !geri && a.altSure !== undefined ? +a.altSure : HAREKET_SN) : 0;   // alt kanallar: altSure sn'de (yoksa 1,2 sn)
+    gecis = { sure, t: 0, toplam: Math.max(toplam, altT), altT };
   }
   const SIFIR = { v: new THREE.Vector3(), e: [0, 0, 0], pivot: null };
   function gecisIlerle(dt) {
@@ -162,7 +165,7 @@ export async function init(api) {
       R.cur.set(id, { v: a.v.clone().lerp(b.v, k), e: [0, 1, 2].map(j => a.e[j] + (b.e[j] - a.e[j]) * k), pivot: b.pivot || a.pivot || orta(id) });
     }
     const alt = {};                                      // alt kanallar da aynı geçişle
-    const t01 = ease(gecis.toplam > 0 ? gecis.t / gecis.toplam : 1);
+    const t01 = gecis.altT > 0 ? Math.min(1, gecis.t / gecis.altT) : 1;   // doğrusal: sayaç gibi kanallar (ör. elcik basma sayısı) düzgün ilerler
     for (const k of new Set([...Object.keys(R.alt0), ...Object.keys(R.alt1)])) alt[k] = (R.alt0[k] || 0) + ((R.alt1[k] || 0) - (R.alt0[k] || 0)) * t01;
     S.islem = { id: R.is.id, adim: R.i, alt };
     if (gecis.t >= gecis.toplam) gecis = null;
@@ -271,7 +274,7 @@ export async function init(api) {
     return false;
   }
   const sureOf = a => {
-    const h = Math.max(0, ...(a.hareket || []).map(x => (x.gecikme || 0) + (x.sure ?? HAREKET_SN)), a.anim?.sure || 0);
+    const h = Math.max(0, ...(a.hareket || []).map(x => (x.gecikme || 0) + (x.sure ?? HAREKET_SN)), a.anim?.sure || 0, a.altSure || 0);
     return a.sure ?? Math.max(7, Math.min(16, (a.metin || '').length / 15), h + 2);
   };
 
