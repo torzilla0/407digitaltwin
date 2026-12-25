@@ -15,10 +15,11 @@ Açınca kaputun önünde duruyormuş gibi motora bakarsın. Parmağınla etraf�
 öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orijinal PSA parça numarası, ölçüsü, güven etiketi ve parçanın katalog
 çizimi görünür; çizimde parçanın yeri halkayla işaretlidir.
 
-**v5.0 · 159 parça · 22 sistem.** Bütün parçalar kodla üretildi; parça numaraları PSA kataloğundan, uydurma numara yok.
+**v5.1 · 167 parça · 22 sistem.** Bütün parçalar kodla üretildi; parça numaraları PSA kataloğundan, uydurma numara yok.
+v5.1'de yeni: şanzımanın içi ve vites geçişleri, "Nasıl çalışır" dersleri, devir kaydırıcısı ve motor eğrileri, adım adım işlem rehberleri.
 
 Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol haritası](ROADMAP.md) ·
-[AI'a devir (mimari, kurallar)](AI_DEVIR.md) · [Gece çalışması raporu](docs/gece_raporu.md)
+[AI'a devir (mimari, kurallar)](AI_DEVIR.md) · Gece raporları: [1](docs/gece_raporu.md) · [2](docs/gece_raporu_2.md)
 
 ## Ekran görüntüleri
 
@@ -30,6 +31,10 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 | **Patlatma** · motor gövdesi parçalarına ayrılmış, sistem kartıyla | **Akışlar** · 7 akış Çalıştır'da birlikte |
 | ![Sistem akış haritası](docs/medya/harita_yatay.jpg) | ![Belirti rehberi](docs/medya/rehber_belirti.jpg) |
 | **Harita** · 88 kutu, 10 akış türü, 3D ile iki yönlü bağlantı | **Rehber** · belirti → olası parçalar, kontrol sırası |
+| ![Şanzımanın içi: planet setleri, debriyaj ve fren paketleri](docs/medya/vites_ic.jpg) | ![Ders: 4 zamanlı çevrim, kesit ve p-V diyagramı](docs/medya/ders_dortzaman_3.jpg) |
+| **Şanzıman içi** · ZF 4HP20, P R N D 1–4, kapalı elemanlar yeşil | **Dersler** · 4 zamanlı çevrim (kesit + p-V), common rail, VGT, FAP |
+| ![İşlem rehberi: triger seti, ayar pimlerinin yerleri](docs/medya/islem_triger_1.jpg) | ![Motor eğrileri ve devir kaydırıcısı](docs/medya/devir_2000.jpg) |
+| **İşlemler** · triger seti, yağ ve filtreler, yakıt filtresi; adım adım | **Devir + Eğriler** · 800–4500 dev/dk, tork, güç, turbo basıncı |
 
 **Gerçek araçla karşılaştırma** (solda aracın kendi fotoğrafı, sağda aynı bakış açısından model):
 
@@ -40,16 +45,23 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 - **X-ray odak** — dokunduğun parça opak kalır, gerisi saydamlaşır. Bir sistem çipine dokununca o sistem öne çıkar.
 - **Dokun-bilgi** — PSA parça numaraları (Türkçe ad + katalogdaki özgün ad), ölçü, not, kaynak ve katalog çizimi.
   Çizimde parçanın **çağrı numarası halkayla** işaretlenir (OCR + elle düzeltme).
-- **Güven etiketleri** — her parçada **Doğrulanmış / Yaklaşık / Temsili**; kendi araçta görülenlerde "Araçta" notu.
-  Şu an 24 Doğrulanmış, 31 Yaklaşık, 104 Temsili; 17 parçada "Araçta" notu.
+- **Güven etiketleri** — her parçada **Doğrulanmış / Yaklaşık / Temsili**; aracın kendisinde görülenlerde "Araçta" notu.
+  Şu an 24 Doğrulanmış, 37 Yaklaşık, 106 Temsili; 17 parçada "Araçta" notu.
 - **Patlat** — kaydırıcıyla parçalar yönlerine doğru ayrılır.
 - **Çalıştır** — krank, pistonlar, biyeller, eksantrikler ve supaplar gerçek kinematikle hareket eder; kayışlar, kasnaklar
-  ve fan da döner (30 dev/dk). Durum satırında krank açısı ve 1. silindirin zamanı yazar.
+  ve fan da döner. Hız **Devir** kaydırıcısıyla orantılıdır (gerçeğin 1/25'i; 800 dev/dk → 32 dev/dk). Durum satırında krank
+  açısı, 1. silindirin zamanı ve gösterim hızı yazar.
+- **Devir + Eğriler** — alt çubukta 800–4500 dev/dk. Akışlar ve turbo kanatları devirle değişir. "Eğriler" kartı: tork, güç,
+  yaklaşık turbo basıncı ve yakıt miktarı; o anki devirde işaret, grafiğe dokununca devir oraya gelir (136 hp @ 4000,
+  320 Nm @ 2000 kaynaklı; ara noktalar yaklaşık).
 - **Akışlar (7)** — hava, egzoz, yakıt, soğutma suyu, yağ, fren hidroliği, klima gazı: parçaların içinden geçen
   akan çizgiler; çiple aç/kapa, Çalıştır'da hızlanır.
 - **Sistem kartları + Tur** — "Bu ne işe yarar?" anlatımı; Tur, sistemin parçalarını sırayla gösterir.
-- **Direksiyon ve vites** — direksiyon kaydırıcısı tekerlekleri, rotları ve kremayeri çevirir; **Vites** (P-R-N-D-M)
+- **Direksiyon ve vites** — direksiyon kaydırıcısı tekerlekleri, rotları ve kremayeri çevirir; **Vites** (P R N D 1 2 3 4)
   kabindeki kolu ve şanzımandaki seçici kolu birlikte oynatır.
+- **Şanzımanın içi (ZF 4HP20)** — şanzımana dokun → "İçini göster": tork konvertörü, yağ pompası, iki planet seti, B/E
+  debriyajları, C/D/F frenleri, valf gövdesi, ara dişli ve diferansiyel. Her viteste elemanlar doğru oranla döner, kapalı
+  debriyaj ve frenler yeşil yanar; oran ve vites tablosu panelde. "Otomatik geçişi göster": 1 → 2 → 3 → 4, her geçiş anlatılır.
 - **Kaporta** — ölçü tablosuna göre kurulmuş 407 gövdesi (gümüş metalik, amblemsiz; varsayılan gizli).
   **Kapılar, bagaj ve kaput açılır**: parçaya ikinci dokunuş ya da paneldeki düğme; altta "Kapıları aç".
 - **Kabin mekaniği** — direksiyon kolonu ve simidi, pedallar, vites konsolu, travers, gösterge kümesi, orta konsol.
@@ -61,10 +73,15 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
   "3D'de göster"; bilgi panelinde "Haritada göster". Çalıştır'da oklar akar.
 - **Rehber** — 14 belirti (ör. "Turbo basmıyor"): olası parçalar 3D'de sırayla parlar, neden ve basitten zora kontrol sırası.
   **Bakım modu**: 12 bakım kalemi aralık ve kaynakla, parçalar yeşil. Bilgi amaçlıdır, tavsiye değildir.
+  - **Dersler** sekmesi: "Nasıl çalışır?" — 4 zamanlı çevrim (1. silindir kesitte, p-V diyagramı), common rail enjeksiyon
+    (pilot/ana/son enjeksiyon çizelgesi), değişken kanatlı turbo (kanatlar 3D'de açılıp kapanır), FAP rejenerasyonu. 30 adım.
+  - **İşlemler** sekmesi: adım adım triger seti + su pompası (16 adım), yağ + yağ filtresi + hava filtresi (15), yakıt filtresi
+    + elcikle hava basma (13). Sökülen parçalar 3D'de kalkar, geri adımda yerine döner; ayar pimleri gibi noktalar işaretli;
+    tork değerleri kaynaklı (bulunamayanlar "kaynak bulunamadı"). Bilgi amaçlıdır; servis kılavuzuna bakın.
 - **📷 Fotoğraf** — kamera aracın kendi motor bölmesi fotoğrafının bakışına uçar; fotoğraf saydamlık kaydırıcısıyla modelin üstüne biner.
 - **Parçalar** (ad ya da PSA no ile arama), **Renkler** (sisteme göre boya), **Kaput önü** (başlangıç görünümü).
 
-## Sistemler ve parçalar (159 parça, 22 sistem)
+## Sistemler ve parçalar (167 parça, 22 sistem)
 
 | Sistem | Adet | Parçalar |
 |---|---|---|
@@ -80,14 +97,14 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 | Yağlama | 4 | yağ pompası + zinciri, filtre gövdesi, yağ çubuğu, piston yağ fıskiyeleri |
 | Aksesuar kayışı | 4 | alternatör, klima kompresörü, 6PK kayış, gergi |
 | Elektrik | 4 | marş motoru, akü, kızdırma bujileri, **cam suyu deposu** |
-| Şanzıman ve aktarma | 8 | ZF 4HP20 otomatik şanzıman, şanzıman beyni, yağ soğutucusu, aks milleri, sağ/sol takoz, tork kolu, **vites seçici kolu** |
+| Şanzıman ve aktarma | 16 | ZF 4HP20 otomatik şanzıman, şanzıman beyni, yağ soğutucusu, aks milleri, sağ/sol takoz, tork kolu, vites seçici kolu; **içi:** tork konvertörü, yağ pompası, planet setleri, B/E debriyajları, C/D/F frenleri, valf gövdesi, çıkış dişlisi ve ara mil, diferansiyel |
 | Ön takım ve fren | 13 | lastik, jant, fren diski, kaliper, göbek, porya, alt salıncaklar, rotiller, amortisör, yay, viraj demiri, **üst salıncaklar**, **ön aks şasisi** |
 | Direksiyon | 5 | direksiyon kutusu, rot kolları, elektro-hidrolik pompa (GEP), borular, ara mil |
 | Fren hidroliği | 7 | servo, ana merkez, hidrolik deposu, vakum pompası, vakum hortumu, ABS bloğu, fren boruları |
 | Arka takım | 12 | lastik, jant, göbek, porya, disk, el frenli kaliper, kollar, travers, viraj demiri, yay, amortisör, el freni |
 | Klima ve kalorifer | 8 | kondenser, klima boruları, genleşme valfi, ısıtıcı ünitesi, kabin fanı, polen filtresi, kalorifer peteği ve hortumları |
-| **Elektrik tesisatı** (yeni) | 8 | akü kabloları, BSM, motor demeti, ön demet, BSI, kabin demeti, arka demet, bagaj sigorta kutusu |
-| **Kabin mekaniği** (yeni) | 11 | direksiyon kolonu, simit + hava yastığı, pedal braketi, fren ve gaz pedalı, vites konsolu, vites kolu, vites kablosu, kabin traversi, gösterge kümesi, orta konsol |
+| Elektrik tesisatı | 8 | akü kabloları, BSM, motor demeti, ön demet, BSI, kabin demeti, arka demet, bagaj sigorta kutusu |
+| Kabin mekaniği | 11 | direksiyon kolonu, simit + hava yastığı, pedal braketi, fren ve gaz pedalı, vites konsolu, vites kolu, vites kablosu, kabin traversi, gösterge kümesi, orta konsol |
 | Kaporta | 10 | kaput, ön tampon ve ızgara, çamurluklar, sol/sağ kapılar, tavan ve direkler, camlar, bagaj kapağı, farlar ve stoplar, gövde iskeleti |
 | Cıvatalar | 3 | silindir kapağı, ana yatak ve biyel cıvataları |
 
@@ -101,12 +118,15 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 3. **Prosedürel modelleme** — `builders/` altında her sistemin parçaları kodla çizilir: profil uzatma, döndürme, boru
    güzergâhı, turbo salyangozu, dişli ve kayış yolu, kaporta için 30 istasyonlu kesit tarama. Ölçek bilinen sabitlerden gelir.
 4. **Görüntüleyici** — `app.js` (sahne, seçim, X-ray, patlatma, kinematik) + ayrı eklenti modülleri (`kapilar.js`, `cagri.js`,
-   `elektrik.js`, `olcum.js`, `foto.js`, `harita.js`, `rehber.js`, `akis.js`), hepsi kancalarla bağlanır.
+   `elektrik.js`, `olcum.js`, `foto.js`, `harita.js`, `rehber.js`, `akis.js`, `vites.js`, `dersler.js`, `devir.js`,
+   `islemler.js`), hepsi kancalarla bağlanır. Şanzıman oranları planet diş sayılarından (Willis denklemi) hesaplanır ve
+   `tools/vites_test.mjs` ile sayısal olarak sınanır.
 5. **Paralel ajanlar + kontrol kapısı** — işler 3 yapay zekâ ajanına bölünüp ayrı kopyalarda yapıldı, sonra birleştirildi.
-   Her birleştirmeden sonra `tools/check.py`: her parça hatasız oluşuyor mu (NaN, istisna), sayfa ve 15 etkileşim konsol
+   Her birleştirmeden sonra `tools/check.py`: her parça hatasız oluşuyor mu (NaN, istisna), sayfa ve 21 etkileşim konsol
    hatası üretiyor mu, 8 mm vokselle yeni çakışma var mı, çizim çağrısı bütçesi aşıldı mı.
 6. **Performans** — `birlestir.js` her parçanın hareketsiz meshlerini köşe renkli birkaç mesh'e indirir:
-   kaput önünde **953 → 270 çizim çağrısı**, kare süresi (yazılım GPU'sunda) ≈ 4 → 1,3 ms.
+   kaput önünde **953 → 270 çizim çağrısı**, kare süresi (yazılım GPU'sunda) ≈ 4 → 1,3 ms. v5.1'de yeni hareketli parçalarla
+   295 (bütçe 400).
 7. **Fotoğrafla doğrulama** — aracın motor bölmesi fotoğrafıyla kamera eşleştirildi (7 yer işareti), parçaların yeri
    düzeltildi, güven etiketleri yükseltildi.
 
@@ -118,7 +138,7 @@ python3 -m http.server 8000
 ```
 
 Derleme yok: `index.html` + `app.js` + modüller (`*.js`) + `builders/` + `parts.json` + `harita.json` + `rehber.json` +
-`sigortalar.json` + `img/`. three.js 0.170.0 jsDelivr'dan yüklenir. Kontrol: `python3 tools/check.py` (ayrıntı: [AI_DEVIR.md](AI_DEVIR.md)).
+`sigortalar.json` + `vites.json` + `dersler.json` + `devir.json` + `islemler.json` + `img/` + `docs/arac_foto/motor_bolmesi_on_ust.jpg` (📷 Fotoğraf). three.js 0.170.0 jsDelivr'dan yüklenir. Kontrol: `python3 tools/check.py` (ayrıntı: [AI_DEVIR.md](AI_DEVIR.md)).
 
 ### Ölçek sabitleri
 
@@ -155,5 +175,7 @@ fotoğraflar, üretim numarası (OPR), gerçek tablette akıcılık ölçümü.
   araç ölçüleri: cararac.com.
 - Sigorta tabloları: [docs/elektrik_kaynaklar.md](docs/elektrik_kaynaklar.md) · belirti ve bakım kaynakları (33):
   `rehber.json` · kaporta ölçüleri: [docs/kaporta_olculer.md](docs/kaporta_olculer.md).
+- Şanzıman oranları ve vites tablosu: `vites.json` · ders değerleri (sıkıştırma oranı, rail basıncı, FAP sıcaklıkları): `dersler.json` ·
+  motor eğrileri: `devir.json` · işlem rehberleri (37 kaynak; torklar ve yağ miktarı): `islemler.json`. Her dosyada `kaynaklar` alanı.
 - Kaporta yayımlanmış ölçülerden kodla kuruldu; fotoğraf ya da ölçü çizimi kopyalanmadı, amblem yok.
 - `docs/arac_foto/` altındaki motor bölmesi fotoğrafı aracın sahibinin izniyle repoda (EXIF temizlendi).

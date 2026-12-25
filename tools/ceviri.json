@@ -545,7 +545,9 @@
   "AGB DRIVING GEAR": "otomatik şanzıman çıkış dişlisi",
   "AGB MIDDLE SHAFT": "otomatik şanzıman ara mili",
   "COMPL DIFFERENTIAL HOUSING AGB": "komple diferansiyel gövdesi (otomatik şanzıman)",
-  "AGB REAR AXLE CROWN-WHEEL": "diferansiyel ayna dişlisi (otomatik şanzıman)"
+  "AGB REAR AXLE CROWN-WHEEL": "diferansiyel ayna dişlisi (otomatik şanzıman)",
+  "AGB CONVERTER CASING": "otomatik şanzıman konvertör muhafazası",
+  "AGB CONVERTER HSG GASKT": "otomatik şanzıman konvertör muhafazası contası"
  },
  "kelime": {
   "_not": "Yedek sözlük: başı 'bas' içinde olmayan yeni satırlar kelime kelime çevrilir. Liste: [yalın, tamlama eki almış]; tek metin: sıfat / değişmez.",
@@ -1010,6 +1012,15 @@
   "SET": [
    "takım",
    "takımı"
+  ],
+  "CONVERTER": [
+   "konvertör",
+   "konvertörü"
+  ],
+  "NEEDLE": "iğneli",
+  "CASING": [
+   "muhafaza",
+   "muhafazası"
   ]
  },
  "ek_ifade": {

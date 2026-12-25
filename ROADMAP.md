@@ -1,8 +1,8 @@
 # 407digitaltwin · Yol haritası
 
-Hazırlanma: 23 Aralık 2026 · Başlangıç sürümü: **v4.1** (135 parça, 21 sistem) · Güncel: **v5.0** (159 parça, 22 sistem; gece çalışması sonu)
+Hazırlanma: 23 Aralık 2026 · Başlangıç sürümü: **v4.1** (135 parça, 20 sistem) · Güncel: **v5.1** (167 parça, 22 sistem; ikinci gece sonu, 25 Ara)
 İlgili dosyalar: [YAPILANLAR_VE_YAPILACAKLAR.md](YAPILANLAR_VE_YAPILACAKLAR.md) (yapılanlar) · [AI_DEVIR.md](AI_DEVIR.md) (teknik devir) ·
-[docs/gece_raporu.md](docs/gece_raporu.md) (gece çalışması raporu)
+gece raporları [1](docs/gece_raporu.md) · [2](docs/gece_raporu_2.md)
 
 **Durum işaretleri:** ✔ bitti · ◐ kısmen · ☐ yapılmadı (kalan iş). 23 Ara gecesi (D0–D4) fotoğraf istemeyen bütün fazlar
 yapıldı; kalanlar en altta "Kalan işler" bölümünde.
@@ -29,7 +29,7 @@ yapıldı; kalanlar en altta "Kalan işler" bölümünde.
 
 ## Önerilen sıra (özet)
 
-| Faz | İş | Tahmini süre* | Senden gereken | Durum (23 Ara gecesi sonu) |
+| Faz | İş | Tahmini süre* | Senden gereken | Durum (25 Ara, ikinci gece sonu) |
 |---|---|---|---|---|
 | 0 | Bakım: kaporta gizli, otomatik kontrol, kodu bölme, performans | 1 tur | — | ✔ (0.5 ◐) — D0, D2 |
 | 1 | Kaportayı gerçek 407'ye benzetme | 2–3 tur | Karar K1, K2 | ✔ — D1, D2 (fotoğrafa oturtma ☐) |
@@ -38,6 +38,7 @@ yapıldı; kalanlar en altta "Kalan işler" bölümünde.
 | 4 | Elektrik: devre verisi araştırması → şema ya da temsili demet | 1–2 tur | — | ◐ — D2 (temsili demet + sigorta haritası; tam şema verisi yok) |
 | 5 | Şasi eksikleri (üst salıncak, aks şasisi, numaralar) | 1 tur | — | ✔ (5.3 ◐) — D1 |
 | 6 | Portfolyo: demo videosu/GIF, README vitrini, teknik yazı | 1–2 tur | Karar K3, K4, K5 | ✔ — D4 (video 30 fps çekildi; 60 fps ◐) |
+| 7 | Derinlemesine öğrenme: şanzıman içi, dersler, devir/eğriler, işlem rehberleri | 1 gece | Seçim (1–4) | ✔ — ikinci gece (v5.1) |
 | F | Fotoğraflarla doğrulama (fotoğraflar gelince araya girer) | 1–2 tur | Fotoğraflar | ◐ — D3 (ilk fotoğraf); diğer açılar bekleniyor |
 | Raf | OBD bağlantısı, tam iç mekan, İngilizce sürüm | — | İleride karar | ☐ rafta |
 
@@ -205,16 +206,20 @@ Karar: **demo videosu/GIF** ve **teknik yazı**.
   yer tutucu. Taslaklar repoda tutulmaz (yayımlanmamış metinler; kullanıcıya ayrıca verilir).
 - *Kabul:* video ve GIF hazır, README güncel, yazı taslağı onayına sunulmuş.
 
-## Faz 7 · Derinlemesine öğrenme · ☐ (ikinci gece, 25 Ara 04:00)
-Kullanıcı 25 Ara'da önerilen listeden 1–4'ü seçti. Plan: [docs/GECE_CALISMASI_2.md](docs/GECE_CALISMASI_2.md).
-- **7.1 Şanzıman içi ve vites geçişleri:** ZF 4HP20 tork konvertörü, planet dişliler, debriyaj ve fren paketleri.
-  P R N D 1–4; oranlar ve kapalı elemanlar.
-- **7.2 "Nasıl çalışır" dersleri** (Rehber → Dersler): 4 zamanlı çevrim + p-V diyagramı, common rail enjeksiyon,
-  değişken kanatlı turbo, FAP rejenerasyonu.
-- **7.3 Devir kaydırıcısı ve motor eğrileri:** 800–4500 dev/dk; tork/güç eğrisi, yaklaşık turbo basıncı.
-  Çalıştır, akışlar ve turbo kanatları devirle değişir.
-- **7.4 Adım adım işlem rehberleri** (Rehber → İşlemler): triger seti ve su pompası, yağ ve filtre (+ hava filtresi),
-  yakıt filtresi ve elcikle hava basma.
+## Faz 7 · Derinlemesine öğrenme · ✔ (ikinci gece, 25 Ara 04:00; v5.1)
+Kullanıcı 25 Ara'da önerilen listeden 1–4'ü seçti. Plan: [docs/GECE_CALISMASI_2.md](docs/GECE_CALISMASI_2.md) · rapor:
+[docs/gece_raporu_2.md](docs/gece_raporu_2.md).
+- ✔ **7.1 Şanzıman içi ve vites geçişleri** (D1-A): ZF 4HP20 tork konvertörü, yağ pompası, iki planet seti, B/E debriyajları,
+  C/D/F frenleri, valf gövdesi, çıkış dişlisi + ara mil, diferansiyel (8 parça). P R N D 1–4; oranlar (Willis, diş sayıları
+  katalogdan; `tools/vites_test.mjs`), kapalı elemanlar yeşil, otomatik geçiş gösterimi, kilitleme debriyajı.
+  ◐ İç bağlantı (hangi eleman neyi tutar) türetildi; ZF vites tablosu kaynağı bulunamadı.
+- ✔ **7.2 "Nasıl çalışır" dersleri** (D1-B, Rehber → Dersler): 4 zamanlı çevrim + p-V diyagramı (1. silindir kesitte),
+  common rail enjeksiyon, değişken kanatlı turbo (kanat halkası 3D'de), FAP rejenerasyonu; 30 adım, her adımın görseli.
+- ✔ **7.3 Devir kaydırıcısı ve motor eğrileri** (D1-C): 800–4500 dev/dk; tork/güç eğrisi (tepe noktaları kaynaklı, ara noktalar
+  yaklaşık), yaklaşık turbo basıncı ve yakıt. Çalıştır (1/25 hız), akışlar ve turbo kanatları devirle değişir.
+- ✔ **7.4 Adım adım işlem rehberleri** (D2a altyapı + D2b, Rehber → İşlemler): triger seti ve su pompası (16 adım), yağ ve
+  filtre + hava filtresi (15), yakıt filtresi ve elcikle hava basma (13); sökülen parçalar kalkar, işaretler, tork kutuları.
+  ◐ Bazı torklar ve elcik basma sayısı için kaynak bulunamadı (panelde "kaynak bulunamadı"/"temsili").
 - Önerilip seçilmeyenler (ileride): servis defteri, "sanayiye götür" PDF'i, paylaşılabilir link, çevrimdışı kurulum,
   AR, A3 posterler, araç holteri görüntüleyicisi.
 
@@ -277,6 +282,17 @@ devam edildi. 135 → **159 parça**, **22 sistem** (yeni: Kabin mekaniği, Elek
 
 Her dalga kontrol kapısından (make_parts, check.py TEMİZ, konsol hatası yok, performans) geçtikten sonra gönderildi.
 
+**İkinci gece (25 Ara 2026) ✔** — rapor: **[docs/gece_raporu_2.md](docs/gece_raporu_2.md)**. Plan: [docs/GECE_CALISMASI_2.md](docs/GECE_CALISMASI_2.md).
+159 → **167 parça**; Faz 7 (7.1–7.4) bitti; sürüm **v5.1**.
+
+| Dalga | Yapılan | Çizim çağrısı (kaput önü) |
+|---|---|---|
+| Hazırlık | `S.vites` dizgesi, `S.rpm/vgt/ders`, Rehber sekme API'si, işaretli bloklar | 274 |
+| D1 | şanzıman içi (8 parça) + vites geçişleri; 4 ders; Devir + Eğriler | 285 |
+| D2a | işlem rehberi altyapısı (`islemler.js`) | 285 |
+| D2b | 3 işlem rehberi (44 adım), parça kancaları, gergi ayrıntısı düzeltmesi | 295 |
+| D3 | belgeler, v5.1, rapor | 295 |
+
 ## Kalan işler (gece sonrası)
 
 | # | İş | Durum | Senden gereken |
@@ -289,7 +305,9 @@ Her dalga kontrol kapısından (make_parts, check.py TEMİZ, konsol hatası yok,
 | 6 | `tools/ceviri.json`'da eksik elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) | ☐ | — |
 | 7 | Tam devre şeması (4.2a): veri açık kaynakta yok | ☐ | Veri bulunursa |
 | 8 | Ön fren numarası (5.3), lastik ebadı | ◐ | Disk ölçüsü, lastik yanağı fotoğrafı |
-| 9 | Şanzıman içi (B6), odakla + otomatik dönüş (C6), `yerlesim.json` (F2), shoot2 adımları (0.5) | ☐ | — |
+| 9 | Odakla + otomatik dönüş (C6), `yerlesim.json` (F2), shoot2 adımları (0.5) — şanzıman içi (B6) ikinci gece bitti | ☐ | — |
+| 10 | Triger kayışı yolu: kaynaklara göre DW10BTED4'te kayış YB pompasını çevirmiyor olabilir (modelde çeviriyor) | ☐ | Servis kılavuzu ya da sağdan fotoğraf |
+| 11 | Kaynağı bulunamayan torklar (su pompası, avara, eksantrik dişlisi, yakıt filtresi kapağı), 4HP20 vites tablosu doğrulaması | ☐ | Servis belgesi bulunursa |
 
 ## Kararlar (kapandı)
 

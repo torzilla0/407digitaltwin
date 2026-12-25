@@ -3,7 +3,7 @@
 > Yol haritası ve kullanıcının verdiği kararlar: [ROADMAP.md](ROADMAP.md)
 
 Bu dosya, projeye sonradan katılan bir yapay zekâ (ya da geliştirici) içindir. Kodu değiştirmeden önce
-bu dosyayı, `YAPILANLAR_VE_YAPILACAKLAR.md`, `README.md`, `docs/gece_raporu.md` ve `docs/yerlesim.md`'yi baştan sona oku.
+bu dosyayı, `YAPILANLAR_VE_YAPILACAKLAR.md`, `README.md`, `docs/gece_raporu.md`, `docs/gece_raporu_2.md` ve `docs/yerlesim.md`'yi baştan sona oku.
 
 ---
 
@@ -34,16 +34,20 @@ parmakla 360° gezinme; parçaya dokununca bilgi; gerçek ölçek; motordan baş
 
 ## 3. Mevcut durum
 
-**v5.0 · 159 parça · 22 sistem** (23 Ara 2026, gece çalışması sonu). Sistemler: motor gövdesi, krank, supap, triger, soğutma,
+**v5.1 · 167 parça · 22 sistem** (25 Ara 2026, ikinci gece sonu). Sistemler: motor gövdesi, krank, supap, triger, soğutma,
 hava/turbo, egzoz/FAP, EGR, yakıt, yağlama, aksesuar kayışı, elektrik, şanzıman/aktarma, ön takım ve fren, direksiyon,
 fren hidroliği, arka takım, klima ve kalorifer, **elektrik tesisatı** (`tesisat`, 8), **kabin mekaniği** (`kabin`, 11),
-kaporta, cıvatalar. Güven: 24 D · 31 Y · 104 T; 17 parçada `arac` notu.
+kaporta, cıvatalar. Güven: 24 D · 37 Y · 106 T; 17 parçada `arac` notu.
 
 Gece çalışması (D0–D4) ile ROADMAP'in fotoğraf istemeyen bütün fazları yapıldı: kod bölme, gerçekçi ve açılan kaporta,
 7 akış, Türkçe katalog adları, sistem kartları + tur, kabin, şasi eksikleri, elektrik tesisatı + sigorta haritası, çağrı
 numarası halkaları, Ölç, check.py, birlestir.js (953 → 270 çizim çağrısı), ilk fotoğrafla doğrulama (📷 Fotoğraf), Harita,
 Rehber + bakım modu, demo videosu/GIF, README vitrini, teknik yazı. Ayrıntı: `YAPILANLAR_VE_YAPILACAKLAR.md`,
 `docs/gece_raporu.md`. Kalanlar bölüm 8'de.
+
+İkinci gece (25 Ara, Faz 7, v5.1; rapor `docs/gece_raporu_2.md`): şanzımanın içi (ZF 4HP20, 8 parça) ve vites geçişleri
+(`vites.js`), Rehber → **Dersler** (4 ders, `dersler.js`), alt çubukta **Devir** + **Eğriler** (`devir.js`), Rehber → **İşlemler**
+(3 adım adım işlem rehberi, `islemler.js`). Paylaşılan durum alanları ve sözleşmeler bölüm 4.5 ve 8b'de.
 Canlı: https://torzilla0.github.io/407digitaltwin/
 
 ## 4. Mimari
@@ -51,7 +55,7 @@ Canlı: https://torzilla0.github.io/407digitaltwin/
 ```
 index.html        arayüz (Türkçe), importmap: three@0.170.0 jsDelivr'dan
 app.js            sahne, seçim, X-ray, patlatma, çalıştırma, direksiyon/vites, parça listesi, bilgi paneli, sistem kartı + tur,
-                  akış çipleri; sonunda eklenti blokları (// ==== [D2-A] ==== …) ve window.__atlas
+                  akış çipleri; window.__atlas ve sonunda eklenti blokları (// ==== [D2-A] ==== … [G2-D2])
 akis.js           7 akış animasyonu (Faz 2.1): AKISLAR tanımları + Akis sınıfı (her akış tek mesh, shader'da akan kesikli tüp)
 birlestir.js      yüklemede her parçanın hareketsiz meshlerini köşe renkli birkaç mesh'e indirir (Faz 0.4; sözleşme 8b'de)
 kapilar.js        kapılar, bagaj, kaput açılır (Faz 1.5): S.kapi, "Kapıları aç" düğmesi, panelde aç/kapat
@@ -62,8 +66,16 @@ olcum.js          📏 Ölç: iki dokunuş → mm, noktalar parçaya bağlı (Fa
 foto.js           📷 Fotoğraf: kamera fotoğrafın bakışına uçar, fotoğraf saydamlık kaydırıcısıyla üste biner (Faz F)
 harita.js         Harita: büyük SVG akış haritası, 3D ile iki yönlü bağlantı (Faz 2.6)
 harita.json       haritanın kutuları (88, parts.json id'lerine bağlı) ve okları (110, 10 tür)
-rehber.js         Rehber: Belirtiler / Bakım sekmeleri, parlatma ve bakım modu (Faz 2.7–2.8)
+rehber.js         Rehber: Belirtiler / Bakım sekmeleri, parlatma ve bakım modu (Faz 2.7–2.8); sekmeEkle() ile ek sekmeler
 rehber.json       14 belirti, 12 bakım kalemi, 33 kaynak (parça numarası yazılmaz; parts.json'dan okunur)
+vites.js          şanzıman içi (7.1): "İçini göster", P R N D 1–4, oran + kapalı elemanlar, otomatik geçiş, kilitleme debriyajı
+vites.json        4HP20 oranları, diş sayıları, iç bağlantı, vites tablosu (kapalı elemanlar), geçiş metinleri, kaynaklar
+dersler.js        Rehber → Dersler (7.2): adım oynatıcı, kesit düzlemi, p-V / enjeksiyon / VGT / FAP şemaları (SVG)
+dersler.json      4 ders (30 adım), kaynaklar
+devir.js          alt çubukta Devir (S.rpm, S.vgt) + "Eğriler" kartı (7.3); GOSTERIM_N (Çalıştır hızı, app.js döngüsü)
+devir.json        tork/güç/basınç/yakıt/vgt eğri noktaları (kaynaklı noktalar ayrıca işaretli), kaynaklar
+islemler.js       Rehber → İşlemler (7.4): adım oynatıcı, birikimli parça hareketi, işaretler, tork kutusu (şema dosyanın başında)
+islemler.json     3 işlem (triger, yag, yakitfiltre; 44 adım), 37 kaynak (önekler tr_, yg_, yk_)
 builders.js       dizin: builders/*.js'i yükler, BUILD, C, slider, steerInfo… dışa aktarır (app.js yalnız bunu içe aktarır)
 builders/ortak.js ortak sabitler (C, PULLEYS, TB, AXLE, HUB, RAD…), yardımcılar (extX, latheY, tube, …) ve BUILD kaydı
 builders/<sistem>.js  her sistemin parça şekilleri (govde, krank, supap, triger, sogutma, hava, egzoz, egr, yakit, yag,
@@ -74,14 +86,15 @@ data/catcar/      indirilmiş katalog: <grup>/<çizim>.json (çizim görselleri 
 docs/yerlesim.md  her parçanın sınır kutusu (çakışma kontrolü) — tools/layout.py üretir
 docs/catcar_linkler/  katalogda gezinme linkleri (sedan, mech, elec, equip)
 docs/medya/       README ve yazı görselleri, demo videosu/GIF · docs/arac_foto/ aracın fotoğrafı + karşılaştırmalar
-docs/gece_raporu.md  gece çalışmasının raporu (ne yapıldı, kararlar, performans)
+docs/gece_raporu.md  gece çalışmasının raporu (ne yapıldı, kararlar, performans) · docs/gece_raporu_2.md ikinci gece (Faz 7, v5.1)
 tools/            ccb.py, crawl.py (katalog), make_parts.py (veri), shoot2.py (ekran testi), layout.py,
                   ceviri.json (İngilizce katalog terimi → Türkçe)
-tools/check.py    kontrol kapısı (parça/NaN/anim, sayfa + 15 etkileşim, voksel çakışma, sayılar); check_build.mjs (Node
+tools/check.py    kontrol kapısı (parça/NaN/anim, sayfa + 21 etkileşim, voksel çakışma, sayılar); check_build.mjs (Node
                   bölümü), check_beyaz.json (kabul edilmiş çakışmalar)
 tools/ocr_cagri.py   çizimlerde çağrı numarası OCR'ı → tools/cagrilar.json (+ "_elle" düzeltme tablosu; make_parts uygular)
 tools/kaporta_kontrol.mjs  kaporta kesitlerini docs/kaporta_olculer.md'deki 30 istasyonla, kapalı kaputu ve açık kapıları ölçer
 tools/video.py    demo videosu: sayfa saatini adım adım ilerletip kare kare çekim (gece D4)
+tools/vites_test.mjs  şanzıman oranlarının sayısal testi (anim'den ölçülen oran ↔ vites.json ↔ Willis); node tools/vites_test.mjs
 ```
 
 Derleme adımı yok; dosyalar düz ES modülü. Yayın: `main` dalına push → GitHub Pages (kök klasör).
@@ -140,9 +153,14 @@ Derleme adımı yok; dosyalar düz ES modülü. Yayın: `main` dalına push → 
 Dikkat: `shapeZY` noktaları `(−z, y)`, `shapeXZ` noktaları `(x, −z)` olarak çevirir; yön hatası parçayı aynalar.
 
 ### 4.5 `app.js`
-Durum `S = { sel, focus, xray, sysColor, exp, th, run, steer, body, vites }`; modüller ekler: `S.kapi` (kapilar.js:
+Durum `S = { sel, focus, xray, sysColor, exp, th, run, steer, body, vites, rpm, vgt, ders }`; modüller ekler: `S.kapi` (kapilar.js:
 `{'on-sol', 'arka-sol', 'on-sag', 'arka-sag', bagaj, kaput}` 0…1). `steer` −1…1 (direksiyon kaydırıcısı), `body` kaporta
-görünür mü (LS'de hatırlanır), `vites` 0–4 (P-R-N-D-M). `applyLook()` saydamlık/renk, `pose()` animasyon+patlatma,
+görünür mü (LS'de hatırlanır).
+İkinci gece alanları: `vites` = `'P' | 'R' | 'N' | 'D' | '1'…'4'` (sahibi vites.js; kabin kolu ve seçici kol yalnız kol konumunu
+okur: `builders/ortak.js` `kolKonumu(S)` 0 P … 4 M; eski sayısal değer de okunur) · `rpm` dev/dk, varsayılan 800 (sahibi
+devir.js) · `vgt` turbo kanat açıklığı 0 kapalı … 1 açık (devir.js `rpm`'den yazar, `ders` doluyken yazmaz; turbo anim'i okur)
+· `ders` oynayan ders ya da null (dersler.js) · `islem` = `{ id, adim, alt }` ya da null (islemler.js; `alt` builder kancaları
+için sayı kanalları, ör. `S.islem.alt['karter.tapa']`) · vites.js'in iç alanları `vitesD, vitesIc, vitesDevir, vitesFaz, vitesNot`. `applyLook()` saydamlık/renk, `pose()` animasyon+patlatma,
 `pick()` dokunarak seçme (önce saydam olmayanlar), `flyTo()` odakla, `frame()` açık panel için görüntü kaydırma,
 `claude.hot` ile yeniden yüklemede durum koruma. Kancalar: `hooks = { info, pick, tick, pose, look }` (8b).
 
@@ -152,7 +170,10 @@ pick, showInfo(p, fly), applyLook, pose, flyNow()` (uçuşu hemen bitir) · akı
 closeInfo, flyTo, startFly, esc, $, SYS, motor, canvas, pickables`) · modüllerin eklediği: `kapi` (`ac(id, v)`, `hepsi(acik, aninda)`,
 `durum()`, `anlik()`), `elektrik` (`showHl, clearHl, hl`), `olcum` (`ac, acik, noktalar, mm`), `foto` (`ac(saydamlık 0–100 ya da
 0–1), kapat, poz, acik`), `harita` (`ac, kapat, odak(id), sigdir, kutu, kutularOf, acik`), `rehber` (`ac, belirti, kapat,
-bakimModu, durdur, geriAc, durum`).
+bakimModu, durdur, geriAc, durum, sekmeEkle, ciz, kucult`) · ikinci gece: `vitesSec(v)`, `renderVites()`, `vites` (`ic(on), sec(v),
+otomatik(on), durum, kin()`), `dersler` (`ac(id), git(n), oynat(on), kapat(), ilerle(dt), zaman(t), D, KESIT, durum`), `devir`
+(`ayarla(rpm), egriler(on), deger(rpm) → {tork, guc, basinc, yakit, vgt}, durum, D, N`), `islemler` (`ac(id), git(n), oynat(on),
+kapat(), ilerle(dt), bitirGecis(), yukle(veri), D, durum`).
 
 ## 5. Nasıl yapılır
 
@@ -165,7 +186,8 @@ export THREE_DIR=node_modules/three
 python3 tools/shoot2.py front krank piston explode portrait          # shots/ altına
 python3 tools/shoot2.py "sys:<sistem>:<kam x,y,z>:<hedef x,y,z>:<ad>"  # tek sistem odaklı görünüm
 python3 tools/layout.py                            # docs/yerlesim.md|json yeniden üret
-python3 tools/check.py                             # kontrol kapısı (≈ 90 sn–2 dk): TEMİZ olmalı, çıkış kodu 0
+python3 tools/check.py                             # kontrol kapısı (≈ 3–4 dk, 21 etkileşim): TEMİZ olmalı, çıkış kodu 0
+node tools/vites_test.mjs                          # şanzıman oranları (her vites ±%1, Willis)
 python3 tools/check.py --hizli                     # yalnız Node bölümü (tarayıcısız, ≈ 15 sn)
 python3 tools/check.py --guncelle                  # çakışmaları inceledikten sonra beyaz listeyi yenile (yalnız ana ajan)
 node tools/kaporta_kontrol.mjs                     # kaporta kesitleri ±2 cm, kapalı kaput / açık kapı çakışmaları
@@ -217,7 +239,8 @@ beklemesi zaman aşımına uğrayabilir: testlerde `page.evaluate("...click()")`
 
 Kodlar kullanıcıyla konuşurken kullanılsın ("B6'yı yap" gibi). ✔ = bitti, ◐ = kısmen, ☐ = kalan.
 **Bitenler:** B1–B5, arka takım, D1–D3 (v4.1); gece çalışmasında (D0–D4) C1–C5, F1, F3, kabin (Faz 3), şasi (Faz 5),
-elektrik (Faz 4), Harita / Rehber / bakım modu (Faz 2.6–2.8), ilk fotoğrafla doğrulama (A'nın bir kısmı), portfolyo (Faz 6).
+elektrik (Faz 4), Harita / Rehber / bakım modu (Faz 2.6–2.8), ilk fotoğrafla doğrulama (A'nın bir kısmı), portfolyo (Faz 6);
+ikinci gecede B6 şanzıman içi ve Faz 7 (dersler, devir/eğriler, işlem rehberleri).
 **Kalanlar, öncelik sırasıyla:**
 1. ☐ **Kapalı kaput taşmaları / motor yüksekliği** — kaput kapatılınca 8 parça kaput sacından > 1 cm taşıyor (motor beyni +9,7 cm,
    motor demeti +7,1, sağ takoz +6,8, intercooler hortumu +5,6, hava kelebeği +5,5, emme odası kapağı +3,7, ön demet +2,6, EGR
@@ -229,7 +252,12 @@ elektrik (Faz 4), Harita / Rehber / bakım modu (Faz 2.6–2.8), ilk fotoğrafla
 4. ☐ **Gerçek tablette ölçüm** (C4) — performans yalnız yazılım GPU'sunda ölçüldü.
 5. ☐ **Eksik Türkçe terimler** (C1) — bazı elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) `tools/ceviri.json`'da yok.
 6. ☐ **Tam devre şeması (Faz 4.2a)** — PSA devre şemaları açık değil; demet güzergâhları Temsili. Veri bulunursa.
-7. ☐ B6 şanzıman içi, C6 odakla + otomatik dönüş, F2 `yerlesim.json`, shoot2 adımlarının bağımsızlığı (Faz 0.5), gece/gündüz görünümü.
+7. ☐ C6 odakla + otomatik dönüş, F2 `yerlesim.json`, shoot2 adımlarının bağımsızlığı (Faz 0.5), gece/gündüz görünümü.
+8. ☐ **Triger kayışı yolu / YB pompası** — işlem rehberinin kaynakları (replace-timing-belt, Planète Citroën, katalog D2F008A72A)
+   DW10BTED4'te kayışın YB pompasını çevirmediğini söylüyor; modelde `pompadisli` kayış yolunda, makara sırası da farklı.
+   Doğrulanınca `PULLEYS`/`BELT_ORDER` (builders/triger.js, ortak.js) ve ybpompa notu düzeltilmeli.
+9. ☐ **Kaynaksız sayılar** — su pompası/avara/eksantrik dişlisi/yakıt filtresi kapağı torkları, elcik basma sayısı, marş süresi;
+   4HP20 iç bağlantısı türetildi (vites.json `baglanti`). Servis belgesi bulunursa güncelle.
 Yardımcı önekleri: `s_` direksiyon dönüşü, `k_` klima, `g_` kaporta, `a_ b_ c_ d_ f_ r_` gece grupları.
 
 ### A — Doğrulama (kullanıcı fotoğrafı gerekir) · ◐
@@ -252,8 +280,10 @@ Yardımcı önekleri: `s_` direksiyon dönüşü, `k_` klima, `g_` kaporta, `a_ 
 - ✔ ~~**B5 Fren hidroliği**~~ — v4.0.
 - ✔ ~~**Kabin (Faz 3)**~~ — gece D1, sistem `kabin` (11 parça); vites kolu ↔ şanzıman seçici kolu (`S.vites`).
 - ✔ ~~**Elektrik tesisatı (Faz 4)**~~ — gece D2, sistem `tesisat` (8 parça) + `elektrik.js` + `sigortalar.json`.
-- ☐ **B6 Şanzıman içi** — HP20 çizimleri (indirildi): tork konvertörü, yağ pompası, valf gövdesi. Şanzıman gövdesi
-  seçiliyken iç parçalar görünsün (gövdeye `kabuk` ya da kesit).
+- ✔ ~~**B6 Şanzıman içi**~~ — ikinci gece D1-A: 8 iç parça (`konvertor, sanzimanpompasi, planetsetleri, debriyajlar, frenler,
+  valfgovdesi, aradisli, diferansiyel`), `vites.js`. İç parçalar (konvertör hariç) "İçini göster" açıkken ya da biri seçiliyken
+  görünür; gövde yarı saydam olur (opaklık 0,2, `vites.js` `KABUK`) ve iç parçalar dokunarak seçilir (`hooks.pick`). Dönüşler `açı = katsayı × th + S.vitesFaz`
+  (vites değişince faz kaydırılır, dişliler zıplamaz, anim saf kalır); planet dişlileri InstancedMesh.
 
 ### G — Katalog çiziminden detaylandırma (2. yol) · ✔
 Parçanın katalog çizimine bak, görünen ayrıntıları (salyangoz, kaburga, flanş, saplama, kulak, çıkıntı) mevcut ana ölçüleri ve
@@ -266,7 +296,7 @@ bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ek
 - ✔ ~~**C2 Çizimde çağrı numarası**~~ — gece D2: `tools/ocr_cagri.py` (OCR, motor parçalarında %87) + `tools/cagrilar.json` `_elle`
   tablosu (motor sistemlerinde 191/191) → `cizimler[ref].cagrilar`; halkalar `cagri.js`. 9 kod çizimde yok.
 - ✔ ~~**C3 Akış yolları**~~ — gece D1: 7 akış (`akis.js`): hava, egzoz, yakıt, soğutma suyu, yağ, fren hidroliği, klima gazı.
-- ✔ ~~**C4 Performans**~~ — gece D2: `birlestir.js`, kaput önü 953 → 270 çizim çağrısı (D3 sonu 274; kaportalı 297), kare ≈ 1,3–2,3 ms
+- ✔ ~~**C4 Performans**~~ — gece D2: `birlestir.js`, kaput önü 953 → 270 çizim çağrısı (D3 sonu 274; kaportalı 297; v5.1'de 295 / 318), kare ≈ 1,3–2,3 ms
   (yazılım GPU'su). ☐ Orta seviye gerçek tablette 60 fps ölçümü.
 - ✔ ~~**C5 Ölçüm aracı**~~ — gece D2: `olcum.js`.
 - ✔ ~~**Sistem kartları + tur (Faz 2.3)**~~, ~~**Harita (2.6)**~~, ~~**Rehber + bakım modu (2.7–2.8)**~~ — gece D1 / D3.
@@ -301,7 +331,7 @@ bağlantı noktalarını değiştirmeden ekle; `part:` adımıyla önce/sonra ek
 Büyük işler 3 kopyada (`wt_A/B/C`) paralel yapılıp `diff -u taban yeni | patch` ile birleştirildi. Her grubun yardımcıları
 önekli (`a_ b_ c_ d_ f_ r_`); yeni sistemler builders.js ve make_parts.py'de işaretli bölümlere yazılır. Görüntü aracı
 paralel çalışsın diye `PORT` ortam değişkenini okur. Yüklemede `birlestir.js` (gece D2, eski `mergeStatic`'in yerine)
-her parçanın hareketsiz meshlerini köşe renkli birkaç mesh'e indirir (kaput önü ≈ 270 çizim çağrısı). Sözleşme:
+her parçanın hareketsiz meshlerini köşe renkli birkaç mesh'e indirir (kaput önü ≈ 270, v5.1'de 295 çizim çağrısı). Sözleşme:
 `userData.anim` taşıyan alt nesneler ve userData'ları (ör. `userData.kapi`) korunur — hareketli bir parça eklerken anim'i
 `userData`'ya koymayı unutma. anim saf olmalı (aynı `(th, S)` → aynı poz); iç durum tutan anim'e `userData.denemeYok = true`,
 tek başına vurgulanacak bir alt mesh'e `userData.keep = true` konur. Birleşik malzemede `userData.uVC` (köşe rengi aç/kapa) var;
@@ -311,7 +341,21 @@ parça renklerini doğrudan değiştirmek yerine `api.hooks.look` ya da ayrı ka
 dışa aktarır ve app.js'in sonundaki işaretli bloklardan (`// ==== [D2-A] ====` …) çağrılır. `api.hooks` = `info`, `pick`, `tick`,
 `pose`, `look` (app.js'teki açıklamaya bak). Modül kendi DOM ve CSS'ini ekler; index.html'e dokunmak gerekmez.
 
-**Kontrol kapısı:** `python3 tools/check.py` (parça oluşturma/NaN/anim, sayfa ve 15 etkileşim, 8 mm voksel çakışma — beyaz liste
+**İkinci gece sözleşmeleri:**
+- **Rehber sekmeleri:** yeni sekme `import { sekmeEkle, rehberCiz, rehberAc } from './rehber.js'` ile eklenir:
+  `sekmeEkle({ id, ad, sira?, ciz(body) → html, tikla?(ev, düğme) → true, birak?(), pill?() })`. Sıra sabittir (`sira` ya da rehber.js
+  `SIRA`: ders 10, islem 20) — modüllerin JSON'ları farklı sürede yüklenir, kayıt sırasına güvenilmez. `birak` sekmeden çıkınca
+  ya da panel kapanınca çağrılır: oynayan ders/işlem her şeyi eski hâline getirmeli.
+- **İşlem kancaları:** builder'daki alt parça `userData.anim = (th, S) => { const v = S?.islem?.alt?.['<parça>.<alt>'] ?? 0; … }`
+  ile hareket eder (saf, işlem yokken bugünkü poz). islemler.json adımındaki `alt: { '<parça>.<alt>': sayı }` değerleri adım adım
+  birikir, `altSure` sn'de geçer. Kök düzeyi hareketler (`hareket: vektor/aci`) hooks.pose'ta pose()'un yazdığı konumun üstüne
+  eklenir; kök dönüşü birikmesin diye önceki çağrının dönüşü geri alınır. Kullanılan kanallar: `gergi.ibre`, `kapaklar.ust`,
+  `karter.tapa`, `yagfiltresi.kapak/kartus`, `havakutusu.kapak/eleman`, `yakitfiltre.hat/kapak/eleman/elcik`.
+- **Devir:** Çalıştır hızı `S.rpm / 60 / GOSTERIM_N` dev/sn (devir.js, N = 25); akis.js hızı √(rpm/800) ile ölçekler (üst sınırlı).
+- **Ders kesiti:** dersler.js kesit için malzemelere `clippingPlanes` koyar ve `renderer.localClippingEnabled`'ı açar; ders bitince
+  hepsi temizlenir (check.py "dersler" adımı denetler).
+
+**Kontrol kapısı:** `python3 tools/check.py` (parça oluşturma/NaN/anim, sayfa ve 21 etkileşim, 8 mm voksel çakışma — beyaz liste
 `tools/check_beyaz.json`, sayılar; kaput önü > 400 çizim çağrısı hata). Yeni parça eklenip çakışmalar incelendikten sonra
 `python3 tools/check.py --guncelle` ile beyaz liste yenilenir.
 
@@ -332,7 +376,7 @@ Sen benim Peugeot 407 2.0 HDi için yaptığım tarayıcı tabanlı 3D motor atl
 Repo: https://github.com/torzilla0/407digitaltwin  ·  Canlı: https://torzilla0.github.io/407digitaltwin/
 
 1) Önce şu dosyaları baştan sona oku: AI_DEVIR.md (asıl talimat), YAPILANLAR_VE_YAPILACAKLAR.md, README.md, docs/gece_raporu.md,
-   docs/yerlesim.md. Sonra builders/ (ilgili sistem dosyası), app.js, ilgili eklenti modülü ve tools/make_parts.py'ye bak.
+   docs/gece_raporu_2.md, docs/yerlesim.md. Sonra builders/ (ilgili sistem dosyası), app.js, ilgili eklenti modülü ve tools/make_parts.py'ye bak.
 2) Görev: AI_DEVIR.md'deki "Kalan işler" bölümünden [GÖREV KODU] işini yap.
 3) Kod yazmadan önce bana ne bulduğunu ve nasıl yapacağını 5–10 maddede anlat, onayımı bekle.
 

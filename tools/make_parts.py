@@ -756,7 +756,7 @@ for r in refs:
                    'satirlar': [{k: x[k] for k in ('code', 'pn', 'qty', 'name', 'applicable')} for x in d['rows']]}
 
 out = {
-    'surum': f'v5.0 · gece çalışması: kaporta açılır, elektrik tesisatı, fotoğrafla doğrulama, harita, rehber ({len(P)} parça)',
+    'surum': f'v5.1 · ikinci gece: şanzıman içi ve vites geçişleri, Nasıl çalışır dersleri, devir ve motor eğrileri, adım adım işlem rehberleri ({len(P)} parça)',
     'motor': 'DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)',
     'varsayim': 'Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555\'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.',
     'sistemler': SYSTEMS, 'parcalar': P, 'cizimler': diagrams,

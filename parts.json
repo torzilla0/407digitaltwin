@@ -1,5 +1,5 @@
 {
- "surum": "v5.0 · gece çalışması: kaporta açılır, elektrik tesisatı, fotoğrafla doğrulama, harita, rehber (167 parça)",
+ "surum": "v5.1 · ikinci gece: şanzıman içi ve vites geçişleri, Nasıl çalışır dersleri, devir ve motor eğrileri, adım adım işlem rehberleri (167 parça)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -17384,7 +17384,7 @@
      "qty": "01",
      "name": "AGB CONVERTER CASING",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman converter casing"
+     "name_tr": "Otomatik şanzıman konvertör muhafazası"
     },
     {
      "code": "02",
@@ -17392,7 +17392,7 @@
      "qty": "01",
      "name": "CASING PLUG AGB, 16X150",
      "applicable": "",
-     "name_tr": "Casing tapa otomatik şanzıman, 16X150"
+     "name_tr": "Muhafaza tapası otomatik şanzıman, 16X150"
     },
     {
      "code": "03",
@@ -17408,7 +17408,7 @@
      "qty": "01",
      "name": "AGB CONVERTER HSG GASKT",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman converter hsg gaskt"
+     "name_tr": "Otomatik şanzıman konvertör muhafazası contası"
     },
     {
      "code": "05",
@@ -17416,7 +17416,7 @@
      "qty": "01",
      "name": "AGB CONVERTER HSG GASKT",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman converter hsg gaskt"
+     "name_tr": "Otomatik şanzıman konvertör muhafazası contası"
     },
     {
      "code": "06",
@@ -17424,7 +17424,7 @@
      "qty": "01",
      "name": "CASING PLUG AGB",
      "applicable": "",
-     "name_tr": "Casing tapa otomatik şanzıman"
+     "name_tr": "Muhafaza tapası otomatik şanzıman"
     },
     {
      "code": "07",
@@ -17448,7 +17448,7 @@
      "qty": "01",
      "name": "CASING PLUG AGB, 12X150",
      "applicable": "",
-     "name_tr": "Casing tapa otomatik şanzıman, 12X150"
+     "name_tr": "Muhafaza tapası otomatik şanzıman, 12X150"
     },
     {
      "code": "10",
@@ -17867,7 +17867,7 @@
      "qty": "01",
      "name": "AGB NEEDLE BEARING, 30X48-4,5",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman needle yatak, 30X48-4,5"
+     "name_tr": "Otomatik şanzıman iğneli yatak, 30X48-4,5"
     },
     {
      "code": "15",
@@ -17995,7 +17995,7 @@
      "qty": "01",
      "name": "AGB NEEDLE BEARING, 40X59-5",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman needle yatak, 40X59-5"
+     "name_tr": "Otomatik şanzıman iğneli yatak, 40X59-5"
     },
     {
      "code": "06",
@@ -18043,7 +18043,7 @@
      "qty": "01",
      "name": "AGB NEEDLE BEARING, 33X50-4",
      "applicable": "",
-     "name_tr": "Otomatik şanzıman needle yatak, 33X50-4"
+     "name_tr": "Otomatik şanzıman iğneli yatak, 33X50-4"
     }
    ]
   },

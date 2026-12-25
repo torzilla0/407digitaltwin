@@ -44,7 +44,7 @@ const CSS = `
 const GIZLI = ['sanzimanpompasi', 'debriyajlar', 'planetsetleri', 'frenler', 'valfgovdesi', 'aradisli', 'diferansiyel'];   // varsayılan gizli
 const IC = new Set([...GIZLI, 'konvertor']);                                     // iç parçalar (konvertör hep görünür)
 const AILE = new Set([...IC, 'sanziman']);
-const KABUK = 0.2;                                                               // iç görünümde gövde saydamlığı
+const KABUK = 0.2;                                                               // iç görünümde gövde opaklığı (0,2: büyük ölçüde saydam)
 const PAKET = { B: ['debriyajlar', 'paket_B'], E: ['debriyajlar', 'paket_E'], C: ['frenler', 'paket_C'], D: ['frenler', 'paket_D'],
   F: ['frenler', 'paket_F'], K: ['konvertor', 'paket_K'] };
 const ANAHTAR = ['pompa', 'turbin', 'stator', 'S1', 'S2', 'O', 'Q', 'P1', 'P2', 'ara', 'dif', 'yagpompa', 'halka'];

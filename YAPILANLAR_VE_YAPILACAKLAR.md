@@ -4,8 +4,9 @@
 
 > Başka bir yapay zekâya/geliştiriciye devretmek için: [AI_DEVIR.md](AI_DEVIR.md) (mimari, kurallar, kalan işler, hazır prompt).
 
-Son güncelleme: 23 Aralık 2026 (gece çalışması sonu) · Sürüm: **v5.0** (159 parça, 22 sistem)
-Canlı sayfa: https://torzilla0.github.io/407digitaltwin/ · Gece çalışması raporu: [docs/gece_raporu.md](docs/gece_raporu.md)
+Son güncelleme: 25 Aralık 2026 (ikinci gece sonu) · Sürüm: **v5.1** (167 parça, 22 sistem)
+Canlı sayfa: https://torzilla0.github.io/407digitaltwin/ · Gece raporları: [docs/gece_raporu.md](docs/gece_raporu.md) ·
+[docs/gece_raporu_2.md](docs/gece_raporu_2.md)
 
 Araç: Peugeot 407 sedan · 2.0 HDi 136 · DW10BTED4 (RHR) · FAP · 4 ileri otomatik (ZF 4HP20, katalogda "BVA4" / "HP20")
 Şase no'nun 6–8. haneleri motor kodunu **RHR** olarak doğruladı.
@@ -176,14 +177,42 @@ rapor: [docs/gece_raporu.md](docs/gece_raporu.md).
 - [x] Teknik yazı ve LinkedIn gönderisi ✔ (gece D4) — taslaklar repoda tutulmuyor (kullanıcıya ayrıca verildi).
 - [x] YAPILANLAR, AI_DEVIR ve ROADMAP güncellendi (biten fazlar ✔).
 
+### 19. İkinci gece — derinlemesine öğrenme (Faz 7, v5.1, 167 parça)
+Plan: [docs/GECE_CALISMASI_2.md](docs/GECE_CALISMASI_2.md) · rapor: [docs/gece_raporu_2.md](docs/gece_raporu_2.md).
+- [x] **Hazırlık:** `S.vites` artık `'P' | 'R' | 'N' | 'D' | '1'…'4'` (kol konumu `builders/ortak.js` `kolKonumu`), yeni paylaşılan alanlar
+  `S.rpm`, `S.vgt`, `S.ders`, `S.islem`; Rehber'e sekme ekleme API'si (`rehber.js` `sekmeEkle`, sıra sabit).
+- [x] **7.1 Şanzımanın içi (D1-A, B6):** ZF 4HP20 iç parçaları (8): tork konvertörü, yağ pompası, planet setleri, B/E debriyajları,
+  C/D/F frenleri, valf gövdesi, çıkış dişlisi + ara mil, diferansiyel (`builders/aktarma.js`, `vites.js`, `vites.json`).
+  "İçini göster", P R N D 1–4, oran + kapalı elemanlar + vites tablosu, otomatik geçiş gösterimi (1 → 4, açıklamalı),
+  kilitleme debriyajı. Oranlar katalogdaki diş sayılarından Willis ile hesaplanıyor ve Wikipedia değerleriyle %0,04 içinde;
+  `node tools/vites_test.mjs` sınıyor. Son çevrim katalogdan 3,5127. İç bağlantı türetildi (kaynakta tablo yok).
+  Görseller `docs/medya/vites_{tablo,ic,dikey}.jpg`.
+- [x] **7.2 Dersler (D1-B):** Rehber → Dersler: 4 zamanlı çevrim (1. silindir kesiti, p-V diyagramı), common rail (250–1650 bar,
+  enjeksiyon çizelgesi, iğne), değişken kanatlı turbo (turbo içinde 11 kanatlı halka `S.vgt` ile döner, vakum çubuğu ve kol
+  hareketli), FAP rejenerasyonu (kurum kesiti, fark basıncı, sıcaklık, Eolys). 30 adım, 13 kaynak (`dersler.js`, `dersler.json`).
+  Görseller `docs/medya/ders_*.jpg`.
+- [x] **7.3 Devir ve eğriler (D1-C):** alt çubukta Devir (800–4500), Çalıştır gerçeğin 1/25'i hızında, akışlar devirle hızlanır,
+  `S.vgt` = f(devir); "Eğriler" kartı: tork, güç, turbo basıncı (mutlak), yakıt (`devir.js`, `devir.json`). 320 Nm @ 2000,
+  100 kW @ 4000 ve 2,3 bar (2500–3500) kaynaklı; ara noktalar yaklaşık. Görseller `docs/medya/devir_*.jpg`, `egriler*.jpg`.
+- [x] **7.4 İşlem rehberleri (D2a altyapı + D2b içerik):** Rehber → İşlemler (`islemler.js`, `islemler.json`): adım adım oynatma,
+  sökülen parçalar kalkar ve geri adımda yerine döner, 3D işaretler, tork kutuları, parça numaraları parts.json'dan, her
+  işlemde sabit uyarı. Triger seti + su pompası (16 adım), yağ + yağ filtresi + hava filtresi (15), yakıt filtresi + elcikle
+  hava basma (13); 37 kaynak. Parça kancaları (`S.islem.alt`): gergi ibresi, üst triger kapağı, karter tapası, yağ filtresi
+  kapağı/kartuşu, hava kutusu kapağı/elemanı, yakıt filtresi kapağı/elemanları/elcik. Görseller `docs/medya/islem_*.jpg`.
+- [x] **Düzeltmeler:** gergi ve avaranın ön ayrıntıları motorun 24 cm dışında duruyordu (yerel/dünya x karışıklığı), makara
+  yüzüne alındı; kartere tapa contası satırı (D2F111A32A/03); otomatik şanzıman katalog terimleri Türkçeleştirildi.
+- [x] Her dalga kontrol kapısından geçti (check.py TEMİZ; D1'de 20, D2a'dan sonra 21 etkileşim); D2b birleştirmesi ayrı bir ajanla adım adım doğrulandı.
+
 ### Performans özeti (yazılım GPU'su, kaput önü)
 
-| Ölçüm | D1 sonu | D2 sonu | D3 sonu |
-|---|---|---|---|
-| Çizim çağrısı, kaportasız | 953 | 270 | 274 |
-| Çizim çağrısı, kaportalı | 985 | 293 | 297 |
-| Kare süresi | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,3–2,3 ms |
-| Yükleme | ≈ 7 sn | ≈ 7,5 sn | ≈ 9,4 sn |
+| Ölçüm | D1 sonu | D2 sonu | D3 sonu | 2. gece başı | 2. gece D1 | 2. gece sonu |
+|---|---|---|---|---|---|---|
+| Çizim çağrısı, kaportasız | 953 | 270 | 274 | 274 | 285 | 295 |
+| Çizim çağrısı, kaportalı | 985 | 293 | 297 | 297 | 308 | 318 |
+| Kare süresi | ≈ 4 ms | ≈ 1,3 ms | ≈ 1,3–2,3 ms | ≈ 2,4–6,4 ms | ≈ 1,6 ms | ≈ 1,8–2,8 ms |
+| Yükleme | ≈ 7 sn | ≈ 7,5 sn | ≈ 9,4 sn | ≈ 14–15 sn | ≈ 12,6 sn | ≈ 9–12 sn |
+
+Kare ve yükleme süreleri bulut makinesinde yazılım GPU'suyla ölçüldü, gürültülüdür (aynı kodla iki koşu arasında 2–3 kat fark görüldü).
 
 ---
 
@@ -197,12 +226,29 @@ rapor: [docs/gece_raporu.md](docs/gece_raporu.md).
 - [ ] **Intercooler hortumunun güzergâhı ve motor beyninin yeri:** fotoğrafla henüz değiştirilmedi.
 - [ ] **İkinci açıdan fotoğraflar** (aşağıda Öncelik 1): ilk fotoğraf (önden üstten) kullanıldı; diğer açılar bekleniyor.
 - [ ] **OPR (üretim numarası):** tarihe göre bölünen numaralar kesinleşsin (`docs/sasi_numaralar.md`).
-- [ ] **Gerçek tablette ölçüm:** performans yalnız yazılım GPU'sunda ölçüldü (kaput önü 274 çizim çağrısı, ≈ 1,3–2,3 ms); orta
+- [ ] **Gerçek tablette ölçüm:** performans yalnız yazılım GPU'sunda ölçüldü (kaput önü 295 çizim çağrısı, ≈ 2–3 ms); orta
   seviye tablette akıcılık denenmedi.
-- [ ] **Eksik Türkçe terimler:** bazı elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) `tools/ceviri.json`'da yok; panelde İngilizce kalıyor.
+- [ ] **Eksik Türkçe terimler:** bazı elektrik terimleri (`WIRING.HARNESS`, `FUSE` …) `tools/ceviri.json`'da yok; panelde İngilizce kalıyor
+  (otomatik şanzıman terimleri ikinci gece eklendi).
 - [ ] **Tam devre şeması (Faz 4.2a) yok:** PSA devre şemaları açık kaynakta yok; demet güzergâhları Temsili. Veri bulunursa yeniden bakılır.
 - [ ] **Ön fren numarası:** bu araç için katalog sayfası boş; aday numaralar (Ø283 × 26, 4246 P7 …) `docs/sasi_numaralar.md`'de,
   disk ölçülünce seçilecek.
+
+### İkinci geceden kalanlar
+- [ ] **YB pompası ve triger kayışı:** işlem rehberinin kaynakları (replace-timing-belt, Planète Citroën, katalog D2F008A72A)
+  DW10BTED4'te kayışın YB pompasını çevirmediğini, pompa pimi olmadığını söylüyor; modelde pompa dişlisi kayış yolunda
+  (`pompadisli`, ybpompa notu "Triger kayışıyla döner") ve makara sırası kaynaklardan farklı. Kaynak/fotoğrafla doğrulanıp
+  kayış yolu düzeltilmeli (triger işlemi bunu "temsili" diye belirtiyor).
+- [ ] **Tork değerleri:** su pompası, avara, eksantrik dişlisi, yakıt filtresi kapağı ve hava alma vidası için güvenilir kaynak
+  bulunamadı ("kaynak bulunamadı"); yağ tapası 30 Nm ve filtre kapağı 25 Nm birkaç motoru kapsayan Autodoc rehberinden.
+  PSA servis belgesi bulunursa doldurulmalı. Elcik basma sayısı (metinde "temsili") ve marş süresi (metinde verilmiyor) de kaynaksız.
+- [ ] **Yakıt filtresi değişim aralığı:** kaynaklar farklı (Autodoc 40 000 km, idgarages 60 000 km, Haynes planında kalem yok);
+  rehber.json'daki bakım kalemine bu not eklenebilir.
+- [ ] **4HP20 vites tablosu:** debriyaj/fren bağlantısı katalogdaki diş sayıları ve eleman adlarından türetildi (A debriyajı yok;
+  Wikipedia "3 debriyaj, 2 fren" diyor). ZF belgesi bulunursa doğrulanmalı.
+- [ ] **Dikey ekranda alt çubuk** artık üç satır (Devir ve Eğriler eklendi); durum yazısı ayrı satırda.
+- [ ] Ders ve şanzıman görselleri birleştirmeden önce çekildi (alt çubukta Devir yok, başlıkta v5.0); istenirse yeniden çekilebilir.
+- [ ] Küçük veri çelişkileri: rail basıncı ybpompa notu/haritada 1600 bar, ders/işlemde 1650 bar (km77); sıkıştırma oranı 18:1 / 17,6:1.
 
 ### Öncelik 1 — Doğrulama (senin arabanla)
 Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey kaput açıkken tabletle fotoğraf.
@@ -224,7 +270,7 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 - [x] ~~Soğutma, yağlama, takozlar, aksesuar kayışı, şanzıman, akslar~~ (v3'te yapıldı)
 - [x] ~~**Klima devresi:** kondenser, kurutucu, evaporatör, borular~~ (v4.1)
 - [x] ~~**Kalorifer:** ısıtıcı peteği ve su hortumları~~ (v4.1)
-- [ ] **Şanzımanın içi:** tork konvertörü, planet dişli takımı, valf gövdesi (HP20 çizimleri indirildi).
+- [x] ~~**Şanzımanın içi:** tork konvertörü, planet dişli takımı, valf gövdesi~~ (ikinci gece D1-A, 8 parça)
 - [x] ~~**Ön takım:** salıncaklar, amortisör/yay, fren diskleri ve kaliperler~~ (v3.2); üst salıncak (gece D1)
 - [ ] **Lastik ebadı:** lastik yanağı fotoğrafıyla doğrula (şu an 205/60 R16).
 - [x] ~~**Aks şasisi**~~ (gece D1, D2F335A21A) · [ ] **ön fren numaraları** (yukarıda, kalanlar)
@@ -263,14 +309,16 @@ Bu adımlar "Temsili" etiketlerini "Doğrulanmış"a çevirir. Gereken tek şey 
 ---
 
 ## Bilinen sorunlar
-- Triger kayışının güzergâhı ve yakıt pompası dişlisinin diş sayısı temsili.
+- Triger kayışının güzergâhı ve yakıt pompası dişlisinin diş sayısı temsili (kaynaklara göre bu motorda kayış YB pompasını çevirmiyor olabilir; yukarıda).
 - Turbo şaftının krank miliyle paralel olduğu varsayıldı.
 - Kam lobları gerçek profil değil; kam kalkışı (4,5 mm) ve külbütör oranı (2:1) yaklaşık.
 - Arka egzoz için katalogda yalnız erken üretim sürümü listeli.
 - Yakıt deposu hacmi (≈66 L) katalogdan değil, genel bilgiden.
 - Fan için katalogda 150 W ve 160 W iki sürüm var; hangisi olduğu donanıma bağlı.
 - Akü sürümü (L1–L3) donanıma bağlı; L3 boyutu gösteriliyor.
-- Şanzıman gövdesi, marş motoru, alternatör ve kompresörün şekilleri ve yerleri temsili.
+- Şanzıman gövdesi, marş motoru, alternatör ve kompresörün şekilleri ve yerleri temsili. Şanzıman iç parçalarının diş sayıları
+  katalogdan, planet dişli diş sayısı, planet sayısı, modüller ve konvertör kayması temsili.
+- Ders ve işlem rehberlerindeki temsili değerler (p-V eğrisi, enjeksiyon açıları, kanat açıları, kurum yüzdesi, elcik basma sayısı) panelde etiketli.
 - Kaput kapatılınca motorun üstündeki 8 parça kaput sacından taşıyor (yukarıda, kalanlar).
 - Elektrik demetlerinin güzergâhları temsili; sigorta tablolarında kaynaklar arasında birkaç satırda fark var (panelde belirtiliyor).
 - Rehberdeki bazı kaynaklar başka PSA araçlarına ait (C5, 406, 308 …); kaynak adında yazıyor. Ön fren balata/disk numarası katalogda yok.

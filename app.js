@@ -186,7 +186,7 @@ $('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
   <dl>${Object.entries(GUVEN).map(([k, [a, b]]) => `<dt><span class="badge b-${esc(k)}">${esc(a)}</span></dt><dd>${esc(b)}</dd>`).join('')}</dl>
   <p class="src">${esc(DATA.varsayim)}</p>
   ${DATA.video ? `<p class="src">${esc(DATA.video)}</p>` : ''}
-  <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~16 cm önünde (sağ aks milinin karterin arkasından geçebilmesi için). Çizgiyle gösterilen halkalar tekerlekler (aks mesafesi 2,725 m). Turbo, egzoz, EGR, yakıt, soğutma, aksesuar, elektrik ve şanzıman parçalarının yerleri temsili.</p>
+  <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~16 cm önünde (sağ aks milinin karterin arkasından geçebilmesi için). Aks mesafesi 2,725 m. Turbo, egzoz, EGR, yakıt, soğutma, aksesuar, elektrik ve şanzıman parçalarının yerleri temsili.</p>
   <p class="src">${esc(DATA.surum)}</p>`;
 $('bHelp').onclick = () => { const h = $('help'); const show = !h.classList.contains('show'); h.classList.toggle('show', show);
   if (show) { info.classList.remove('show'); $('list').classList.remove('show'); } frame(); };

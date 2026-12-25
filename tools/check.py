@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Otomatik kontrol (Faz 0.2). Tek komut, metin rapor; sorun varsa çıkış kodu 1.
 
-Kullanım:  python3 tools/check.py              # tam kontrol (≈ 2 dk; Node ≈ 10 sn + tarayıcı)
+Kullanım:  python3 tools/check.py              # tam kontrol (≈ 3–4 dk; Node ≈ 10 sn + tarayıcı)
            python3 tools/check.py --guncelle   # tam kontrol + beyaz listeyi (tools/check_beyaz.json) şimdiki duruma göre yeniden yaz
            python3 tools/check.py --hizli      # yalnız Node bölümü (tarayıcısız, ≈ 15 sn)
 Ortam: PORT (varsayılan 8765; yalnız bu port kullanılır), CHROME, THREE_DIR (yoksa node_modules/three).
@@ -21,7 +21,7 @@ Bölümler:
  a) Her parça oluşuyor mu: istisna, NaN, boş parça; anim'ler birkaç durumda (krank açıları, S.steer ±1, S.vites P…4, S.rpm, S.vgt,
     S.kapi kapalı/yarım/açık) hatasız ve NaN'sız; birlestir.js aynı köşe sayısını koruyor mu.  (tools/check_build.mjs)
  b) Sayfa konsol hatası / sayfa hatası olmadan açılıyor mu; temel etkileşimler (dokun, patlat, çalıştır, direksiyon,
-    vites, kaporta, renkler, akışlar, tur, ölç) hata üretiyor mu.
+    vites, kaporta, renkler, akışlar, tur, ölç; ikinci gece: şanzıman içi, dersler, devir, işlemler — toplam 21) hata üretiyor mu.
  c) Çakışma: her parçanın hacmi 8 mm vokselle örneklenir (kapalı meshlerde X ışını paritesi). İki parçanın iç/dolu
     voksel kesişimi beyaz listeye (tools/check_beyaz.json) göre karşılaştırılır; yalnız YENİ ya da belirgin BÜYÜYEN
     çakışmalar raporlanır. Beyaz listede olmayan (yeni eklenmiş) parçaların çakışmaları yalnız uyarıdır.
