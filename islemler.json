@@ -1,0 +1,10 @@
+{
+ "_not": "Adım adım işlem rehberleri (ikinci gece D2a/D2b). Şema islemler.js başında. Parça numarası yazılmaz: 'parcalar' ve 'pn' parts.json satırlarından okunur. Tork ve aralıklar kaynaklı; kaynak yoksa deger: null (panelde 'kaynak bulunamadı').",
+ "uyari": "Bilgi amaçlıdır; işlem öncesi servis kılavuzuna bakın, emin değilseniz ustaya yaptırın.",
+ "kaynaklar": {},
+ "islemler": [
+  { "id": "triger", "ad": "Triger seti ve su pompası değişimi", "adimlar": [] },
+  { "id": "yag", "ad": "Motor yağı ve yağ filtresi değişimi (+ hava filtresi)", "adimlar": [] },
+  { "id": "yakitfiltre", "ad": "Yakıt filtresi değişimi ve elcikle hava basma", "adimlar": [] }
+ ]
+}

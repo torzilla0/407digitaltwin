@@ -441,4 +441,6 @@ devirInit(api);
 //
 //
 // ==== [G2-D2] işlem rehberleri (ikinci gece D2a) ====
+import { init as islemInit } from './islemler.js';   // ROADMAP 7.4: Rehber > İşlemler sekmesi (adım adım, sökülen parçalar kalkar); __atlas.islemler
+islemInit(api);
 // ==== [/G2-D2] ====

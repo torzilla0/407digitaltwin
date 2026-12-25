@@ -188,6 +188,24 @@ if not HIZLI:
       //
       //
       // ---- [G2-D2] işlem adımları ----
+      step('işlemler', () => { const I = a.islemler; if (!I) throw new Error('__atlas.islemler yok');
+        const D0 = I.D; let L = D0.islemler.filter(x => (x.adimlar || []).length);
+        if (!L.length) { I.yukle({ uyari: 'test', kaynaklar: {}, islemler: [{ id: 't', ad: 'Test', adimlar: [            // gerçek işlem yoksa küçük deneme verisi
+          { baslik: 'a', metin: 'b', hareket: [{ parca: 'motorkapagi', vektor: [0, 0.2, 0] }], isaret: [{ ad: 'x', parca: 'kayis' }], tork: { deger: null } },
+          { baslik: 'c', metin: 'd', hareket: [{ parca: 'kapaklar', aci: [0, 0, 20] }], gizle: ['motorkapagi'], anim: { th: [0, 360], sure: 1 }, alt: { 'test.kanal': 1 } }] }] });
+          L = I.D.islemler; }
+        const P = id => a.byId[id]._e.obj.position.clone(), Q = id => a.byId[id]._e.obj.quaternion.clone();
+        const ids = [...new Set(L.flatMap(x => x.adimlar.flatMap(s => (s.hareket || []).map(h => h.parca))))].filter(id => a.byId[id]?._e);
+        const p0 = {}, q0 = {}; for (const id of ids) { p0[id] = P(id); q0[id] = Q(id); }
+        for (const X of L) { I.ac(X.id); draw();                                                // her işlem uçtan uca, geri ve otomatik
+          for (let i = 0; i < X.adimlar.length; i++) { I.git(i); I.ilerle(0.3); I.bitirGecis(); I.ilerle(0.05); }
+          draw(); for (let i = X.adimlar.length - 1; i >= 0; i--) { I.git(i); I.bitirGecis(); }
+          I.oynat(true); for (let k = 0; k < X.adimlar.length + 2; k++) I.ilerle(20); I.oynat(false); I.kapat(); }
+        for (const id of ids) if (P(id).distanceTo(p0[id]) > 1e-6 || Q(id).angleTo(q0[id]) > 1e-5) throw new Error('işlem bitince parça yerine dönmedi: ' + id);
+        if (a.S.islem) throw new Error('işlem bitince S.islem kaldı');
+        if (document.querySelector('.is-etiket')) throw new Error('işlem bitince işaret yazısı kaldı');
+        if (D0 !== I.D) I.yukle(D0);
+        a.rehber.kapat(); draw(); });
       // ---- [/G2-D2] ----
       return steps; }"""
     MEAS = """async () => {
