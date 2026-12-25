@@ -84,23 +84,65 @@ BUILD.donus = ({ mat }) => {
   return g;
 };
 const FF = [-0.17, 0.28, 0.21];                  // videodan: ön, triger tarafı (el pompalı)
+// İşlem kancaları (ikinci gece D2b, "Yakıt filtresi değişimi" işlemi): S.islem.alt kanalları; S.islem yokken hepsi 0 →
+// görünüm bugünküyle birebir aynı (eleman düğümleri gizli). Varsayılan görünümde +3 çizim çağrısı (hatlar, el pompası, kapak).
+//   'yakitfiltre.hat'    0→1  yakıt hatları (el pompası, hortumlar, bej bağlantı) kapaktan ayrılıp öne alınır
+//   'yakitfiltre.kapak'  0→1  kapak bir tur döner (sökülür) ve kalkar; eleman kapağa takılı çıkar
+//   'yakitfiltre.eleman' 0→1  eski eleman kapaktan çıkıp yana alınır · 1→2 yeni eleman yandan gelip kapağa takılır
+//   'yakitfiltre.elcik'  0→N  el pompası basma sayacı: her tam sayıda bir bas-bırak; ~10. basmadan sonra pompa sertleşir (kısa strok)
+const ffAlt = (S, k) => { const v = +(S?.islem?.alt?.['yakitfiltre.' + k] ?? 0); return Number.isFinite(v) ? v : 0; };
+const ffSm = x => { const t = Math.max(0, Math.min(1, x)); return t * t * (3 - 2 * t); };
+const ffKapak = k => { const a = ffSm(k / 0.4), b = ffSm((k - 0.4) / 0.6); return { ang: a * TAU, y: 0.012 * a + 0.1 * b }; };
+const FF_YAN = [0.085, 0.012, 0];                 // çıkarılan eleman kapağın yanında (+X, motor ortasına doğru) bekler
 // Yakıt filtresi (D2F119A60A): nervürlü kapak (A), giriş/çıkış rakorları, braket (2), su sensörü konnektörü, el pompası hortumları
 BUILD.yakitfiltre = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#8c9298', { roughness: 0.55, metalness: 0.5 }), k = mat('#2b2e33'), r = mat('#1c1e21', { roughness: 0.9 });
   mesh(latheY([[0, 0], [0.04, 0], [0.042, 0.01], [0.042, 0.1], [0, 0.1]], 32).translate(FF[0], FF[1] - 0.06, FF[2]), m, g);
   const ring = []; for (const y of [0.0, 0.03, 0.06]) ring.push(latheY([[0.042, 0], [0.0445, 0.002], [0.0445, 0.006], [0.042, 0.008]], 32).translate(FF[0], FF[1] - 0.05 + y, FF[2]));
   mesh(b_merge(ring), m, g);                                                                                 // gövde bantları
-  mesh(latheY([[0, 0], [0.046, 0], [0.046, 0.02], [0.03, 0.034], [0, 0.034]], 32).translate(FF[0], FF[1] + 0.04, FF[2]), k, g);
-  const kn = []; for (let i = 0; i < 12; i++) { const a = i * TAU / 12; kn.push(box(0.006, 0.018, 0.004, FF[0] + 0.047 * Math.cos(a), FF[1] + 0.05, FF[2] + 0.047 * Math.sin(a)).rotateY(0)); }
-  mesh(b_merge(kn), k, g);                                                                                   // kapak tırtılları
-  for (const [dx, dz] of [[0.02, -0.02], [-0.02, -0.02]]) mesh(cylY(0.006, FF[1] + 0.074, FF[1] + 0.09).translate(FF[0] + dx, 0, FF[2] + dz), k, g); // rakorlar
+  // kapak (A): kendi düğümü, ekseni yerel orijinde (FF noktasında); işlemde döner ve kalkar
+  const kap = new THREE.Group(); kap.position.set(FF[0], FF[1], FF[2]); g.add(kap);
+  mesh(latheY([[0, 0], [0.046, 0], [0.046, 0.02], [0.03, 0.034], [0, 0.034]], 32).translate(0, 0.04, 0), k, kap);
+  const kn = []; for (let i = 0; i < 12; i++) { const a = i * TAU / 12; kn.push(box(0.006, 0.018, 0.004, 0.047 * Math.cos(a), 0.05, 0.047 * Math.sin(a)).rotateY(0)); }
+  mesh(b_merge(kn), k, kap);                                                                                 // kapak tırtılları
+  for (const [dx, dz] of [[0.02, -0.02], [-0.02, -0.02]]) mesh(cylY(0.006, 0.074, 0.09).translate(dx, 0, dz), k, kap); // rakorlar
+  kap.userData.anim = (th, S) => { const p = ffKapak(ffAlt(S, 'kapak')); kap.position.set(FF[0], FF[1] + p.y, FF[2]); kap.rotation.set(0, p.ang, 0); };
+  // filtre elemanları (6): kapağın altına takılı; yalnız kapak kalkınca görünür (varsayılan gizli → çizim çağrısı yok)
+  const elemanGeo = () => {
+    const c = new THREE.CylinderGeometry(0.03, 0.03, 0.058, 48, 1, true), pa = c.attributes.position;
+    for (let i = 0; i < pa.count; i++) { const x = pa.getX(i), z = pa.getZ(i), a = Math.atan2(z, x), rr = Math.round(a / (TAU / 48)) % 2 ? 0.0275 : 0.0305; pa.setXYZ(i, rr * Math.cos(a), pa.getY(i), rr * Math.sin(a)); }
+    c.computeVertexNormals();
+    const u = latheY([[0.009, 0], [0.0315, 0], [0.0315, 0.006], [0.009, 0.006]], 32);
+    return b_merge([c.translate(0, 0.004, 0), u.clone().translate(0, -0.031, 0), u.translate(0, 0.033, 0)]);
+  };
+  const eleman = (renk, yeni) => {
+    const e = mesh(elemanGeo(), mat(renk, { roughness: 0.85, metalness: 0.05 }), kap); e.visible = false;
+    e.userData.anim = (th, S) => {
+      const kv = ffAlt(S, 'kapak'), ev = ffAlt(S, 'eleman'), ang = ffKapak(kv).ang;
+      const t = yeni ? 1 - ffSm(ev - 1) : ffSm(ev);                                                   // 0: kapakta, 1: yanda
+      e.visible = kv > 0.02 && (yeni ? ev > 1.001 : ev < 1.001);
+      const x = FF_YAN[0] * t, y = FF_YAN[1] * t - 0.012 * Math.sin(Math.PI * t), z = FF_YAN[2] * t, c = Math.cos(-ang), s = Math.sin(-ang);
+      e.position.set(c * x + s * z, y, -s * x + c * z);                                              // kapağın dönüşünü geri al (dünya ekseninde yana)
+    };
+    return e;
+  };
+  eleman('#6f5f3f', false);                                                                                  // eski (kirli)
+  eleman('#e6dcb4', true);                                                                                   // yeni
   mesh(cylY(0.007, FF[1] - 0.085, FF[1] - 0.06).translate(FF[0], 0, FF[2]), k, g);                       // su sensörü
   mesh(rbox(0.014, 0.012, 0.016, 0.002, FF[0] + 0.008, FF[1] - 0.09, FF[2]), k, g);
-  mesh(new THREE.SphereGeometry(0.02, 18, 12).scale(1, 1.4, 1).translate(FF[0] + 0.01, FF[1] + 0.02, FF[2] + 0.06), r, g); // el pompası
-  const pr = []; for (let i = 0; i < 5; i++) pr.push(new THREE.TorusGeometry(0.0195 - Math.abs(i - 2) * 0.002, 0.0012, 6, 20).rotateX(PI / 2).translate(FF[0] + 0.01, FF[1] + 0.006 + i * 0.007, FF[2] + 0.06));
-  mesh(b_merge(pr), r, g);                                                                                   // körük kıvrımları
-  for (const s of [-1, 1]) mesh(tube([[FF[0] + 0.01, FF[1] + 0.02 + s * 0.028, FF[2] + 0.06], [FF[0] + 0.015, FF[1] + 0.03 + s * 0.04, FF[2] + 0.035], [FF[0] + 0.02 * (s > 0 ? 1 : -1), FF[1] + 0.085, FF[2] - 0.02]], 0.004, 8), r, g);
-  mesh(box(0.02, 0.012, 0.03, FF[0] + 0.035, FF[1] + 0.05, FF[2] + 0.02), mat('#d8c48c', { roughness: 0.7 }), g);   // hızlı bağlantı
+  // yakıt hatları + el pompası: kendi düğümü (işlemde kapaktan ayrılıp öne alınır)
+  const hat = new THREE.Group(); g.add(hat);
+  const elc = new THREE.Group(); elc.position.set(FF[0] + 0.01, FF[1] + 0.02, FF[2] + 0.06); hat.add(elc);  // el pompası (elcik), merkezinde
+  mesh(new THREE.SphereGeometry(0.02, 18, 12).scale(1, 1.4, 1), r, elc);
+  const pr = []; for (let i = 0; i < 5; i++) pr.push(new THREE.TorusGeometry(0.0195 - Math.abs(i - 2) * 0.002, 0.0012, 6, 20).rotateX(PI / 2).translate(0, -0.014 + i * 0.007, 0));
+  mesh(b_merge(pr), r, elc);                                                                                 // körük kıvrımları
+  elc.userData.anim = (th, S) => {                                                                           // bas-bırak: tam sayılarda serbest
+    const c = Math.max(0, ffAlt(S, 'elcik')), q = 0.5 - 0.5 * Math.cos(TAU * c), amp = 1 - 0.65 * ffSm((c - 9) / 5);
+    elc.scale.set(1 + 0.1 * q * amp, 1 - 0.3 * q * amp, 1 + 0.1 * q * amp);
+  };
+  for (const s of [-1, 1]) mesh(tube([[FF[0] + 0.01, FF[1] + 0.02 + s * 0.028, FF[2] + 0.06], [FF[0] + 0.015, FF[1] + 0.03 + s * 0.04, FF[2] + 0.035], [FF[0] + 0.02 * (s > 0 ? 1 : -1), FF[1] + 0.085, FF[2] - 0.02]], 0.004, 8), r, hat);
+  mesh(box(0.02, 0.012, 0.03, FF[0] + 0.035, FF[1] + 0.05, FF[2] + 0.02), mat('#d8c48c', { roughness: 0.7 }), hat);   // hızlı bağlantı
+  hat.userData.anim = (th, S) => { const v = ffSm(ffAlt(S, 'hat')); hat.position.set(0, 0.014 * v, 0.05 * v); };
   mesh(box(0.006, 0.08, 0.05, FF[0] - 0.048, FF[1] - 0.02, FF[2]), mat('#5f656b', { metalness: 0.6, roughness: 0.5 }), g); // braket
   return g;
 };

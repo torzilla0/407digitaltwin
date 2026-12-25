@@ -29,8 +29,8 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Eksantrikler arası zincir | `kamzincir` | supap | T | -0.200 / +0.346 / -0.058 | -0.190 / +0.403 / +0.058 |
 | Triger kayışı (116 diş) | `kayis` | triger | D | -0.249 / -0.035 / -0.139 | -0.223 / +0.440 / +0.187 |
 | Eksantrik dişlisi (42 diş) | `kamdisli` | triger | D | -0.260 / +0.299 / -0.105 | -0.222 / +0.446 / +0.041 |
-| Gergi makarası | `gergi` | triger | D | -0.498 / +0.283 / +0.033 | -0.222 / +0.366 / +0.111 |
-| Avara makarası | `avara` | triger | D | -0.498 / +0.199 / -0.145 | -0.222 / +0.277 / -0.067 |
+| Gergi makarası | `gergi` | triger | D | -0.262 / +0.283 / +0.033 | -0.215 / +0.366 / +0.111 |
+| Avara makarası | `avara` | triger | D | -0.262 / +0.199 / -0.145 | -0.222 / +0.277 / -0.067 |
 | Yakıt pompası dişlisi | `pompadisli` | triger | T | -0.260 / +0.126 / +0.108 | -0.222 / +0.210 / +0.192 |
 | Triger kapakları (üst, alt, arka) | `kapaklar` | triger | Y | -0.269 / -0.054 / -0.158 | -0.217 / +0.458 / +0.205 |
 | Su pompası | `supompasi` | sogutma | D | -0.250 / +0.042 / -0.140 | -0.207 / +0.147 / -0.037 |
@@ -56,7 +56,7 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Enjektörler (4) | `enjektorler` | yakit | Y | -0.153 / +0.243 / -0.022 | +0.153 / +0.483 / +0.031 |
 | Yüksek basınç boruları | `ybborular` | yakit | T | -0.206 / +0.210 / +0.018 | +0.151 / +0.481 / +0.154 |
 | Enjektör dönüş hattı | `donus` | yakit | T | -0.273 / +0.200 / -0.025 | +0.148 / +0.488 / +0.003 |
-| Yakıt filtresi (su sensörlü) | `yakitfiltre` | yakit | Y | -0.221 / +0.184 / +0.161 | -0.120 / +0.370 / +0.291 |
+| Yakıt filtresi (su sensörlü) | `yakitfiltre` | yakit | Y | -0.221 / +0.184 / +0.161 | -0.053 / +0.370 / +0.291 |
 | Yakıt gidiş-dönüş hatları ve yakıt soğutucu | `yakithatti` | yakit | T | -0.173 / -0.316 / -2.052 | +0.172 / +0.197 / +0.244 |
 | Yakıt deposu ve FAP katkı deposu | `depo` | yakit | T | -0.765 / -0.326 / -3.075 | +0.645 / +0.464 / -2.040 |
 | Motor beyni (enjeksiyon kontrol ünitesi) | `beyin` | yakit | T | +0.408 / +0.380 / +0.205 | +0.632 / +0.509 / +0.467 |

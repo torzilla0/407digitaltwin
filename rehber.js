@@ -57,14 +57,17 @@ body:has(#rehber:not([hidden])) .kart{display:none}
 
 // ---- ek sekmeler (ikinci gece): Dersler (dersler.js), İşlemler (islemler.js) ----
 // Modül, rehber.js'ten sekmeEkle'yi içe aktarıp kendi sekmesini kaydeder (init sırası önemli değil; panel sonra kurulsa da olur):
-//   sekmeEkle({ id, ad, ciz(body) → html | void, tikla?(ev, düğme) → true (işlendi), birak?(), pill?() → kısa ad })
+//   sekmeEkle({ id, ad, sira?, ciz(body) → html | void, tikla?(ev, düğme) → true (işlendi), birak?(), pill?() → kısa ad })
 //   ciz: sekme açıkken panel her çizildiğinde çağrılır (html dönerse body'ye yazılır, dönmezse body'yi kendisi doldurur).
 //   tikla: paneldeki düğme tıklamaları (sekme düğmeleri ve × hariç) önce buraya gelir.
 //   birak: sekmeden çıkılınca ya da panel kapanınca (oynayan dersi/işlemi durdurmak için).
 // rehberCiz() paneli yeniden çizer; rehberAc(id) paneli o sekmede açar (rehber henüz kurulmadıysa kurulunca açılır).
 const EK = [];
 let _ciz = null, _ac = null, _bekleyen = null;
-export function sekmeEkle(def) { if (!def?.id || EK.some(d => d.id === def.id)) return; EK.push(def); _ciz?.(true); }
+// Sıra sabittir (modüllerin veri dosyaları farklı sürede yüklendiği için kayıt sırasına güvenilmez): def.sira ya da SIRA, yoksa sona.
+const SIRA = { ders: 10, islem: 20 };
+const siraOf = d => d.sira ?? SIRA[d.id] ?? 99;
+export function sekmeEkle(def) { if (!def?.id || EK.some(d => d.id === def.id)) return; EK.push(def); EK.sort((a, b) => siraOf(a) - siraOf(b)); _ciz?.(true); }
 export function rehberCiz() { _ciz?.(); }
 export function rehberAc(id) { if (_ac) _ac(id); else _bekleyen = id; }
 export function rehberKapat() { window.__atlas?.rehber?.kapat?.(); }

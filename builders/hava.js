@@ -102,19 +102,32 @@ BUILD.turboyag = ({ mat }) => {
 };
 
 // Hava filtresi kutusu (D2F114G75A): alt gövde kaburgaları, kapak kaburgaları, klipsler, emiş ağzı
+// kapağın yolu: [v, dx, dy, dz] düğümleri arasında doğrusal. Önce biraz yana/öne (soldaki motor demeti, arka köşedeki gövde
+// sacı), sonra yukarı (sağdaki BSM'nin üstüne), en sonda yana. Voksel denetimiyle komşulara değmeyecek biçimde seçildi.
+const HK_YOL = [[0, 0, 0, 0], [0.25, 0.012, 0.02, 0.015], [0.65, 0.012, 0.13, 0.005], [1, 0.04, 0.17, 0.02]];
+const hk_yol = (K, v) => { let i = 1; while (i < K.length - 1 && v > K[i][0]) i++; const a = K[i - 1], b = K[i], t = Math.max(0, Math.min(1, (v - a[0]) / (b[0] - a[0])));
+  return [1, 2, 3].map(j => a[j] + (b[j] - a[j]) * t); };
 BUILD.havakutusu = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#2c2f34', { roughness: 0.8, metalness: 0.05 }), k = mat('#3a3e44', { roughness: 0.6, metalness: 0.2 });
+  // kapak ve filtre elemanı ayrı düğüm: Rehber > İşlemler > yağ değişiminde (hava filtresi adımları) kalkar
+  // (S.islem.alt['havakutusu.kapak'] / ['havakutusu.eleman'] 0…1; işlem yokken 0 → bugünkü yerinde)
+  const kap = new THREE.Group(), el = new THREE.Group();
   mesh(rbox(0.38, 0.06, 0.24, 0.015, AB.x, AB.y - 0.04, AB.z), m, g);                  // alt gövde
-  mesh(rbox(0.38, 0.06, 0.24, 0.015, AB.x, AB.y + 0.035, AB.z), m, g);                 // kapak
-  mesh(box(0.325, 0.074, 0.153, AB.x, AB.y, AB.z), mat('#d9c58c', { roughness: 0.9, metalness: 0 }), g); // filtre elemanı
+  mesh(rbox(0.38, 0.06, 0.24, 0.015, AB.x, AB.y + 0.035, AB.z), m, kap);               // kapak
+  mesh(box(0.325, 0.074, 0.153, AB.x, AB.y, AB.z), mat('#d9c58c', { roughness: 0.9, metalness: 0 }), el); // filtre elemanı
+  g.add(kap, el);
+  kap.userData.anim = (th, S) => { const v = +(S?.islem?.alt?.['havakutusu.kapak'] ?? 0) || 0; kap.position.set(...hk_yol(HK_YOL, v)); };
+  el.userData.anim = (th, S) => { const v = +(S?.islem?.alt?.['havakutusu.eleman'] ?? 0) || 0; el.position.set(0, 0.085 * v, 0); };
   const EM = [[AB.x - 0.05, AB.y - 0.06, AB.z + 0.12], [AB.x - 0.06, AB.y - 0.1, AB.z + 0.25], [AB.x - 0.08, AB.y - 0.16, AB.z + 0.45], [AB.x - 0.09, AB.y - 0.18, AB.z + 0.56]];
   mesh(tube(EM, 0.035), m, g);                                                                              // emiş borusu
   const rib = [];
   for (let i = 0; i < 5; i++) { const x = AB.x - 0.14 + i * 0.07;
     for (const s of [-1, 1]) rib.push(box(0.006, 0.05, 0.008, x, AB.y - 0.045, AB.z + s * 0.122)); }      // alt gövde yan kaburgaları
-  for (let i = 0; i < 6; i++) rib.push(box(0.004, 0.006, 0.2, AB.x - 0.15 + i * 0.06, AB.y + 0.067, AB.z)); // kapak üst kaburgaları
-  rib.push(box(0.34, 0.006, 0.004, AB.x, AB.y + 0.067, AB.z));
   mesh(b_merge(rib), m, g);
+  const kRib = [];
+  for (let i = 0; i < 6; i++) kRib.push(box(0.004, 0.006, 0.2, AB.x - 0.15 + i * 0.06, AB.y + 0.067, AB.z)); // kapak üst kaburgaları
+  kRib.push(box(0.34, 0.006, 0.004, AB.x, AB.y + 0.067, AB.z));
+  mesh(b_merge(kRib), m, kap);
   mesh(rbox(0.392, 0.008, 0.252, 0.004, AB.x, AB.y - 0.005, AB.z), k, g);                                   // birleşim dudağı
   const cl = [];
   for (const [x, z] of [[-0.13, 1], [0.0, 1], [0.13, 1], [-0.13, -1], [0.0, -1], [0.13, -1], [0.195, 0]]) {   // yaylı klipsler

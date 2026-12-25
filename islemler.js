@@ -6,14 +6,14 @@
 //
 // islemler.json:
 //   { uyari, kaynaklar: { <id>: { ad, url, kisa } }, islemler: [İşlem] }
-//   İşlem: { id, ad, kisa?, sure, zorluk, aletler[], uyarilar[], kaynaklar[<kaynak id>], parcalar?[{ id, ara?, not? }], adimlar[Adım] }
+//   İşlem: { id, ad, kisa?, ozet?, sure, zorluk, aletler[], uyarilar[], kaynaklar[<kaynak id>], parcalar?[{ id, ara?, not? }], adimlar[Adım] }
 //   Adım:  { baslik, metin, kamera?{ konum[x,y,z], hedef[x,y,z], cerceve?: 'motor' | 'dunya' }, sure?,
 //            vurgula[], goster[], gizle[], yerine[],                       // parça id'leri (gizle/goster ve hareketler birikir)
 //            hareket[{ parca, vektor?[dx,dy,dz] (m, motor çerçevesi) | aci?[ax,ay,az] (derece), pivot?[x,y,z], sure?, gecikme? }],
 //            alt?{ '<parça.alt>': sayı }, altSure?,                         // builder kancaları: S.islem.alt['karter.tapa'] (birikir); değer
 //                                                                           önceki adımdaki değerden altSure sn'de (yoksa 1,2) doğrusal geçer
 //            isaret?[{ ad, konum?[x,y,z] | parca }], akis?['yakit'…], anim?{ th: [başlangıç°, bitiş°] | sayı, sure },
-//            tork?{ deger, birim?, kaynak?, not? } | [...], uyari?, soluk?: false, pn?[{ id, ara? }] }
+//            tork?{ ad?, deger, birim?, kaynak?, not? } | [...], uyari?, uyariBuyuk?, soluk?: false, pn?[{ id, ara?, not? }] }
 //   hareket/yerine/gizle/goster/alt adım adım birikir: adım i'nin durumu = 0…i adımlarının toplamı. Geri adımda fark geri oynar.
 //   aci: pivot verilmezse parçanın kutusunun ortası etrafında döner. vektor ve aci aynı kayıtta olabilir.
 // Sözleşme (AI_DEVIR 8b): malzemelere yalnız hooks.look içinde saydamlık + emissive; konumlar hooks.pose'ta pose()'un yazdığı
@@ -26,7 +26,8 @@ const CSS = `
 .is-liste button b{display:block;font-weight:600}
 .is-liste button small{display:block;color:var(--mut);font-size:12.5px;margin-top:3px}
 .is-ust{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 2px}
-.is-ust span{color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums}
+.is-ust span{color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;flex:none}
+.is-ust .rh-back{text-align:left;line-height:1.25}
 .is-sabit{margin:4px 0 8px;font-size:13px;color:#f2b84b;border:1px solid #f2b84b66;border-radius:10px;padding:6px 9px;background:#f2b84b0f}
 .is-sabit b{color:#ffcf6b}
 .is-bilgi{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}

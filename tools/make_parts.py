@@ -68,7 +68,7 @@ part('blok', 'Silindir bloğu', 'govde', 'D2F001C73A', ['01'],
 part('kepler', 'Ana yatak kepleri (5)', 'govde', 'D2F001C73A', [],
      'Krank ana muylusunu alttan saran 5 kep', 'T',
      'Çizimde "C" harfiyle gösteriliyor; bloktan ayrı satılmıyor (A + B + C = 01).', '', (0, -0.09, 0), '5')
-part('karter', 'Yağ karteri', 'govde', 'D2F111A32A', ['01', '02'],
+part('karter', 'Yağ karteri', 'govde', 'D2F111A32A', ['01', '02', '03'],
      'Yağ kapasitesi 5,25 L (filtre dahil)', 'T',
      'Derin haznesi şanzıman tarafına yakın. Boşaltma tapası M14×1,25.', '', (0, -0.30, 0))
 part('kafa', 'Silindir kapağı', 'govde', 'D2F002A72A', ['01'],

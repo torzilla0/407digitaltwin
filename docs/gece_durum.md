@@ -18,5 +18,5 @@ Gece çalışması bitti (23 Ara 2026). Rapor: [gece_raporu.md](gece_raporu.md).
 |---|---|---|
 | D1 (şanzıman içi · dersler · devir) | bitti | 04:00–05:40. A: ZF 4HP20 içi (8 parça: konvertör, yağ pompası, planet setleri, B/E debriyajları, C/D/F frenleri, valf gövdesi, ara dişli, diferansiyel), P R N D 1–4, oranlar Willis testiyle (tools/vites_test.mjs), otomatik geçiş gösterimi. B: Rehber → Dersler (4 ders, 30 adım; kesit, p-V, enjeksiyon çizelgesi, VGT kanatları, FAP kurumu). C: Devir kaydırıcısı (800–4500), Eğriler kartı (tork/güç/turbo/yakıt). check.py TEMİZ, kaput önü 274 → 285 çizim çağrısı; 167 parça |
 | D2a (işlem altyapısı) | bitti | islemler.js + islemler.json şeması; Rehber → İşlemler sekmesi (işlem kaydı dolunca görünür); birikimli parça hareketi (geri adımda yerine döner), 3D işaretler, tork ve parça numarası kutuları, S.islem.alt kanalı; check.py TEMİZ (21/21) |
-| D2b (triger · yağ · yakıt) | başladı | |
-| D3 (bitiş, v5.1) | bekliyor | |
+| D2b (triger · yağ · yakıt) | bitti | 3 işlem: triger seti + su pompası (16 adım), yağ + filtre + hava filtresi (15), yakıt filtresi + elcikle hava basma (13); 37 kaynak; parça kancaları (gergi ibresi, üst triger kapağı, karter tapası, yağ filtresi kapağı/kartuşu, hava kutusu kapağı/elemanı, yakıt filtresi kapağı/elemanları/elcik); gergi/avara ayrıntılarının yeri düzeltildi; karter'e tapa contası satırı; sekme sırası sabitlendi. Birleştirme bağımsız ajanla doğrulandı. check.py TEMİZ, 295 çizim çağrısı |
+| D3 (bitiş, v5.1) | başladı | |

@@ -414,7 +414,8 @@
    "ref": "D2F111A32A",
    "cagri": [
     "01",
-    "02"
+    "02",
+    "03"
    ],
    "satirlar": [
     {
@@ -434,6 +435,15 @@
      "applicable": "",
      "supplier": "",
      "name_tr": "Karter boşaltma tapası, M14X125"
+    },
+    {
+     "code": "03",
+     "pn": "0313 27",
+     "qty": "01",
+     "name": "CYLINDER HOUSING PLUG SEAL, 14X21-2, WITHOUT ASBESTOS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Blok tapası contası, 14X21-2, asbestsiz"
     }
    ],
    "olcu": "Yağ kapasitesi 5,25 L (filtre dahil)",

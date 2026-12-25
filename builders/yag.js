@@ -21,16 +21,36 @@ BUILD.yagpompasi = ({ mat }) => {
   g.userData.anim = th => { sp.rotation.x = th * (0.0175 / 0.0215); };
   return g;
 };
+// alt parça yolu: [v, dx, dy, dz] düğümleri arasında doğrusal (v = işlem kanalı 0…1); komşu parçalara değmeyecek biçimde seçildi
+const yol = (K, v) => { let i = 1; while (i < K.length - 1 && v > K[i][0]) i++; const a = K[i - 1], b = K[i], t = Math.max(0, Math.min(1, (v - a[0]) / (b[0] - a[0])));
+  return [1, 2, 3].map(j => a[j] + (b[j] - a[j]) * t); };
+const YF_YOL = [[0, 0, 0, 0], [0.08, 0.016, 0.002, 0.004], [0.5, 0.02, 0.075, 0.004], [1, 0.03, 0.17, 0.10]];
 BUILD.yagfiltresi = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#9aa0a6', { roughness: 0.55, metalness: 0.5 }), k = mat('#2b2e33', { roughness: 0.6, metalness: 0.2 }),
     st = mat('#7d8288', { roughness: 0.4, metalness: 0.8 });
   const x = -0.08, z = 0.158;
   mesh(latheY([[0, 0], [0.04, 0], [0.042, 0.006], [0.042, 0.088], [0.045, 0.092], [0.045, 0.1], [0, 0.1]], 36).translate(x, -0.005, z), m, g); // gövde + ağız
   for (let i = 0; i < 6; i++) { const a = i * TAU / 6 + 0.3; mesh(box(0.006, 0.07, 0.006, x + 0.042 * Math.cos(a), 0.035, z + 0.042 * Math.sin(a)), m, g); } // döküm kaburgaları
-  // kartuş kapağı (17): kaburgalı plastik + altıgen
-  mesh(latheY([[0, 0], [0.04, 0], [0.04, 0.008], [0.036, 0.01], [0.036, 0.03], [0.03, 0.042], [0, 0.042]], 36).translate(x, 0.095, z), k, g);
-  for (let i = 0; i < 12; i++) { const a = i * TAU / 12; mesh(box(0.004, 0.022, 0.006, x + 0.037 * Math.cos(a), 0.115, z + 0.037 * Math.sin(a)).rotateY(0), k, g); }
-  mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.012, 6).translate(x, 0.142, z), k, g);
+  // kartuş kapağı (17): kaburgalı plastik + altıgen. Ayrı düğüm (kapak ekseninde): Rehber > İşlemler > yağ değişiminde
+  // dönerek kalkar ve öne alınır (S.islem.alt['yagfiltresi.kapak'] 0…1); kartuş kapağa takılı çıkar, 'yagfiltresi.kartus' 0…1
+  // ile kapaktan ayrılır. İşlem yokken ikisi 0: kapak bugünkü yerinde, kartuş gizli (gövdenin içinde, görünmez).
+  const kap = new THREE.Group(); kap.position.set(x, 0, z); g.add(kap);
+  mesh(latheY([[0, 0], [0.04, 0], [0.04, 0.008], [0.036, 0.01], [0.036, 0.03], [0.03, 0.042], [0, 0.042]], 36).translate(0, 0.095, 0), k, kap);
+  for (let i = 0; i < 12; i++) { const a = i * TAU / 12; mesh(box(0.004, 0.022, 0.006, 0.037 * Math.cos(a), 0.115, 0.037 * Math.sin(a)).rotateY(0), k, kap); }
+  mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.012, 6).translate(0, 0.142, 0), k, kap);
+  // kartuş (16): katlı kâğıt eleman + iki uç diski, ortası boş (Ø65 × 69, parts.json notu)
+  const kartus = new THREE.Group(); kartus.userData.keep = true; kartus.visible = false; kap.add(kartus);
+  const kg = latheY([[0.0145, 0.024], [0.0325, 0.024], [0.0325, 0.027], [0.0315, 0.027], [0.0315, 0.090], [0.0325, 0.090], [0.0325, 0.093], [0.0145, 0.093]], 40);
+  mesh(kg, mat('#e2cf8e', { roughness: 0.9, metalness: 0 }), kartus);
+  mesh(latheY([[0.0145, 0.0235], [0.016, 0.0235], [0.016, 0.0935], [0.0145, 0.0935]], 20), mat('#6f747a', { roughness: 0.5, metalness: 0.6 }), kartus);
+  for (let i = 0; i < 24; i++) { const a = i * TAU / 24; mesh(box(0.0022, 0.062, 0.003, 0.0318 * Math.cos(a), 0.0585, 0.0318 * Math.sin(a)).rotateY(0), mat('#d4bf7c', { roughness: 0.95, metalness: 0 }), kartus); } // kıvrımlar
+  kap.userData.anim = (th, S) => {
+    const a = S?.islem?.alt, v = +(a?.['yagfiltresi.kapak'] ?? 0) || 0, k2 = +(a?.['yagfiltresi.kartus'] ?? 0) || 0;
+    const u1 = Math.min(1, v * 2), [dx, dy, dz] = yol(YF_YOL, v);                 // önce dönerek yukarı, sonra öne
+    kap.position.set(x + dx, dy, z + dz); kap.rotation.set(0, -u1 * 4 * PI, 0);
+    kartus.visible = v >= 0.5;                                                  // gövdeden çıkınca görünür (içerideyken gövde örter)
+    kartus.position.set(0.1 * k2, 0, 0);
+  };
   mesh(rbox(0.05, 0.06, 0.04, 0.006, x, 0.02, 0.122), m, g);
   for (const dy of [-0.02, 0.05]) mesh(cylZ(0.0055, 0.098, 0.104, 6).translate(x + 0.018, dy, 0), st, g);              // bağlantı cıvataları
   mesh(cylY(0.006, 0, 0.025).rotateZ(PI / 2).translate(x - 0.042, 0.02, z), k, g);                       // basınç müşürü

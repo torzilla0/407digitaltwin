@@ -116,9 +116,15 @@ BUILD.karter = ({ mat }) => {
   }
   // alt yüz kaburgaları (derin hazne)
   for (const x of [0.05, 0.12, 0.18]) mesh(rbox(0.005, 0.004, 0.2, 0.0015, x, -0.2275, 0), m, g);   // alt yüz −0,226
-  // boşaltma tapası (M14×1,25): pul + altı köşe
-  mesh(cylY(0.0105, -0.2285, -0.2255, 20).translate(0.12, 0, 0.04), mat('#b07a4a', { roughness: 0.4, metalness: 0.8 }), g);
-  mesh(cylY(0.0085, -0.2365, -0.2285, 6).translate(0.12, 0, 0.04), st, g);
+  // boşaltma tapası (M14×1,25): pul + altı köşe. Ayrı düğüm: Rehber > İşlemler > yağ değişiminde dönerek aşağı iner
+  // (S.islem.alt['karter.tapa'] 0…1; işlem yokken 0 → bugünkü yerinde). Kendi ekseni etrafında dönsün diye düğüm tapa ekseninde.
+  const tapa = new THREE.Group(); tapa.position.set(0.12, 0, 0.04); g.add(tapa);
+  mesh(cylY(0.0105, -0.2285, -0.2255, 20), mat('#b07a4a', { roughness: 0.4, metalness: 0.8 }), tapa);
+  mesh(cylY(0.0085, -0.2365, -0.2285, 6), st, tapa);
+  tapa.userData.anim = (th, S) => {
+    const v = +(S?.islem?.alt?.['karter.tapa'] ?? 0) || 0;
+    tapa.position.set(0.12, -0.075 * v, 0.04); tapa.rotation.set(0, -v * 4 * PI, 0);
+  };
   // yağ seviye sensörü (katalog 9) ve konnektörü
   mesh(cylY(0.013, -0.233, -0.2255, 24).translate(0.06, 0, -0.05), dk, g);
   mesh(rbox(0.014, 0.01, 0.018, 0.002, 0.06, -0.238, -0.05), dk, g);
