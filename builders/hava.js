@@ -50,15 +50,41 @@ BUILD.turbo = ({ mat }) => {
   mesh(latheX([[0.024, -0.03], [0.034, -0.03], [0.036, -0.026], [0.036, 0.002], [0.024, 0.002]], 40), iron, g);               // çıkış boynu
   mesh(earsX(0.042, 3, 0.012, -0.03, -0.022, 0.5), iron, g);                                                                     // 3 kulaklı çıkış flanşı
   for (let k = 0; k < 3; k++) { const a = 0.5 + k * TAU / 3; const n = mesh(cylX(0.006, -0.036, -0.03, 6), st, g); n.position.set(0, 0.049 * Math.sin(a), -0.049 * Math.cos(a)); }
+  // --- değişken kanat halkası (ikinci gece B): türbin çarkı, 11 kanat, ayar halkası — hepsi türbin göbeğinin içinde ---
+  // S.vgt: 0 kapalı (kanatlar teğete yakın, dar geçit: egzoz hızlanır) … 1 açık. Kanat sayısı ve açıları temsili.
+  mesh(latheX([[0.0, 0.006], [0.009, 0.006], [0.012, 0.016], [0.0125, 0.03], [0.006, 0.034], [0.0, 0.034]], 24), st, g);   // türbin çarkı göbeği
+  { const bl = []; for (let i = 0; i < 9; i++) { const b = box(0.02, 0.0016, 0.011, 0.02, 0.0, 0.0175); b.rotateX(i * TAU / 9 + 0.2); bl.push(b); }
+    mesh(b_merge(bl), st, g); }                                                                                                  // türbin çarkı kanatları
+  mesh(latheX([[0.041, 0.027], [0.046, 0.027], [0.046, 0.031], [0.041, 0.031]], 48), ch, g);                                   // ayar (unison) halkası
+  const NV = 11, RP = 0.034, VX = 0.019;                                                                                         // kanat sayısı, mil yarıçapı, kanat ortası x
+  const vGeo = b_merge([box(0.013, 0.0018, 0.017, VX, RP, 0.0045), cylX(0.0016, VX - 0.009, VX + 0.009, 6).translate(0, RP, 0)]);   // kanat: veter teğet (+z) boyunca, mil önde · kanat mili
+  const kanat = new THREE.InstancedMesh(vGeo, mat('#c9b08a', { roughness: 0.4, metalness: 0.75 }), NV);
+  kanat.name = 'vgt-kanatlar'; kanat.userData.vgtKanat = true;
+  const _a = new THREE.Matrix4(), _b = new THREE.Matrix4(), _c = new THREE.Matrix4();
+  const kanatAc = S => { const v = Number.isFinite(+S?.vgt) ? Math.max(0, Math.min(1, +S.vgt)) : 0; return 0.12 + v * 0.85; };   // rad: teğetten açı
+  kanat.userData.anim = (th, S) => {
+    const f = kanatAc(S);
+    for (let i = 0; i < NV; i++) {                                    // halka üzerinde i. konum · mil ekseninde (x'e paralel) f kadar dönüş
+      _a.makeRotationX(i * TAU / NV); _b.makeTranslation(0, RP, 0).multiply(_c.makeRotationX(-f)); _b.multiply(_c.makeTranslation(0, -RP, 0));
+      kanat.setMatrixAt(i, _a.multiply(_b));
+    }
+    kanat.instanceMatrix.needsUpdate = true;
+  };
+  kanat.userData.anim(0, {}); kanat.computeBoundingSphere(); g.add(kanat);
   // --- değişken kanat aktüatörü (A): vakum kapsülü, braket, ayar çubuğu, kol ---
+  // Çubuk ve kol S.vgt ile hareket eder: vgt 0'da çizimdeki konum (çekili), 1'de çubuk 6 mm uzar, kol döner (yön ve miktar temsili).
   const AC = [0.105, -0.085, -0.055];
-  mesh(latheY([[0, 0], [0.026, 0], [0.031, 0.004], [0.033, 0.011], [0.035, 0.012], [0.035, 0.015], [0.032, 0.017], [0.028, 0.028], [0.012, 0.032], [0, 0.032]], 40)
-    .translate(...AC), cap, g);                                                                                                  // iki kabuklu kapsül, kıvrık kenar
-  mesh(cylY(0.0035, AC[1] - 0.012, AC[1], 8).translate(AC[0] + 0.012, 0, AC[2]), cap, g);                                      // vakum hortum memesi
+  const kapsul = mesh(b_merge([latheY([[0, 0], [0.026, 0], [0.031, 0.004], [0.033, 0.011], [0.035, 0.012], [0.035, 0.015], [0.032, 0.017], [0.028, 0.028], [0.012, 0.032], [0, 0.032]], 40)
+    .translate(...AC), cylY(0.0035, AC[1] - 0.012, AC[1], 8).translate(AC[0] + 0.012, 0, AC[2])]), cap, g);                      // iki kabuklu kapsül, kıvrık kenar + vakum hortum memesi
+  kapsul.userData.keep = true;                                                                                                   // ayrı mesh: VGT dersinde gövde saydamken kapsül opak kalır
   mesh(rbox(0.012, 0.05, 0.05, 0.003, AC[0] - 0.004, AC[1] + 0.05, AC[2] + 0.01), st, g);                                       // braket (kompresör gövdesine)
-  mesh(tube([[AC[0], AC[1] + 0.032, AC[2]], [AC[0] - 0.03, AC[1] + 0.055, AC[2] + 0.004], [0.03, -0.035, -0.05]], 0.0025, 6), st, g); // çubuk
-  mesh(cylX(0.004, AC[0] - 0.05, AC[0] - 0.035, 6).translate(0, AC[1] + 0.05, AC[2] + 0.003), st, g);                          // ayar somunu
-  mesh(rbox(0.006, 0.03, 0.01, 0.002, 0.03, -0.025, -0.05), st, g);                                                             // kanat ayar kolu
+  const vgtOf = S => Number.isFinite(+S?.vgt) ? Math.max(0, Math.min(1, +S.vgt)) : 0, STROK = 0.006, KOL = 0.023;
+  // (kendi anim'i olan tek mesh: birlestir.js onu kendi malzemesiyle ayrı bırakır; ders gövdeyi saydam yapınca çubuk ve kol opak kalır)
+  const cubuk = mesh(b_merge([tube([[AC[0], AC[1] + 0.032, AC[2]], [AC[0] - 0.03, AC[1] + 0.055, AC[2] + 0.004], [0.03, -0.035, -0.05]], 0.0025, 6),   // çubuk
+    cylX(0.004, AC[0] - 0.05, AC[0] - 0.035, 6).translate(0, AC[1] + 0.05, AC[2] + 0.003)]), st, g);                                                 // + ayar somunu
+  cubuk.userData.anim = (th, S) => { cubuk.position.x = -vgtOf(S) * STROK; };
+  const kol = mesh(rbox(0.006, 0.03, 0.01, 0.002, 0, -0.013, 0), st, g); kol.position.set(0.03, -0.012, -0.05);                // kanat ayar kolu; mil üst uçta, z eksenli
+  kol.userData.anim = (th, S) => { kol.rotation.z = -Math.asin(vgtOf(S) * STROK / KOL); };
   g.position.set(0, TB.y, TB.z);
   return g;
 };

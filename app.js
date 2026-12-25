@@ -353,7 +353,7 @@ setTimeout(() => { $('hint').style.opacity = 0; }, 6000);
 let last = performance.now();
 renderer.setAnimationLoop(now => {
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
-  if (S.run) { S.th += dt * Math.PI * 2 * 0.5; pose(); }       // 30 dev/dk
+  if (S.run) { S.th += dt * Math.PI * 2 * (S.rpm > 0 ? S.rpm / 60 / GOSTERIM_N : 0.5); pose(); }   // devirle orantılı, gerçeğin 1/GOSTERIM_N'i (devir.js; 800 → 32 dev/dk); S.rpm yoksa 30 dev/dk
   if (fly) {
     const k = Math.min(1, (now - fly.s) / 450), e = k * k * (3 - 2 * k);
     camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
@@ -420,16 +420,22 @@ rehberInit(api);
 //
 //
 // ==== [G2-A] şanzıman içi ve vites geçişleri (ikinci gece D1-A) ====
+import { init as vitesInit } from './vites.js';   // ROADMAP 7.1: "İçini göster", vites düğmeleri, oran, kapalı elemanlar, otomatik geçiş (__atlas.vites)
+vitesInit(api);
 // ==== [/G2-A] ====
 //
 //
 //
 // ==== [G2-B] "nasıl çalışır" dersleri (ikinci gece D1-B) ====
+import { init as dersInit } from './dersler.js';   // ROADMAP 7.2: Rehber > Dersler sekmesi (4 zamanlı çevrim, common rail, VGT, FAP); __atlas.dersler
+dersInit(api);
 // ==== [/G2-B] ====
 //
 //
 //
 // ==== [G2-C] devir kaydırıcısı ve motor eğrileri (ikinci gece D1-C) ====
+import { init as devirInit, GOSTERIM_N } from './devir.js';   // alt çubukta "Devir" (S.rpm, S.vgt) ve "Eğriler" kartı; GOSTERIM_N döngüdeki Çalıştır hızında
+devirInit(api);
 // ==== [/G2-C] ====
 //
 //

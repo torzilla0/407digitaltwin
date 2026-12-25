@@ -117,16 +117,72 @@ if not HIZLI:
         const c = r.domElement.getBoundingClientRect(); a.pick(c.left + c.width / 2, c.top + c.height * 0.5); a.pick(c.left + c.width * 0.45, c.top + c.height * 0.55); draw(); b.click(); });
       step('liste', () => { document.getElementById('bList').click(); document.getElementById('bList').click(); });
       // ---- [G2-A] şanzıman içi / vites adımları ----
+      const vt = a.vites, IC = ['konvertor', 'sanzimanpompasi', 'debriyajlar', 'planetsetleri', 'frenler', 'valfgovdesi', 'aradisli', 'diferansiyel'];
+      const ekrana = (id) => { const b = new a.THREE.Box3().setFromObject(a.byId[id]._e.obj), c = b.getCenter(new a.THREE.Vector3());
+        a.camera.updateMatrixWorld(); const v = c.clone().project(a.camera), rc = r.domElement.getBoundingClientRect();
+        return [rc.left + (v.x + 1) / 2 * rc.width, rc.top + (1 - v.y) / 2 * rc.height, c]; };
+      const onden = (id) => { const c = new a.THREE.Box3().setFromObject(a.byId[id]._e.obj).getCenter(new a.THREE.Vector3());
+        a.camera.position.set(c.x + 0.04, c.y + 0.06, c.z + 0.34); a.controls.target.copy(c); a.controls.update(); a.camera.updateProjectionMatrix(); };
+      step('vites iç görünüm', () => { if (!vt) throw new Error('__atlas.vites yok');
+        a.showInfo(a.byId.sanziman); vt.ic(true); onden('sanziman'); draw();
+        if (!a.byId.planetsetleri._e.obj.visible) throw new Error('iç görünümde planet setleri gizli');
+        for (const v of ['P', 'R', 'N', 'D', '1', '2', '3', '4']) { vt.sec(v); for (const th of [0.4, 2.1]) { S.th = th; a.pose(); draw(); } }
+        const d = vt.durum; if (!(Math.abs(d.oran - 0.7197) < 0.01) || d.kapali.join() !== 'E,C') throw new Error('4. vites durumu yanlış: ' + JSON.stringify(d));
+        document.getElementById('bXray').click(); draw(); document.getElementById('bColor').click(); draw();
+        document.getElementById('bColor').click(); document.getElementById('bXray').click(); draw(); });
+      step('vites kabuktan seçim', () => {
+        a.showInfo(a.byId.sanziman); vt.ic(true); onden('valfgovdesi'); a.applyLook(); draw();
+        let [x, y] = ekrana('valfgovdesi'); a.pick(x, y);
+        if (a.S.sel?.id !== 'valfgovdesi') throw new Error('seçili kabuğun arkasındaki valf gövdesi seçilemedi: ' + a.S.sel?.id);
+        a.closeInfo(); vt.ic(true); S.focus = 'aktarma'; a.applyLook(); draw(); [x, y] = ekrana('valfgovdesi'); a.pick(x, y);
+        if (a.S.sel?.id !== 'valfgovdesi') throw new Error('kabuk (seçili değil) arkasındaki valf gövdesi seçilemedi: ' + a.S.sel?.id);
+        S.focus = null; a.showInfo(a.byId.planetsetleri); vt.ic(false); draw();
+        if (a.byId.planetsetleri._e.obj.visible) throw new Error('iç görünüm kapanınca planet setleri görünür kaldı');
+        a.showInfo(a.byId.frenler); if (!a.byId.frenler._e.obj.visible) throw new Error('listeden seçilen iç parça görünmüyor'); draw(); });
+      step('vites otomatik geçiş', () => { const run = S.run; vt.otomatik(true);
+        if (S.vites !== 'D' || S.vitesD !== '1' || !vt.durum.otomatik) throw new Error('otomatik gösterim başlamadı: ' + JSON.stringify(vt.durum));
+        for (const th of [0.3, 1.1]) { S.th = th; a.pose(); draw(); }
+        vt.otomatik(false); if (S.run !== run) document.getElementById('bRun').click();
+        vt.sec('P'); vt.ic(false); a.closeInfo(); S.th = 0.35; a.pose(); draw(); });
       // ---- [/G2-A] ----
       //
       //
       //
       // ---- [G2-B] ders adımları ----
+      step('dersler', () => { const d = a.dersler; if (!d) throw new Error('__atlas.dersler yok');
+        for (const L of d.D.dersler) { d.ac(L.id); const k = Math.max(0, L.adimlar.findIndex(x => x.kesit));   // her ders uçtan uca; çizim ders başına bir kez (kesitli adımda)
+          for (let i = 0; i < L.adimlar.length; i++) { d.git(i); d.ilerle(0.4); d.zaman(2); if (i === k) draw(); } }
+        d.oynat(true); for (let i = 0; i < 4; i++) d.ilerle(30); d.oynat(false);
+        const bos = () => { const k = d.durum; return !k.id && !k.clipMesh && !k.localClip && !k.kaplama && !S.ders && !r.clippingPlanes.length; };
+        d.ac('dortzaman'); d.git(1); a.rehber.ac('belirti'); if (!bos()) throw new Error('sekme değişince ders/kesit kaldı ' + JSON.stringify(d.durum));
+        d.ac('fap'); d.git(1); a.rehber.kapat(); if (!bos()) throw new Error('panel kapanınca ders/kesit kaldı ' + JSON.stringify(d.durum));
+        d.ac('vgt'); d.git(2); d.kapat(); if (!bos()) throw new Error('ders bitince ders/kesit kaldı ' + JSON.stringify(d.durum));
+        a.rehber.kapat(); draw(); });
       // ---- [/G2-B] ----
       //
       //
       //
       // ---- [G2-C] devir / eğri adımları ----
+      step('devir', () => { const d = a.devir; if (!d) throw new Error('__atlas.devir yok (devir.js yüklenmedi)');
+        const rDv = document.getElementById('rDevir'); if (!rDv) throw new Error('Devir kaydırıcısı yok');
+        for (const n of [800, 2000, 4000, 4500]) { d.ayarla(n); draw(); if (S.rpm !== n || +rDv.value !== n) throw new Error(`ayarla(${n}) → S.rpm ${S.rpm}, kaydırıcı ${rDv.value}`); }
+        if (!S.ders && S.vgt !== 1) throw new Error(`4500 dev/dk'da S.vgt ${S.vgt} (1 beklenir)`);
+        const v2 = d.deger(2000), v4 = d.deger(4000);
+        if (Math.abs(v2.tork - 320) > 0.01 || Math.abs(v2.guc - 67.0) > 0.1 || Math.abs(v4.guc - 100) > 0.5) throw new Error('eğri değerleri: ' + JSON.stringify([v2, v4]));
+        rDv.value = 3000; rDv.dispatchEvent(new Event('input', { bubbles: true })); if (S.rpm !== 3000) throw new Error('kaydırıcı → S.rpm: ' + S.rpm);
+        rDv.dispatchEvent(new MouseEvent('dblclick', { bubbles: true })); if (S.rpm !== 800 || S.vgt !== 0) throw new Error('çift dokunuş → 800: ' + S.rpm);
+        d.egriler(true); draw();
+        const svg = document.querySelector('#egri svg[data-pano=tork]'), yol = svg.querySelector('.eg-cizgi');
+        const L = yol.getTotalLength(); let top = null;                       // çizilen tork eğrisinin tepesi 2000 dev/dk'da mı
+        for (let i = 0; i <= 400; i++) { const p = yol.getPointAtLength(L * i / 400); if (!top || p.y < top.y) top = p; }
+        const vb = svg.viewBox.baseVal, rr = svg.getBoundingClientRect();
+        const ax = rr.left + top.x / vb.width * rr.width, ay = rr.top + top.y / vb.height * rr.height;
+        svg.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: ax, clientY: ay, pointerId: 7 }));
+        svg.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: ax, clientY: ay, pointerId: 7 }));
+        if (Math.abs(S.rpm - 2000) > 50) throw new Error(`grafikte tork tepesine dokunuş → ${S.rpm} dev/dk (2000 beklenir)`);
+        S.run = true; for (const n of [800, 4500]) { d.ayarla(n); a.akis.tick(0.05); a.pose(); draw(); }
+        if (!/gösterim 1\\/\\d+ hız/.test(document.getElementById('stat').textContent)) throw new Error('durum satırında gösterim hızı yok');
+        S.run = false; d.egriler(false); d.ayarla(800); a.pose(); });
       // ---- [/G2-C] ----
       //
       //

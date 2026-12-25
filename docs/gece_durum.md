@@ -16,7 +16,7 @@ Gece çalışması bitti (23 Ara 2026). Rapor: [gece_raporu.md](gece_raporu.md).
 
 | Dalga | Durum | Not |
 |---|---|---|
-| D1 (şanzıman içi · dersler · devir) | başladı | 25 Ara 04:00. Hazırlık: S.vites dizgesi ('P'…'4'), S.rpm/vgt/ders alanları, Rehber'e sekme ekleme API'si (rehber.js sekmeEkle), işaretli bloklar |
-| D2a (işlem altyapısı) | bekliyor | |
+| D1 (şanzıman içi · dersler · devir) | bitti | 04:00–05:40. A: ZF 4HP20 içi (8 parça: konvertör, yağ pompası, planet setleri, B/E debriyajları, C/D/F frenleri, valf gövdesi, ara dişli, diferansiyel), P R N D 1–4, oranlar Willis testiyle (tools/vites_test.mjs), otomatik geçiş gösterimi. B: Rehber → Dersler (4 ders, 30 adım; kesit, p-V, enjeksiyon çizelgesi, VGT kanatları, FAP kurumu). C: Devir kaydırıcısı (800–4500), Eğriler kartı (tork/güç/turbo/yakıt). check.py TEMİZ, kaput önü 274 → 285 çizim çağrısı; 167 parça |
+| D2a (işlem altyapısı) | başladı | |
 | D2b (triger · yağ · yakıt) | bekliyor | |
 | D3 (bitiş, v5.1) | bekliyor | |

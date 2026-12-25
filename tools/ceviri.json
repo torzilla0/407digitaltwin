@@ -529,7 +529,23 @@
   "STRAP STOP SWITCH KIT": "stop müşürü seti",
   "TOE BOARD ASSY": "ayak tablası",
   "WEATHERSTRIP": "conta fitili",
-  "YOKE": "çatal"
+  "YOKE": "çatal",
+  "AGB OILPUMP": "otomatik şanzıman yağ pompası",
+  "AUTOM GEAR-BOX INTERMED PLATE": "otomatik şanzıman ara plakası",
+  "AGB CROWN-WHEEL": "otomatik şanzıman planet çemberi (çember dişli)",
+  "AGB EPICYCLIC GEAR": "otomatik şanzıman planet dişlisi",
+  "AGB DRIVING-PINION": "otomatik şanzıman güneş dişlisi (tahrik pinyonu)",
+  "AGB DRIVING SHAFT": "otomatik şanzıman tahrik mili",
+  "AUTOMATIC GEAR-BOX PISTON": "otomatik şanzıman pistonu",
+  "AGB EXTERNAL DISC": "otomatik şanzıman dış disk (çelik)",
+  "DISC LINING": "balatalı disk",
+  "AGB DISK HOLDER": "otomatik şanzıman disk taşıyıcı",
+  "AUTOM GEAR-BOX CYLINDER": "otomatik şanzıman silindiri",
+  "BVA HYDRAULIC UNIT": "otomatik şanzıman hidrolik blok (valf gövdesi)",
+  "AGB DRIVING GEAR": "otomatik şanzıman çıkış dişlisi",
+  "AGB MIDDLE SHAFT": "otomatik şanzıman ara mili",
+  "COMPL DIFFERENTIAL HOUSING AGB": "komple diferansiyel gövdesi (otomatik şanzıman)",
+  "AGB REAR AXLE CROWN-WHEEL": "diferansiyel ayna dişlisi (otomatik şanzıman)"
  },
  "kelime": {
   "_not": "Yedek sözlük: başı 'bas' içinde olmayan yeni satırlar kelime kelime çevrilir. Liste: [yalın, tamlama eki almış]; tek metin: sıfat / değişmez.",
@@ -969,6 +985,31 @@
   "WIRING": [
    "kablo",
    "kablosu"
+  ],
+  "AGB": "otomatik şanzıman",
+  "AUTOM": "otomatik",
+  "CROWN-WHEEL": [
+   "çember dişli",
+   "çember dişlisi"
+  ],
+  "EPICYCLIC": "planet",
+  "LINING": [
+   "balata",
+   "balatası"
+  ],
+  "SPACER": [
+   "ara parça",
+   "ara parçası"
+  ],
+  "ADJUSTING": "ayar",
+  "EXTERNAL": "dış",
+  "SHAFT": [
+   "mil",
+   "mili"
+  ],
+  "SET": [
+   "takım",
+   "takımı"
   ]
  },
  "ek_ifade": {

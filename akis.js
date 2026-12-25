@@ -310,10 +310,17 @@ export class Akis {
   setAcik(v) { this.acik = !!v; if (v) for (const id of this.on) this._mesh(id); this._apply(); }
   active() { return [...this.on]; }
   // her karede: zaman ilerler (Çalıştır'da 3 kat hızlı); patlatmada akışlar söner
+  // Devir (S.rpm, devir.js): hız √(devir/800) ile artar. Üst sınır: karede en çok 0,3 çizgi aralığı (9 cm → 60 fps'te ≈ 1,6 m/sn,
+  // 30 fps'te ≈ 0,8 m/sn); daha hızlısı titrer, geri akıyor gibi görünür. Gerçek debi devirle ~doğrusal artar; gösterim sıkıştırılmıştır.
+  // Fren hidroliği devirden bağımsız. S.rpm yoksa eski davranış.
   tick(dt) {
     const op = Math.max(0, Math.min(1, 1 - this.S.exp / 0.25)), k = this.S.run ? 3 : 1;
+    const r = this.S.rpm > 0 ? Math.sqrt(this.S.rpm / 800) : 0;
+    const lim = Math.max(0.6, Math.min(1.8, 0.027 / Math.max(dt, 1e-3)));
+    this._lim = this._lim ? this._lim + (lim - this._lim) * 0.05 : lim;             // kare süresi oynasa da hız titremesin
     for (const d of this.defs) { const m = this.meshes[d.id]; if (!m) continue;
-      const u = m.material.uniforms; u.uOp.value = op; if (m.visible || this.on.has(d.id)) u.uT.value += dt * d.hiz * k; }
+      const v = r && d.id !== 'fren' ? Math.min(this._lim, d.hiz * k * r) : d.hiz * k;
+      const u = m.material.uniforms; u.uOp.value = op; if (m.visible || this.on.has(d.id)) u.uT.value += dt * v; }
     this._apply();
   }
   info() { return Object.fromEntries(Object.entries(this.meshes).filter(([, m]) => m).map(([id, m]) => [id, { visible: m.visible, verts: m.geometry.attributes.position.count }])); }

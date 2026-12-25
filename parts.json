@@ -1,5 +1,5 @@
 {
- "surum": "v5.0 · gece çalışması: kaporta açılır, elektrik tesisatı, fotoğrafla doğrulama, harita, rehber (159 parça)",
+ "surum": "v5.0 · gece çalışması: kaporta açılır, elektrik tesisatı, fotoğrafla doğrulama, harita, rehber (167 parça)",
  "motor": "DW10BTED4 (RHR) · 2.0 HDi 136 · FAP · 4 ileri otomatik (BVA4)",
  "varsayim": "Üretim tarihi (OPR) bilinmiyor. Katalogda 4 ileri otomatik (BVA4) en geç OPR 10555'e kadar üretilmiş; motor beyni 13.10.2004 tarihli. Bu yüzden OPR 10311–10555 aralığı varsayıldı. Tarihe göre değişen parçalarda iki numara da listelenir.",
  "sistemler": [
@@ -180,6 +180,14 @@
    "anlatim": "Motorun gücü tork konvertörü üzerinden 4 ileri otomatik şanzımana (ZF 4HP20) geçer. Şanzıman beyni hıza ve gaz pedalına göre vitesleri kendisi değiştirir. Diferansiyel gücü iki aks miline böler, aks milleri ön tekerlekleri çevirir. Takozlar motoru ve şanzımanı gövdeye titreşimi azaltarak bağlar.",
    "tur": [
     "sanziman",
+    "konvertor",
+    "sanzimanpompasi",
+    "debriyajlar",
+    "planetsetleri",
+    "frenler",
+    "valfgovdesi",
+    "aradisli",
+    "diferansiyel",
     "sanzimanbeyni",
     "sanzimansogutucu",
     "akslar",
@@ -1726,7 +1734,7 @@
    ],
    "olcu": "Kompresör ve türbin gövdesi ölçüsü yayımlanmamış (temsili)",
    "guven": "T",
-   "not": "Değişken kanatçıklarını vakum kapsülü (08) ve ayar çubuğu ayarlar. Şekil katalog çiziminden detaylandırıldı (v3.3): kompresör ve türbin salyangozları, 4 saplamalı giriş, 3 kulaklı çıkış flanşı, üstte yağ girişi, altta 2 cıvatalı dönüş flanşı. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.",
+   "not": "Değişken kanatçıklarını vakum kapsülü (08) ve ayar çubuğu ayarlar. Türbin gövdesinin içinde türbin çarkı ve değişken kanat halkası var: kanatlar motor beyninin vakum komutuyla açılıp kapanır, çubuk ve ayar kolu birlikte oynar (modelde kanat sayısı 11 ve açılar temsili; Rehber > Dersler > Değişken kanatlı turbo). Şekil katalog çiziminden detaylandırıldı (v3.3): kompresör ve türbin salyangozları, 4 saplamalı giriş, 3 kulaklı çıkış flanşı, üstte yağ girişi, altta 2 cıvatalı dönüş flanşı. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F003L16A; Garrett numarası: winparts.co.uk, opisto.fr",
    "patlat": [
     0,
@@ -4420,7 +4428,7 @@
    ],
    "olcu": "4 ileri · tork konvertörlü",
    "guven": "T",
-   "not": "Katalogda \"HP20\": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, sensörler. Vites seçici kolu ayrı hareketli parça (Şanzıman vites seçici kolu).",
+   "not": "Katalogda \"HP20\": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili. Bilgi panelindeki \"İçini göster\" gövdeyi yarı saydam yapar ve iç parçaları (tork konvertörü, yağ pompası, debriyajlar, planet setleri, frenler, valf gövdesi, ara mil, diferansiyel) gösterir; vites düğmeleriyle her vitesin oranı ve kapalı elemanları görülür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, sensörler. Vites seçici kolu ayrı hareketli parça (Şanzıman vites seçici kolu).",
    "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F222B05A, D2F222E01A, D2F222E50A",
    "patlat": [
     0.25,
@@ -4726,6 +4734,414 @@
     0,
     -0.1,
     -0.1
+   ],
+   "adet": ""
+  },
+  {
+   "id": "konvertor",
+   "ad": "Tork konvertörü",
+   "sistem": "aktarma",
+   "ref": "D2F222E01A",
+   "cagri": [],
+   "satirlar": [],
+   "olcu": "Ø ≈ 278 mm (temsili) · pompa çarkı, türbin, stator, kilitleme debriyajı",
+   "guven": "T",
+   "not": "Motorla şanzıman arasındaki yağlı kavrama. Pompa çarkı motorla döner ve yağı türbine üfler; türbin giriş milini çevirir. Stator, türbinden dönen yağı geri yönlendirip kalkışta torku artırır. Kalkışta türbin pompadan geri kalır (kayma); kilitleme debriyajı yüksek viteste ve devirde kapanınca kayma biter. Kabuğu yarı saydam çizildi. Çizim konvertör gövdesinin (çan); konvertörün kendi satırı indirilen çizimlerde yok.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F222E01A (konvertör gövdesi); kilitleme: go4trans.com 4HP20",
+   "patlat": [
+    0.12,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "sanzimanpompasi",
+   "ad": "Şanzıman yağ pompası",
+   "sistem": "aktarma",
+   "ref": "D2F223F03A",
+   "cagri": [
+    "01",
+    "03"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2262 27",
+     "qty": "01",
+     "name": "AGB OILPUMP",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman yağ pompası"
+    },
+    {
+     "code": "03",
+     "pn": "2262 28",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX INTERMED PLATE",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman ara plakası"
+    }
+   ],
+   "olcu": "Keçe Ø178 mm (katalog) · iç dişli 11 / dış çember 12 diş (temsili)",
+   "guven": "Y",
+   "not": "Tork konvertörünün göbeği çevirir; motor çalıştıkça şanzımana basınçlı yağ verir. Debriyajlar ve frenler bu yağ basıncıyla kapanır. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F223F03A",
+   "patlat": [
+    0.2,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "planetsetleri",
+   "ad": "Planet dişli setleri (2)",
+   "sistem": "aktarma",
+   "ref": "D2F223F40A",
+   "cagri": [
+    "01",
+    "02",
+    "03",
+    "06",
+    "09"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2379 05",
+     "qty": "01",
+     "name": "AGB CROWN-WHEEL, 81DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman planet çemberi (çember dişli), 81 diş"
+    },
+    {
+     "code": "02",
+     "pn": "2379 06",
+     "qty": "01",
+     "name": "AGB EPICYCLIC GEAR, 20DTS-95DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman planet dişlisi, 20 DTS-95 diş"
+    },
+    {
+     "code": "03",
+     "pn": "2379 07",
+     "qty": "01",
+     "name": "AGB DRIVING-PINION, 39DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman güneş dişlisi (tahrik pinyonu), 39 diş"
+    },
+    {
+     "code": "06",
+     "pn": "2379 08",
+     "qty": "01",
+     "name": "AGB EPICYCLIC GEAR",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman planet dişlisi"
+    },
+    {
+     "code": "09",
+     "pn": "2379 09",
+     "qty": "01",
+     "name": "AGB DRIVING-PINION, 37DTS -30DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman güneş dişlisi (tahrik pinyonu), 37 diş -30 diş"
+    }
+   ],
+   "olcu": "1. takım: güneş 39, çember 81 · 2. takım: güneş 37, çember 95 diş (katalog) · planetler 21 / 29 diş (türetildi)",
+   "guven": "Y",
+   "not": "Her takımda ortada güneş dişlisi, çevresinde planet dişlileri (taşıyıcıya takılı) ve dışta iç dişli çember var. Bir eleman tutulup diğeri çevrilince üçüncüsü başka hızda döner; vitesleri bu verir. 1. taşıyıcı 2. çembere bağlı (çıkış), 1. çember 2. taşıyıcıya bağlı. Planet diş sayıları çember ile güneş farkından türetildi; planet sayısı (4) temsili. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F223F40A",
+   "patlat": [
+    0.4,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "debriyajlar",
+   "ad": "B ve E debriyajları",
+   "sistem": "aktarma",
+   "ref": "D2F223F07A",
+   "cagri": [
+    "01",
+    "03",
+    "10",
+    "11",
+    "15",
+    "20"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2345 30",
+     "qty": "01",
+     "name": "AGB DRIVING SHAFT",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman tahrik mili"
+    },
+    {
+     "code": "03",
+     "pn": "2319 01",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "10",
+     "pn": "2307 98",
+     "qty": "05",
+     "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,10",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 30 DTS-155X185-2,10"
+    },
+    {
+     "code": "11",
+     "pn": "2307 84",
+     "qty": "05",
+     "name": "DISC LINING, 30DTS148,4X178,5-1,5",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Balatalı disk, 30DTS148,4X178,5-1,5"
+    },
+    {
+     "code": "15",
+     "pn": "2303 24",
+     "qty": "01",
+     "name": "AGB DISK HOLDER, 30DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman disk taşıyıcı, 30 diş"
+    },
+    {
+     "code": "20",
+     "pn": "2319 02",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    }
+   ],
+   "olcu": "Diskler dış Ø185 / iç Ø155 mm, 30 diş (katalog)",
+   "guven": "Y",
+   "not": "Debriyaj (kavrama) iki dönen parçayı birleştirir. Giriş milindeki tambur B ile 2. güneşi, E ile 1. çemberi (ve 2. taşıyıcıyı) çevirir. Diskler yağ basıncıyla sıkışınca kapanır. Kapalı debriyaj yeşil yanar. B debriyajının diskleri D2F223F15A çiziminde. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F223F07A, D2F223F15A",
+   "patlat": [
+    0.48,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "frenler",
+   "ad": "C, D ve F frenleri",
+   "sistem": "aktarma",
+   "ref": "D2F223F65A",
+   "cagri": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "09",
+    "15",
+    "16"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2319 04",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "03",
+     "pn": "2303 26",
+     "qty": "01",
+     "name": "AGB DISK HOLDER, 24 DTS-147X223-38,6",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman disk taşıyıcı, 24 DTS-147X223-38,6"
+    },
+    {
+     "code": "04",
+     "pn": "2307 C0",
+     "qty": "04",
+     "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-1,8",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 24 DTS-146X176,6-1,8"
+    },
+    {
+     "code": "05",
+     "pn": "2307 A4",
+     "qty": "04",
+     "name": "DISC LINING, 40DTS-137X168,5-1,57",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Balatalı disk, 40 DTS-137X168,5-1,57"
+    },
+    {
+     "code": "09",
+     "pn": "2307 C3",
+     "qty": "02",
+     "name": "DISC LINING, 24DTS-155X214-2,22",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Balatalı disk, 24 DTS-155X214-2,22"
+    },
+    {
+     "code": "15",
+     "pn": "2301 A9",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX CYLINDER",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman silindiri"
+    },
+    {
+     "code": "16",
+     "pn": "2319 06",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    }
+   ],
+   "olcu": "D balatası 155 × 214 mm · C ve F balatası 137 × 168,5 mm (katalog)",
+   "guven": "Y",
+   "not": "Fren burada bir dişli elemanını şanzıman gövdesine tutar, dönmesini durdurur. C 2. güneşi, D 1. çemberi (ve 2. taşıyıcıyı), F 1. güneşi tutar. Kapalı fren yeşil yanar. F freni D2F223F76A çiziminde. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F223F65A, D2F223F76A",
+   "patlat": [
+    0.34,
+    0,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "valfgovdesi",
+   "ad": "Valf gövdesi (hidrolik blok)",
+   "sistem": "aktarma",
+   "ref": "D2F225C01A",
+   "cagri": [
+    "01"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2570 C8",
+     "qty": "01",
+     "name": "BVA HYDRAULIC UNIT, Position 326",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman hidrolik blok (valf gövdesi), ref. 326"
+    }
+   ],
+   "olcu": "—",
+   "guven": "T",
+   "not": "Yağ kanalları ve sürgülü valflerden oluşan blok. Şanzıman beyni elektrovalfleri sürer; valfler yağı ilgili debriyaja ya da frene gönderir, vites böyle değişir. Gövdenin ön yüzündeki kapağın içinde. Elektrovalfler D2F225C25A çiziminde. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F225C01A, D2F225C25A",
+   "patlat": [
+    0.25,
+    0,
+    0.12
+   ],
+   "adet": ""
+  },
+  {
+   "id": "aradisli",
+   "ad": "Çıkış dişlisi ve ara mil",
+   "sistem": "aktarma",
+   "ref": "D2F223F57A",
+   "cagri": [
+    "02",
+    "09"
+   ],
+   "satirlar": [
+    {
+     "code": "02",
+     "pn": "2387 16",
+     "qty": "01",
+     "name": "AGB DRIVING GEAR, 58DTS ( CD 58X71 )",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman çıkış dişlisi, 58 diş ( CD 58X71 )"
+    },
+    {
+     "code": "09",
+     "pn": "2371 65",
+     "qty": "01",
+     "name": "AGB MIDDLE SHAFT, 23 DTS - 71 DTS",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Otomatik şanzıman ara mili, 23 diş - 71 diş"
+    }
+   ],
+   "olcu": "Çıkış 58 → ara mil 71 diş · ara mil pinyonu 23 → diferansiyel 66 diş (katalog)",
+   "guven": "Y",
+   "not": "Planet setinden çıkan hareket çıkış dişlisiyle ara mile, ara milin pinyonuyla diferansiyele geçer. Park (P) konumunda kilit tırnağı çıkıştaki park dişlisine girer, tekerlekler kilitlenir. Ara milin yeri dişli yarıçaplarından hesaplandı (temsili). Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F223F57A, D2F222B05A (\"CP 23X66 - CD 58X71\")",
+   "patlat": [
+    0.27,
+    -0.06,
+    0
+   ],
+   "adet": ""
+  },
+  {
+   "id": "diferansiyel",
+   "ad": "Diferansiyel",
+   "sistem": "aktarma",
+   "ref": "D2F331A75A",
+   "cagri": [
+    "01",
+    "04"
+   ],
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3118 A4",
+     "qty": "01",
+     "name": "COMPL DIFFERENTIAL HOUSING AGB",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Komple diferansiyel gövdesi (otomatik şanzıman)"
+    },
+    {
+     "code": "04",
+     "pn": "3103 J3",
+     "qty": "01",
+     "name": "AGB REAR AXLE CROWN-WHEEL, 66 DTS ( CP 23X66 )",
+     "applicable": "",
+     "supplier": "",
+     "name_tr": "Diferansiyel ayna dişlisi (otomatik şanzıman), 66 diş ( CP 23X66 )"
+    }
+   ],
+   "olcu": "Çember 66 diş · son çevrim 71/58 × 66/23 ≈ 3,51 (katalog)",
+   "guven": "Y",
+   "not": "Gücü iki aks miline böler. Virajda dıştaki tekerleğin daha hızlı dönmesine izin verir (içindeki küçük dişliler sayesinde). Düz yolda bütün grup çemberle birlikte döner. Şanzıman gövdesinin içinde: bilgi panelindeki \"İçini göster\" ile görünür, gövde yarı saydam olur.",
+   "kaynak": "PSA parça kataloğu (catcar.info), çizimler D2F331A75A, D2F222B05A",
+   "patlat": [
+    0.25,
+    -0.1,
+    -0.12
    ],
    "adet": ""
   },
@@ -16946,6 +17362,150 @@
     ]
    }
   },
+  "D2F222E01A": {
+   "baslik": "CONVERTER HOUSING",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F222E01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2101 J4",
+     "qty": "01",
+     "name": "AGB CONVERTER CASING",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman converter casing"
+    },
+    {
+     "code": "02",
+     "pn": "2221 57",
+     "qty": "01",
+     "name": "CASING PLUG AGB, 16X150",
+     "applicable": "",
+     "name_tr": "Casing tapa otomatik şanzıman, 16X150"
+    },
+    {
+     "code": "03",
+     "pn": "2241 10",
+     "qty": "01",
+     "name": "GEARBOX SLINGING BRACKET",
+     "applicable": "",
+     "name_tr": "Şanzıman slinging braketi"
+    },
+    {
+     "code": "04",
+     "pn": "2209 38",
+     "qty": "01",
+     "name": "AGB CONVERTER HSG GASKT",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman converter hsg gaskt"
+    },
+    {
+     "code": "05",
+     "pn": "2209 39",
+     "qty": "01",
+     "name": "AGB CONVERTER HSG GASKT",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman converter hsg gaskt"
+    },
+    {
+     "code": "06",
+     "pn": "2208 52",
+     "qty": "01",
+     "name": "CASING PLUG AGB",
+     "applicable": "",
+     "name_tr": "Casing tapa otomatik şanzıman"
+    },
+    {
+     "code": "07",
+     "pn": "2263 28",
+     "qty": "01",
+     "name": "OIL FILTER FOR AGB",
+     "applicable": "",
+     "name_tr": "Yağ filtresi for otomatik şanzıman"
+    },
+    {
+     "code": "08",
+     "pn": "2212 19",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 45-TO 2,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø45-TO 2,5"
+    },
+    {
+     "code": "09",
+     "pn": "2208 53",
+     "qty": "01",
+     "name": "CASING PLUG AGB, 12X150",
+     "applicable": "",
+     "name_tr": "Casing tapa otomatik şanzıman, 12X150"
+    },
+    {
+     "code": "10",
+     "pn": "2213 21",
+     "qty": "01",
+     "name": "OIL DEFLECTOR FOR AGB",
+     "applicable": "",
+     "name_tr": "Yağ deflector for otomatik şanzıman"
+    },
+    {
+     "code": "11",
+     "pn": "2221 17",
+     "qty": "02",
+     "name": "AGB MAGNETIC BLOCK",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman magnetic blok"
+    },
+    {
+     "code": "14",
+     "pn": "2213 31",
+     "qty": "01",
+     "name": "AGB OIL-TANK",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yağ deposu"
+    },
+    {
+     "code": "15",
+     "pn": "2210 A5",
+     "qty": "14",
+     "name": "AGB SCREW, DIAM 8X125-40",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman cıvatası, Ø8X125-40"
+    },
+    {
+     "code": "16",
+     "pn": "2210 A6",
+     "qty": "07",
+     "name": "AGB SCREW, DIAM 8X125-50",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman cıvatası, Ø8X125-50"
+    },
+    {
+     "code": "17",
+     "pn": "2219 15",
+     "qty": "01",
+     "name": "AGB PLUG SEAL, 10,5X18-1,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman tapa contası, 10,5X18-1,5"
+    },
+    {
+     "code": "19",
+     "pn": "2210 A3",
+     "qty": "02",
+     "name": "AGB SCREW, DIAM 6X100-18",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman cıvatası, Ø6X100-18"
+    },
+    {
+     "code": "20",
+     "pn": "2210 A7",
+     "qty": "03",
+     "name": "AGB TORX SCREW, DIAM 6X100-10",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman torx cıvata, Ø6X100-10"
+    }
+   ]
+  },
   "D2F222G01A": {
    "baslik": "OIL RADIATOR - EXCHANGER FOR AUT GEARBOX",
    "uygulama": "HP20 (AG)",
@@ -17099,6 +17659,792 @@
      0.7193
     ]
    }
+  },
+  "D2F223F03A": {
+   "baslik": "OIL PUMP",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F223F03A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2262 27",
+     "qty": "01",
+     "name": "AGB OILPUMP",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yağ pompası"
+    },
+    {
+     "code": "02",
+     "pn": "2265 06",
+     "qty": "01",
+     "name": "CENTRING BUSH, 6X8-18",
+     "applicable": "",
+     "name_tr": "Merkezleme burcu, 6X8-18"
+    },
+    {
+     "code": "03",
+     "pn": "2262 28",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX INTERMED PLATE",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ara plakası"
+    },
+    {
+     "code": "04",
+     "pn": "2579 30",
+     "qty": "11",
+     "name": "AGB TORX SCREW, DIAM 6X100-17",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman torx cıvata, Ø6X100-17"
+    },
+    {
+     "code": "05",
+     "pn": "2227 18",
+     "qty": "01",
+     "name": "AGB STOP WASHER, 45,2X50/50-1,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman stop pul, 45,2X50/50-1,5"
+    },
+    {
+     "code": "06",
+     "pn": "2264 20",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX SEAL, 45,2X58-7",
+     "applicable": "",
+     "name_tr": "Otomatik dişli kutu contası, 45,2X58-7"
+    },
+    {
+     "code": "07",
+     "pn": "2263 29",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 178-TO 3",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø178-TO 3"
+    },
+    {
+     "code": "08",
+     "pn": "2210 47",
+     "qty": "09",
+     "name": "AGB TORX SCREW, DIAM 6X100-20",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman torx cıvata, Ø6X100-20"
+    }
+   ]
+  },
+  "D2F223F07A": {
+   "baslik": "GEAR BOX CLUTCH 'E'",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F223F07A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2345 30",
+     "qty": "01",
+     "name": "AGB DRIVING SHAFT",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman tahrik mili"
+    },
+    {
+     "code": "02",
+     "pn": "2312 45",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 23-TO 2,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø23-TO 2,65"
+    },
+    {
+     "code": "03",
+     "pn": "2319 01",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "04",
+     "pn": "2312 46",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 57-TO 2,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø57-TO 2,65"
+    },
+    {
+     "code": "05",
+     "pn": "2304 48",
+     "qty": "01",
+     "name": "AGB DIAPHRAGM, H4,3X132,3-1,95-10,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman diaphragm, H4,3X132,3-1,95-10,5"
+    },
+    {
+     "code": "06",
+     "pn": "2307 81",
+     "qty": "01",
+     "name": "AGB RETAINING DISC, 44,6X133,6-13,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman retaining disk, 44,6X133,6-13,5"
+    },
+    {
+     "code": "07",
+     "pn": "2312 45",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 23-TO 2,65",
+     "applicable": "-",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø23-TO 2,65",
+     "applicable_tr": "–"
+    },
+    {
+     "code": "08",
+     "pn": "2310 86",
+     "qty": "01",
+     "name": "A/GB 1/2 FLANGES SET, 38,4X44,2X48,3-3",
+     "applicable": "",
+     "name_tr": "A/gb 1/2 flanges takım, 38,4X44,2X48,3-3"
+    },
+    {
+     "code": "09",
+     "pn": "2307 82",
+     "qty": "01",
+     "name": "AGB ELASTIC DISC, 30DTS155,4X185,2-1,3",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman elastik disk, 30DTS155,4X185,2-1,3"
+    },
+    {
+     "code": "10",
+     "pn": "2307 98",
+     "qty": "05",
+     "name": "AGB EXTERNAL DISC, 30DTS-155X185-2,10",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 30 DTS-155X185-2,10"
+    },
+    {
+     "code": "11",
+     "pn": "2307 84",
+     "qty": "05",
+     "name": "DISC LINING, 30DTS148,4X178,5-1,5",
+     "applicable": "",
+     "name_tr": "Balatalı disk, 30DTS148,4X178,5-1,5"
+    },
+    {
+     "code": "12",
+     "pn": "2307 87",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, 30DTS-155X185-4,80",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 30 DTS-155X185-4,80"
+    },
+    {
+     "code": "12",
+     "pn": "2307 88",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, 30DTS-155X185-3,90",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 30 DTS-155X185-3,90"
+    },
+    {
+     "code": "13",
+     "pn": "2310 88",
+     "qty": "01",
+     "name": "AGB SHAFT STOP-RING, 175,7X185,7-3,05",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman mil stop-ring, 175,7X185,7-3,05"
+    },
+    {
+     "code": "14",
+     "pn": "2347 62",
+     "qty": "01",
+     "name": "AGB NEEDLE BEARING, 30X48-4,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman needle yatak, 30X48-4,5"
+    },
+    {
+     "code": "15",
+     "pn": "2303 24",
+     "qty": "01",
+     "name": "AGB DISK HOLDER, 30DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman disk taşıyıcı, 30 diş"
+    },
+    {
+     "code": "16",
+     "pn": "2310 89",
+     "qty": "01",
+     "name": "AGB SHAFT STOP-RING, 20,3X2",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman mil stop-ring, 20,3X2"
+    },
+    {
+     "code": "17",
+     "pn": "2304 50",
+     "qty": "01",
+     "name": "AGB PISTON RING, 21X23-2",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman piston halkası, 21X23-2"
+    },
+    {
+     "code": "18",
+     "pn": "2312 48",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 117-TO 2,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø117-TO 2,65"
+    },
+    {
+     "code": "19",
+     "pn": "2312 49",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 53,64-TO 2,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø53,64-TO 2,65"
+    },
+    {
+     "code": "20",
+     "pn": "2319 02",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "21",
+     "pn": "2319 03",
+     "qty": "01",
+     "name": "AGB RETAINING DISC, 56X111,7-16,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman retaining disk, 56X111,7-16,5"
+    },
+    {
+     "code": "22",
+     "pn": "2312 50",
+     "qty": "01",
+     "name": "AGB RING SEAL, DIAM 101,27-TO 2,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman O-ring contası, Ø101,27-TO 2,65"
+    },
+    {
+     "code": "23",
+     "pn": "2304 49",
+     "qty": "01",
+     "name": "AGB DIAPHRAGM, 62,1X132-1,95-14",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman diaphragm, 62,1X132-1,95-14"
+    },
+    {
+     "code": "24",
+     "pn": "2310 87",
+     "qty": "01",
+     "name": "A/GB 1/2 FLANGES SET, 52,6X58,4X65,6-3,5",
+     "applicable": "",
+     "name_tr": "A/gb 1/2 flanges takım, 52,6X58,4X65,6-3,5"
+    }
+   ]
+  },
+  "D2F223F40A": {
+   "baslik": "EPICYCLIC TRAIN",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F223F40A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2379 05",
+     "qty": "01",
+     "name": "AGB CROWN-WHEEL, 81DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman planet çemberi (çember dişli), 81 diş"
+    },
+    {
+     "code": "02",
+     "pn": "2379 06",
+     "qty": "01",
+     "name": "AGB EPICYCLIC GEAR, 20DTS-95DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman planet dişlisi, 20 DTS-95 diş"
+    },
+    {
+     "code": "03",
+     "pn": "2379 07",
+     "qty": "01",
+     "name": "AGB DRIVING-PINION, 39DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman güneş dişlisi (tahrik pinyonu), 39 diş"
+    },
+    {
+     "code": "04",
+     "pn": "2310 90",
+     "qty": "01",
+     "name": "AGB SHAFT STOP-RING, 30,8X35,4-1,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman mil stop-ring, 30,8X35,4-1,5"
+    },
+    {
+     "code": "05",
+     "pn": "2347 63",
+     "qty": "01",
+     "name": "AGB NEEDLE BEARING, 40X59-5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman needle yatak, 40X59-5"
+    },
+    {
+     "code": "06",
+     "pn": "2379 08",
+     "qty": "01",
+     "name": "AGB EPICYCLIC GEAR",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman planet dişlisi"
+    },
+    {
+     "code": "07",
+     "pn": "2310 91",
+     "qty": "01",
+     "name": "AGB SHAFT STOP-RING, 130,8X137,6-2",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman mil stop-ring, 130,8X137,6-2"
+    },
+    {
+     "code": "08",
+     "pn": "2385 25",
+     "qty": "02",
+     "name": "OIL DEFLECTOR FOR AGB",
+     "applicable": "",
+     "name_tr": "Yağ deflector for otomatik şanzıman"
+    },
+    {
+     "code": "09",
+     "pn": "2379 09",
+     "qty": "01",
+     "name": "AGB DRIVING-PINION, 37DTS -30DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman güneş dişlisi (tahrik pinyonu), 37 diş -30 diş"
+    },
+    {
+     "code": "10",
+     "pn": "2348 86",
+     "qty": "01",
+     "name": "AGB STOP WASHER, 37,7X50,7-3",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman stop pul, 37,7X50,7-3"
+    },
+    {
+     "code": "11",
+     "pn": "2347 64",
+     "qty": "01",
+     "name": "AGB NEEDLE BEARING, 33X50-4",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman needle yatak, 33X50-4"
+    }
+   ]
+  },
+  "D2F223F57A": {
+   "baslik": "DRIVER PINION",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F223F57A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2375 41",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,40",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,40"
+    },
+    {
+     "code": "01",
+     "pn": "2375 42",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,45",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,45"
+    },
+    {
+     "code": "01",
+     "pn": "2375 43",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,50",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,50"
+    },
+    {
+     "code": "01",
+     "pn": "2375 44",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,55",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,55"
+    },
+    {
+     "code": "01",
+     "pn": "2375 45",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,60",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,60"
+    },
+    {
+     "code": "01",
+     "pn": "2375 46",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,65",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,65"
+    },
+    {
+     "code": "01",
+     "pn": "2375 47",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,70",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,70"
+    },
+    {
+     "code": "01",
+     "pn": "2375 48",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,75",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,75"
+    },
+    {
+     "code": "01",
+     "pn": "2375 49",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,80",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,80"
+    },
+    {
+     "code": "01",
+     "pn": "2375 60",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,825",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,825"
+    },
+    {
+     "code": "01",
+     "pn": "2375 50",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,85",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,85"
+    },
+    {
+     "code": "01",
+     "pn": "2375 61",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,875",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,875"
+    },
+    {
+     "code": "01",
+     "pn": "2375 51",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,90",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,90"
+    },
+    {
+     "code": "01",
+     "pn": "2375 62",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,925",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,925"
+    },
+    {
+     "code": "01",
+     "pn": "2375 52",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-5,95",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-5,95"
+    },
+    {
+     "code": "01",
+     "pn": "2375 53",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6"
+    },
+    {
+     "code": "01",
+     "pn": "2375 54",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,05",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,05"
+    },
+    {
+     "code": "01",
+     "pn": "2375 55",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,10",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,10"
+    },
+    {
+     "code": "01",
+     "pn": "2375 56",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,15",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,15"
+    },
+    {
+     "code": "01",
+     "pn": "2375 57",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,20",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,20"
+    },
+    {
+     "code": "01",
+     "pn": "2375 58",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,25",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,25"
+    },
+    {
+     "code": "01",
+     "pn": "2375 59",
+     "qty": "01",
+     "name": "AGB ADJUSTING SPACER, 48,2X53,5-6,30",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ayar ara parça, 48,2X53,5-6,30"
+    },
+    {
+     "code": "02",
+     "pn": "2387 16",
+     "qty": "01",
+     "name": "AGB DRIVING GEAR, 58DTS ( CD 58X71 )",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman çıkış dişlisi, 58 diş ( CD 58X71 )"
+    },
+    {
+     "code": "03",
+     "pn": "2372 56",
+     "qty": "01",
+     "name": "AGB BEARING, LEFT, 48X80,962-19,05",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak, sol, 48X80,962-19,05"
+    },
+    {
+     "code": "04",
+     "pn": "2346 22",
+     "qty": "01",
+     "name": "AGB BEARING PILLOW-BLOCK",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak pillow-block"
+    },
+    {
+     "code": "05",
+     "pn": "2372 57",
+     "qty": "01",
+     "name": "AGB BEARING, RIGHT, 46X75-18",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak, sağ, 46X75-18"
+    },
+    {
+     "code": "07",
+     "pn": "2304 51",
+     "qty": "01",
+     "name": "AGB CASTLE NUT, 45X150",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman castle somun, 45X150"
+    },
+    {
+     "code": "08",
+     "pn": "2385 26",
+     "qty": "16",
+     "name": "AGB TORX SCREW, 8X125-25",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman torx cıvata, 8X125-25"
+    },
+    {
+     "code": "09",
+     "pn": "2371 65",
+     "qty": "01",
+     "name": "AGB MIDDLE SHAFT, 23 DTS - 71 DTS",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman ara mili, 23 diş - 71 diş"
+    },
+    {
+     "code": "10",
+     "pn": "2372 54",
+     "qty": "01",
+     "name": "AGB BEARING, RIGHT, 34,9X65,1-18",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak, sağ, 34,9X65,1-18"
+    },
+    {
+     "code": "11",
+     "pn": "2372 55",
+     "qty": "01",
+     "name": "AGB BEARING, LEFT, 29,98X62-18,16",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak, sol, 29,98X62-18,16"
+    }
+   ]
+  },
+  "D2F223F65A": {
+   "baslik": "BRAKES 'C' AND 'D' BVA",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F223F65A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2319 04",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "02",
+     "pn": "2307 A2",
+     "qty": "01",
+     "name": "AGB ELASTIC DISC, 155,4X170-1,4",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman elastik disk, 155,4X170-1,4"
+    },
+    {
+     "code": "03",
+     "pn": "2303 26",
+     "qty": "01",
+     "name": "AGB DISK HOLDER, 24 DTS-147X223-38,6",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman disk taşıyıcı, 24 DTS-147X223-38,6"
+    },
+    {
+     "code": "04",
+     "pn": "2307 C0",
+     "qty": "04",
+     "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-1,8",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 24 DTS-146X176,6-1,8"
+    },
+    {
+     "code": "05",
+     "pn": "2307 A4",
+     "qty": "04",
+     "name": "DISC LINING, 40DTS-137X168,5-1,57",
+     "applicable": "",
+     "name_tr": "Balatalı disk, 40 DTS-137X168,5-1,57"
+    },
+    {
+     "code": "06",
+     "pn": "2304 52",
+     "qty": "01",
+     "name": "AGB DIAPHRAGM, 12DTS-173X212,8-1,95",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman diaphragm, 12 DTS-173X212,8-1,95"
+    },
+    {
+     "code": "07",
+     "pn": "2307 C0",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-1,8",
+     "applicable": "-",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 24 DTS-146X176,6-1,8",
+     "applicable_tr": "–"
+    },
+    {
+     "code": "07",
+     "pn": "2307 C1",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-2:10",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 24 DTS-146X176,6-2:10"
+    },
+    {
+     "code": "07",
+     "pn": "2307 C2",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, 24DTS-146X176,6-2/40",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), 24 DTS-146X176,6-2/40"
+    },
+    {
+     "code": "08",
+     "pn": "2310 92",
+     "qty": "01",
+     "name": "AGB SHAFT SNAP-RING, 182-1,6",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman mil snap-ring, 182-1,6"
+    },
+    {
+     "code": "09",
+     "pn": "2307 C3",
+     "qty": "02",
+     "name": "DISC LINING, 24DTS-155X214-2,22",
+     "applicable": "",
+     "name_tr": "Balatalı disk, 24 DTS-155X214-2,22"
+    },
+    {
+     "code": "10",
+     "pn": "2307 C5",
+     "qty": "01",
+     "name": "AGB EXTERNAL DISC, H0DTS-148,4X197-3,6",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman dış disk (çelik), H0 DTS-148,4X197-3,6"
+    },
+    {
+     "code": "11",
+     "pn": "2304 54",
+     "qty": "01",
+     "name": "AGB DIAPHRAGM, 200X210-1,15",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman diaphragm, 200X210-1,15"
+    },
+    {
+     "code": "12",
+     "pn": "2310 A5",
+     "qty": "01",
+     "name": "AGB BLOCKING RINGS SET, 207,9X213,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman blocking rings takım, 207,9X213,5"
+    },
+    {
+     "code": "14",
+     "pn": "2322 20",
+     "qty": "01",
+     "name": "AGB KEY, 7X8-12,5",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman key, 7X8-12,5"
+    },
+    {
+     "code": "15",
+     "pn": "2301 A9",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX CYLINDER",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman silindiri"
+    },
+    {
+     "code": "16",
+     "pn": "2319 06",
+     "qty": "01",
+     "name": "AUTOMATIC GEAR-BOX PISTON",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman pistonu"
+    },
+    {
+     "code": "17",
+     "pn": "2310 A7",
+     "qty": "01",
+     "name": "AGB BLOCKING RINGS SET, 218,2 X 230,2 EP*",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman blocking rings takım, 218,2 X 230,2 EP*"
+    }
+   ]
   },
   "D2F224D55A": {
    "baslik": "AUTOMATIC GEARBOX CONTROL LEVER",
@@ -17280,6 +18626,22 @@
     ]
    }
   },
+  "D2F225C01A": {
+   "baslik": "BVA HYDRAULIC UNIT",
+   "uygulama": "HP20 (AG)",
+   "tarih": "23.07.2011",
+   "img": "img/D2F225C01A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "2570 C8",
+     "qty": "01",
+     "name": "BVA HYDRAULIC UNIT, Position 326",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman hidrolik blok (valf gövdesi), ref. 326"
+    }
+   ]
+  },
   "D2F225C40A": {
    "baslik": "ELECTRONIC BOX",
    "uygulama": "HP20 (AG) And Until OPR 10800",
@@ -17421,6 +18783,62 @@
      0.1776
     ]
    }
+  },
+  "D2F331A75A": {
+   "baslik": "FRONT DIFFERENTIAL",
+   "uygulama": "HP20 (AG)",
+   "tarih": "21.02.2012",
+   "img": "img/D2F331A75A.jpg",
+   "satirlar": [
+    {
+     "code": "01",
+     "pn": "3118 A4",
+     "qty": "01",
+     "name": "COMPL DIFFERENTIAL HOUSING AGB",
+     "applicable": "",
+     "name_tr": "Komple diferansiyel gövdesi (otomatik şanzıman)"
+    },
+    {
+     "code": "03",
+     "pn": "3125 33",
+     "qty": "02",
+     "name": "AGB BEARING, 50X80-20",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman yatak, 50X80-20"
+    },
+    {
+     "code": "04",
+     "pn": "3103 J3",
+     "qty": "01",
+     "name": "AGB REAR AXLE CROWN-WHEEL, 66 DTS ( CP 23X66 )",
+     "applicable": "",
+     "name_tr": "Diferansiyel ayna dişlisi (otomatik şanzıman), 66 diş ( CP 23X66 )"
+    },
+    {
+     "code": "05",
+     "pn": "3119 52",
+     "qty": "12",
+     "name": "AGB SCREW, DIAM 12X150-40",
+     "applicable": "",
+     "name_tr": "Otomatik şanzıman cıvatası, Ø12X150-40"
+    },
+    {
+     "code": "06",
+     "pn": "3121 38",
+     "qty": "01",
+     "name": "AUTOM GEAR-BOX SEAL, LEFT, 40 X 64 - 8",
+     "applicable": "",
+     "name_tr": "Otomatik dişli kutu contası, sol, 40 X 64 - 8"
+    },
+    {
+     "code": "07",
+     "pn": "3121 44",
+     "qty": "01",
+     "name": "GEAR-BOX SEAL, 40X58-10, Replaced by 16088167 80",
+     "applicable": "",
+     "name_tr": "Dişli kutu contası, 40X58-10, yenisi: 16088167 80"
+    }
+   ]
   },
   "D2F332E36A": {
    "baslik": "DRIVESHAFT",
@@ -24072,7 +25490,7 @@
      "qty": "01",
      "name": "SET OF CONNECTOR SEALS, 1 SACHET DE 4 JOINTS, Replaced by 6585 P8",
      "applicable": "",
-     "name_tr": "Set of konnektör seals, 1 SACHET DE 4 JOINTS, yenisi: 6585 P8"
+     "name_tr": "Takım of konnektörü seals, 1 SACHET DE 4 JOINTS, yenisi: 6585 P8"
     },
     {
      "code": "70",

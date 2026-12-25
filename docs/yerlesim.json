@@ -1264,6 +1264,134 @@
   ]
  },
  {
+  "id": "konvertor",
+  "ad": "Tork konvertörü",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.241,
+   -0.178,
+   -0.178
+  ],
+  "max": [
+   0.326,
+   0.178,
+   0.178
+  ]
+ },
+ {
+  "id": "sanzimanpompasi",
+  "ad": "Şanzıman yağ pompası",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.32,
+   -0.092,
+   -0.092
+  ],
+  "max": [
+   0.357,
+   0.092,
+   0.092
+  ]
+ },
+ {
+  "id": "planetsetleri",
+  "ad": "Planet dişli setleri (2)",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.409,
+   -0.083,
+   -0.083
+  ],
+  "max": [
+   0.49,
+   0.083,
+   0.083
+  ]
+ },
+ {
+  "id": "debriyajlar",
+  "ad": "B ve E debriyajları",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.3,
+   -0.124,
+   -0.124
+  ],
+  "max": [
+   0.565,
+   0.124,
+   0.124
+  ]
+ },
+ {
+  "id": "frenler",
+  "ad": "C, D ve F frenleri",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.414,
+   -0.112,
+   -0.112
+  ],
+  "max": [
+   0.498,
+   0.112,
+   0.1
+  ]
+ },
+ {
+  "id": "valfgovdesi",
+  "ad": "Valf gövdesi (hidrolik blok)",
+  "sistem": "aktarma",
+  "guven": "T",
+  "min": [
+   0.478,
+   -0.142,
+   0.135
+  ],
+  "max": [
+   0.584,
+   0.08,
+   0.165
+  ]
+ },
+ {
+  "id": "aradisli",
+  "ad": "Çıkış dişlisi ve ara mil",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.358,
+   -0.166,
+   -0.113
+  ],
+  "max": [
+   0.42,
+   0.053,
+   0.054
+  ]
+ },
+ {
+  "id": "diferansiyel",
+  "ad": "Diferansiyel",
+  "sistem": "aktarma",
+  "guven": "Y",
+  "min": [
+   0.305,
+   -0.185,
+   -0.245
+  ],
+  "max": [
+   0.555,
+   -0.015,
+   -0.075
+  ]
+ },
+ {
   "id": "lastik",
   "ad": "Ön lastikler (205/60 R16)",
   "sistem": "ontakim",

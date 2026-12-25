@@ -151,7 +151,7 @@ part('supompasi', 'Su pompası', 'sogutma', 'D2F112A72A', ['01', '02'],
 # --- hava ve turbo ---
 part('turbo', 'Turbo (Garrett GT1749V, değişken geometrili)', 'hava', 'D2F003L16A', ['01', '08'],
      'Kompresör ve türbin gövdesi ölçüsü yayımlanmamış (temsili)', 'T',
-     'Değişken kanatçıklarını vakum kapsülü (08) ve ayar çubuğu ayarlar. Şekil katalog çiziminden detaylandırıldı (v3.3): kompresör ve türbin salyangozları, 4 saplamalı giriş, 3 kulaklı çıkış flanşı, üstte yağ girişi, altta 2 cıvatalı dönüş flanşı. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.',
+     'Değişken kanatçıklarını vakum kapsülü (08) ve ayar çubuğu ayarlar. Türbin gövdesinin içinde türbin çarkı ve değişken kanat halkası var: kanatlar motor beyninin vakum komutuyla açılıp kapanır, çubuk ve ayar kolu birlikte oynar (modelde kanat sayısı 11 ve açılar temsili; Rehber > Dersler > Değişken kanatlı turbo). Şekil katalog çiziminden detaylandırıldı (v3.3): kompresör ve türbin salyangozları, 4 saplamalı giriş, 3 kulaklı çıkış flanşı, üstte yağ girişi, altta 2 cıvatalı dönüş flanşı. Garrett no 756047 / 753556. Şaft krank miliyle paralel varsayıldı.',
      f'{EPC}, çizim D2F003L16A; Garrett numarası: winparts.co.uk, opisto.fr', (0, -0.05, -0.30))
 part('turboyag', 'Turbo yağ besleme ve dönüş boruları', 'hava', 'D2F003L16A', ['03', '04', '05'],
      '—', 'T', 'Turbo milini bloktan gelen motor yağı yağlar ve soğutur; yağ karterine geri döner.', '', (0, -0.05, -0.30))
@@ -269,7 +269,7 @@ part('kizdirma', 'Kızdırma bujileri (4) ve kontrol kutusu', 'elektrik', 'D2F55
 # --- şanzıman ve aktarma ---
 part('sanziman', 'Otomatik şanzıman (ZF 4HP20)', 'aktarma', 'D2F222B05A', ['01'],
      '4 ileri · tork konvertörlü', 'T',
-     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili; içinde tork konvertörü görünür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, sensörler. Vites seçici kolu ayrı hareketli parça (Şanzıman vites seçici kolu).',
+     'Katalogda "HP20": 4 ileri otomatik, yani ZF 4HP20 doğrulandı. Gövde şekli temsili. Bilgi panelindeki "İçini göster" gövdeyi yarı saydam yapar ve iç parçaları (tork konvertörü, yağ pompası, debriyajlar, planet setleri, frenler, valf gövdesi, ara mil, diferansiyel) gösterir; vites düğmeleriyle her vitesin oranı ve kapalı elemanları görülür. Şekil katalog çiziminden detaylandırıldı (v3.4): çan flanşı ve cıvata kulakları, hidrolik blok kapağı (yüzü temsili), filtre karteri, tapalar, diferansiyel şişkinliği, sensörler. Vites seçici kolu ayrı hareketli parça (Şanzıman vites seçici kolu).',
      f'{EPC}, çizimler D2F222B05A, D2F222E01A, D2F222E50A', (0.25, 0, 0))
 part('sanzimanbeyni', 'Şanzıman beyni (TCU)', 'aktarma', 'D2F225C40A', ['01'],
      '—', 'T', 'Vites geçişlerini yönetir. OPR 10800 öncesi sürüm. Yeri temsili.', '', (0.25, 0.10, 0.05))
@@ -284,6 +284,52 @@ part('takozsol', 'Sol takoz (şanzıman)', 'aktarma', 'D2F118A66L', ['12', '13',
      '—', 'T', 'Şanzımanı gövdeye bağlar.', '', (0.15, 0.10, 0))
 part('torkkolu', 'Tork kolu (alt bağlantı)', 'aktarma', 'D2F118A66L', ['03', '17', '01'],
      'Üst kol boyu 163,5 mm · Ø52', 'T', 'Motorun ileri-geri sallanmasını sınırlar.', '', (0, -0.10, -0.10))
+# Şanzıman içi (ikinci gece D1-A): ZF 4HP20 iç parçaları (şekiller builders/aktarma.js, vites tablosu ve kaynaklar vites.json).
+# Konvertör dışındakiler varsayılan gizli: "İçini göster" (vites.js) açıkken ya da listeden seçilince görünür. 'gizli' bayrağı
+# kullanılmadı (araçta takılı parçalar; çakışma denetimine girsinler). Diş sayıları çizim satırlarından (DTS = diş).
+SIC = 'Şanzıman gövdesinin içinde: bilgi panelindeki "İçini göster" ile görünür, gövde yarı saydam olur.'
+part('konvertor', 'Tork konvertörü', 'aktarma', 'D2F222E01A', [],
+     'Ø ≈ 278 mm (temsili) · pompa çarkı, türbin, stator, kilitleme debriyajı', 'T',
+     'Motorla şanzıman arasındaki yağlı kavrama. Pompa çarkı motorla döner ve yağı türbine üfler; türbin giriş milini çevirir. '
+     'Stator, türbinden dönen yağı geri yönlendirip kalkışta torku artırır. Kalkışta türbin pompadan geri kalır (kayma); kilitleme '
+     'debriyajı yüksek viteste ve devirde kapanınca kayma biter. Kabuğu yarı saydam çizildi. Çizim konvertör gövdesinin (çan); '
+     'konvertörün kendi satırı indirilen çizimlerde yok.',
+     f'{EPC}, çizim D2F222E01A (konvertör gövdesi); kilitleme: go4trans.com 4HP20', (0.12, 0, 0))
+part('sanzimanpompasi', 'Şanzıman yağ pompası', 'aktarma', 'D2F223F03A', ['01', '03'],
+     'Keçe Ø178 mm (katalog) · iç dişli 11 / dış çember 12 diş (temsili)', 'Y',
+     'Tork konvertörünün göbeği çevirir; motor çalıştıkça şanzımana basınçlı yağ verir. Debriyajlar ve frenler bu yağ basıncıyla kapanır. ' + SIC,
+     '', (0.2, 0, 0))
+part('planetsetleri', 'Planet dişli setleri (2)', 'aktarma', 'D2F223F40A', ['01', '02', '03', '06', '09'],
+     '1. takım: güneş 39, çember 81 · 2. takım: güneş 37, çember 95 diş (katalog) · planetler 21 / 29 diş (türetildi)', 'Y',
+     'Her takımda ortada güneş dişlisi, çevresinde planet dişlileri (taşıyıcıya takılı) ve dışta iç dişli çember var. '
+     'Bir eleman tutulup diğeri çevrilince üçüncüsü başka hızda döner; vitesleri bu verir. 1. taşıyıcı 2. çembere bağlı (çıkış), '
+     '1. çember 2. taşıyıcıya bağlı. Planet diş sayıları çember ile güneş farkından türetildi; planet sayısı (4) temsili. ' + SIC,
+     '', (0.40, 0, 0))
+part('debriyajlar', 'B ve E debriyajları', 'aktarma', 'D2F223F07A', ['01', '03', '10', '11', '15', '20'],
+     'Diskler dış Ø185 / iç Ø155 mm, 30 diş (katalog)', 'Y',
+     'Debriyaj (kavrama) iki dönen parçayı birleştirir. Giriş milindeki tambur B ile 2. güneşi, E ile 1. çemberi (ve 2. taşıyıcıyı) çevirir. '
+     'Diskler yağ basıncıyla sıkışınca kapanır. Kapalı debriyaj yeşil yanar. B debriyajının diskleri D2F223F15A çiziminde. ' + SIC,
+     f'{EPC}, çizimler D2F223F07A, D2F223F15A', (0.48, 0, 0))
+part('frenler', 'C, D ve F frenleri', 'aktarma', 'D2F223F65A', ['01', '03', '04', '05', '09', '15', '16'],
+     'D balatası 155 × 214 mm · C ve F balatası 137 × 168,5 mm (katalog)', 'Y',
+     'Fren burada bir dişli elemanını şanzıman gövdesine tutar, dönmesini durdurur. C 2. güneşi, D 1. çemberi (ve 2. taşıyıcıyı), '
+     'F 1. güneşi tutar. Kapalı fren yeşil yanar. F freni D2F223F76A çiziminde. ' + SIC,
+     f'{EPC}, çizimler D2F223F65A, D2F223F76A', (0.34, 0, 0))
+part('valfgovdesi', 'Valf gövdesi (hidrolik blok)', 'aktarma', 'D2F225C01A', ['01'],
+     '—', 'T',
+     'Yağ kanalları ve sürgülü valflerden oluşan blok. Şanzıman beyni elektrovalfleri sürer; valfler yağı ilgili debriyaja ya da frene '
+     'gönderir, vites böyle değişir. Gövdenin ön yüzündeki kapağın içinde. Elektrovalfler D2F225C25A çiziminde. ' + SIC,
+     f'{EPC}, çizimler D2F225C01A, D2F225C25A', (0.25, 0, 0.12))
+part('aradisli', 'Çıkış dişlisi ve ara mil', 'aktarma', 'D2F223F57A', ['02', '09'],
+     'Çıkış 58 → ara mil 71 diş · ara mil pinyonu 23 → diferansiyel 66 diş (katalog)', 'Y',
+     'Planet setinden çıkan hareket çıkış dişlisiyle ara mile, ara milin pinyonuyla diferansiyele geçer. Park (P) konumunda kilit tırnağı '
+     'çıkıştaki park dişlisine girer, tekerlekler kilitlenir. Ara milin yeri dişli yarıçaplarından hesaplandı (temsili). ' + SIC,
+     f'{EPC}, çizimler D2F223F57A, D2F222B05A ("CP 23X66 - CD 58X71")', (0.27, -0.06, 0))
+part('diferansiyel', 'Diferansiyel', 'aktarma', 'D2F331A75A', ['01', '04'],
+     'Çember 66 diş · son çevrim 71/58 × 66/23 ≈ 3,51 (katalog)', 'Y',
+     'Gücü iki aks miline böler. Virajda dıştaki tekerleğin daha hızlı dönmesine izin verir (içindeki küçük dişliler sayesinde). '
+     'Düz yolda bütün grup çemberle birlikte döner. ' + SIC,
+     f'{EPC}, çizimler D2F331A75A, D2F222B05A', (0.25, -0.10, -0.12))
 
 # --- ön takım, tekerlek ve fren (4. dalga · B1) ---
 ONT = ('Ön aks çizimi OPR 10373/10374 arasında ikiye bölünüyor; araç bu aralıkta olabilir. '
@@ -941,7 +987,8 @@ TUR = {
     'yag': ['yagpompasi', 'yagfiltresi', 'fiskiyeler', 'yagcubugu'],
     'aksesuar': ['akskayis', 'alternator', 'kompresor', 'akgergi'],
     'elektrik': ['aku', 'mars', 'kizdirma'],
-    'aktarma': ['sanziman', 'sanzimanbeyni', 'sanzimansogutucu', 'akslar', 'takozsag', 'takozsol', 'torkkolu'],
+    'aktarma': ['sanziman', 'konvertor', 'sanzimanpompasi', 'debriyajlar', 'planetsetleri', 'frenler', 'valfgovdesi', 'aradisli',
+                'diferansiyel', 'sanzimanbeyni', 'sanzimansogutucu', 'akslar', 'takozsag', 'takozsol', 'torkkolu'],
     'ontakim': ['lastik', 'jant', 'gobek', 'frendiski', 'kaliper', 'porya', 'altsalincak', 'rotiller', 'yay', 'amortisor', 'virajdemiri'],
     'direksiyon': ['direksiyonmili', 'direksiyonkutusu', 'rotkollari', 'gep', 'direksiyonboru'],
     'fren': ['vakumpompasi', 'vakumhortumu', 'frenservosu', 'anamerkez', 'hidrolikdeposu', 'absblogu', 'frenborulari'],

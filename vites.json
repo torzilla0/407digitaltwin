@@ -1,0 +1,71 @@
+{
+  "surum": "ikinci gece D1-A (25 Ara 2026)",
+  "aciklama": "ZF 4HP20 (katalogda HP20 / BVA4): vites tablosu, oranlar, diş sayıları, kısa açıklamalar ve kaynaklar. Hareket builders/aktarma.js (HP20, hp20Kin) içinde aynı sayılarla hesaplanır; tools/vites_test.mjs ikisinin uyumunu sınar.",
+  "oranlar": { "R": -2.568, "1": 2.718, "2": 1.481, "3": 1.0, "4": 0.72 },
+  "oranKaynak": "wiki",
+  "disler": {
+    "S1": 39, "R1": 81, "P1": 21, "S2": 37, "R2": 95, "P2": 29,
+    "cikis": 58, "araBuyuk": 71, "araPinyon": 23, "diferansiyel": 66,
+    "not": "S1, R1, S2, R2: katalog D2F223F40A (39, 81, 37 diş; 95 diş 02 numaralı parçada). Planet diş sayıları (21, 29) çember − güneş farkının yarısı (türetildi). 58/71 ve 23/66: katalog D2F223F57A, D2F331A75A ve şanzıman satırındaki 'CP 23X66 - CD 58X71'."
+  },
+  "sonCevrim": {
+    "oran": 3.5127,
+    "hesap": "71/58 × 66/23 = 1,2241 × 2,8696",
+    "aciklama": "Çıkış dişlisinden tekerleğe toplam azaltma: önce ara mil (58 → 71), sonra diferansiyel (23 → 66).",
+    "kaynak": "katalog_b05"
+  },
+  "baglanti": {
+    "aciklama": "İki basit planet takımı. 1. takımın taşıyıcısı 2. takımın çemberine bağlı (çıkış); 1. takımın çemberi 2. takımın taşıyıcısına bağlı.",
+    "not": "Bu bağlantı ve aşağıdaki tablo kaynakta tablo olarak görülmedi; katalogdaki diş sayıları ve eleman adları, onarım kılavuzundaki parça adlarıyla (\"giriş mili ve B/E debriyajı\", \"B/C iç disk taşıyıcılı güneş\", \"D freni balataları ve 1. çember\", \"1. taşıyıcı / 2. çember\") birlikte Willis denklemiyle çözülerek bulundu. Dört ileri ve geri oranın hepsini Wikipedia'daki değerlerle birebir verir (tools/vites_test.mjs). Wikipedia 4HP20 için '2 fren, 3 debriyaj' yazar; katalog ve kılavuz ise B ve E debriyajlarını, C, D ve F frenlerini adlandırır (A adı geçmez)."
+  },
+  "elemanlar": {
+    "B": { "ad": "B debriyajı", "tur": "debriyaj", "is": "Giriş milini 2. güneş dişlisine (37 diş) bağlar." },
+    "E": { "ad": "E debriyajı", "tur": "debriyaj", "is": "Giriş milini 1. çembere (81 diş) ve 2. taşıyıcıya bağlar." },
+    "C": { "ad": "C freni", "tur": "fren", "is": "2. güneş dişlisini gövdeye tutar." },
+    "D": { "ad": "D freni", "tur": "fren", "is": "1. çemberi ve 2. taşıyıcıyı gövdeye tutar." },
+    "F": { "ad": "F freni", "tur": "fren", "is": "1. güneş dişlisini (39 diş) gövdeye tutar." },
+    "K": { "ad": "Kilitleme debriyajı", "tur": "konvertör", "is": "Tork konvertörünü kilitler: türbin pompa çarkıyla birlikte döner, kayma biter." }
+  },
+  "vitesler": {
+    "P": { "ad": "Park", "kapali": [], "metin": "Hiçbir debriyaj kapalı değil. Park kilidi tırnağı çıkıştaki park dişlisine girer, tekerlekler kilitlenir." },
+    "R": { "ad": "Geri", "kapali": ["B", "D"], "metin": "B 2. güneşi çevirir, D 2. taşıyıcıyı tutar. 2. çember ters yönde döner: araç geri gider." },
+    "N": { "ad": "Boş", "kapali": [], "metin": "Hiçbir debriyaj ya da fren kapalı değil. Giriş mili döner ama güç çıkışa geçmez." },
+    "D": { "ad": "Sürüş", "kapali": [], "metin": "Şanzıman beyni 1 → 2 → 3 → 4 vitesleri hıza ve gaza göre kendisi seçer." },
+    "1": { "ad": "1. vites", "kapali": ["B", "F"], "metin": "B 2. güneşi çevirir, F 1. güneşi tutar. İki takım birlikte çalışır, en büyük azaltma." },
+    "2": { "ad": "2. vites", "kapali": ["E", "F"], "metin": "E 1. çemberi çevirir, F 1. güneşi tutar. Yalnız 1. takım çalışır." },
+    "3": { "ad": "3. vites", "kapali": ["B", "E"], "metin": "B ve E birlikte kapalı: iki eleman aynı hızda döner, bütün takım tek parça gibi döner. Doğrudan bağlantı." },
+    "4": { "ad": "4. vites", "kapali": ["E", "C"], "metin": "E 2. taşıyıcıyı çevirir, C 2. güneşi tutar. Çıkış girişten hızlı döner (overdrive: yakıt tasarrufu)." }
+  },
+  "gecisler": {
+    "1-2": "1 → 2: B açıldı, E kapandı; F kapalı kaldı. Giriş artık 1. çemberi çevirir. Oran 2,72'den 1,48'e indi.",
+    "2-3": "2 → 3: F açıldı, B kapandı; E kapalı kaldı. Takım tek parça döner. Oran 1,00 (doğrudan).",
+    "3-4": "3 → 4: B açıldı, C kapandı; E kapalı kaldı. 2. güneş durur, çıkış girişten hızlı döner. Oran 0,72.",
+    "kilit": "Devir yeterince yüksek: kilitleme debriyajı kapandı, tork konvertörü artık kaymıyor."
+  },
+  "otomatik": [
+    { "vites": "1", "devir": 2400, "ms": 3800, "metin": "Kalkış, 1. vites: B debriyajı ve F freni kapalı. Oran 2,72: türbin 2,72 tur atınca çıkış 1 tur döner. Tork konvertörü kayıyor, stator torku artırıyor." },
+    { "vites": "2", "devir": 1900, "ms": 3800, "gecis": "1-2" },
+    { "vites": "3", "devir": 1700, "ms": 3800, "gecis": "2-3" },
+    { "vites": "4", "devir": 1800, "ms": 4200, "gecis": "3-4" }
+  ],
+  "kilitleme": {
+    "metin": "Kilitleme debriyajı bu gösterimde 3. ve 4. viteste 1500 dev/dk, 2. viteste 2500 dev/dk üstünde kapanır (eşikler temsili). Kaynağa göre 4HP20 kilitlemeyi 2. vitesten itibaren yapabilir.",
+    "kaynak": "go4trans"
+  },
+  "kayma": "Tork konvertörü kayması (türbinin pompa çarkından geri kalması) temsili: 1. vites ve geride %12, 2.'de %7, 3. ve 4.'de %4, kilitliyken %0.",
+  "terimler": {
+    "planet": "Planet dişli takımı: ortada güneş dişlisi, çevresinde taşıyıcıya takılı planet dişlileri, dışta iç dişli çember. Bir eleman tutulur, biri çevrilirse üçüncüsü başka hızda döner.",
+    "debriyaj": "Debriyaj (kavrama): iki dönen parçayı disklerini sıkıştırarak birleştirir.",
+    "fren": "Fren: bir dişli elemanını şanzıman gövdesine tutar, dönmesini durdurur.",
+    "oran": "Oran: giriş (türbin) kaç tur dönünce çıkış dişlisinin 1 tur döndüğü. Eksi işaret ters yön demek.",
+    "willis": "Willis denklemi: güneş hızı + (çember/güneş) × çember hızı = (1 + çember/güneş) × taşıyıcı hızı."
+  },
+  "kaynaklar": {
+    "wiki": { "kisa": "Wikipedia", "ad": "Wikipedia — ZF 4HP transmission (4HP20 oranları: R −2,568 · 2,718 · 1,481 · 1,000 · 0,720; 2 planet takımı)", "url": "https://en.wikipedia.org/wiki/ZF_4HP_transmission" },
+    "katalog_f40": { "kisa": "PSA kataloğu", "ad": "PSA parça kataloğu (catcar.info), çizim D2F223F40A EPICYCLIC TRAIN, HP20: çember 81, 20-95 diş, güneş 39 ve 37 diş", "url": "https://www.catcar.info/" },
+    "katalog_b05": { "kisa": "PSA kataloğu", "ad": "PSA parça kataloğu, çizim D2F222B05A AUTOMATIC GEARBOX, HP20: 'CP 23X66 - CD 58X71'; D2F223F57A (çıkış 58, ara mil 23-71), D2F331A75A (diferansiyel 66)", "url": "https://www.catcar.info/" },
+    "katalog_el": { "kisa": "PSA kataloğu", "ad": "PSA parça kataloğu, çizimler D2F223F07A (E debriyajı), D2F223F15A (B), D2F223F65A (C ve D frenleri), D2F223F76A (F freni), D2F223F03A (yağ pompası), D2F225C01A (hidrolik blok)", "url": "https://www.catcar.info/" },
+    "zf_kilavuz": { "kisa": "ZF onarım kılavuzu", "ad": "ZF 4HP20 Repair Manual (ZF Getriebe GmbH Saarbrücken, 99/04/01): B/E debriyajı, B/C iç disk taşıyıcılı güneş, D freni ve 1. çember, 1. disk taşıyıcı / 2. çember, iç dişli pompa", "url": "https://akpphelp.ru/images/contents/files/4HP20%20repair%20manual.pdf" },
+    "go4trans": { "kisa": "go4trans", "ad": "go4trans — 4HP20: kilitleme debriyajı 2. vitesten itibaren kilitler; C, D, F paketleri", "url": "https://go4trans.com/transmission/4hp20" }
+  }
+}

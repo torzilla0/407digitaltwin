@@ -83,6 +83,14 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Sağ motor takozu (hidrolik) | `takozsag` | aktarma | T | -0.535 / +0.398 / -0.035 | -0.215 / +0.501 / +0.256 |
 | Sol takoz (şanzıman) | `takozsol` | aktarma | T | +0.540 / +0.165 / -0.090 | +0.780 / +0.250 / +0.030 |
 | Tork kolu (alt bağlantı) | `torkkolu` | aktarma | T | +0.090 / -0.276 / -0.396 | +0.150 / -0.139 / -0.090 |
+| Tork konvertörü | `konvertor` | aktarma | T | +0.241 / -0.178 / -0.178 | +0.326 / +0.178 / +0.178 |
+| Şanzıman yağ pompası | `sanzimanpompasi` | aktarma | Y | +0.320 / -0.092 / -0.092 | +0.357 / +0.092 / +0.092 |
+| Planet dişli setleri (2) | `planetsetleri` | aktarma | Y | +0.409 / -0.083 / -0.083 | +0.490 / +0.083 / +0.083 |
+| B ve E debriyajları | `debriyajlar` | aktarma | Y | +0.300 / -0.124 / -0.124 | +0.565 / +0.124 / +0.124 |
+| C, D ve F frenleri | `frenler` | aktarma | Y | +0.414 / -0.112 / -0.112 | +0.498 / +0.112 / +0.100 |
+| Valf gövdesi (hidrolik blok) | `valfgovdesi` | aktarma | T | +0.478 / -0.142 / +0.135 | +0.584 / +0.080 / +0.165 |
+| Çıkış dişlisi ve ara mil | `aradisli` | aktarma | Y | +0.358 / -0.166 / -0.113 | +0.420 / +0.053 / +0.054 |
+| Diferansiyel | `diferansiyel` | aktarma | Y | +0.305 / -0.185 / -0.245 | +0.555 / -0.015 / -0.075 |
 | Ön lastikler (205/60 R16) | `lastik` | ontakim | Y | -0.804 / -0.421 / -0.487 | +0.965 / +0.233 / +0.167 |
 | Ön jantlar (6,5J16) | `jant` | ontakim | Y | -0.786 / -0.315 / -0.381 | +0.946 / +0.127 / +0.061 |
 | Ön fren diskleri | `frendiski` | ontakim | T | -0.746 / -0.239 / -0.305 | +0.905 / +0.051 / -0.015 |

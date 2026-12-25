@@ -1,0 +1,23 @@
+{
+  "aciklama": "Devir kaydırıcısı ve motor eğrileri (devir.js). Tüm eğriler TAM YÜK (gaz pedalı sonuna kadar) içindir. Noktalar arası doğrusal ara değer alınır. Güç tablo olarak tutulmaz, torktan hesaplanır: P [kW] = T [Nm] · n [dev/dk] / 9549 (her zaman tutarlı).",
+  "motor": "DW10BTED4 (RHR) · 1997 cm³ · 100 kW (136 hp) @ 4000 dev/dk · 320 Nm @ 2000 dev/dk",
+  "rpm": [800, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3250, 3500, 3750, 4000, 4250, 4500],
+  "tork": [125, 155, 205, 262, 303, 320, 318, 312, 302, 291, 279, 266, 252, 239, 217, 192],
+  "torkNot": "Yaklaşık eğri. Yayımlanmış bir eğri tablosu bulunamadı. Kaynaklı olan yalnız tepe noktaları: 320 Nm @ 2000 ve 100 kW @ 4000. Ara noktalar bu iki noktadan geçecek ve gücün tepesi 4000'de kalacak biçimde çizildi (4000'de 239 Nm → 100,1 kW). Manuel şanzımanlı araçlarda üst 4 viteste 1750–3200 dev/dk arasında kısa süreli 340 Nm (overboost) var (km77); bu araç otomatik olduğu için grafikte gösterilmez.",
+  "basinc": [1.05, 1.15, 1.35, 1.65, 1.9, 2.1, 2.22, 2.3, 2.3, 2.3, 2.3, 2.3, 2.22, 2.12, 2.02, 1.92],
+  "basincNot": "Emme (turbo) basıncı, MUTLAK bar (atmosfer ≈ 1,0 bar dahil; gösterge basıncı ≈ bu değer − 1). Kaynaklı olan: tam yükte en çok 2,3 bar mutlak, 2500–3500 dev/dk arasında (eduscol). Diğer noktalar yaklaşık.",
+  "yakit": [25.5, 31, 39.5, 49.5, 56.5, 59, 58.5, 57.5, 56.5, 55, 53.5, 51.5, 49.5, 47.5, 44.5, 40.5],
+  "yakitNot": "Yaklaşık, hesapla bulundu: silindir başına çevrim başına yakıt = T · π / (η · Hu). Hu = 42,7 MJ/kg (dizel alt ısıl değeri), η = varsayılan efektif verim (%35 düşük/yüksek devirde … %40 orta devirde). Ölçülmüş değer değildir.",
+  "vgt": [[800, 0], [1000, 0], [1250, 0.03], [1500, 0.08], [1750, 0.15], [2000, 0.24], [2500, 0.42], [3000, 0.6], [3500, 0.78], [4000, 0.92], [4500, 1]],
+  "vgtNot": "Yaklaşık. Kanat açıklığı 0 = kapalı … 1 = açık (kodda S.vgt). Kaynaktaki mantık (eduscol): düşük devirde kanatlar neredeyse kapalı (egzoz hızlanır, turbo erken basar), yüksek devirde açık; motor beyni basıncı devir ve yakıt miktarına göre haritadan ayarlar; komut yokken kanatlar açık (yüksek devir) konumundadır. Devir eşikleri kaynakta yok; eğri yaklaşık.",
+  "kaynakli": [
+    { "olcu": "tork", "rpm": 2000, "deger": 320, "birim": "Nm", "kaynak": ["autodata", "km77"] },
+    { "olcu": "guc", "rpm": 4000, "deger": 100, "birim": "kW", "kaynak": ["eduscol", "autodata"] },
+    { "olcu": "basinc", "rpm": [2500, 3500], "deger": 2.3, "birim": "bar (mutlak)", "kaynak": ["eduscol"] }
+  ],
+  "kaynaklar": [
+    { "id": "autodata", "ad": "auto-data.net · Peugeot 407 (2004) 2.0 HDi 136 hp", "url": "https://www.auto-data.net/en/peugeot-407-phase-i-2004-2.0-hdi-136hp-5395", "ne": "136 hp @ 4000 dev/dk, 320 Nm @ 2000 dev/dk, motor kodu RHR DW10BTED4, çap × strok 85 × 88 mm" },
+    { "id": "eduscol", "ad": "BTS AVA 2012, E4 sınavı: \"Turbocompresseur à géométrie variable\" (DW10BTED4) · eduscol", "url": "https://bnseep.eduscol.education.fr/ressources/examens/sujets/12/320/2521100/_3202521012-U4.pdf", "ne": "100 kW / 136 ch @ 4000 dev/dk; tam yükte en çok 2,3 bar mutlak (2300 mbar) 2500–3500 dev/dk arası; değişken kanatlı turbonun denetim mantığı (düşük devirde kapalı, yüksek devirde açık; devir + yakıt haritası); sıkıştırma oranı 17,6:1" },
+    { "id": "km77", "ad": "km77.com · Peugeot 307 HDi 136, motor hakkında ek bilgi (aynı DW10BTED4)", "url": "https://www.km77.com/coches/peugeot/307/2001/3-puertas/xs/307-3p-xs-20-hdi-136/informacion/peugeot-307-hdi-136-mas-informacion-del-motor", "ne": "320 Nm @ 2000 dev/dk; overboost 340 Nm (üst 4 vites, 1750–3200 dev/dk); Garrett değişken kanatlı turbo, vakumla kumanda; Siemens common rail, 250–1650 bar; piezo enjektör" }
+  ]
+}
