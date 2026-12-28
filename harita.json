@@ -139,6 +139,16 @@
    ]
   },
   {
+   "id": "havagiris",
+   "baslik": "Hava girişi",
+   "aciklama": "Ön panelin arkasındaki kubbe biçimli kanal havayı ızgaranın arkasından alır, boruyla hava filtresine götürür.",
+   "x": 4,
+   "y": 1,
+   "parca": [
+    "havagiris"
+   ]
+  },
+  {
    "id": "hava_filtre",
    "baslik": "Hava filtresi",
    "aciklama": "Dış havayı tozdan temizler. Tıkanırsa motor güç kaybeder.",
@@ -981,6 +991,11 @@
   }
  ],
  "oklar": [
+  {
+   "k": "havagiris",
+   "h": "hava_filtre",
+   "tur": "hava"
+  },
   {
    "k": "hava_filtre",
    "h": "debimetre",

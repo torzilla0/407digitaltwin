@@ -1,12 +1,21 @@
 // Hava ve turbo — parça şekil üreticileri (BUILD.<id>). Ortak yardımcılar ./ortak.js'te.
 // Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
 import * as THREE from 'three';
-import { BUILD, DOSER, PI, TAU, TB, V, b_Y, b_clampsOn, b_hexAt, b_merge, b_ringsOn, box, cylX, cylY, earsX, latheX,
+import { BUILD, DOSER, PI, TAU, TB, V, b_Y, b_at, b_clampsOn, b_hexAt, b_merge, b_ringsOn, box, cylX, cylY, earsX, latheX,
   latheY, mesh, rbox, scrollGeo, tube } from './ortak.js';
 
 const COMP_IN = [0.178, TB.y, TB.z], COMP_OUT = [0.113, TB.y - 0.062, TB.z + 0.056];
 const ICP = { x: 0.58, y: -0.02, z: 0.54 };      // intercooler merkezi (temsili)
-const AB = { x: 0.52, y: 0.34, z: 0.0 };         // hava kutusu merkezi (temsili)
+// Hava kutusu (araç fotoğrafları, 28 Ara 2026): akü/beyin kutusu ile motor arasında duran dar, uzun, kaburgalı kutu.
+// AB: kutunun merkezi; HB: alt gövde ve kapak yükseklikleri; uzun kenar araç boyunca (z).
+const AB = { x: 0.445, y: 0.325, z: 0.195 };       // hava kutusu merkezi (temsili, fotoğrafa göre)
+const HB = { w: 0.15, l: 0.33, y0: 0.268, ym: 0.333, y1: 0.39 };   // genişlik (x), boy (z), alt / birleşim / üst (y)
+// Debimetre kapağın arka ucundan yukarı-arkaya bakar; körüklü hortum oradan motorun arkasındaki turboya iner.
+const MAF_D = V(0, 0.3, -0.954).normalize();
+const MAF_0 = V(AB.x, 0.36, AB.z - HB.l / 2);                      // kapak arka yüzündeki çıkış ağzı
+const MAF_A = MAF_0.clone().addScaledVector(MAF_D, 0.025);          // debimetre girişi
+const MAF_B = MAF_A.clone().addScaledVector(MAF_D, 0.09);           // debimetre çıkışı = körüklü hortumun başı
+const m2_at = (geo, p, d) => b_at(geo, p.toArray ? p.toArray() : p, d.toArray ? d.toArray() : d);
 // GT1749V (Garrett 756047 / 753556). Katalog çizimi D2F003L16A'daki görünüme göre: kompresör salyangozu ve teğet çıkışı,
 // yatak gövdesi (üstte yağ girişi, altta 2 cıvatalı dönüş flanşı), türbin salyangozu + 4 saplamalı giriş flanşı,
 // 3 kulaklı çıkış flanşı, değişken kanat vakum kapsülü (A) ve ayar çubuğu. Ölçüler temsili; bağlantı noktaları önceki sürümle aynı.
@@ -101,66 +110,107 @@ BUILD.turboyag = ({ mat }) => {
   return g;
 };
 
-// Hava filtresi kutusu (D2F114G75A): alt gövde kaburgaları, kapak kaburgaları, klipsler, emiş ağzı
-// kapağın yolu: [v, dx, dy, dz] düğümleri arasında doğrusal. Önce biraz yana/öne (soldaki motor demeti, arka köşedeki gövde
-// sacı), sonra yukarı (sağdaki BSM'nin üstüne), en sonda yana. Voksel denetimiyle komşulara değmeyecek biçimde seçildi.
-const HK_YOL = [[0, 0, 0, 0], [0.25, 0.012, 0.02, 0.015], [0.65, 0.012, 0.13, 0.005], [1, 0.04, 0.17, 0.02]];
+// Hava filtresi kutusu (D2F114G75A, 1–2): alt gövde (yan kaburgalar), birleşim dudağı, kapak (çapraz kaburgalar, arkada
+// debimetre çıkış ağzı), yaylı klipsler, önde alt emiş ağzı (havagiris borusu buraya girer), filtre elemanı.
+// Kapağın yolu: [v, dx, dy, dz] düğümleri arasında doğrusal: önce öne ve dışa (debimetre ağzından ayrılır, intercooler
+// hortumundan uzaklaşır), sonra yukarı, sonunda kutunun üstüne geri. Rehber > İşlemler > yağ değişimi (hava filtresi adımları): S.islem.alt['havakutusu.kapak' | 'havakutusu.eleman'].
+const HK_GIRIS = V(AB.x - 0.04, 0.29, AB.z + HB.l / 2 - 0.004), HK_GIRIS_D = V(-0.55, -0.15, 0.82).normalize();
+const HK_YOL = [[0, 0, 0, 0], [0.25, 0.02, 0.004, 0.015], [0.7, 0.02, 0.15, 0.045], [1, 0, 0.2, 0.06]];
 const hk_yol = (K, v) => { let i = 1; while (i < K.length - 1 && v > K[i][0]) i++; const a = K[i - 1], b = K[i], t = Math.max(0, Math.min(1, (v - a[0]) / (b[0] - a[0])));
   return [1, 2, 3].map(j => a[j] + (b[j] - a[j]) * t); };
 BUILD.havakutusu = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#2c2f34', { roughness: 0.8, metalness: 0.05 }), k = mat('#3a3e44', { roughness: 0.6, metalness: 0.2 });
-  // kapak ve filtre elemanı ayrı düğüm: Rehber > İşlemler > yağ değişiminde (hava filtresi adımları) kalkar
-  // (S.islem.alt['havakutusu.kapak'] / ['havakutusu.eleman'] 0…1; işlem yokken 0 → bugünkü yerinde)
+  const g = new THREE.Group(), m = mat('#2a2d31', { roughness: 0.82, metalness: 0.05 }), k = mat('#3a3e44', { roughness: 0.6, metalness: 0.2 });
   const kap = new THREE.Group(), el = new THREE.Group();
-  mesh(rbox(0.38, 0.06, 0.24, 0.015, AB.x, AB.y - 0.04, AB.z), m, g);                  // alt gövde
-  mesh(rbox(0.38, 0.06, 0.24, 0.015, AB.x, AB.y + 0.035, AB.z), m, kap);               // kapak
-  mesh(box(0.325, 0.074, 0.153, AB.x, AB.y, AB.z), mat('#d9c58c', { roughness: 0.9, metalness: 0 }), el); // filtre elemanı
+  const { w, l, y0, ym, y1 } = HB, z0 = AB.z - l / 2, z1 = AB.z + l / 2;
+  mesh(rbox(w, ym - y0, l, 0.014, AB.x, (y0 + ym) / 2, AB.z), m, g);                                       // alt gövde
+  mesh(rbox(w + 0.008, 0.008, l + 0.008, 0.004, AB.x, ym, AB.z), k, g);                                     // birleşim dudağı
+  mesh(rbox(w, y1 - ym, l, 0.016, AB.x, (ym + y1) / 2, AB.z), m, kap);                                      // kapak
+  mesh(box(w - 0.016, 0.06, l - 0.02, AB.x, ym, AB.z), mat('#d9c58c', { roughness: 0.9, metalness: 0 }), el);   // filtre elemanı (pilili kâğıt)
+  const pl = []; for (let i = 0; i < 26; i++) pl.push(box(w - 0.02, 0.004, 0.003, AB.x, ym + 0.031, z0 + 0.02 + i * (l - 0.04) / 25));
+  mesh(b_merge(pl), mat('#c9b47a', { roughness: 0.95 }), el);                                               // pliler
   g.add(kap, el);
   kap.userData.anim = (th, S) => { const v = +(S?.islem?.alt?.['havakutusu.kapak'] ?? 0) || 0; kap.position.set(...hk_yol(HK_YOL, v)); };
-  el.userData.anim = (th, S) => { const v = +(S?.islem?.alt?.['havakutusu.eleman'] ?? 0) || 0; el.position.set(0, 0.085 * v, 0); };
-  const EM = [[AB.x - 0.05, AB.y - 0.06, AB.z + 0.12], [AB.x - 0.06, AB.y - 0.1, AB.z + 0.25], [AB.x - 0.08, AB.y - 0.16, AB.z + 0.45], [AB.x - 0.09, AB.y - 0.18, AB.z + 0.56]];
-  mesh(tube(EM, 0.035), m, g);                                                                              // emiş borusu
-  const rib = [];
-  for (let i = 0; i < 5; i++) { const x = AB.x - 0.14 + i * 0.07;
-    for (const s of [-1, 1]) rib.push(box(0.006, 0.05, 0.008, x, AB.y - 0.045, AB.z + s * 0.122)); }      // alt gövde yan kaburgaları
+  el.userData.anim = (th, S) => { const v = +(S?.islem?.alt?.['havakutusu.eleman'] ?? 0) || 0; el.position.set(0, 0.13 * v, 0); };
+  const rib = [];                                                                                           // alt gövde yan kaburgaları
+  for (let i = 0; i < 7; i++) { const z = z0 + 0.03 + i * (l - 0.06) / 6;
+    for (const s of [-1, 1]) rib.push(box(0.008, ym - y0 - 0.014, 0.006, AB.x + s * (w / 2 + 0.003), (y0 + ym) / 2 - 0.004, z)); }
+  for (const s of [-1, 1]) rib.push(box(0.007, 0.006, l - 0.03, AB.x + s * (w / 2 + 0.003), y0 + 0.02, AB.z));
   mesh(b_merge(rib), m, g);
-  const kRib = [];
-  for (let i = 0; i < 6; i++) kRib.push(box(0.004, 0.006, 0.2, AB.x - 0.15 + i * 0.06, AB.y + 0.067, AB.z)); // kapak üst kaburgaları
-  kRib.push(box(0.34, 0.006, 0.004, AB.x, AB.y + 0.067, AB.z));
+  const kRib = [];                                                                                          // kapak: dışa bakan yanda çapraz kaburgalar
+  for (let i = 0; i < 8; i++) { const z = z0 + 0.04 + i * (l - 0.07) / 7;
+    for (const s of [-1, 1]) kRib.push(new THREE.BoxGeometry(0.006, 0.05, 0.006).rotateX(0.5).translate(AB.x + s * (w / 2 + 0.003), (ym + y1) / 2, z)); }
+  for (let i = 0; i < 5; i++) kRib.push(box(w - 0.03, 0.006, 0.005, AB.x, y1 + 0.002, z0 + 0.07 + i * (l - 0.12) / 4));   // üstte enine
+  kRib.push(box(0.005, 0.006, l - 0.05, AB.x - 0.035, y1 + 0.002, AB.z), box(0.005, 0.006, l - 0.05, AB.x + 0.035, y1 + 0.002, AB.z));
   mesh(b_merge(kRib), m, kap);
-  mesh(rbox(0.392, 0.008, 0.252, 0.004, AB.x, AB.y - 0.005, AB.z), k, g);                                   // birleşim dudağı
-  const cl = [];
-  for (const [x, z] of [[-0.13, 1], [0.0, 1], [0.13, 1], [-0.13, -1], [0.0, -1], [0.13, -1], [0.195, 0]]) {   // yaylı klipsler
-    if (z) { cl.push(box(0.022, 0.03, 0.006, AB.x + x, AB.y + 0.004, AB.z + z * 0.128)); cl.push(box(0.012, 0.006, 0.012, AB.x + x, AB.y + 0.02, AB.z + z * 0.123)); }
-    else { cl.push(box(0.006, 0.03, 0.022, AB.x + x, AB.y + 0.004, AB.z)); }
+  // debimetre çıkış ağzı (kapağın arka yüzünde, yukarı-arkaya)
+  mesh(m2_at(latheY([[0.03, -0.02], [0.044, -0.02], [0.044, 0.0], [0.04, 0.006], [0.04, 0.025], [0.034, 0.025]], 28), MAF_0, MAF_D), m, kap);
+  const cl = [];                                                                                            // yaylı klipsler (iki yanda 3'er + önde 1)
+  for (const dz of [-0.11, 0, 0.11]) for (const s of [-1, 1]) {
+    cl.push(box(0.006, 0.034, 0.022, AB.x + s * (w / 2 + 0.006), ym + 0.002, AB.z + dz));
+    cl.push(box(0.012, 0.006, 0.014, AB.x + s * (w / 2 + 0.002), ym + 0.02, AB.z + dz));
   }
+  cl.push(box(0.022, 0.034, 0.006, AB.x, ym + 0.002, z1 + 0.006));
   mesh(b_merge(cl), mat('#8a9096', { roughness: 0.4, metalness: 0.8 }), g);
-  mesh(latheY([[0.035, 0], [0.045, -0.02], [0.047, -0.026], [0.036, -0.026]], 28).applyQuaternion(new THREE.Quaternion().setFromUnitVectors(b_Y, V(-0.01, -0.02, 0.11).normalize()))
-    .translate(EM[3][0], EM[3][1], EM[3][2]), m, g);                                                        // emiş ağzı (genişleyen)
+  // önde, iç köşede emiş ağzı: hava giriş borusu (havagiris) buraya girer (intercooler hortumunun altından)
+  mesh(m2_at(latheY([[0.028, 0], [0.032, 0], [0.032, 0.03], [0.035, 0.034], [0.035, 0.04], [0.028, 0.04]], 28), HK_GIRIS, HK_GIRIS_D), m, g);
   return g;
 };
-// Debimetre (D2F119G73A, 11): gövde boğazı ve flanşları, sensör başı, konnektör ve kilidi, kelepçeler
+// Debimetre (D2F119G73A, 11; conta 19): kapağın çıkış ağzına takılı gövde, sensör başı + konnektör, iki kelepçe
 BUILD.debimetre = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#3d4146', { roughness: 0.6, metalness: 0.2 }), c = mat('#1e2125', { roughness: 0.7 });
-  const x0 = AB.x - 0.19, y = AB.y - 0.03, z = AB.z - 0.09;
-  mesh(latheX([[0.03, 0], [0.04, 0], [0.04, 0.008], [0.036, 0.012], [0.036, 0.078], [0.04, 0.082], [0.04, 0.09], [0.03, 0.09]], 32).translate(x0 - 0.09, y, z), m, g);
-  mesh(rbox(0.05, 0.026, 0.034, 0.005, x0 - 0.045, y + 0.044, z), c, g);                                   // sensör başı
-  mesh(rbox(0.022, 0.018, 0.024, 0.003, x0 - 0.045, y + 0.064, z + 0.016), c, g);                          // konnektör
-  mesh(box(0.012, 0.004, 0.01, x0 - 0.045, y + 0.075, z + 0.022), mat('#6e7378'), g);                       // kilit dili
-  for (const xx of [x0 - 0.072, x0 - 0.018]) mesh(cylX(0.0055, xx - 0.004, xx + 0.004, 6).translate(0, y + 0.036, z - 0.02), mat('#9aa0a6', { metalness: 0.8, roughness: 0.4 }), g);
-  for (const xx of [x0 - 0.086, x0 - 0.004]) mesh(latheX([[0.0405, 0], [0.042, 0], [0.042, 0.007], [0.0405, 0.007]], 28).translate(xx - 0.0035, y, z), mat('#9aa0a6', { metalness: 0.8, roughness: 0.4 }), g);
+  const g = new THREE.Group(), m = mat('#3d4146', { roughness: 0.6, metalness: 0.2 }), c = mat('#1e2125', { roughness: 0.7 }),
+    st = mat('#9aa0a6', { metalness: 0.8, roughness: 0.4 });
+  const L = MAF_A.distanceTo(MAF_B), up = V(0, 1, 0).sub(MAF_D.clone().multiplyScalar(MAF_D.y)).normalize();   // gövdeye dik "yukarı"
+  mesh(m2_at(latheY([[0.03, 0], [0.04, 0], [0.04, 0.008], [0.036, 0.012], [0.036, L - 0.012], [0.04, L - 0.008], [0.04, L], [0.03, L]], 32), MAF_A, MAF_D), m, g);
+  const mid = MAF_A.clone().addScaledVector(MAF_D, L / 2), head = mid.clone().addScaledVector(up, 0.045);
+  const hd = new THREE.Group(); g.add(hd);
+  mesh(rbox(0.034, 0.026, 0.05, 0.005, 0, 0, 0), c, hd);                                                    // sensör başı
+  mesh(rbox(0.024, 0.018, 0.022, 0.003, 0.016, 0.018, 0.004), c, hd);                                     // konnektör (dışa bakar)
+  mesh(box(0.01, 0.004, 0.014, 0.026, 0.029, 0.004), mat('#6e7378'), hd);                                   // kilit dili
+  for (const dz of [-0.018, 0.018]) mesh(cylY(0.0055, -0.016, -0.008, 6).translate(0, 0, dz), st, hd);      // vidalar
+  hd.position.copy(head); hd.quaternion.setFromUnitVectors(V(0, 1, 0), up);
+  for (const t of [0.006, L - 0.006]) mesh(m2_at(latheY([[0.0405, -0.0035], [0.042, -0.0035], [0.042, 0.0035], [0.0405, 0.0035]], 28), MAF_A.clone().addScaledVector(MAF_D, t), MAF_D), st, g);
   return g;
 };
-// Turbo emiş hortumu (D2F114G75A, 3–A–B): körüklü bölüm, uç kelepçeleri, rezonatör halkaları
+// Turbo emiş hortumu (D2F114G75A, B körük + A turbo tarafı bağlantısı, 7/70/71): debimetreden yukarı-arkaya kalkar,
+// motorun şanzıman ucunun üstünden torpido tarafına döner ve turbonun kompresör girişine iner (araç fotoğrafları).
+const TG_YOL = () => [MAF_B.toArray(), MAF_B.clone().addScaledVector(MAF_D, 0.03).toArray(), [0.42, 0.43, -0.14], [0.33, 0.415, -0.172],
+  [0.272, 0.34, -0.195], [0.252, 0.28, -0.21], [0.24, 0.2, -0.245], COMP_IN.map((v, i) => i ? v : v - 0.006)];
 BUILD.turbogiris = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#25282c', { roughness: 0.85, metalness: 0.05 });
-  const x0 = AB.x - 0.28, y = AB.y - 0.03, z = AB.z - 0.09;
-  const P = [[x0, y, z], [x0 - 0.03, y, z - 0.05], [0.24, 0.28, -0.2], [0.24, 0.2, -0.245], COMP_IN.map((v, i) => i ? v : v - 0.006)];
-  mesh(tube(P, 0.03), m, g);
-  const ts = []; for (let i = 0; i < 9; i++) ts.push(0.38 + i * 0.028);
-  mesh(b_ringsOn(P, ts, 0.031, 0.0035), m, g);                                                              // körük
-  mesh(b_ringsOn(P, [0.18, 0.21], 0.0315, 0.003), m, g);                                                    // rezonatör halkaları
-  mesh(b_clampsOn(P, [0.02, 0.975], 0.031, 0.011), mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 }), g);
+  const P = TG_YOL();
+  mesh(tube(P, 0.031), m, g);
+  const ts = []; for (let i = 0; i < 12; i++) ts.push(0.06 + i * 0.026);
+  mesh(b_ringsOn(P, ts, 0.033, 0.0042), m, g);                                                              // körük (kaburgalı bölüm)
+  mesh(b_ringsOn(P, [0.62, 0.66], 0.032, 0.003), m, g);                                                     // rezonatör halkaları
+  mesh(b_clampsOn(P, [0.015, 0.975], 0.032, 0.011), mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 }), g);
+  return g;
+};
+// Hava giriş kanalı (D2F114G75A, 4 hava yönlendirici + 3 hava emiş borusu): radyatör üst örtüsünün hemen arkasında, ortada
+// büyük kubbe biçimli siyah kanal; havayı ızgaranın arkasından alır, sol uçtaki boruyla hava kutusunun önüne götürür.
+const HG = { x: -0.04, w: 0.40, z0: 0.37, z1: 0.528, y0: 0.235, h: 0.098 };
+// boru: kubbenin sol ucundan radyatör üst hortumunun üstünden, intercooler hortumunun altından hava kutusunun ön iç köşesine
+const HG_BORU = () => [[0.15, 0.273, 0.449], [0.19, 0.28, 0.44], [0.26, 0.292, 0.418], [0.33, 0.298, 0.397], HK_GIRIS.clone().addScaledVector(HK_GIRIS_D, 0.035).toArray()];
+BUILD.havagiris = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#232629', { roughness: 0.85, metalness: 0.04 }), k = mat('#2f3337', { roughness: 0.7, metalness: 0.1 });
+  const { x, w, z0, z1, y0, h } = HG, zc = (z0 + z1) / 2, d = z1 - z0;
+  // kubbe: üstten bakınca yuvarlatılmış dikdörtgen, yandan basık yarım elips (tek yüzey + taban dudağı)
+  const N = 40, M = 14, P = [], I = [];
+  for (let j = 0; j <= M; j++) { const v = j / M, a = v * PI / 2, r = Math.cos(a), yy = y0 + h * Math.sin(a);
+    for (let i = 0; i <= N; i++) { const t = i / N * TAU, c = Math.cos(t), s = Math.sin(t);
+      const sx = Math.sign(c) * Math.pow(Math.abs(c), 0.45), sz = Math.sign(s) * Math.pow(Math.abs(s), 0.45);   // süper elips
+      P.push(x + (w / 2) * r * sx, yy, zc + (d / 2) * r * sz); } }
+  for (let j = 0; j < M; j++) for (let i = 0; i < N; i++) { const a = j * (N + 1) + i, b = a + N + 1; I.push(a, b, a + 1, b, b + 1, a + 1); }
+  const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); dg.setIndex(I); dg.computeVertexNormals();
+  mesh(dg, m, g);
+  mesh(rbox(w + 0.012, 0.008, d + 0.012, 0.004, x, y0 + 0.002, zc), k, g);                                  // taban dudağı
+  const rb = []; for (let i = 0; i < 6; i++) rb.push(box(0.006, 0.01, d * 0.7, x - w * 0.35 + i * w * 0.14, y0 + h - 0.006, zc));   // üst nervürler
+  mesh(b_merge(rb), m, g);
+  mesh(rbox(w * 0.75, 0.028, 0.012, 0.004, x, y0 + 0.012, z1 + 0.002), k, g);                               // ön ağız (örtünün altından hava alır)
+  mesh(m2_at(latheY([[0.028, 0], [0.036, 0], [0.036, 0.03], [0.028, 0.03]], 24), V(0.125, 0.273, 0.454), V(1, 0, -0.2).normalize()), m, g);   // boru çıkış boynu
+  const B = HG_BORU();
+  mesh(tube(B, 0.03), m, g);                                                                                // hava emiş borusu (3)
+  mesh(b_clampsOn(B, [0.05, 0.92], 0.031, 0.01), mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 }), g);
+  for (const zz of [z0 + 0.03, z1 - 0.03]) mesh(cylY(0.007, y0 - 0.006, y0 + 0.004, 10).translate(x - w / 2 + 0.03, 0, zz), mat('#1c1d20'), g);   // sökülebilir perçinler
   return g;
 };
 // Intercooler (D2F003L36A): sık kanatlı petek ve borular, nervürlü üst/alt hava depoları, kauçuk takozlar, boncuklu ağızlar

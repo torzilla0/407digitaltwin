@@ -191,17 +191,20 @@ BUILD.depo = ({ mat }) => {
   mesh(rbox(0.13, 0.15, 0.2, 0.02, x + 0.5, y0 + 0.1, TANK.z + 0.05), mat('#3b5f8a', { roughness: 0.7, metalness: 0.05 }), g); // katkı deposu
   return g;
 };
-// Motor beyni (D2F119G73A, 1–23): kanatlı alüminyum kapak, iki konnektör ve kilit kolları, bağlama kulakları
+// Motor beyni (D2F119G73A, 1): kanatlı alüminyum gövde, iki konnektör ve kilit kolları, bağlama kulakları.
+// M2 (araç fotoğrafları, 28 Ara 2026): beyin, akünün arkasında BSM'nin yanındaki beyin kutusunda (BUILD.beyinkutusu) dik durur;
+// konnektörler üstte: öndeki (kahve) araç/BSM demeti (YOL.beyin), arkadaki (siyah) motor demeti (YOL.motor_ecu).
 BUILD.beyin = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#33363b', { roughness: 0.7, metalness: 0.15 }), al = mat('#9aa0a6', { roughness: 0.5, metalness: 0.6 }), k = mat('#1d1f22', { roughness: 0.8 });
-  mesh(rbox(0.2, 0.08, 0.15, 0.012, 0.52, 0.42, 0.28), m, g);
-  mesh(rbox(0.16, 0.035, 0.11, 0.006, 0.52, 0.48, 0.28), al, g);
-  const f = []; for (let i = 0; i < 11; i++) f.push(box(0.15, 0.012, 0.003, 0.52, 0.503, 0.235 + i * 0.009)); mesh(b_merge(f), al, g);   // soğutma kanatları
-  for (const [x, w, c] of [[0.475, 0.07, '#2a2d31'], [0.565, 0.06, '#5a3b2a']]) {                           // konnektörler (siyah / kahve)
-    mesh(rbox(w, 0.045, 0.03, 0.005, x, 0.425, 0.37), mat(c, { roughness: 0.7 }), g);
-    mesh(box(w - 0.006, 0.006, 0.034, x, 0.452, 0.37), mat('#6e7378'), g);                                 // kilit kolu
-    mesh(tube([[x, 0.425, 0.385], [x, 0.43, 0.42], [x - 0.02, 0.41, 0.46]], 0.012, 10), k, g);             // kablo demeti
+  const X = 0.62, Y = 0.335, Z = 0.0;
+  mesh(rbox(0.045, 0.13, 0.15, 0.008, X, Y, Z), m, g);                                                     // gövde (dik)
+  mesh(rbox(0.012, 0.11, 0.125, 0.004, X + 0.026, Y, Z), al, g);                                         // alüminyum kapak
+  const f = []; for (let i = 0; i < 10; i++) f.push(box(0.008, 0.1, 0.003, X + 0.036, Y, Z - 0.054 + i * 0.012)); mesh(b_merge(f), al, g);   // soğutma kanatları
+  for (const [z, c, uc] of [[-0.035, '#2a2d31', [[0.6, 0.43, -0.025], [0.578, 0.422, -0.005]]], [0.04, '#5a3b2a', [[0.625, 0.432, 0.06], [0.64, 0.43, 0.075]]]]) {
+    mesh(rbox(0.036, 0.025, 0.055, 0.005, X, Y + 0.0775, Z + z), mat(c, { roughness: 0.7 }), g);           // konnektörler (siyah / kahve)
+    mesh(box(0.03, 0.005, 0.05, X, Y + 0.0925, Z + z), mat('#6e7378'), g);                                  // kilit kolu
+    mesh(tube([[X, 0.425, Z + z], ...uc], 0.0105, 10), k, g);                                              // demet çıkışı (YOL ile birleşir)
   }
-  for (const [x, z] of [[0.43, 0.215], [0.61, 0.215], [0.43, 0.345], [0.61, 0.345]]) mesh(box(0.02, 0.006, 0.016, x + (x > 0.5 ? 0.012 : -0.012), 0.385, z), m, g); // kulaklar
+  for (const z of [-0.06, 0.06]) mesh(box(0.03, 0.006, 0.016, X - 0.004, Y - 0.062, Z + z), m, g);          // alt kulaklar (yuvanın kızaklarına)
   return g;
 };

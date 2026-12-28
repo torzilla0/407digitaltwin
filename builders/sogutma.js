@@ -90,18 +90,38 @@ BUILD.genlesme = ({ mat }) => {
 };
 
 // ---- Radyatör üst örtüsü (Faz F, araç fotoğrafı): ızgaranın arkasında boydan boya siyah plastik örtü; radyatörün ve ön
-//      traversin üstünü kapatır, arka kenarında ön hava girişi kambuuru. Katalog satırı indirilmedi → temsili (T). ----
+//      traversin üstünü kapatır; ortasında kaput kilidi, solunda servis etiketi. Katalog satırı indirilmedi → temsili (T). ----
 BUILD.radyatorortu = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#2a2c2f', { roughness: 0.85, metalness: 0.02 }), k = mat('#1c1d20', { roughness: 0.7 });
-  const Y0 = 0.262, Z0 = 0.605, Z1 = 0.70;                                                                   // alt yüz, arka ve ön kenar (motor çerçevesi)
-  const pts = [[-0.60, Z0 + 0.03], [0.70, Z0], [0.72, Z1], [-0.62, Z1]];                                       // üstten görünüş (x, z)
+  const g = new THREE.Group(), m = mat('#2a2c2f', { roughness: 0.85, metalness: 0.02 }), k = mat('#1c1d20', { roughness: 0.7 }),
+    st = mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 });
+  // Araç fotoğrafları (28 Ara 2026): farların arasını kaplayan geniş siyah panel; ortada kaput kilidi, solda dikdörtgen servis
+  // etiketi, arka kenarda lastik conta. Kubbe biçimli hava giriş kanalı (havagiris) panelin hemen arkasında durur.
+  const Y0 = 0.262, Z0 = 0.54, Z1 = 0.71;                                                                    // alt yüz, arka ve ön kenar (motor çerçevesi)
+  const pts = [[-0.50, Z0 + 0.011], [0.70, Z0], [0.72, Z1], [-0.62, Z1], [-0.62, 0.62]];                         // üstten görünüş (x, z); sağ arka köşe far demeti için pahlı
   const sh = new THREE.Shape(pts.map(([x, z]) => new THREE.Vector2(x, -z)));
   const geo = new THREE.ExtrudeGeometry(sh, { depth: 0.006, bevelEnabled: false }); geo.rotateX(-PI / 2); geo.translate(0, Y0, 0);
-  mesh(geo, m, g);                                                                                           // örtü plakası
-  mesh(box(1.30, 0.022, 0.006, 0.05, Y0 - 0.008, Z0 + 0.003), m, g);                                        // arka dudak (aşağı kıvrık)
-  for (const x of [-0.45, -0.15, 0.15, 0.45]) mesh(cylY(0.007, Y0 + 0.006, Y0 + 0.011, 12).translate(x, 0, Z0 + 0.05), k, g);   // tıpalı perçinler
-  const hump = new THREE.SphereGeometry(1, 20, 10, 0, TAU, 0, PI / 2); hump.scale(0.13, 0.035, 0.045); hump.translate(0.10, Y0 + 0.006, Z0 + 0.05);
-  mesh(hump, m, g);                                                                                          // hava girişi kamburu
+  mesh(geo, m, g);                                                                                           // panel
+  mesh(box(1.20, 0.012, 0.005, 0.10, Y0 - 0.003, Z0 + 0.0085), m, g);                                         // arka dudak (aşağı kıvrık)
+  mesh(box(1.18, 0.008, 0.012, 0.10, Y0 + 0.01, Z0 + 0.013), k, g);                                          // arka kenar lastik contası
+  mesh(box(1.32, 0.014, 0.006, 0.05, Y0 - 0.004, Z1 - 0.004), m, g);                                         // ön kenar kıvrımı
+  const nv = []; for (const x of [-0.42, -0.30, 0.38, 0.50]) nv.push(box(0.012, 0.004, 0.11, x, Y0 + 0.008, (Z0 + Z1) / 2));   // sertlik nervürleri
+  mesh(b_merge(nv), m, g);
+  for (const x of [-0.52, -0.25, 0.30, 0.58]) mesh(cylY(0.007, Y0 + 0.006, Y0 + 0.011, 12).translate(x, 0, Z0 + 0.04), k, g);   // tıpalı perçinler
+  // kaput kilidi (ortada): taban sacı, kilit gövdesi, kanca ve emniyet dili
+  const KX = 0.08, KZ = 0.60;                                                                                 // kaputun ön kenarının altında
+  mesh(rbox(0.10, 0.008, 0.075, 0.003, KX, Y0 + 0.01, KZ), st, g);
+  mesh(rbox(0.05, 0.016, 0.04, 0.004, KX, Y0 + 0.021, KZ - 0.005), mat('#55595e', { roughness: 0.5, metalness: 0.6 }), g);
+  mesh(box(0.016, 0.005, 0.03, KX, Y0 + 0.031, KZ - 0.005), k, g);                                           // kanca yuvası
+  const hook = new THREE.TorusGeometry(0.01, 0.0025, 6, 14, PI); hook.rotateY(PI / 2); hook.translate(KX, Y0 + 0.031, KZ + 0.02);
+  mesh(hook, st, g);
+  mesh(box(0.012, 0.004, 0.035, KX + 0.03, Y0 + 0.022, KZ + 0.03), mat('#c9a227', { roughness: 0.5, metalness: 0.4 }), g);   // emniyet dili
+  for (const dx of [-0.04, 0.04]) for (const dz of [-0.028, 0.028]) mesh(cylY(0.005, Y0 + 0.014, Y0 + 0.018, 6).translate(KX + dx, 0, KZ + dz), st, g);
+  // servis etiketi (yazı satırları temsili; marka/logo yok)
+  const LX = -0.13, LZ = 0.632;
+  mesh(box(0.105, 0.0015, 0.066, LX, Y0 + 0.0068, LZ), mat('#e6e6e1', { roughness: 0.8 }), g);
+  const yz = []; for (let i = 0; i < 6; i++) yz.push(box(i % 3 === 0 ? 0.08 : 0.06, 0.0006, 0.004, LX - (i % 3 === 0 ? 0 : 0.01), Y0 + 0.0078, LZ - 0.024 + i * 0.0095));
+  mesh(b_merge(yz), mat('#3a3c40', { roughness: 0.8 }), g);
+  mesh(box(0.018, 0.0007, 0.018, LX + 0.035, Y0 + 0.0079, LZ + 0.018), mat('#d8732a', { roughness: 0.7 }), g);   // uyarı kutucuğu
   return g;
 };
 // Su çıkış gövdesi + termostat (D2F113E95B): bağlantı flanşı ve saplamaları (9, 70), boncuklu çıkışlar, ikinci sensör, hava alma vidası (4)

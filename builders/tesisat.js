@@ -7,7 +7,7 @@ import { BUILD, C, box, mesh, rbox, tube } from './ortak.js';
 
 // Kutuların merkezleri (motor çerçevesi)
 export const TES = {
-  bsm: [0.78, 0.365, 0.04],     // motor bölmesi sigorta kutusu: akünün arka-dış köşesinde (araç fotoğrafı: akünün yanında, siyah)
+  bsm: [0.78, 0.35, 0.04],      // motor bölmesi sigorta kutusu: akünün arka-dış köşesinde, beyin kutusu kapağının altında (araç fotoğrafları)
   bsi: [0.66, 0.30, -0.88],     // BSI: sürücü tarafı, gösterge paneli altında (sol direksiyon)
   bagaj: [-0.64, 0.22, -3.36],  // bagaj sigorta kutusu: bagajın sağ yan panelinde
 };
@@ -15,7 +15,7 @@ export const TES = {
 // Dallar. Her dal bir uçtan (sigorta kutusu / ana demet kavşağı) parçanın konnektörüne gider.
 const J = {
   bsmOn: [0.80, 0.32, 0.125], g: [0.845, 0.29, 0.33], fl: [0.80, 0.25, 0.55], horn: [0.56, 0.24, 0.62], fan: [0.20, 0.24, 0.625],
-  gl: [-0.40, 0.24, 0.615], bsmG: [0.80, 0.43, 0.0], a: [0.84, 0.50, -0.26],
+  gl: [-0.40, 0.24, 0.615], bsmG: [0.80, 0.40, -0.05], a: [0.84, 0.50, -0.26],   // bsmG: BSM arka yüzü (M2: kapak altından çıkar)
   m1: [0.325, 0.445, 0.27], m2: [0.325, 0.445, 0.03], m3: [0.27, 0.52, -0.08], k: [-0.25, 0.48, -0.08],
   d: [0.77, -0.145, -2.08], r: [0.70, 0.34, -3.38], b: [-0.52, 0.29, -3.42],
 };
@@ -37,17 +37,18 @@ export const YOL = {
   korna: [J.horn, [0.58, 0.15, 0.655], [0.58, 0.10, 0.665]],
   fan: [J.fan, [0.245, 0.235, 0.52], [0.22, 0.20, 0.43], [0.17, 0.135, 0.455]],
   genlesme: [J.gl, [-0.33, 0.20, 0.56], [-0.305, 0.175, 0.45], [-0.32, 0.17, 0.38]],
-  tcu: [[0.735, 0.31, 0.06], [0.66, 0.235, 0.12], [0.50, 0.232, 0.14], [0.43, 0.246, 0.10], [0.42, 0.235, 0.08]],
-  gecis1: [J.bsmG, [0.835, 0.49, -0.12], J.a],
+  tcu: [[0.735, 0.29, 0.07], [0.73, 0.25, 0.105], [0.64, 0.235, 0.112], [0.50, 0.232, 0.12], [0.43, 0.246, 0.10], [0.42, 0.235, 0.08]],   // M2: beyin yuvasının önünden, akü kutusunun arkasından
+  gecis1: [J.bsmG, [0.83, 0.44, -0.115], J.a],
   gecis2: [J.a, [0.81, 0.52, -0.45], [0.75, 0.50, -0.585], [0.70, 0.43, -0.72], [0.67, 0.37, -0.835]],
   abs: [J.a, [0.79, 0.30, -0.36], [0.64, 0.19, -0.38], [0.53, 0.155, -0.40]],
   // motor demeti
-  beyin: [[0.745, 0.43, 0.09], [0.71, 0.455, 0.22], [0.67, 0.44, 0.42], [0.60, 0.425, 0.475], [0.545, 0.41, 0.462]],
-  motor_ecu: [[0.455, 0.41, 0.46], [0.40, 0.44, 0.45], [0.34, 0.45, 0.36], J.m1],
+  // M2 (araç fotoğrafları): motor beyni BSM'nin yanındaki beyin kutusunda; BSM → beyin kısa, beyin → motor debimetrenin önünden
+  beyin: [[0.735, 0.423, 0.09], [0.70, 0.432, 0.085], [0.66, 0.431, 0.078], [0.64, 0.43, 0.075]],
+  motor_ecu: [[0.578, 0.422, -0.005], [0.55, 0.42, -0.015], [0.52, 0.45, -0.03], [0.47, 0.466, -0.042], [0.40, 0.462, -0.02], [0.345, 0.45, 0.012], J.m2],   // hava kutusu kapağının arkasından (kapak açılabilsin)
   motor_on: [J.m1, [0.325, 0.445, 0.12], J.m2],
   motor_arka: [J.m2, [0.325, 0.49, -0.03], J.m3, [0.0, 0.522, -0.088], [-0.20, 0.52, -0.085], J.k],
   alt: [J.m1, [0.22, 0.32, 0.315], [0.02, 0.25, 0.315], [-0.08, 0.20, 0.295], [-0.105, 0.17, 0.28]],
-  debimetre: [J.m2, [0.305, 0.432, -0.035], [0.29, 0.413, -0.07]],
+  debimetre: [J.m2, [0.39, 0.46, 0.012], [0.44, 0.463, -0.004], [0.461, 0.452, -0.014]],
   kizdirma: [J.k, [-0.27, 0.44, -0.075], [-0.28, 0.41, -0.07]],
   enj: C.cylX.map(x => [[x, 0.521, -0.087], [x, 0.50, -0.05], [x, 0.479, -0.027]]),   // 4 ayrı damla (dizi dizisi)
   // kabin demeti (BSI'dan)
@@ -99,14 +100,81 @@ BUILD.bsm = ({ mat }) => {
   for (let i = 0; i < 5; i++) mesh(box(0.029, 0.011, 0.009, x - 0.018, top + 0.004, z - 0.062 + i * 0.022), f, g);   // maxi sigortalar 10–14
   for (const dz of [-0.04, 0.0]) mesh(rbox(0.026, 0.026, 0.03, 0.003, x + 0.028, top + 0.01, z + dz), rl, g);   // röleler
   mesh(rbox(0.03, 0.02, 0.03, 0.004, x + 0.028, top + 0.006, z + 0.045), rl, g);                             // anahtarlama-koruma ünitesi (dizel)
-  mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.02, 8).translate(x + 0.017, y - 0.035, z + 0.09), rl, g);   // + saplaması (akü kablosu)
+  mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.02, 8).translate(x + 0.017, 0.33, z + 0.09), rl, g);       // + saplaması (akü kablosu; YOL.aku_arti ucu)
   mesh(rbox(0.024, 0.03, 0.018, 0.004, x - 0.03, y - 0.06, z + 0.07), rl, g);                               // demet konnektörleri (alt; aküye değmesin)
   mesh(rbox(0.024, 0.03, 0.018, 0.004, x + 0.005, y - 0.06, z + 0.07), rl, g);
-  // Faz F (araç fotoğrafı): kapak kapalı, akünün arka-dış köşesinde siyah kutu. Açık kapak kapalı kaputun 13 cm dışına taşıyordu.
-  mesh(rbox(0.106, 0.008, 0.176, 0.004, x, top + 0.01, z), m, g);                                             // kapak (kapalı; röleler içinde kalır)
-  mesh(rbox(0.106, 0.014, 0.006, 0.002, x, top + 0.003, z - 0.085), m, g);                                  // kapak etekleri (ön/arka)
-  mesh(rbox(0.106, 0.014, 0.006, 0.002, x, top + 0.003, z + 0.085), m, g);
+  // Kapak: araç fotoğraflarında BSM ayrı kapaklı değil, beyin kutusuyla ortak büyük basamaklı kapağın altında (BUILD.beyinkutusu).
   mesh(tube([[x + 0.03, y - 0.06, z - 0.05], [x + 0.035, y - 0.095, z - 0.06], [x + 0.03, y - 0.13, z - 0.035]], 0.004, 6), m, g);   // havalandırma borusu (12; motor takozundan uzakta)
+  return g;
+};
+
+// Kapalı kaputun iç yüzü (motor çerçevesi; kaporta modelinden ışın taraması, x ≈ 0,56–0,88). Bkz. elektrik.js m2_H0.
+const m2_H0 = [[-0.2, 0.5], [-0.15, 0.494], [-0.1, 0.487], [-0.05, 0.479], [0, 0.471], [0.05, 0.463], [0.1, 0.455], [0.15, 0.446],
+  [0.2, 0.438], [0.25, 0.429], [0.3, 0.42]];
+const m2_kaputY = (x, z) => { const T = m2_H0; let i = 1; while (i < T.length - 1 && z > T[i][0]) i++;
+  const [z0, a] = T[i - 1], [z1, b] = T[i], t = (z - z0) / (z1 - z0); return a + (b - a) * t + (-0.058 + 0.2 * z) * (x - 0.68) - Math.max(0, x - 0.8) * 0.06; };
+function m2_kutu(x0, x1, z0, z1, yb, ust, r = 0.01) {                // üstü yükseklik fonksiyonlu, tabanı açık kutu kabuğu (elektrik.js ile aynı)
+  const ek = [0, 0.0015, 0.004, 0.0075, 0.012, r], ax = (a, b) => { const s = new Set();
+    for (const e of ek) { s.add(+(a + e).toFixed(5)); s.add(+(b - e).toFixed(5)); }
+    for (let v = a + r; v < b - r; v += 0.012) s.add(+v.toFixed(5)); return [...s].filter(v => v >= a && v <= b).sort((p, q) => p - q); };
+  const xs = ax(x0, x1), zs = ax(z0, z1);
+  const yy = (x, z) => { const d = Math.min(x - x0, x1 - x, z - z0, z1 - z); return ust(x, z) - (d < r ? r - Math.sqrt(Math.max(0, r * r - (r - d) ** 2)) : 0); };
+  const P = [], I = [], nx = xs.length, nz = zs.length;
+  for (const z of zs) for (const x of xs) P.push(x, yy(x, z), z);
+  for (let j = 0; j < nz - 1; j++) for (let i = 0; i < nx - 1; i++) { const a = j * nx + i, b = a + nx; I.push(a, b, a + 1, b, b + 1, a + 1); }
+  const top = new THREE.BufferGeometry(); top.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); top.setIndex(I); top.computeVertexNormals();
+  const W = [], duvar = (pts, dis) => { for (let k = 0; k < pts.length - 1; k++) { const [xa, za] = pts[k], [xb, zb] = pts[k + 1], ya = yy(xa, za), yb2 = yy(xb, zb);
+    const q = dis ? [xa, yb, za, xb, yb, zb, xb, yb2, zb, xa, yb, za, xb, yb2, zb, xa, ya, za] : [xa, yb, za, xb, yb2, zb, xb, yb, zb, xa, yb, za, xa, ya, za, xb, yb2, zb];
+    W.push(...q); } };
+  duvar(xs.map(x => [x, z1]), true); duvar(xs.map(x => [x, z0]), false); duvar(zs.map(z => [x1, z]), false); duvar(zs.map(z => [x0, z]), true);
+  const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.Float32BufferAttribute(W, 3)); wg.computeVertexNormals();
+  return { top, wg, yy };
+}
+// ---- Beyin kutusu (D2F119G73A, 17 braket, 22 beyin kutusu, 23 kapağı, 24 kilit klipsi): akünün arkasında, BSM ile motor
+//      beynini birlikte örten büyük basamaklı siyah kapak + altında beyin yuvası. Araç fotoğrafları (28 Ara 2026): kapakta
+//      diyot simgesi (▶|), "E" biçimli işaret ve turuncu uyarı etiketi (temsili çizim, logo yok). Kapak kaputun iç yüzünü
+//      izler (arka bölüm 5 mm, ön bölüm 9 mm aşağıda); iç kenarı kaput kaburgası için pahlı. Yarı saydam kabuk: BSM veya beyin
+//      seçilince içi görünür. ----
+BUILD.beyinkutusu = ({ mat }) => {
+  const g = new THREE.Group(), m = mat('#1d1f23', { roughness: 0.78, metalness: 0.03, kabuk: 0.9 }), k = mat('#131417', { roughness: 0.85 }),
+    h = mat('#2a2d31', { roughness: 0.8, metalness: 0.03, kabuk: 0.9 });
+  const X0 = 0.556, X1 = 0.858, Z0 = -0.095, Z1 = 0.133, YB = 0.395, ZB = 0.045;            // kapak; ZB: basamak çizgisi
+  const off = z => z < ZB - 0.004 ? 0.007 : z > ZB + 0.004 ? 0.011 : 0.007 + (z - ZB + 0.004) / 0.008 * 0.004;
+  const ust = (x, z) => m2_kaputY(Math.max(x, 0.6), z) - off(z) - (x < 0.6 ? (0.6 - x) / 0.044 * 0.038 : 0);
+  const { top, wg, yy } = m2_kutu(X0, X1, Z0, Z1, YB, ust, 0.012);
+  mesh(top, m, g); mesh(wg, m, g);
+  const s = Math.atan(0.16), uz = (x, z) => yy(x, z) + 0.0004;
+  const yat = (geo, x, z, w = 0) => { if (w) geo.rotateY(w); geo.rotateX(s); geo.translate(x, uz(x, z), z); return geo; };
+  // basamak çizgisi (ön bölüm alçak) ve kapak kenarı nervürü
+  for (let x = 0.635; x < X1 - 0.02; x += 0.03) mesh(yat(new THREE.BoxGeometry(0.03, 0.003, 0.004), x, ZB), k, g);   // yüzeyi izleyen parçalar
+  for (let z = Z0 + 0.04; z < Z1 - 0.02; z += 0.03) mesh(yat(new THREE.BoxGeometry(0.004, 0.0025, 0.03), X1 - 0.03, z), m, g);
+  // diyot simgesi ▶| (iç-arka köşe)
+  const tri = new THREE.Shape([new THREE.Vector2(-0.011, -0.011), new THREE.Vector2(0.011, 0), new THREE.Vector2(-0.011, 0.011)]);
+  const tg = new THREE.ExtrudeGeometry(tri, { depth: 0.0022, bevelEnabled: false }); tg.rotateX(-Math.PI / 2);
+  mesh(yat(tg, 0.635, -0.058), m, g);
+  mesh(yat(new THREE.BoxGeometry(0.003, 0.0024, 0.026), 0.648, -0.058), m, g);
+  mesh(yat(new THREE.BoxGeometry(0.03, 0.0018, 0.0025), 0.635, -0.058), m, g);                                 // simgenin uç çizgisi
+  // "E" biçimli işaret (iç kenar, ortada)
+  mesh(yat(new THREE.BoxGeometry(0.03, 0.0024, 0.004), 0.635, 0.018), m, g);
+  for (const dx of [-0.013, 0, 0.013]) mesh(yat(new THREE.BoxGeometry(0.004, 0.0024, 0.02), 0.635 + dx, 0.008), m, g);
+  // turuncu uyarı etiketi (dış-arka): turuncu zemin, koyu çerçeve, temsili piktogram (çizgiler)
+  mesh(yat(new THREE.BoxGeometry(0.056, 0.0012, 0.05), 0.79, -0.052), k, g);
+  mesh(yat(new THREE.BoxGeometry(0.05, 0.0016, 0.044), 0.79, -0.052), mat('#d9772b', { roughness: 0.6 }), g);
+  for (const [w, dx, dz] of [[0.6, 0, 0], [-0.6, 0, 0]]) mesh(yat(new THREE.BoxGeometry(0.046, 0.0022, 0.003), 0.79 + dx, -0.052 + dz, w), k, g);
+  mesh(yat(new THREE.BoxGeometry(0.008, 0.0024, 0.02), 0.782, -0.05), mat('#e8e6df', { roughness: 0.7 }), g);
+  // kilit klipsleri (24): iç pah kenarında
+  for (const z of [-0.05, 0.07]) mesh(rbox(0.008, 0.028, 0.018, 0.002, X0 - 0.003, YB + 0.01, z), k, g);
+  // lastik geçmeler: motor demeti (iç kenar) ve kabin geçiş demeti (arka duvar)
+  mesh(new THREE.TorusGeometry(0.013, 0.003, 6, 16).rotateY(Math.PI / 2).translate(X0, 0.42, -0.012), k, g);
+  mesh(new THREE.TorusGeometry(0.013, 0.003, 6, 16).translate(0.821, 0.428, Z0), k, g);
+  // beyin yuvası (22): taban + dört duvar, BSM'nin iç yanında; kapak üstten oturur
+  const hx0 = 0.565, hx1 = 0.722, hz0 = -0.088, hz1 = 0.09, hy0 = 0.264, hy1 = 0.40, t = 0.004;
+  mesh(box(hx1 - hx0, t, hz1 - hz0, (hx0 + hx1) / 2, hy0 + t / 2, (hz0 + hz1) / 2), h, g);
+  mesh(box(t, hy1 - hy0, hz1 - hz0, hx0 + t / 2, (hy0 + hy1) / 2, (hz0 + hz1) / 2), h, g);
+  mesh(box(t, hy1 - hy0, hz1 - hz0, hx1 - t / 2, (hy0 + hy1) / 2, (hz0 + hz1) / 2), h, g);
+  mesh(box(hx1 - hx0, hy1 - hy0, t, (hx0 + hx1) / 2, (hy0 + hy1) / 2, hz0 + t / 2), h, g);
+  mesh(box(hx1 - hx0, hy1 - hy0, t, (hx0 + hx1) / 2, (hy0 + hy1) / 2, hz1 - t / 2), h, g);
+  for (const z of [hz0 + 0.03, hz1 - 0.03]) mesh(box(0.11, 0.008, 0.012, (hx0 + hx1) / 2, hy0 + 0.008, z), h, g);   // beyin kızakları
   return g;
 };
 

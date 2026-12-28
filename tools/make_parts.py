@@ -158,14 +158,19 @@ part('turbo', 'Turbo (Garrett GT1749V, değişken geometrili)', 'hava', 'D2F003L
      f'{EPC}, çizim D2F003L16A; Garrett numarası: winparts.co.uk, opisto.fr', (0, -0.05, -0.30))
 part('turboyag', 'Turbo yağ besleme ve dönüş boruları', 'hava', 'D2F003L16A', ['03', '04', '05'],
      '—', 'T', 'Turbo milini bloktan gelen motor yağı yağlar ve soğutur; yağ karterine geri döner.', '', (0, -0.05, -0.30))
-part('havakutusu', 'Hava filtresi kutusu', 'hava', 'D2F114G75A', ['01', '02', '03', '04'],
+part('havakutusu', 'Hava filtresi kutusu', 'hava', 'D2F114G75A', ['01', '02'],
      'Filtre elemanı 325 × 153 × 74 mm', 'Y',
-     'Eleman ölçüsü doğrulanmış (Blue Print ADP152221); kutunun yeri şanzıman üstü varsayıldı.',
+     'Eleman ölçüsü doğrulanmış (Blue Print ADP152221). Araç fotoğraflarına göre akü/beyin kutusu ile motor arasında duran dar, uzun, '
+     'kaburgalı kutu: hava önden (hava giriş kanalı) girer, kapağın arka üstündeki debimetreden çıkar.',
      f'{EPC}, çizim D2F114G75A; eleman ölçüsü: winparts.co.uk', (0.10, 0.25, 0))
 part('debimetre', 'Hava debimetresi (MAF)', 'hava', 'D2F119G73A', ['11', '19'],
      'Ø72,7 × 80 – 96 mm', 'D', 'Motora giren hava miktarını ölçer; beyin yakıtı buna göre ayarlar.', '', (0.10, 0.30, 0))
 part('turbogiris', 'Turbo emiş hortumu', 'hava', 'D2F114G75A', ['06', '07', '70', '71'],
-     '—', 'T', 'Debimetreden turbo kompresör girişine.', '', (0.06, 0.15, -0.15))
+     '—', 'T', 'Debimetreden yukarı-arkaya kalkan körüklü hortum; motorun üstünden torpido tarafına dönüp turbonun kompresör girişine iner.', '', (0.06, 0.15, -0.15))
+part('havagiris', 'Hava giriş kanalı ve emiş borusu', 'hava', 'D2F114G75A', ['03', '04'],
+     '—', 'Y',
+     'Radyatör üst örtüsünün hemen arkasında kubbe biçimli siyah kanal (hava yönlendirici, 04): havayı ızgaranın arkasından alır, '
+     'emiş borusu (03) ile hava kutusunun önüne götürür. Konum ve biçim araç fotoğraflarından (28 Ara 2026); ölçüler temsili.', '', (0, 0.10, 0.12))
 part('intercooler', 'Intercooler (hava-hava soğutucu)', 'hava', 'D2F003L36A', ['01'],
      'Yaklaşık 147 × 300 × 76 mm (dikey)', 'Y',
      'Turbodan çıkan sıcak havayı soğutur. Ön tamponun arkasında, radyatörün yanında dikey durur; tarafı temsili.',
@@ -223,8 +228,14 @@ part('depo', 'Yakıt deposu ve FAP katkı deposu', 'yakit', 'D2F115A25A', ['01',
      'Depo ≈ 66 L (genel bilgi, katalogda yok)', 'T',
      'FAP\'lı araçta yanında katkı sıvısı (Eolys) deposu var; her dolumda yakıta az miktar katkı ekler. Konum arka koltuk altı.',
      '', (0, -0.12, 0))
-part('beyin', 'Motor beyni (enjeksiyon kontrol ünitesi)', 'yakit', 'D2F119G73A', ['01', '22', '23'],
-     '—', 'T', 'Sensörleri okuyup enjeksiyonu, turboyu, EGR\'yi yönetir. OBD cihazının konuştuğu ünite. Yeri temsili.', '', (0.10, 0.15, 0.10))
+part('beyin', 'Motor beyni (enjeksiyon kontrol ünitesi)', 'yakit', 'D2F119G73A', ['01'],
+     '—', 'T', 'Sensörleri okuyup enjeksiyonu, turboyu, EGR\'yi yönetir. OBD cihazının konuştuğu ünite. Akünün arkasında, BSM\'nin yanındaki '
+     'beyin kutusunda dik durur (araç fotoğraflarından çıkarım; kutunun kapağı kapalıyken görünmez).', '', (0.10, 0.15, 0.10))
+part('beyinkutusu', 'Beyin kutusu ve kapağı', 'yakit', 'D2F119G73A', ['17', '22', '23', '24', '25'],
+     '≈ 300 × 230 mm kapak (temsili)', 'Y',
+     'Akünün arkasında motor beynini ve BSM\'yi birlikte örten büyük basamaklı siyah kapak (diyot simgesi, "E" işareti, turuncu uyarı '
+     'etiketi) ve altındaki beyin yuvası. Katalogda yuva (22), kapak (23), kilit klipsi (24), braket (17) ve BSM havalandırma borusu (25) ayrı '
+     'satır. Biçim araç fotoğraflarından; kapak kapalı kaputun iç yüzünü izleyecek biçimde temsili.', '', (0.08, 0.24, 0.02))
 
 # --- soğutma (3. dalga) ---
 part('radyator', 'Radyatör', 'sogutma', 'D2F113A73A', ['01', '02', '03'],
@@ -267,7 +278,12 @@ part('akgergi', 'Aksesuar kayışı gergi makarası', 'aksesuar', 'D2F557A55A', 
 part('mars', 'Marş motoru', 'elektrik', 'D2F558A55A', ['01'],
      'Sınıf 5', 'T', 'Tahrik plakasının dişlisini çevirerek motoru çalıştırır. Şanzıman çanına bağlı; yeri temsili.', '', (0.08, -0.05, -0.12))
 part('aku', 'Akü', 'elektrik', 'D2F556A01A', ['01', '10'],
-     'L3 ≈ 278 × 175 × 190 mm (temsili)', 'T', 'Donanıma göre L1–L3 sürümleri var. Sol önde, hava filtresinin önünde varsayıldı.', '', (0.10, 0.10, 0.08))
+     'L3 ≈ 278 × 175 × 190 mm (temsili)', 'T', 'Donanıma göre L1–L3 sürümleri var. Sol önde, kapalı akü kutusunun içinde.', '', (0.10, 0.10, 0.08))
+part('akukutusu', 'Akü kutusu ve kapağı', 'elektrik', '', [],
+     '≈ 305 × 220 mm (temsili)', 'T',
+     'Aküyü tümüyle saran siyah plastik kutu; kapakta "+" ve "−" kabartması, kablolar dış yan duvardaki lastik geçmelerden çıkar. '
+     'Katalogda ayrı satırı bulunamadı (D2F556A01A\'da yalnız tepsi ve bağlama parçası var); biçim araç fotoğraflarından, temsili.',
+     'Kullanıcının araç fotoğrafları (28 Ara 2026)', (0.10, 0.20, 0.08))
 part('kizdirma', 'Kızdırma bujileri (4) ve kontrol kutusu', 'elektrik', 'D2F559K70A', ['01', '03'],
      'Buji M10 × 1,0 · boy 116,4 mm', 'D', 'Soğuk çalıştırmada yanma odasını ısıtır (gösterge panelindeki "helezon" lambası).', '', (0, 0.22, 0.04))
 
@@ -568,7 +584,7 @@ part_tes('bsm', 'Motor bölmesi sigorta kutusu (BSM)', 'tesisat', 'D2F665H01A', 
      'BSM ("Boîtier de Servitude Moteur"): motor tarafının sigorta ve röle kutusu; akünün artı kablosu buraya gelir. Motor beyni, korna, silecek, '
      'şanzıman beyni ve direksiyon pompası sigortaları burada. Kutunun satırı (01) bu aracın aralığı (OPR 10311–10555) için boş: 10067\'ye kadar ve '
      '10801–11192 arası 6500 CG, 10670–10800 arası 6500 AY (yenisi 6500 CG); büyük olasılıkla 6500 CG. Röle kutusu (04), maxi sigorta bloğu (05) ve '
-     'dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kapak kapalı çizildi (araç fotoğrafındaki gibi). ' + TES_T, '', (0.06, 0.12, 0.04),
+     'dizel anahtarlama-koruma ünitesi (06) ayrı parça. Kendi kapağı çizilmedi: beyin kutusuyla ortak büyük kapağın altında (araç fotoğrafları). ' + TES_T, '', (0.06, 0.12, 0.04),
      arac='Fotoğrafta görüldü: akünün yanında siyah sigorta kutusu (sol ön). Tam yeri ve biçimi temsili.')
 part_tes('motordemeti', 'Motor kablo demeti', 'tesisat', 'D2F660D55A', ['01', '02', '15', '16', '17'],
      'Ana demet Ø ≈ 20 mm (temsili)', 'T',
@@ -719,8 +735,9 @@ for p in P:
 # ---- Faz F (gece D3-A): kullanıcının araç fotoğrafı (docs/arac_foto/motor_bolmesi_on_ust.jpg) ile doğrulama ----
 # Yeni parçalar: katalogdan satırı indirilmedi (data/catcar'da yok) → satırsız, temsili (T)
 part('radyatorortu', 'Radyatör üst örtüsü', 'sogutma', '', [],
-     '≈ 1,3 m × 10 cm plastik örtü (temsili)', 'T',
-     'Izgaranın arkasında, radyatörün ve ön traversin üstünü boydan boya kapatan siyah plastik örtü; ön hava girişinin kamburu üstünde. '
+     '≈ 1,38 m × 17 cm plastik panel (temsili)', 'T',
+     'Izgaranın arkasında, farların arasını boydan boya kaplayan geniş siyah plastik panel; ortasında kaput kilidi, solunda dikdörtgen servis '
+     'etiketi. Hemen arkasında kubbe biçimli hava giriş kanalı durur. '
      'Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (0, 0.12, 0.10))
 part('camsuyu', 'Cam suyu deposu', 'elektrik', '', [],
      'Gövde ≈ 90 × 200 × 160 mm (temsili)', 'T',
@@ -733,10 +750,14 @@ FOTO = {   # fotoğrafla örtüşen parçalar: arac notuna eklenir; T → Y
     'yakitfiltre': 'Fotoğrafta doğrulandı: yuvarlak bej gövde, siyah kapak ve el pompası motorun önünde, triger tarafına yakın.',
     'yagcubugu': 'Fotoğrafla düzeltildi (Faz F): sarı halka emme odasının önünde, yağ doldurma kapağının yanında; ağız 4,5 cm alçaltıldı.',
     'hidrolikdeposu': 'Fotoğrafla düzeltildi (Faz F): sol arkada, torpido dibinde, cam altı ızgarasının hemen önünde; depo basıklaştırıldı (kapak 3,8 cm alçak).',
-    'bsm': 'Fotoğrafta görüldü: akünün arka-dış köşesinde kapağı kapalı siyah kutu (Faz F: kapak kapatıldı). Tam biçimi temsili.',
-    'aku': 'Fotoğrafta doğrulandı: sol önde, hava kutusunun önünde; artı kutbu kırmızı kapaklı, motor tarafında.',
-    'havakutusu': 'Fotoğrafta doğrulandı: aracın sol arkasında, torpidodan öne uzanan büyük siyah kutu; debimetre önde-altta.',
-    'turbogiris': 'Fotoğrafta doğrulandı: körüklü siyah hortum debimetreden arkaya, torpido tarafındaki turboya gider.',
+    'bsm': 'Fotoğraflarda görüldü (28 Ara 2026): akünün arkasında, beyin kutusuyla ortak büyük basamaklı kapağın altında. Tam biçimi temsili.',
+    'aku': 'Fotoğraflarla düzeltildi (28 Ara 2026): akü sol önde, kapalı siyah plastik kutunun içinde; kutuya sığması için 1,5 cm alçaltıldı.',
+    'akukutusu': 'Fotoğraflarda görüldü (28 Ara 2026): kapakta "+" ve "−" kabartması, iç kenarı pahlı.',
+    'beyinkutusu': 'Fotoğraflarda görüldü (28 Ara 2026): akünün arkasında diyot simgeli, basamaklı büyük kapak; turuncu uyarı etiketi dış-arka köşede.',
+    'havagiris': 'Fotoğraflarda görüldü (28 Ara 2026): ön panelin arkasında kubbe biçimli siyah kanal, boru hava kutusunun önüne iner.',
+    'radyatorortu': 'Fotoğraflarla düzeltildi (28 Ara 2026): farların arasında geniş panel, ortada kaput kilidi, solda servis etiketi.',
+    'havakutusu': 'Fotoğraflarla düzeltildi (28 Ara 2026): akü/beyin kutusu ile motor arasında dar, uzun, kaburgalı kutu; debimetre kapağın arka üstünde.',
+    'turbogiris': 'Fotoğraflarla düzeltildi (28 Ara 2026): körüklü hortum debimetreden yukarı-arkaya kalkıp motorun arkasındaki turboya iner.',
     'motorkapagi': 'Fotoğrafta da yok: bu araçta plastik motor üst kapağı takılı değil.',
     'amortisor': 'Fotoğrafta sağ amortisör kulesi genleşme kabının arkasında görülüyor; konum uyumlu.',
 }
@@ -985,13 +1006,13 @@ TUR = {
     'supap': ['kamlar', 'kamzincir', 'kulbutor', 'itici', 'emmesupap', 'egzozsupap', 'yaylar'],
     'triger': ['kayis', 'kamdisli', 'pompadisli', 'gergi', 'avara', 'kapaklar'],
     'sogutma': ['supompasi', 'sucikis', 'hortumlar', 'radyator', 'fan', 'genlesme'],
-    'hava': ['havakutusu', 'debimetre', 'turbogiris', 'turbo', 'ichortum', 'intercooler', 'dozaj', 'turboyag'],
+    'hava': ['havagiris', 'havakutusu', 'debimetre', 'turbogiris', 'turbo', 'ichortum', 'intercooler', 'dozaj', 'turboyag'],
     'egzoz': ['egzozman', 'isikalkani', 'oncat', 'fap', 'fapsensor', 'arkaegzoz'],
     'egr': ['egrsogutucu', 'egrvalf', 'egrvakum'],
-    'yakit': ['depo', 'yakithatti', 'yakitfiltre', 'ybpompa', 'ybborular', 'rail', 'enjektorler', 'donus', 'beyin'],
+    'yakit': ['depo', 'yakithatti', 'yakitfiltre', 'ybpompa', 'ybborular', 'rail', 'enjektorler', 'donus', 'beyin', 'beyinkutusu'],
     'yag': ['yagpompasi', 'yagfiltresi', 'fiskiyeler', 'yagcubugu'],
     'aksesuar': ['akskayis', 'alternator', 'kompresor', 'akgergi'],
-    'elektrik': ['aku', 'mars', 'kizdirma'],
+    'elektrik': ['aku', 'akukutusu', 'mars', 'kizdirma'],
     'aktarma': ['sanziman', 'konvertor', 'sanzimanpompasi', 'debriyajlar', 'planetsetleri', 'frenler', 'valfgovdesi', 'aradisli',
                 'diferansiyel', 'sanzimanbeyni', 'sanzimansogutucu', 'akslar', 'takozsag', 'takozsol', 'torkkolu'],
     'ontakim': ['lastik', 'jant', 'gobek', 'frendiski', 'kaliper', 'porya', 'altsalincak', 'rotiller', 'yay', 'amortisor', 'virajdemiri'],
