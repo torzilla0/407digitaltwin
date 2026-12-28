@@ -168,7 +168,7 @@ YONETMEN = r'''
       }
       if (t >= 29.0 && t <= 32.0) {
         const s = 0.75 * Math.sin(2 * Math.PI * (t - 29.0) / 3.0) * Math.sin(Math.PI * Math.min(1, (t - 29.0) / 3.0));
-        S.steer = Math.abs(s) < 1e-4 ? 0 : s; $('rSteer').value = -S.steer; a.pose();
+        S.steer = Math.abs(s) < 1e-4 ? 0 : s; if ($('rSteer')) $('rSteer').value = -S.steer; a.pose();   // [U2] kaydırıcı arayüzden kalktı
       }
       bas.style.opacity = String(seg(t, 32.7, 33.4));
       // uygulama döngüsünün gövdesi (app.js setAnimationLoop ile aynı)
@@ -218,7 +218,7 @@ def main():
             pg.add_init_script('''(()=>{const g=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,o){
               if(t==='webgl2'||t==='webgl')o=Object.assign({},o,{antialias:false});return g.call(this,t,o);};})()''')
             pg.clock.install()
-            pg.goto(f'http://127.0.0.1:{PORT}/index.html')
+            pg.goto(f'http://127.0.0.1:{PORT}/index.html?giris=0&foto=1')   # [U2] giriş ekranı atlanır; fotoğraf katmanı yalnız ?foto=1 ile yüklenir
             pg.wait_for_function('window.__atlas && window.__atlas.foto && window.__atlas.harita && window.__atlas.rehber && window.__atlas.kapi', timeout=120000)
             pg.wait_for_timeout(500)
             pg.clock.pause_at(pg.evaluate('Date.now()') + 1000)

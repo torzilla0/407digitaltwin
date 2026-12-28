@@ -42,6 +42,8 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 
 ## Özellikler
 
+- **Giriş ekranı** — ilk açılışta, model arkada kurulurken (ilerleme çubuğuyla) beş başlangıç: Motoru keşfet, Nasıl çalışır,
+  Sistem haritası, Arıza ve bakım rehberi, Adım adım işlemler. "Bir daha gösterme" hatırlanır; başlığa dokununca yeniden açılır.
 - **X-ray odak** — dokunduğun parça opak kalır, gerisi saydamlaşır. Bir sistem çipine dokununca o sistem öne çıkar.
 - **Dokun-bilgi** — PSA parça numaraları (Türkçe ad + katalogdaki özgün ad), ölçü, not, kaynak ve katalog çizimi.
   Çizimde parçanın **çağrı numarası halkayla** işaretlenir (OCR + elle düzeltme).
@@ -51,14 +53,14 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 - **Çalıştır** — krank, pistonlar, biyeller, eksantrikler ve supaplar gerçek kinematikle hareket eder; kayışlar, kasnaklar
   ve fan da döner. Hız **Devir** kaydırıcısıyla orantılıdır (gerçeğin 1/25'i; 800 dev/dk → 32 dev/dk). Durum satırında krank
   açısı, 1. silindirin zamanı ve gösterim hızı yazar.
-- **Devir + Eğriler** — alt çubukta 800–4500 dev/dk. Akışlar ve turbo kanatları devirle değişir. "Eğriler" kartı: tork, güç,
+- **Devir + Eğriler** — alt çubukta 800–4500 dev/dk; yalnız Çalıştır açıkken (ya da ders oynarken) görünür. Akışlar ve turbo kanatları devirle değişir. "Eğriler" kartı: tork, güç,
   yaklaşık turbo basıncı ve yakıt miktarı; o anki devirde işaret, grafiğe dokununca devir oraya gelir (136 hp @ 4000,
   320 Nm @ 2000 kaynaklı; ara noktalar yaklaşık).
 - **Akışlar (7)** — hava, egzoz, yakıt, soğutma suyu, yağ, fren hidroliği, klima gazı: parçaların içinden geçen
-  akan çizgiler; çiple aç/kapa, Çalıştır'da hızlanır.
+  akan çizgiler; çiple aç/kapa. Varsayılan yavaş (saniyede ≈ 6–12 cm), Çalıştır'da 2 kat ve devirle hızlanır.
 - **Sistem kartları + Tur** — "Bu ne işe yarar?" anlatımı; Tur, sistemin parçalarını sırayla gösterir.
-- **Direksiyon ve vites** — direksiyon kaydırıcısı tekerlekleri, rotları ve kremayeri çevirir; **Vites** (P R N D 1 2 3 4)
-  kabindeki kolu ve şanzımandaki seçici kolu birlikte oynatır.
+- **Vites** (P R N D 1 2 3 4) — yalnız şanzıman ve aktarma parçalarına (konvertör, akslar, vites kolu ve konsolu) bakarken
+  alt çubukta görünür; kabindeki kolu ve şanzımandaki seçici kolu birlikte oynatır. (Direksiyon kaydırıcısı kaldırıldı.)
 - **Şanzımanın içi (ZF 4HP20)** — şanzımana dokun → "İçini göster": tork konvertörü, yağ pompası, iki planet seti, B/E
   debriyajları, C/D/F frenleri, valf gövdesi, ara dişli ve diferansiyel. Her viteste elemanlar doğru oranla döner, kapalı
   debriyaj ve frenler yeşil yanar; oran ve vites tablosu panelde. "Otomatik geçişi göster": 1 → 2 → 3 → 4, her geçiş anlatılır.
@@ -68,7 +70,7 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 - **Elektrik tesisatı** — akü kabloları, motor/ön/kabin/arka demetleri, BSM, BSI, bagaj sigorta kutusu.
   Sigorta kutusuna dokununca **sigorta haritası**; motor beyni, fan, akü, marş gibi parçalarda sigorta/röle/beyin bilgisi
   ve kablo dalının vurgusu (güzergâh temsili).
-- **📏 Ölç** — iki noktaya dokun, mesafe mm olarak; noktalar parçaya bağlı, patlatmada güncellenir.
+- **📏 Ölç** — arayüzden kaldırıldı; adres `?olc=1` ile açılır: iki noktaya dokun, mesafe mm olarak.
 - **Harita** — motorun nasıl çalıştığını anlatan büyük akış haritası: 88 kutu, 110 ok, 10 akış türü. Kutuya dokun →
   "3D'de göster"; bilgi panelinde "Haritada göster". Çalıştır'da oklar akar.
 - **Rehber** — 14 belirti (ör. "Turbo basmıyor"): olası parçalar 3D'de sırayla parlar, neden ve basitten zora kontrol sırası.
@@ -78,8 +80,11 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
   - **İşlemler** sekmesi: adım adım triger seti + su pompası (16 adım), yağ + yağ filtresi + hava filtresi (15), yakıt filtresi
     + elcikle hava basma (13). Sökülen parçalar 3D'de kalkar, geri adımda yerine döner; ayar pimleri gibi noktalar işaretli;
     tork değerleri kaynaklı (bulunamayanlar "kaynak bulunamadı"). Bilgi amaçlıdır; servis kılavuzuna bakın.
-- **📷 Fotoğraf** — kamera aracın kendi motor bölmesi fotoğrafının bakışına uçar; fotoğraf saydamlık kaydırıcısıyla modelin üstüne biner.
-- **Parçalar** (ad ya da PSA no ile arama), **Renkler** (sisteme göre boya), **Kaput önü** (başlangıç görünümü).
+- **📷 Fotoğraf** — arayüzden kaldırıldı; adres `?foto=1` ile açılır: aracın motor bölmesi fotoğrafı modelin üstüne biner.
+- **Üst çubuk** — ☰ Menü (ad ya da PSA no ile arama), Harita, Rehber, **Görünüm** (göz simgesi: X-ray, sistem renkleri,
+  kaporta), **⟲ Görünümü sıfırla** (başlangıç kamerası), ?.
+- **Alt çubuk** — ▾ ile gizlenir, köşedeki küçük simgeyle geri açılır (seçim hatırlanır); dikey ekranda bilgi paneli ya da
+  Rehber açılınca kendiliğinden katlanır. Giriş ekranını atlamak için adres `?giris=0`.
 
 ## Sistemler ve parçalar (167 parça, 22 sistem)
 

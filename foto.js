@@ -1,3 +1,4 @@
+// [U2] Arayüzden kaldırıldı; yalnız adres parametresiyle yüklenir: index.html?foto=1 (yeni fotoğrafla karşılaştırma için).
 // Faz F (gece D3-A) — araç fotoğrafıyla karşılaştırma: "📷 Fotoğraf" düğmesi kamerayı fotoğrafla aynı bakışa uçurur,
 // kaportayı ve kaputu açar, kullanıcının aracının fotoğrafını tuvalin üstüne yarı saydam bindirir (saydamlık kaydırıcısı, kapat).
 // Fotoğraf tuvale "contain" ile sığar; tuval oranı fotoğraftan farklıysa (tablet dikey 820×1180) dikey görüş açısı (fov), fotoğrafın
@@ -58,9 +59,9 @@ export function init(api) {
       onceki = { fov: camera.fov, body: S.body };
       acik = true;
       api.closeInfo?.();
-      for (const id of ['list', 'help']) $(id)?.classList.remove('show');
+      $('help')?.classList.remove('show'); if (api.nav?.dar) api.nav.kapat();   // [U2] eski #list yerine sol menü
       api.frame?.();
-      if (!S.body) { S.body = true; $('bBody')?.classList.toggle('on', true); }   // tarayıcıda hatırlanmaz (LS'ye yazılmaz)
+      if (!S.body) { S.body = true; }   // tarayıcıda hatırlanmaz (LS'ye yazılmaz)
       api.kapi?.ac('kaput', 1);
       api.applyLook();
       api.startFly(new THREE.Vector3(...POZ.kamera), new THREE.Vector3(...POZ.hedef));
@@ -76,7 +77,7 @@ export function init(api) {
     btn.classList.remove('on'); btn.setAttribute('aria-pressed', 'false');
     if (onceki) {
       camera.fov = onceki.fov; camera.updateProjectionMatrix();
-      if (!onceki.body) { S.body = false; $('bBody')?.classList.toggle('on', false); api.applyLook(); }
+      if (!onceki.body) { S.body = false; api.applyLook(); }
     }
     onceki = null;
   }

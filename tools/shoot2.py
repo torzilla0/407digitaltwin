@@ -29,7 +29,7 @@ try:
             logs = []
             pg.on('console', lambda m: logs.append(f'{m.type}: {m.text}'))
             pg.on('pageerror', lambda e: logs.append(f'PAGEERROR: {e}'))
-            pg.goto(f"http://127.0.0.1:{os.environ.get('PORT', '8765')}/index.html")
+            pg.goto(f"http://127.0.0.1:{os.environ.get('PORT', '8765')}/index.html?giris=0")   # [U2] giriş ekranı atlanır
             pg.wait_for_function('window.__atlas', timeout=60000)
             pg.wait_for_timeout(1200)
             # yazılım GPU'sunda sürekli döngü ekran görüntüsünü yavaşlatır: döngüyü durdur, her çekimde elle çiz

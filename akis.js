@@ -309,12 +309,16 @@ export class Akis {
   toggle(id) { return this.show(id, !this.on.has(id)); }
   setAcik(v) { this.acik = !!v; if (v) for (const id of this.on) this._mesh(id); this._apply(); }
   active() { return [...this.on]; }
-  // her karede: zaman ilerler (Çalıştır'da 3 kat hızlı); patlatmada akışlar söner
+  // [U2] genel hız çarpanı: kullanıcı akışları daha yavaş istedi (duruşta ≈ 6–12 cm/sn, hava ≈ 9 cm/sn ≈ 1 çizgi/sn).
+  // Değiştirmek için __atlas.akis.carpan = 0.45 (1 = eski hız). Çalıştır'da 2 kat (eskiden 3), devir bağlantısı aynı.
+  get carpan() { return this._carpan ?? 0.4; }
+  set carpan(v) { this._carpan = Math.max(0.05, Math.min(2, +v || 0.4)); }
+  // her karede: zaman ilerler (Çalıştır'da 2 kat hızlı); patlatmada akışlar söner
   // Devir (S.rpm, devir.js): hız √(devir/800) ile artar. Üst sınır: karede en çok 0,3 çizgi aralığı (9 cm → 60 fps'te ≈ 1,6 m/sn,
   // 30 fps'te ≈ 0,8 m/sn); daha hızlısı titrer, geri akıyor gibi görünür. Gerçek debi devirle ~doğrusal artar; gösterim sıkıştırılmıştır.
   // Fren hidroliği devirden bağımsız. S.rpm yoksa eski davranış.
   tick(dt) {
-    const op = Math.max(0, Math.min(1, 1 - this.S.exp / 0.25)), k = this.S.run ? 3 : 1;
+    const op = Math.max(0, Math.min(1, 1 - this.S.exp / 0.25)), k = (this.S.run ? 2 : 1) * this.carpan;   // [U2] yavaş akış
     const r = this.S.rpm > 0 ? Math.sqrt(this.S.rpm / 800) : 0;
     const lim = Math.max(0.6, Math.min(1.8, 0.027 / Math.max(dt, 1e-3)));
     this._lim = this._lim ? this._lim + (lim - this._lim) * 0.05 : lim;             // kare süresi oynasa da hız titremesin

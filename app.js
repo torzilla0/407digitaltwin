@@ -5,6 +5,11 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { BUILD, slider, C, steerInfo, VITESLER } from './builders.js';
 import { Akis } from './akis.js';   // akış animasyonları (Faz 2.1)
 import { birlestir } from './birlestir.js';   // çizim çağrısı azaltma (Faz 0.4)
+// ---- [U2] giriş ekranı: modül app.js gövdesinden önce değerlendirilir, kartlar model kurulurken de dokunulabilir ----
+import { ilerleme, init as girisInit } from './giris.js';
+// parçalar kurulurken arada tarayıcıya nefes (MessageChannel: arka plan sekmesinde yavaşlatılmaz), ilerleme çubuğu boyansın
+const nefes = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = () => r(); c.port2.postMessage(0); });
+// ---- [/U2] ----
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -40,6 +45,8 @@ const motor = new THREE.Group(); motor.position.set(-0.08, 0.42, 0.16); arac.add
 
 // ---- parçalar ----
 const pickables = [], entries = [];
+let nefesT = performance.now(), kurulan = 0;   // [U2] ilerleme
+ilerleme(0, DATA.parcalar.length);
 for (const p of DATA.parcalar) {
   const mats = [];
   const ctx = { mat: (color, o = {}) => {
@@ -54,7 +61,9 @@ for (const p of DATA.parcalar) {
   obj.traverse(o => { if (o.isMesh) { o.userData.part = p; pickables.push(o); if (o.material?.userData?.base) live.add(o.material); } });
   const e = { p, obj, mats: [...live], base: obj.position.clone(), off: new THREE.Vector3(...p.patlat) };
   entries.push(e); p._e = e;
+  kurulan++; if (performance.now() - nefesT > 50) { ilerleme(kurulan, DATA.parcalar.length); await nefes(); nefesT = performance.now(); }   // [U2]
 }
+ilerleme(DATA.parcalar.length, DATA.parcalar.length);   // [U2]
 const byId = Object.fromEntries(DATA.parcalar.map(p => [p.id, p]));
 
 // ---- durum ----
@@ -201,7 +210,7 @@ function flyTo(p) {
   startFly(c.clone().addScaledVector(dir, Math.max(0.3, size * 1.9)), c);
 }
 function startFly(pos, tgt) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: tgt, s: performance.now() }; }
-$('bFront').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());
+$('bReset').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());   // [U2] "Kaput önü" yerine üst çubukta "Görünümü sıfırla"
 
 // ---- düğmeler ----
 $('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('on', S.xray); if (S.sel) showInfo(S.sel); else applyLook(); save(); };
@@ -209,8 +218,9 @@ $('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList
 $('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
 $('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); if (akis.acik) renderAkis(); save(); });
 // direksiyon: −1…1 (artı = sola); ortaya yakınsa sıfıra oturt, çift dokunuşta düzle
-$('rSteer').addEventListener('input', e => { let v = -e.target.value; if (Math.abs(v) < 0.04) v = 0; S.steer = v; pose(); save(); });
-$('rSteer').addEventListener('dblclick', e => { e.target.value = 0; S.steer = 0; pose(); save(); });
+// [U2] Direksiyon kaydırıcısı arayüzden kaldırıldı (S.steer 0 kalır); kod, kaydırıcı geri eklenirse çalışır
+$('rSteer')?.addEventListener('input', e => { let v = -e.target.value; if (Math.abs(v) < 0.04) v = 0; S.steer = v; pose(); save(); });
+$('rSteer')?.addEventListener('dblclick', e => { e.target.value = 0; S.steer = 0; pose(); save(); });
 // ---- vites kolu (Faz 3.3): P → R → N → D → 1 → 2 → 3 → 4 (1–4: kol M'de, sıralı mod); kabindeki kol ve şanzıman seçici kolu S.vites'i okur ----
 const vitesOku = v => typeof v === 'number' ? (['P', 'R', 'N', 'D', 'D'][Math.max(0, Math.min(4, Math.round(v)))]) : (VITESLER.includes(String(v)) ? String(v) : 'P');
 function renderVites() { $('bVites').textContent = `Vites: ${S.vites}`; }
@@ -301,9 +311,9 @@ function save() {
 function start(d = {}) {
   if (d.cam) { camera.position.fromArray(d.cam); controls.target.fromArray(d.tgt); controls.update(); }
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
-  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false), vites: vitesOku(d.vites ?? 'P') });
+  Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: $('rSteer') ? d.steer ?? 0 : 0, body: d.body ?? LS.get('body', false), vites: vitesOku(d.vites ?? 'P') });
   renderVites();
-  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer;
+  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; if ($('rSteer')) $('rSteer').value = -S.steer;
   pose(); applyLook();
   for (const id of d.akis || []) akis.show(id);
   akis.setAcik(!!d.akisAcik); renderAkis(); kartGoster(d.kart && d.kart === S.focus ? d.kart : null);
@@ -377,15 +387,16 @@ elkInit(api);
 //
 //
 // ==== [D2-C] ölçüm aracı, performans ====
-import { init as olcumInit } from './olcum.js';   // Faz 2.5: "Ölç" düğmesi, iki dokunuşla mm (performans: birlestir.js, yukarıda)
-olcumInit(api);
+// [U2] "Ölç" arayüzden kaldırıldı; yalnız adres parametresiyle yüklenir: index.html?olc=1 (performans: birlestir.js, yukarıda)
+const adres = new URLSearchParams(location.search);
+if (adres.has('olc')) await import('./olcum.js').then(m => m.init(api));   // Faz 2.5: "Ölç" düğmesi, iki dokunuşla mm
 // ==== [/D2-C] ====
 //
 //
 //
 // ==== [D3-A] fotoğraf karşılaştırması ====
-import { init as fotoInit } from './foto.js';   // Faz F: "📷 Fotoğraf" düğmesi, aracın fotoğrafı yarı saydam üstte
-fotoInit(api);
+// [U2] "Fotoğraf" arayüzden kaldırıldı; yalnız adres parametresiyle yüklenir: index.html?foto=1
+if (adres.has('foto')) await import('./foto.js').then(m => m.init(api));   // Faz F: "📷 Fotoğraf" düğmesi, aracın fotoğrafı yarı saydam üstte
 // ==== [/D3-A] ====
 //
 //
@@ -429,3 +440,11 @@ devirInit(api);
 import { init as islemInit } from './islemler.js';   // ROADMAP 7.4: Rehber > İşlemler sekmesi (adım adım, sökülen parçalar kalkar); __atlas.islemler
 islemInit(api);
 // ==== [/G2-D2] ====
+//
+//
+//
+// ==== [U2] arayüz yenilemesi: sade üst çubuk, Görünüm menüsü, katlanır alt çubuk, bağlama göre Vites / Devir, giriş ekranı ====
+import { init as arayuzInit } from './arayuz.js';   // __atlas.alt (katla, ac), __atlas.arayuz
+arayuzInit(api);
+girisInit(api);                                     // __atlas.giris (ac, kapat); başlığa dokununca açılır (giris.js yukarıda içe aktarıldı)
+// ==== [/U2] ====

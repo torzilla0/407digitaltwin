@@ -20,13 +20,15 @@ BEYAZ LİSTE (--guncelle) — ANA AJAN İÇİN:
 Bölümler:
  a) Her parça oluşuyor mu: istisna, NaN, boş parça; anim'ler birkaç durumda (krank açıları, S.steer ±1, S.vites P…4, S.rpm, S.vgt,
     S.kapi kapalı/yarım/açık) hatasız ve NaN'sız; birlestir.js aynı köşe sayısını koruyor mu.  (tools/check_build.mjs)
- b) Sayfa konsol hatası / sayfa hatası olmadan açılıyor mu; temel etkileşimler (dokun, patlat, çalıştır, direksiyon,
-    vites, kaporta, renkler, akışlar, tur, ölç; ikinci gece: şanzıman içi, dersler, devir, işlemler — toplam 21) hata üretiyor mu.
+ b) Sayfa konsol hatası / sayfa hatası olmadan açılıyor mu; temel etkileşimler (giriş ekranı, dokun, patlat, çalıştır,
+    direksiyon (yalnız model), vites, kaporta, Görünüm menüsü, akışlar, tur, sıfırla, katlanır alt çubuk, bağlama göre
+    Vites / Devir; ikinci gece: şanzıman içi, dersler, devir, işlemler — toplam 25) hata üretiyor mu.
+    U2 sonrası arayüzde olmaması gerekenler (Kaput önü, Ölç, Fotoğraf, Direksiyon kaydırıcısı) da denetlenir.
  c) Çakışma: her parçanın hacmi 8 mm vokselle örneklenir (kapalı meshlerde X ışını paritesi). İki parçanın iç/dolu
     voksel kesişimi beyaz listeye (tools/check_beyaz.json) göre karşılaştırılır; yalnız YENİ ya da belirgin BÜYÜYEN
     çakışmalar raporlanır. Beyaz listede olmayan (yeni eklenmiş) parçaların çakışmaları yalnız uyarıdır.
- d) Sayılar: parça, mesh, köşe, çizim çağrısı ve üçgen (kaput önü, kaporta kapalı/açık), kare süresi, yükleme süresi.
-    Kaput önü (kaportasız) çizim çağrısı 400'ü geçerse hata (performans bütçesi).
+ d) Sayılar: parça, mesh, köşe, çizim çağrısı ve üçgen (başlangıç kamerası, kaporta kapalı/açık), kare süresi, yükleme süresi.
+    Başlangıç kamerasında (kaportasız) çizim çağrısı 400'ü geçerse hata (performans bütçesi).
 """
 import os, sys, json, subprocess, time
 from pathlib import Path
@@ -98,26 +100,81 @@ if not HIZLI:
     SMOKE = """async () => {
       const a = window.__atlas, S = a.S, r = a.renderer, steps = [];
       const step = (ad, f) => { try { f(); steps.push([ad, null]); } catch (e) { steps.push([ad, String(e && e.stack || e).split('\\n').slice(0, 2).join(' | ')]); } };
+      const astep = async (ad, f) => { try { await f(); steps.push([ad, null]); } catch (e) { steps.push([ad, String(e && e.stack || e).split('\\n').slice(0, 2).join(' | ')]); } };
       const draw = () => { a.controls.update(); r.render(a.scene, a.camera); };
+      const bekle = async (f, ms = 8000) => { const t = performance.now(); while (!f()) { if (performance.now() - t > ms) return false; await new Promise(z => setTimeout(z, 50)); } return true; };
+      const kare = () => new Promise(z => requestAnimationFrame(() => requestAnimationFrame(() => z())));
+      const gorunur = el => !!el && el.getClientRects().length > 0;   // gizli ata (display:none, hidden) dahil
       r.setAnimationLoop(null);
+      // ---- [U2] giriş ekranı: kartlar doğru yeri açıyor mu, "Bir daha gösterme", başlıktan geri açma ----
+      await astep('giriş', async () => { const g = a.giris, el = document.getElementById('giris'); if (!g) throw new Error('__atlas.giris yok');
+        if (el.hidden) throw new Error('ilk açılışta giriş ekranı görünmüyor');
+        if (!await bekle(() => a.harita && a.rehber && a.dersler && a.islemler)) throw new Error('harita / rehber / dersler / işlemler hazır olmadı');
+        el.querySelector('[data-gr=kapat]').click(); if (!el.hidden) throw new Error('"Doğrudan modele geç" kapatmadı');
+        document.querySelector('.top .title').click(); if (el.hidden) throw new Error('başlığa dokununca giriş ekranı açılmadı');
+        el.querySelector('[data-g=harita]').click(); if (!el.hidden || !await bekle(() => a.harita.acik)) throw new Error('Sistem haritası kartı haritayı açmadı');
+        if (a.nav.durum.acik) throw new Error('geniş ekranda harita kartından sonra sol menü açık kaldı');
+        a.harita.kapat();
+        for (const [k, t] of [['ders', 'ders'], ['rehber', 'belirti'], ['islem', 'islem']]) {
+          g.ac(); el.querySelector(`[data-g=${k}]`).click();
+          if (!el.hidden || !await bekle(() => a.rehber.durum.acik && a.rehber.durum.sekme === t)) throw new Error(`${k} kartı Rehber > ${t} açmadı: ` + JSON.stringify(a.rehber.durum));
+          a.rehber.kapat(); }
+        g.ac(); el.querySelector('[data-g=kesif]').click(); if (!el.hidden || !a.nav.durum.acik) throw new Error('Motoru keşfet sol menüyü açmadı');
+        g.ac(); const cb = document.getElementById('grGizle'); cb.click(); if (localStorage.getItem('atlas407.giris.gizle') !== 'true') throw new Error('Bir daha gösterme kaydedilmedi');
+        cb.click(); if (localStorage.getItem('atlas407.giris.gizle') !== 'false') throw new Error('Bir daha gösterme kaldırılamadı');
+        g.kapat(); if (!el.hidden) throw new Error('giris.kapat() kapatmadı'); draw(); });
+      // ---- [/U2] ----
       step('dokun', () => { const c = r.domElement.getBoundingClientRect(); a.pick(c.left + c.width / 2, c.top + c.height * 0.52); draw(); });
       step('bilgi', () => { a.showInfo(a.byId.pistonlar || a.entries[0].p, true); a.flyNow?.(); draw(); });
       step('xray', () => { document.getElementById('bXray').click(); draw(); document.getElementById('bXray').click(); draw(); });
-      step('renkler', () => { document.getElementById('bColor').click(); draw(); document.getElementById('bColor').click(); draw(); });
+      step('görünüm menüsü', () => { const gb = document.getElementById('bGorunum'), gm = document.getElementById('gmMenu'), x0 = S.xray, c0 = S.sysColor, b0 = S.body;
+        gb.click(); if (gm.hidden || !gorunur(document.getElementById('bColor'))) throw new Error('Görünüm menüsü açılmadı');
+        document.getElementById('bColor').click(); draw(); if (S.sysColor === c0) throw new Error('Sistem renkleri değişmedi');
+        document.getElementById('bColor').click(); document.getElementById('bXray').click(); draw(); if (S.xray === x0) throw new Error('X-ray değişmedi');
+        document.getElementById('bXray').click(); document.getElementById('gmKaporta').click(); draw(); if (S.body === b0) throw new Error('Kaporta değişmedi');
+        document.getElementById('gmKaporta').click(); draw(); if (S.body !== b0 || S.xray !== x0 || S.sysColor !== c0) throw new Error('menü durumu geri dönmedi');
+        document.body.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true })); if (!gm.hidden) throw new Error('dışarı dokununca menü kapanmadı');
+        gb.click(); document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); if (!gm.hidden) throw new Error('Esc menüyü kapatmadı'); });
       step('kaporta', () => { const n = a.nav, b0 = S.body; n.goster('kaporta'); draw(); if (!S.body) throw new Error('Gövde gözü kaportayı açmadı');
         n.gizle('kat:govde'); draw(); if (S.body) throw new Error('Gövde gözü kaportayı kapatmadı'); if (b0) n.goster('kaporta'); });
       step('patlat', () => { S.exp = 1; a.pose(); draw(); S.exp = 0; a.pose(); draw(); });
       step('çalıştır', () => { for (const th of [0, 1.7, 3.3, 5.1, 7.9]) { S.th = th; a.pose(); draw(); } });
-      step('direksiyon', () => { for (const s of [-1, 1, 0]) { S.steer = s; a.pose(); draw(); } });
+      step('direksiyon (model)', () => { for (const s of [-1, 1, 0]) { S.steer = s; a.pose(); draw(); } });   // [U2] kaydırıcı yok; tekerlek animasyonu modelde kalıyor
       step('vites', () => { for (let i = 0; i < 8; i++) { document.getElementById('bVites').click(); a.pose(); draw(); } a.vitesSec?.('P'); });
       step('menü sistem', () => { const n = a.nav; n.ac(); const b = document.querySelector('#nav [data-sys="krank"]'); if (!b) throw new Error('menüde krank sistemi yok');
         b.click(); draw(); if (S.focus !== 'krank') throw new Error('sistem satırı odaklamadı: ' + S.focus);
         document.querySelector('#nav [data-nv="odaksiz"]').click(); if (S.focus) throw new Error('Tüm sistemler odağı kaldırmadı'); });
       step('akışlar', () => { a.akisAc(true); for (const d of a.akis.defs) a.akis.show(d.id, true); a.renderAkis(); a.akis.tick(0.1); draw(); a.akisAc(false); });
       step('tur', () => { a.kart.goster('krank'); a.kart.turBaslat(); a.kart.turGit(1); a.kart.turDur(); a.kart.goster(null); });
-      step('kaput önü', () => { document.getElementById('bFront').click(); a.flyNow?.(); draw(); });
-      step('ölç', () => { const b = document.getElementById('bOlc'); if (!b) return; b.click();
-        const c = r.domElement.getBoundingClientRect(); a.pick(c.left + c.width / 2, c.top + c.height * 0.5); a.pick(c.left + c.width * 0.45, c.top + c.height * 0.55); draw(); b.click(); });
+      step('sıfırla', () => { a.camera.position.set(1.2, 0.9, -0.8); a.controls.target.set(0.1, 0.5, 0); a.controls.update();
+        document.getElementById('bReset').click(); a.flyNow?.(); draw();
+        const p = a.camera.position, t = a.controls.target;
+        if (p.distanceTo(new a.THREE.Vector3(0.15, 1.38, 1.3)) > 1e-3 || t.distanceTo(new a.THREE.Vector3(0, 0.6, 0.14)) > 1e-3) throw new Error('Görünümü sıfırla başlangıç kamerasına dönmedi'); });
+      step('kaldırılanlar', () => { for (const id of ['bFront', 'bOlc', 'bFoto', 'rSteer']) if (document.getElementById(id)) throw new Error(`arayüzde kalmamalı: #${id}`);
+        const sira = [...document.querySelector('.top .tools').children].map(e => e.id).join(',');
+        if (sira !== 'bHarita,bRehber,gorunum,bReset,bHelp') throw new Error('üst çubuk sırası: ' + sira);
+        if (a.akis.carpan !== 0.4) throw new Error('akış hız çarpanı: ' + a.akis.carpan); });
+      await astep('alt çubuk', async () => { const ac = document.getElementById('bAltAc'), dh = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--dock-h'));
+        await kare(); const h0 = dh();
+        document.getElementById('bKatla').click(); await kare(); const h1 = dh();
+        if (!a.alt.katli || gorunur(document.getElementById('bRun')) || !gorunur(ac)) throw new Error('alt çubuk katlanmadı');
+        if (!(h1 < h0 && h1 <= 70)) throw new Error(`--dock-h katlanınca küçülmedi: ${h0} → ${h1}`);
+        if (localStorage.getItem('atlas407.alt.katli') !== 'true') throw new Error('katlı durum kaydedilmedi');
+        ac.click(); await kare(); if (a.alt.katli || !gorunur(document.getElementById('bRun')) || gorunur(ac)) throw new Error('simge alt çubuğu geri açmadı');
+        if (localStorage.getItem('atlas407.alt.katli') !== 'false') throw new Error('açık durum kaydedilmedi');
+        a.showInfo(a.byId.pistonlar); if (a.alt.katli) throw new Error('geniş ekranda bilgi paneli alt çubuğu katlamamalı'); a.closeInfo(); draw(); });
+      step('vites bağlam', () => { const bV = document.getElementById('bVites'), g = () => (a.arayuz.guncelle(), gorunur(bV));
+        a.closeInfo(); S.focus = null; a.applyLook(); if (g()) throw new Error('vites düğmesi varsayılan görünür');
+        for (const id of ['sanziman', 'konvertor', 'akslar', 'viteskolu', 'viteskonsolu', 'secicikol']) { if (!a.byId[id]) continue; a.showInfo(a.byId[id]); if (!g()) throw new Error('vites düğmesi görünmedi: ' + id); }
+        a.showInfo(a.byId.pistonlar); if (g()) throw new Error('pistonlar seçiliyken vites düğmesi görünür');
+        a.closeInfo(); S.focus = 'aktarma'; a.applyLook(); if (!g()) throw new Error('aktarma odaktayken vites düğmesi görünmedi');
+        S.focus = null; a.applyLook(); if (g()) throw new Error('odak kalkınca vites düğmesi kaldı'); draw(); });
+      step('devir bağlam', () => { const dv = document.querySelector('.ctrl label.dv'), bE = document.getElementById('bEgri'), bR = document.getElementById('bRun');
+        if (S.run) bR.click(); a.arayuz.guncelle(); if (gorunur(dv) || gorunur(bE)) throw new Error('Devir / Eğriler Çalıştır kapalıyken görünür');
+        bR.click(); if (!S.run || !gorunur(dv) || !gorunur(bE)) throw new Error('Çalıştır açılınca Devir / Eğriler görünmedi');
+        a.devir.egriler(true); bR.click(); if (S.run || gorunur(dv) || !document.getElementById('egri').hidden) throw new Error('Çalıştır kapanınca Devir / eğri kartı kaldı');
+        S.ders = { id: 'deneme' }; a.arayuz.guncelle(); if (!gorunur(dv)) throw new Error('ders oynarken Devir görünmedi');
+        S.ders = null; a.arayuz.guncelle(); a.pose(); draw(); });
       step('menü görünürlük', () => { const n = a.nav, vis = id => a.byId[id]._e.obj.visible;
         const q = document.getElementById('nvAra'); q.value = '0375'; q.dispatchEvent(new Event('input', { bubbles: true }));
         if (!document.querySelector('#nav [data-p="turbo"]')) throw new Error('PSA no ile aramada turbo bulunamadı');
@@ -288,8 +345,8 @@ if not HIZLI:
         say('== d) sayılar')
         g0, g1 = browser['govdesiz'], browser['govdeli']
         say(f"  parça {browser['parts']} · sahnede mesh {browser['meshes']} · köşe {fmt(browser['verts'])} · düğüm {browser['nodes']} · seçilebilir mesh {browser['pickables']}")
-        say(f"  kaput önü, kaportasız: {g0['calls']} çizim çağrısı · {fmt(g0['tris'])} üçgen · {g0['ms']} ms/kare")
-        say(f"  kaput önü, kaportalı : {g1['calls']} çizim çağrısı · {fmt(g1['tris'])} üçgen · {g1['ms']} ms/kare")
+        say(f"  başlangıç kamerası, kaportasız: {g0['calls']} çizim çağrısı · {fmt(g0['tris'])} üçgen · {g0['ms']} ms/kare")
+        say(f"  başlangıç kamerası, kaportalı : {g1['calls']} çizim çağrısı · {fmt(g1['tris'])} üçgen · {g1['ms']} ms/kare")
         say(f"  yükleme {browser['load']} sn (yazılım GPU'su; tablette farklı)")
         if g0['calls'] > CALL_BUDGET: fails.append(f"çizim çağrısı bütçesi aşıldı: {g0['calls']} > {CALL_BUDGET}"); say(f"  HATA çizim çağrısı {g0['calls']} > {CALL_BUDGET}")
 
