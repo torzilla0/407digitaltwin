@@ -80,7 +80,7 @@ const CSS = `
 .egri th{color:var(--mut);font-weight:600}
 .egri ul{margin:2px 0 4px;padding-left:18px;font-size:12px;color:var(--mut)}
 .egri a{color:#9cc3ff;word-break:break-word}
-body:has(#list.show) .egri,body:has(#help.show) .egri{display:none}
+body:has(#help.show) .egri{display:none}
 body:has(.rh-pill:not([hidden])) .egri{top:124px}
 @media (orientation:portrait) and (min-width:721px){.egri{width:min(400px,calc(100% - 430px))}}
 @media (max-width:720px){

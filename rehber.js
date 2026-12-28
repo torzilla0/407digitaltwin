@@ -197,7 +197,7 @@ export async function init(api) {
   // açık panel görüntünün bir kısmını örter: app.js'in frame() mantığıyla aynı kaydırma (her karede korunur)
   function kaydir() {
     const w = innerWidth, h = innerHeight, r = panel.getBoundingClientRect();
-    const ox = dikey() ? 0 : r.width / 2, oy = dikey() ? Math.max(0, (h - r.top) / 2 - 40) : 0;
+    const ox = dikey() ? 0 : (r.width - (api.navDockW || 0)) / 2, oy = dikey() ? Math.max(0, (h - r.top) / 2 - 40) : 0;   // [U1] soldaki sabit menü
     const v = camera.view;
     if (v && v.enabled && Math.abs(v.offsetX - ox) < 0.5 && Math.abs(v.offsetY - oy) < 0.5 && v.fullWidth === w && v.fullHeight === h) return;
     camera.setViewOffset(w, h, ox, oy, w, h);
@@ -262,7 +262,7 @@ export async function init(api) {
     }
     R.acik = true; R.kucuk = false;
     if (S.sel || $('info').classList.contains('show')) api.closeInfo();
-    $('list').classList.remove('show'); $('help').classList.remove('show');
+    if (api.nav?.dar) api.nav.kapat(); $('help').classList.remove('show');   // [U1] dar ekranda menü kapanır (geniş ekranda solda kalır)
     ciz(); api.frame(); kaydir();
   }
   function kapat() {
@@ -308,8 +308,10 @@ export async function init(api) {
   });
   addEventListener('keydown', ev => { if (ev.key === 'Escape' && R.acik && !R.kucuk) kapat(); });
   // Parça listesi ya da yardım açılınca rehber küçülür (aynı yerde açılırlar)
-  const mo = new MutationObserver(() => { if (R.acik && !R.kucuk && ($('list').classList.contains('show') || $('help').classList.contains('show'))) { R.devam = R.parlat ? 'parlat' : R.bakim ? 'bakim' : null; R.parlat = false; R.bakim = false; R.cur = null; api.applyLook(); kucult(); } });
-  for (const id of ['list', 'help']) mo.observe($(id), { attributes: true, attributeFilter: ['class'] });
+  // [U1] dar ekranda üstte açılan sol menü (#nav) ya da yardım açılınca rehber küçülür
+  const navUst = () => $('nav')?.classList.contains('show') && api.nav?.dar;
+  const mo = new MutationObserver(() => { if (R.acik && !R.kucuk && (navUst() || $('help').classList.contains('show'))) { R.devam = R.parlat ? 'parlat' : R.bakim ? 'bakim' : null; R.parlat = false; R.bakim = false; R.cur = null; api.applyLook(); kucult(); } });
+  for (const id of ['nav', 'help']) if ($(id)) mo.observe($(id), { attributes: true, attributeFilter: ['class'] });
   addEventListener('resize', () => { if (R.acik && !R.kucuk) kaydir(); });
 
   // ---- bilgi paneli: "İlgili belirtiler" ve "Bakım" satırı; panel açılınca rehber küçülür ----

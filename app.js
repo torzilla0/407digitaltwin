@@ -64,7 +64,8 @@ const LS = {
   set(k, v) { try { localStorage.setItem('atlas407.' + k, JSON.stringify(v)); } catch { /* depolama kapalı olabilir */ } },
 };
 const S = { sel: null, focus: null, xray: true, sysColor: false, exp: 0, th: 0.35, run: false, steer: 0, body: false, vites: 'P',
-  rpm: 800, vgt: 0, ders: null };
+  rpm: 800, vgt: 0, ders: null, gizlenen: new Set(), izole: null };
+// [U1] S.gizlenen: kullanıcının menüden gizlediği parça id'leri · S.izole: "Sadece bunu göster" ile tek gösterilen parça (nav.js)
 // İkinci gece paylaşılan alanları (docs/GECE_CALISMASI_2.md):
 //   S.vites 'P' | 'R' | 'N' | 'D' | '1'..'4' (sahibi vites.js; kol konumu builders/ortak.js kolKonumu)
 //   S.rpm   motor devri, dev/dk (sahibi devir.js; varsayılan 800 rölanti)
@@ -82,7 +83,9 @@ const hooks = { info: [], pick: [], tick: [], pose: [], look: [] };
 const _sysCol = {}, sysCol = id => _sysCol[id] ??= new THREE.Color(SYS[id].renk);
 function applyLook() {
   for (const { p, mats, obj } of entries) {
-    obj.visible = (!p.gizli || S.sel === p) && (p.sistem !== 'kaporta' || S.body || S.sel === p || S.focus === 'kaporta');
+    // [U1] tek gösterim varsa yalnız o parça; yoksa kullanıcının gizledikleri seçim/odakla da görünmez
+    obj.visible = S.izole ? S.izole === p.id
+      : (!p.gizli || S.sel === p) && (p.sistem !== 'kaporta' || S.body || S.sel === p || S.focus === 'kaporta') && !S.gizlenen.has(p.id);
     let ghost = false;
     if (S.xray) ghost = S.sel ? S.sel !== p : (S.focus ? p.sistem !== S.focus : false);
     const isSel = S.sel === p;
@@ -114,18 +117,13 @@ function pose() {
   for (const h of hooks.pose) h();
 }
 
-// ---- çipler ----
-const chips = $('chips');
-function renderChips() {
-  const list = [{ id: null, ad: 'Tümü' }, ...DATA.sistemler];
-  chips.innerHTML = list.map(s => `<button data-s="${esc(s.id ?? '')}" class="${(S.focus ?? '') === (s.id ?? '') ? 'on' : ''}">${s.renk ? `<i style="background:${esc(s.renk)}"></i>` : ''}${esc(s.ad)}</button>`).join('');
-}
-chips.addEventListener('click', ev => {
-  const b = ev.target.closest('button'); if (!b) return;
-  S.focus = b.dataset.s || null;
+// ---- sistem odağı (eskiden alttaki çipler; artık sol menüde, nav.js) ----
+// odakla('krank'): sistem opak, diğerleri saydam; "Bu ne işe yarar?" kartı açılır. odakla(null): odak yok (Tümü).
+function odakla(sid) {
+  S.focus = sid && SYS[sid] ? sid : null;
   if (S.sel && S.focus && S.sel.sistem !== S.focus) closeInfo();
-  renderChips(); applyLook(); kartGoster(S.focus); save();
-});
+  applyLook(); kartGoster(S.focus); save();
+}
 
 // ---- bilgi paneli ----
 const info = $('info');
@@ -145,40 +143,20 @@ function showInfo(p, fly = false) {
       <span class="badge b-${esc(p.guven)}" title="${esc(gAc)}">${esc(gAd)}</span>${p.adet ? `<span>${esc(p.adet)} adet</span>` : ''}</div>
     <dl><dt>Ölçü</dt><dd>${esc(p.olcu)}</dd>${p.arac ? `<dt>Araçta</dt><dd>${esc(p.arac)}</dd>` : ''}${p.not ? `<dt>Not</dt><dd>${esc(p.not)}</dd>` : ''}</dl>
     ${p.satirlar.length ? `<div class="src">PSA parça numaraları (Türkçe ad; altında katalogdaki adı)</div>${rowsHtml(p.satirlar)}` : ''}
-    <div class="acts"><button id="bFocus">Odakla</button><button id="bIso">${S.xray ? 'Hepsini göster' : 'Yalnız bunu göster'}</button></div>
+    <div class="acts"><button id="bFocus">Odakla</button></div>
     ${d ? `<figure><img src="${esc(d.img)}" alt="PSA çizimi ${esc(d.baslik)}" loading="lazy">
       <figcaption>Çizim ${esc(p.ref)} · ${esc(d.baslik)}${p.cagri.length ? ` · çizimdeki no: ${esc(p.cagri.join(', '))}` : ''}${d.uygulama ? ` · ${esc(d.uygulama)}` : ''}</figcaption></figure>
       <details><summary>Bu çizimdeki tüm parçalar (${d.satirlar.length})</summary>${rowsHtml(d.satirlar, true)}</details>` : ''}
     <div class="src">Kaynak: ${esc(p.kaynak)}</div>`;
-  info.classList.add('show'); $('list').classList.remove('show'); $('help').classList.remove('show'); frame();
+  info.classList.add('show'); $('help').classList.remove('show'); frame();
   $('bFocus').onclick = () => flyTo(p);
-  $('bIso').onclick = () => { S.xray = !S.xray; $('bXray').classList.toggle('on', S.xray); showInfo(p); };
-  for (const h of hooks.info) h(p, info);
-  markList(); applyLook(); save();
+  for (const h of hooks.info) h(p, info);          // [U1] nav.js: "Sadece bunu göster", "Gizle", "Tümünü göster" + dar ekranda tutamak
+  applyLook(); save();
   if (fly) flyTo(p);
 }
-function closeInfo() { if (tur) turDur(); S.sel = null; info.classList.remove('show'); frame(); markList(); applyLook(); save(); }
+function closeInfo() { if (tur) turDur(); S.sel = null; info.classList.remove('show'); frame(); applyLook(); save(); }
 document.addEventListener('click', ev => { const c = ev.target.closest('[data-close]'); if (!c) return;
   if (c.dataset.close === 'info') closeInfo(); else { $(c.dataset.close).classList.remove('show'); frame(); } });
-
-// ---- parça listesi ----
-// arama: parça adı, Türkçe/özgün katalog adı ya da PSA no; Türkçe harfler olmadan da eşleşir (soğutma = sogutma)
-const norm = t => String(t ?? '').toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' })[c]);
-function renderList() {
-  const q = norm($('q').value.trim()), qn = q.replace(/\s/g, '');
-  $('items').innerHTML = DATA.sistemler.map(s => {
-    const ps = DATA.parcalar.filter(p => p.sistem === s.id && (!q || norm(p.ad).includes(q) ||
-      p.satirlar.some(r => r.pn.toLowerCase().replace(/\s/g, '').includes(qn) || norm(r.name_tr).includes(q) || norm(r.name).includes(q))));
-    if (!ps.length) return '';
-    return `<h3><i style="background:${esc(s.renk)}"></i>${esc(s.ad)}</h3>` + ps.map(p =>
-      `<button class="it${S.sel === p ? ' on' : ''}" data-p="${esc(p.id)}">${esc(p.ad)}<small>${p.gizli ? 'araçta takılı değil' : esc(p.satirlar[0]?.pn || '')}</small></button>`).join('');
-  }).join('') || '<p class="src">Eşleşen parça yok.</p>';
-}
-function markList() { if ($('list').classList.contains('show')) renderList(); }
-$('q').addEventListener('input', renderList);
-$('items').addEventListener('click', ev => { const b = ev.target.closest('[data-p]'); if (b) showInfo(byId[b.dataset.p], true); });
-$('bList').onclick = () => { const l = $('list'); const show = !l.classList.contains('show');
-  l.classList.toggle('show', show); $('help').classList.remove('show'); if (show) { info.classList.remove('show'); renderList(); } frame(); };
 
 // ---- yardım ----
 $('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
@@ -189,7 +167,7 @@ $('helpBody').innerHTML = `<p>Motor: ${esc(DATA.motor)}.</p>
   <p class="src">Motorun araçtaki yeri tahmini: krank ekseni zeminden ~42 cm, ön aksın ~16 cm önünde (sağ aks milinin karterin arkasından geçebilmesi için). Aks mesafesi 2,725 m. Turbo, egzoz, EGR, yakıt, soğutma, aksesuar, elektrik ve şanzıman parçalarının yerleri temsili.</p>
   <p class="src">${esc(DATA.surum)}</p>`;
 $('bHelp').onclick = () => { const h = $('help'); const show = !h.classList.contains('show'); h.classList.toggle('show', show);
-  if (show) { info.classList.remove('show'); $('list').classList.remove('show'); } frame(); };
+  if (show) { info.classList.remove('show'); if (window.__atlas?.nav?.dar) window.__atlas.nav.kapat(); } frame(); };
 
 // ---- dokunarak seçme ----
 const ray = new THREE.Raycaster();
@@ -227,7 +205,6 @@ $('bFront').onclick = () => startFly(FRONT.pos.clone(), FRONT.tgt.clone());
 
 // ---- düğmeler ----
 $('bXray').onclick = e => { S.xray = !S.xray; e.currentTarget.classList.toggle('on', S.xray); if (S.sel) showInfo(S.sel); else applyLook(); save(); };
-$('bBody').onclick = e => { S.body = !S.body; e.currentTarget.classList.toggle('on', S.body); LS.set('body', S.body); applyLook(); save(); };
 $('bColor').onclick = e => { S.sysColor = !S.sysColor; e.currentTarget.classList.toggle('on', S.sysColor); applyLook(); save(); };
 $('bRun').onclick = () => { S.run = !S.run; $('bRun').textContent = S.run ? '❚❚ Durdur' : '▶ Çalıştır'; $('bRun').classList.toggle('on', S.run); };
 $('rExp').addEventListener('input', e => { S.exp = +e.target.value; pose(); if (akis.acik) renderAkis(); save(); });
@@ -276,7 +253,7 @@ let kartSys = null, tur = null, turAdim = false, turBitti = false;
 function turListesi(sid) {
   const ids = SYS[sid]?.tur || [], var_ = entries.map(e => e.p).filter(p => p.sistem === sid);
   const sirali = [...ids.map(id => var_.find(p => p.id === id)).filter(Boolean), ...var_.filter(p => !ids.includes(p.id))];
-  const acik = sirali.filter(p => !p.gizli);
+  const acik = sirali.filter(p => !p.gizli && !S.gizlenen.has(p.id));          // [U1] kullanıcının gizledikleri turda atlanır
   return acik.length ? acik : sirali;
 }
 function kartCiz() {
@@ -326,8 +303,8 @@ function start(d = {}) {
   else { camera.position.copy(FRONT.pos); controls.target.copy(FRONT.tgt); controls.update(); }
   Object.assign(S, { focus: d.focus ?? null, xray: d.xray ?? true, sysColor: !!d.sysColor, exp: d.exp ?? 0, th: d.th ?? 0.35, steer: d.steer ?? 0, body: d.body ?? LS.get('body', false), vites: vitesOku(d.vites ?? 'P') });
   renderVites();
-  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer; $('bBody').classList.toggle('on', S.body);
-  renderChips(); pose(); applyLook();
+  $('bXray').classList.toggle('on', S.xray); $('bColor').classList.toggle('on', S.sysColor); $('rExp').value = S.exp; $('rSteer').value = -S.steer;
+  pose(); applyLook();
   for (const id of d.akis || []) akis.show(id);
   akis.setAcik(!!d.akisAcik); renderAkis(); kartGoster(d.kart && d.kart === S.focus ? d.kart : null);
   if (d.sel && byId[d.sel]) showInfo(byId[d.sel]);
@@ -339,12 +316,16 @@ controls.addEventListener('end', save);
 
 // ---- döngü ----
 // açık panel sahnenin bir kısmını örter: görüntüyü boş tarafa kaydır
+// [U1] geniş ekranda: sağdaki panel (bilgi / yardım) ve soldaki sabit menü (nav.js, __atlas.navDockW) arasında ortala;
+// dar / dikey ekranda bilgi paneli alttan açılır: görüntü yukarı kayar (menü orada 3D'nin üstüne açılır, kaydırmaz)
+const darEkran = () => matchMedia('(max-width: 900px), (orientation: portrait)').matches;
 function frame() {
-  const w = innerWidth, h = innerHeight, open = ['info', 'list', 'help'].map($).find(el => el.classList.contains('show'));
-  if (!open) { camera.clearViewOffset(); return; }
-  const r = open.getBoundingClientRect();
-  if (w > 720) camera.setViewOffset(w, h, (open.id === 'info' ? 1 : -1) * r.width / 2, 0, w, h);
-  else camera.setViewOffset(w, h, 0, (h - r.top) / 2 - 40, w, h);
+  const w = innerWidth, h = innerHeight, open = ['info', 'help'].map($).find(el => el.classList.contains('show'));
+  const sol = window.__atlas?.navDockW || 0;
+  if (!open && !sol) { camera.clearViewOffset(); return; }
+  if (open && darEkran()) { const r = open.getBoundingClientRect(); camera.setViewOffset(w, h, 0, Math.max(0, (h - r.top) / 2 - 40), w, h); return; }
+  const sag = open ? open.getBoundingClientRect().width + 10 : 0;
+  camera.setViewOffset(w, h, (sag - sol) / 2, 0, w, h);
 }
 function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; frame(); camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
@@ -374,7 +355,11 @@ window.__atlas = { DATA, S, entries, camera, controls, pick, showInfo, applyLook
 // ---- eklentiler ----
 // Her eklenti kendi modülündedir ve init(api) dışa aktarır. Ajanlar yalnız kendi işaretli bloğunu doldurur
 // (import bildirimleri ES modülünde yukarı taşınır; init çağrısı burada, sırayla çalışır). DOM ve CSS'i modül kendisi ekler.
-const api = Object.assign(window.__atlas, { hooks, LS, save, frame, closeInfo, flyTo, startFly, esc, $, SYS, motor, canvas, pickables });
+const api = Object.assign(window.__atlas, { hooks, LS, save, frame, closeInfo, flyTo, startFly, esc, $, SYS, motor, canvas, pickables, odakla });
+// ==== [U1] sol menü ve görünürlük (önce yüklenir: diğer modüller api.nav'ı kullanabilir) ====
+import { init as navInit } from './nav.js';   // kategori → sistem → parça ağacı, arama, göz simgeleri, tek gösterim; __atlas.nav
+navInit(api);
+// ==== [/U1] ====
 // ==== [D2-A] kaporta açma, çağrı numaraları ====
 import { init as kapiInit } from './kapilar.js';   // Faz 1.5: kapılar, bagaj, kaput açılır (S.kapi)
 import { init as cagriInit } from './cagri.js';    // Faz 2.4: çizimde çağrı numarası halkaları

@@ -81,8 +81,11 @@ part('conta', 'Silindir kapağı contası', 'govde', 'D2F002A72A', ['03'],
 part('kamyatagi', 'Eksantrik yatak gövdesi', 'govde', 'D2F002A72A', [],
      'Eksantrik millerini üstten tutan gövde', 'T',
      'Çizimde "B". Silindir kapağıyla birlikte gelir (A + B = 01).', '', (0, 0.26, 0))
-part('kapak', 'Üst kapak (emme odası dahil)', 'govde', 'D2F002A72A', ['02'],
-     '—', 'T', 'Bu motorda emme manifoldu üst kapağın içine entegre. Yağ doldurma kapağı bunun üstünde.', '', (0, 0.33, 0))
+part('kapak', 'Üst kapak ve emme manifoldu', 'govde', 'D2F002A72A', ['02'],
+     '—', 'Y', 'Bu motorda emme manifoldu üst kapağın üstüne oturur: kaburgalı, siyah plastik, üstten bakınca Y biçiminde. Hava önde, '
+     'ortadaki boyundan girer; gövde arkaya doğru genişler ve 4 kol enjektörlerin arasından silindirlere iner. Yüksek basınç boruları '
+     'manifoldun altından geçip enjektörlere ulaşır. Yağ doldurma kapağı sağ önünde. Biçim kullanıcının fotoğraflarından (28 Ara 2026); '
+     'ölçüler temsili.', 'Kullanıcının araç fotoğrafları', (0, 0.33, 0))
 part('motorkapagi', 'Motor üst koruma kapağı', 'govde', 'D2F001B71A', ['01', '02'],
      '—', 'T', 'Kaputu açınca gördüğün "HDi" yazılı plastik kapak; 4 lastik takozla oturur.', '', (0, 0.42, 0))
 
@@ -203,11 +206,13 @@ part('egrvakum', 'Vakum elektrovalfleri ve vakum deposu', 'egr', 'D2F116J87A', [
 part('ybpompa', 'Yüksek basınç pompası (Siemens)', 'yakit', 'D2F114N32N', ['01', '03'],
      '—', 'T', 'Yakıtı yaklaşık 1600 bara kadar basar. Triger kayışıyla döner. Basınç regülatörü üstünde (1933 41).', '', (-0.12, 0.04, 0.10))
 part('rail', 'Common rail (yakıt rampası)', 'yakit', 'D2F114N87K', ['02', '20'],
-     '—', 'T', 'Basınçlı yakıtı 4 enjektöre dağıtan boru; ucunda basınç sensörü var.', '', (0, 0.08, 0.12))
+     '—', 'T', 'Basınçlı yakıtı 4 enjektöre dağıtan boru; ucunda basınç sensörü var. Emme manifoldunun altında, motorun önünde, '
+     'enjektörlerden alçakta durur; araçta üstten görünmez (katalog çizimi D2F114N87K: rail alçakta, borular ondan yukarı kıvrılır).', '', (0, 0.08, 0.12))
 part('enjektorler', 'Enjektörler (4)', 'yakit', 'D2F114N87K', ['05', '09', '10'],
      'Sınıf 4 / 5 / 6', 'T', 'Her silindirin tam ortasında dik durur. Sınıf numarası enjektörün akış sınıfıdır, değişimde aynısı takılır.', '', (0, 0.28, 0), '4')
 part('ybborular', 'Yüksek basınç boruları', 'yakit', 'D2F114N87K', ['01', '03', '04'],
-     '—', 'T', 'Pompa → rail → enjektörler. Söküldüğünde yenisi takılması önerilir.', '', (0, 0.20, 0.10))
+     '—', 'Y', 'Pompa → rail → enjektörler. Raydan yukarı kıvrılıp emme manifoldunun altından enjektörlere gider; fotoğrafta gümüş borular '
+     'enjektörlerin önünde, manifold kollarının arasından görünür (28 Ara 2026). Söküldüğünde yenisi takılması önerilir.', '', (0, 0.20, 0.10))
 part('donus', 'Enjektör dönüş hattı', 'yakit', 'D2F114N87K', ['08'],
      '—', 'T', 'Enjektörlerden artan yakıtı depoya geri götürür.', '', (0, 0.34, 0))
 part('yakitfiltre', 'Yakıt filtresi (su sensörlü)', 'yakit', 'D2F119A60A', ['01', '05', '06'],
@@ -723,8 +728,8 @@ part('camsuyu', 'Cam suyu deposu', 'elektrik', '', [],
      'Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (-0.10, 0.10, 0.10))
 FOTO = {   # fotoğrafla örtüşen parçalar: arac notuna eklenir; T → Y
     'genlesme': 'Fotoğrafla düzeltildi (Faz F): aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş kap, siyah kapak dış tarafta.',
-    'enjektorler': 'Fotoğrafta doğrulandı: 4 enjektör emme odasının torpido tarafında, rail ve dönüş hatları üstte.',
-    'kapak': 'Fotoğrafta doğrulandı: siyah plastik emme odası motorun üstünde, enjektörlerin önünde; plastik motor üst kapağı yok.',
+    'enjektorler': 'Fotoğrafta doğrulandı: 4 enjektör emme manifoldunun torpido tarafında, kolların arasında; yüksek basınç boruları önlerinden yükselir, dönüş hattı üstlerinde.',
+    'kapak': 'Fotoğrafla düzeltildi (28 Ara 2026, 4 fotoğraf): motorun üstünde Y biçimli, kaburgalı siyah emme manifoldu; boyun önde ortada, 4 kol enjektörlerin arasında. Plastik motor üst kapağı yok.',
     'yakitfiltre': 'Fotoğrafta doğrulandı: yuvarlak bej gövde, siyah kapak ve el pompası motorun önünde, triger tarafına yakın.',
     'yagcubugu': 'Fotoğrafla düzeltildi (Faz F): sarı halka emme odasının önünde, yağ doldurma kapağının yanında; ağız 4,5 cm alçaltıldı.',
     'hidrolikdeposu': 'Fotoğrafla düzeltildi (Faz F): sol arkada, torpido dibinde, cam altı ızgarasının hemen önünde; depo basıklaştırıldı (kapak 3,8 cm alçak).',

@@ -36,10 +36,8 @@ button.on{border-color:var(--acc);background:#3a1d17}
 <div class="top">
   <div class="title"><b>407 2.0 HDi · motor atlası</b><span id="sub">DW10BTED4 (RHR) · v5.1: şanzıman içi, dersler, devir, işlem rehberleri</span></div>
   <div class="tools">
-    <button id="bList">Parçalar</button>
     <button id="bFront">Kaput önü</button>
     <button id="bXray" class="on">X-ray</button>
-    <button id="bBody" title="Kaportayı göster / gizle">Kaporta</button>
     <button id="bColor">Renkler</button>
     <button id="bHelp" aria-label="Kaynaklar ve açıklama">?</button>
   </div>
@@ -74,13 +72,12 @@ button.on{border-color:var(--acc);background:#3a1d17}
     <span id="stat"></span>
   </div>
   <div class="akisbar" id="akisBar" hidden><div class="chips" id="akisChips" aria-label="Akışlar"></div><div class="akisyol" id="akisYol"></div></div>
-  <div class="chips" id="chips"></div>
 </div>
 
 <style>
 .sheet{position:fixed;top:78px;bottom:calc(var(--dock-h,110px) + 22px);width:min(400px,calc(100% - 20px));background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow-y:auto;padding:14px 16px;display:none;overscroll-behavior:contain}
 .sheet.show{display:block}
-#info{right:10px}#list,#help{left:10px}
+#info,#help{right:10px}   /* [U1] sol taraf menünün (nav.js) */
 .sheet h2{margin:0 36px 4px 0;font-size:22px;line-height:1.15}
 .sheet .x{position:sticky;float:right;top:0;margin:-6px -8px 0 0;background:none;border:0;font-size:24px;padding:4px 12px}
 .meta{color:var(--mut);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
@@ -99,12 +96,6 @@ figure img{width:100%;display:block}
 figcaption{background:#1b1f25;color:var(--mut);font-size:13px;padding:6px 10px}
 details{font-size:14px;margin-bottom:8px}summary{cursor:pointer;color:var(--mut);padding:6px 0}
 .src{color:var(--mut);font-size:13px}
-#list input{width:100%;font-size:16px;background:#0c0e11;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:4px 0 8px}
-#list h3{font-size:14px;color:var(--mut);margin:12px 0 4px;display:flex;gap:8px;align-items:center;font-weight:600}
-#list h3 i{width:10px;height:10px;border-radius:50%}
-#list button.it{display:block;width:100%;text-align:left;border:0;border-radius:10px;background:none;padding:9px 10px;min-height:40px}
-#list button.it:hover,#list button.it.on{background:#262b33}
-#list button.it small{color:var(--mut);margin-left:6px}
 /* sistem kartı ve tur (Faz 2.3) */
 .kart{position:fixed;left:10px;bottom:calc(var(--dock-h,110px) + 22px);width:min(350px,calc(100% - 20px));background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:9px 12px 10px 14px;font-size:14px;line-height:1.4;max-height:calc(100% - var(--dock-h,110px) - 110px);overflow-y:auto}
 .kart[hidden]{display:none}
@@ -119,18 +110,20 @@ details{font-size:14px;margin-bottom:8px}summary{cursor:pointer;color:var(--mut)
 .kart .tn b{color:var(--ink);font-weight:600}
 .kart.tur{border-color:#4a3a35}
 .kart button:disabled{opacity:.42;cursor:default}
-body:has(#list.show) .kart,body:has(#help.show) .kart{display:none}
+body:has(#help.show) .kart{display:none}
 .hint{position:fixed;left:50%;top:84px;transform:translateX(-50%);color:var(--mut);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;pointer-events:none;transition:opacity .8s;white-space:nowrap}
 @media (max-width:1000px){
   .title span{display:none}.title b{font-size:18px}
   .tools{flex-wrap:nowrap}.tools button{padding:8px 11px;font-size:14px}
 }
-@media (max-width:720px){
-  .sheet{top:auto;left:10px;right:10px;width:auto;bottom:calc(var(--dock-h,110px) + 18px);max-height:52%}
+/* [U1] dar / dikey ekran: bilgi ve yardım alttan açılır (nav.js tutamağı, --sheet-h); kart üste çıkar */
+@media (max-width:900px),(orientation:portrait){
   .kart{top:64px;bottom:auto;left:10px;right:10px;width:auto;max-height:none}
   body:has(#info.show) .kart p{display:none}
   body:has(.kart:not([hidden])) #info{max-height:calc(100% - var(--dock-h,110px) - 200px)}
   body:has(.kart:not([hidden])) .hint{display:none}
+}
+@media (max-width:720px){
   .title b{font-size:17px}.title span{display:none}
   .tools button{padding:8px 10px}
   .hint{white-space:normal;width:86%;text-align:center}
@@ -138,12 +131,6 @@ body:has(#list.show) .kart,body:has(#help.show) .kart{display:none}
 </style>
 <aside class="sheet" id="info" aria-live="polite"></aside>
 <aside class="kart" id="kart" hidden aria-label="Bu ne işe yarar?"></aside>
-<aside class="sheet" id="list">
-  <button class="x" data-close="list" aria-label="Kapat">×</button>
-  <h2>Parçalar</h2>
-  <input id="q" type="search" placeholder="Ara: ad, katalog adı ya da PSA no (ör. 0816)">
-  <div id="items"></div>
-</aside>
 <aside class="sheet" id="help">
   <button class="x" data-close="help" aria-label="Kapat">×</button>
   <h2>Bu model ne kadar gerçek?</h2>

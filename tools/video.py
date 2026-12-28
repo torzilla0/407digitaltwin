@@ -71,7 +71,8 @@ YONETMEN = r'''
 
   // başlangıç: ipucu gizli, kaporta açık, fotoğraf %100 (kamera fotoğrafın bakışında)
   $('hint').style.display = 'none';
-  S.body = true; $('bBody').classList.add('on'); a.applyLook();
+  a.nav?.kapat();                                   // sol menü videoda kapalı (geniş ekranda varsayılan açık)
+  S.body = true; a.applyLook();
   a.foto.ac(100); a.flyNow();
   const kat = document.querySelector('.foto-kat'); if (kat) kat.style.transition = 'none';
   const P = a.foto.poz, fotoFov = camera.fov;
@@ -121,15 +122,15 @@ YONETMEN = r'''
   // olaylar (sn): bir kez, sırayla
   const olay = [
     [3.1, () => { a.foto.kapat(); }],
-    [4.2, () => { S.body = false; $('bBody').classList.remove('on'); a.showInfo(a.byId.turbo); }],
+    [4.2, () => { S.body = false; a.showInfo(a.byId.turbo); }],
     [8.0, () => { a.closeInfo(); }],
-    [12.0, () => { ek = new Set(['supap']); tikla('#chips button[data-s="krank"]'); }],
+    [12.0, () => { ek = new Set(['supap']); a.odakla('krank'); }],
     [12.4, () => { $('bRun').click(); }],
-    [16.5, () => { ek = null; tikla('#chips button[data-s="hava"]'); a.akis.show('hava'); a.akisAc(true); a.renderAkis(); }],
+    [16.5, () => { ek = null; a.odakla('hava'); a.akis.show('hava'); a.akisAc(true); a.renderAkis(); }],
     [20.0, () => { a.harita.odak('turbin'); }],
-    [23.4, () => { a.harita.kapat(); $('bRun').click(); a.akis.show('hava', false); a.akisAc(false); tikla('#chips button[data-s=""]'); }],
+    [23.4, () => { a.harita.kapat(); $('bRun').click(); a.akis.show('hava', false); a.akisAc(false); a.odakla(null); }],
     [23.5, () => { a.rehber.belirti('turbo'); }],
-    [28.0, () => { a.rehber.kapat(); $('bBody').click(); }],
+    [28.0, () => { a.rehber.kapat(); a.nav.goster('kaporta'); }],
     [29.0, () => { a.kapi.hepsi(true); }],
     [30.9, () => { a.kapi.hepsi(false); }],
   ];

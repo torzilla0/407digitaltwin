@@ -63,13 +63,19 @@ BUILD.ybborular = ({ mat }) => {
   mesh(tube(A, 0.003, 8), m, g);
   const nut = [];
   for (const x of C.cylX) {
-    const T = [[x, RAIL.y + 0.017, RAIL.z], [x, 0.40, 0.145], [x, 0.455, 0.142], [x + 0.008, 0.478, 0.08], [x + 0.004, 0.468, 0.03], [x, 0.462, 0.02]];
+    // raydan yukarı, emme manifoldunun önünden kıvrılıp gövdesinin altından (kapakla arasındaki 1 cm boşluk) enjektörün önündeki
+    // rakora: fotoğrafta borular enjektörlerin önünde, manifold kollarının arasından görünür. Manifoldun boynuna (x ≈ 0,045)
+    // denk gelen 2. silindirin borusu boynun yanından (x 0,085) dolaşır.
+    const xr = Math.abs(x - 0.045) < 0.045 ? 0.087 : x;
+    const T = xr === x
+      ? [[x, RAIL.y + 0.017, RAIL.z], [x, 0.392, 0.142], [x, 0.44, 0.138], [x, 0.4655, 0.105], [x, 0.4655, 0.05], [x, 0.464, 0.028], [x, 0.462, 0.02]]
+      : [[x, RAIL.y + 0.017, RAIL.z], [x, 0.385, 0.14], [xr, 0.41, 0.15], [xr, 0.452, 0.125], [xr, 0.4655, 0.095], [0.062, 0.4655, 0.055], [x, 0.464, 0.03], [x, 0.462, 0.02]];
     mesh(tube(T, 0.003, 8), m, g);
     const c = b_curve(T); for (const t of [0.04, 0.97]) { const p = c.getPointAt(t), d = c.getTangentAt(t); nut.push(b_hexAt([p.x, p.y, p.z], [d.x, d.y, d.z], 0.0068, 0.009)); }
   }
   { const c = b_curve(A); for (const t of [0.03, 0.97]) { const p = c.getPointAt(t), d = c.getTangentAt(t); nut.push(b_hexAt([p.x, p.y, p.z], [d.x, d.y, d.z], 0.0068, 0.009)); } }
   mesh(b_merge(nut), m, g);
-  mesh(rbox(0.024, 0.01, 0.012, 0.003, C.cylX[0] - 0.046, 0.43, 0.144), k, g); mesh(rbox(0.024, 0.01, 0.012, 0.003, C.cylX[2] - 0.046, 0.43, 0.144), k, g); // klipsler
+  for (const x of [C.cylX[0] - 0.046, C.cylX[2] - 0.046]) mesh(rbox(0.026, 0.01, 0.012, 0.003, x, 0.418, 0.141), k, g); // titreşim klipsleri (iki boruyu bir arada tutar)
   return g;
 };
 // Enjektör dönüş hattı (D2F114N87K, 8): her enjektörde T-bağlantı ve kilit, ara klipsler

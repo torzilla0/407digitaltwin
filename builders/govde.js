@@ -1,7 +1,7 @@
 // Motor gövdesi — parça şekil üreticileri (BUILD.<id>). Ortak yardımcılar ./ortak.js'te.
 // Koordinatlar motor çerçevesinde (bkz. ortak.js başı).
 import * as THREE from 'three';
-import { BUILD, C, PI, PULLEYS, TAU, a_boltGeo, box, cylX, cylY, cylZ, deck, earsX, extX, extY, extZ, holeXZ, holeZY,
+import { BUILD, C, DOSER, PI, PULLEYS, TAU, a_boltGeo, box, cylX, cylY, cylZ, deck, earsX, extX, extY, extZ, holeXZ, holeZY,
   latheY, mesh, rbox, shapeXZ, shapeZY, tube } from './ortak.js';
 
 // Blok yüzey ayrıntıları (katalog çizimi D2F001C73A'ya göre): silindir şişkinlikleri, duvarı izleyen dikey kaburgalar,
@@ -234,22 +234,54 @@ BUILD.kamyatagi = ({ mat }) => {
   return g;
 };
 
+// Emme manifoldu (kullanıcının fotoğrafları, 28 Ara 2026): motorun üstünü Y biçiminde, kaburgalı siyah plastik bir manifold
+// kaplar. Geniş gövde enjektörlerin hemen önünde başlar, öne ve ortaya doğru daralıp önde (x ≈ 0,045) aşağı inen bir boyunla
+// biter. Arka kenarından 4 kol, enjektörlerin arasından kafa kapağının üstüne iner. Gövdenin altı kapaktan 1 cm yukarıda:
+// yüksek basınç boruları buradan geçip enjektörlere ulaşır (fotoğrafta enjektörlerin önünde, kolların arasında görünür).
+// Boyundan dozaj kelebeğine (DOSER) bir bağlantı kanalı gider; DOSER boynun altına taşınırsa kanal kendiliğinden kısalır.
+export const M1_EMME = { alt: 0.4705, ust: 0.499, boyunX: 0.045, boyunZ: 0.135, boyunY: 0.44, kolX: C.cylX.map(x => x - 0.045) };
+function m1_emmeManifold(g, m, rb) {
+  const E = M1_EMME, bv = 0.006;
+  // gövde (üstten Y görünüşü; bevel kenarları büyüttüğü için çizgi içeriden çizildi): alt levha + içe çekilmiş kubbe katı
+  const Y = [[-0.199, 0.041], [0.144, 0.041], [0.129, 0.064], [0.09, 0.097], [E.boyunX + 0.034, 0.119], [E.boyunX - 0.034, 0.119],
+    [-0.022, 0.097], [-0.125, 0.07], [-0.199, 0.056]];
+  const ic = (pts, d) => { const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length, cz = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+    return pts.map(([x, z]) => { const dx = x - cx, dz = z - cz, L = Math.hypot(dx, dz) || 1; return [x - d * dx / L, z - d * dz / L]; }); };
+  mesh(extY(shapeXZ(Y), E.alt + bv, 0.014 - 2 * bv, bv), m, g);                                        // alt levha (alt … alt+14 mm)
+  mesh(extY(shapeXZ(ic(Y, 0.012)), E.alt + 0.012, E.ust - E.alt - 0.012 - 0.008, 0.008), m, g);         // kubbe (… ust)
+  // üst yüzde boyuna kaburgalar (fotoğraftaki önden arkaya çizgiler) ve arka kenara yakın enine kaburga
+  const kab = [[-0.15, 0.05, 0.068], [-0.095, 0.05, 0.08], [-0.042, 0.05, 0.094], [0.01, 0.05, 0.11], [0.06, 0.05, 0.112], [0.105, 0.05, 0.085]];
+  for (const [x, z0, z1] of kab) mesh(rbox(0.0035, 0.005, z1 - z0, 0.0015, x, E.ust + 0.001, (z0 + z1) / 2), m, g);
+  mesh(rbox(0.3, 0.005, 0.0035, 0.0015, -0.03, E.ust + 0.001, 0.056), m, g);
+  // 4 kol: arka kenardan enjektörlerin arasından kapağın üstüne iner (yassı oval kesit)
+  for (const xr of E.kolX) {
+    const k = tube([[xr, 0.479, 0.055], [xr, 0.4775, 0.03], [xr, 0.469, 0.012], [xr, 0.456, 0.004]], 0.0175, 18);
+    k.translate(-xr, 0, 0).scale(1.35, 1, 1).translate(xr, 0, 0); mesh(k, m, g);
+  }
+  // boyun: gövdenin önünden aşağı iner; altında flanş
+  const bx = E.boyunX;
+  { const nk = tube([[bx, E.alt + 0.006, 0.098], [bx, E.alt + 0.002, 0.118], [bx, 0.457, E.boyunZ], [bx, E.boyunY + 0.006, E.boyunZ + 0.006]], 0.022, 24);
+    nk.translate(-bx, 0, 0).scale(1.45, 1, 1).translate(bx, 0, 0); mesh(nk, m, g); }                      // geniş, yassı boyun
+  mesh(cylY(0.033, E.boyunY - 0.004, E.boyunY + 0.006, 28).translate(bx, 0, E.boyunZ + 0.006), m, g);
+  // boyundan dozaj kelebeğine bağlantı kanalı (DOSER ağzı: x, y aynı; z − 0,025)
+  const I = [DOSER[0], DOSER[1], DOSER[2] - 0.025], N = [bx, E.boyunY, E.boyunZ + 0.006];
+  if (Math.hypot(I[0] - N[0], I[1] - N[1], I[2] - N[2]) > 0.04) {
+    const pts = [N, [bx + 0.012, E.boyunY - 0.01, N[2] + 0.035], [bx + 0.4 * (I[0] - bx), E.boyunY - 0.004, I[2] - 0.01],
+      [I[0] - 0.045, I[1] - 0.002, I[2] - 0.003], I];
+    mesh(tube(pts, 0.024, 22), m, g);
+    const bd = new THREE.TorusGeometry(0.0243, 0.0017, 8, 28); bd.rotateY(PI / 2); bd.translate(I[0] - 0.012, I[1], I[2]); mesh(bd, m, g); // kelepçe boncuğu
+  }
+  // gövdeyi kafa kapağına bağlayan titreşim burçlu cıvatalar (ön köşeler)
+  for (const [x, z] of [[-0.17, 0.064], [0.118, 0.07]]) mesh(cylY(0.0065, E.ust - 0.002, E.ust + 0.004, 16).translate(x, 0, z), rb, g);
+}
+
 BUILD.kapak = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#33373c', { roughness: 0.7, metalness: 0.15 });   // videoda siyah plastik
   const st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), rb = mat('#1b1d20', { roughness: 0.95, metalness: 0 });
   const b = C.carTop, t = C.covTop;
   const prof = [[-0.092, b], [0.092, b], [0.092, b + 0.025], [0.08, t - 0.01], [0.05, t], [-0.05, t], [-0.08, t - 0.01], [-0.092, b + 0.025]];
   mesh(extX(shapeZY(prof), -0.205, 0.41, 0.004), m, g);
-  // emme odası (ön tarafta boylamasına) ve giriş dirseği
-  mesh(cylX(0.03, -0.17, 0.17, 28).translate(0, b + 0.028, 0.098), m, g);
-  for (const x of [-0.17, 0.17]) mesh(new THREE.SphereGeometry(0.03, 20, 12).scale(0.5, 1, 1).translate(x, b + 0.028, 0.098), m, g);
-  const curve = new THREE.CatmullRomCurve3([new THREE.Vector3(0.15, b + 0.028, 0.098), new THREE.Vector3(0.2, b + 0.035, 0.11),
-    new THREE.Vector3(0.23, b + 0.045, 0.17), new THREE.Vector3(0.235, b + 0.05, 0.215)]);
-  mesh(new THREE.TubeGeometry(curve, 24, 0.028, 20), m, g);
-  for (const x of C.cylX) mesh(box(0.03, 0.03, 0.03, x, b + 0.012, 0.085), m, g);           // emme ağızları
-  // emme odası üstünde boylamasına kaburgalar ve kelepçe boncuğu
-  for (const dy of [0.018, 0.026]) mesh(rbox(0.3, 0.003, 0.004, 0.0012, 0, b + 0.028 + dy, 0.098 + (dy > 0.02 ? 0.012 : 0.02)), m, g);
-  { const bd = new THREE.TorusGeometry(0.0285, 0.0022, 8, 28); bd.lookAt(new THREE.Vector3(0.005, 0.005, 0.045)); bd.translate(0.233, b + 0.049, 0.205); mesh(bd, m, g); }
+  m1_emmeManifold(g, m, rb);                                                                 // Y emme manifoldu (fotoğraf)
   // üst yüzde arka kaburga (enjektörlerin arkasında) ve enine kaburgalar
   mesh(rbox(0.38, 0.004, 0.004, 0.0015, 0, t + 0.0015, -0.038), m, g);
   for (const x of [-0.186, -0.093, 0.093, 0.186]) mesh(rbox(0.004, 0.004, 0.06, 0.0015, x, t - 0.006, -0.06), m, g);
