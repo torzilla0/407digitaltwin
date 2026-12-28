@@ -223,6 +223,13 @@ Kullanıcı 25 Ara'da önerilen listeden 1–4'ü seçti. Plan: [docs/GECE_CALIS
 - Önerilip seçilmeyenler (ileride): servis defteri, "sanayiye götür" PDF'i, paylaşılabilir link, çevrimdışı kurulum,
   AR, A3 posterler, araç holteri görüntüleyicisi.
 
+## Faz 8 · Fotoğraf farkları ve arayüz yenilemesi · ✔ (28–29 Ara, v6.0)
+Kullanıcının 6 yeni fotoğrafı ve arayüz yorumları. Motor üstü (Y manifold, kelebek ortada), sol taraf (akü ve beyin
+kutuları, dar hava kutusu), ön (radyatör örtüsü, hava giriş kanalı), sağ (GEP + ilişkileri, genleşme kabı, cam suyu);
+sol menü + göz/izole/gizle, giriş ekranı, sade üst çubuk, Görünüm menüsü, katlanır alt çubuk, bağlama göre vites/devir,
+yavaş akışlar; Kaput önü, Fotoğraf, Ölç, Direksiyon kaydırıcısı kaldırıldı. Ayrıntı: YAPILANLAR "v6.0".
+Kullanıcı kararları: iç çamurluk/kuleler önemli değil; kablolar sade kalsın.
+
 ## Faz F · Fotoğraflarla doğrulama · ◐
 
 **İlk fotoğraf geldi (23 Ara):** motor bölmesi, önden üstten → [docs/foto_gozlemleri.md](docs/foto_gozlemleri.md). Diğer fotoğraflar

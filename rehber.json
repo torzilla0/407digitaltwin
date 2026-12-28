@@ -44,15 +44,15 @@
       "ozet": "Hızlanma zayıf, turbo devreye girmiyor gibi. Çoğu zaman bir vakum ya da hava kaçağıdır.",
       "parcalar": [
         { "id": "egrvakum", "ara": "elektrovalf", "neden": "Turbo kanatçıklarını vakumla süren elektrovalf ya da çatlak vakum hortumu: turbo açık kalır, basınç yükselmez." },
-        { "id": "turbogiris", "neden": "Emiş tarafındaki hortum ya da dirsek çatlarsa hava kaçağı ve vakum kaybı olur." },
+        { "id": "turbogiris", "neden": "Debimetreden turboya inen körüklü emiş hortumu (hava kutusunun arkasından motorun arkasındaki turboya iner): körük çatlarsa ya da kelepçe gevşerse hava kaçağı ve vakum kaybı olur." },
         { "id": "ichortum", "neden": "Turbo basınç (intercooler) hortumu gazda yassılır, yırtılır ya da kelepçesi gevşer." },
         { "id": "turbo", "neden": "Değişken geometri kanatçıkları ya da kumanda kapsülü takılırsa basınç ayarlanamaz." },
-        { "id": "debimetre", "neden": "Forumlarda değiştirilip denenen parçalardan; yanlış hava ölçümü güç kaybı yapabilir." },
+        { "id": "debimetre", "neden": "Hava filtresi kutusunun arka ucunda, körüklü hortumun başında. Forumlarda değiştirilip denenen parçalardan; yanlış hava ölçümü güç kaybı yapabilir." },
         { "id": "egrvalf", "neden": "Takılan ya da tıkanan EGR valfi; forumda sökülüp temizlenerek elendi." }
       ],
       "kontrol": [
         "Arıza kodlarını okut (OBD / Diagbox).",
-        "Vakum hortumlarını ve emiş dirseklerini gözle: çatlak, çıkık var mı?",
+        "Vakum hortumlarını ve debimetreden turboya inen körüklü emiş hortumunu gözle: çatlak, çıkık, gevşek kelepçe var mı?",
         "Turbo basınç hortumlarını ve kelepçeleri kontrol et (yassılma, yağlı iz).",
         "Elektrovalfleri teşhis cihazıyla test ettir; vakum pompasıyla kaçak ara.",
         "Turbo kumanda kolu vakumla hareket ediyor mu bak.",
@@ -192,13 +192,14 @@
       "id": "direksiyon", "ad": "Direksiyon ağır / direksiyon uyarısı",
       "ozet": "Direksiyon ağırlaşıyor ya da gidip geliyor; ekranda direksiyon arızası yazabilir.",
       "parcalar": [
-        { "id": "gep", "ara": "pompası", "neden": "Elektrikli pompa (kendi beyni var) aralıklı ya da tamamen durabilir." },
-        { "id": "direksiyonboru", "neden": "Borulardaki kaçak hava emer; yağ köpürür, depodan taşar." },
+        { "id": "gep", "ara": "pompası", "neden": "Elektrikli pompa (kendi beyni var; sağ önde, far arkasında alçakta) aralıklı ya da tamamen durabilir. Kalın güç kablosu 70 A maxi sigortadan (MF3) beslenir." },
+        { "id": "direksiyonboru", "neden": "Pompadan kremayere giden borularda ya da öndeki yağ soğutucusundaki kaçak hava emer; yağ köpürür, depodan taşar." },
         { "id": "direksiyonkutusu", "neden": "Pompa ve borular sağlamsa sıradaki parça; kaynaklarda doğrulanmış örnek yok, usta bakmalı." }
       ],
       "kontrol": [
-        "Motor soğukken hidrolik depo seviyesine ve köpüğe bak.",
-        "Boru ve rakorlarda kaçak ara.",
+        "Motor soğukken pompanın üstündeki depo kapağını aç (sağ ön köşe, genleşme kabının altı): seviye çubuğuna ve köpüğe bak.",
+        "Boru, rakor ve öndeki yağ soğutucusunda kaçak ara.",
+        "Pompanın 70 A maxi sigortasını (MF3) ve kalın güç kablosunun bağlantısını kontrol ettir.",
         "Arıza kodunu okut (pompanın kendi beyni var).",
         "Pompayı test ettir."
       ],

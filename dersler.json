@@ -72,7 +72,7 @@
           "kamera": {"konum": [0.78, 0.44, 0.28], "hedef": [0.1395, 0.22, 0.0]}, "kesit": "silindir1", "vurgula": ["enjektorler"], "anim": {"th": [680, 830], "sure": 7} },
         { "baslik": "Motor beyni",
           "metin": "Motor beyni her an sensörleri okur: hava debimetresi (giren hava), krank devir sensörü, rail basıncı ve diğerleri. Bunlardan ne kadar yakıtın, ne zaman ve hangi basınçla püskürtüleceğini hesaplar. Sonra enjektörlere ve basınç ayar valfine komut verir.",
-          "kamera": {"konum": [0.6, 1.4, 1.5], "hedef": [0.2, 0.3, 0.12]}, "vurgula": ["beyin", "debimetre", "hedef", "rail", "enjektorler", "ybpompa"], "goster": ["motordemeti"] },
+          "kamera": {"konum": [0.45, 1.45, 1.75], "hedef": [0.2, 0.3, 0.05]}, "vurgula": ["beyin", "debimetre", "hedef", "rail", "enjektorler", "ybpompa"], "goster": ["motordemeti"], "gizle": ["beyinkutusu"] },
         { "baslik": "Dönüş hattı",
           "metin": "Enjektörlerin ve pompanın kullanmadığı yakıt dönüş hattıyla depoya geri döner. Dönen yakıt ısınmıştır; araç altındaki yakıt soğutucusundan geçerek soğur.",
           "kamera": {"konum": [3.9, 2.1, -0.85], "hedef": [0.0, 0.0, -1.25]}, "akis": ["yakit"], "vurgula": ["donus", "yakithatti"], "goster": ["depo"] }

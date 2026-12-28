@@ -18,22 +18,24 @@ const S = (p, x, y, z, R) => ({ k: 'S', p, g: [x, y, z], R });
 const P = (p, x, y, z) => ({ k: 'P', p, g: [x, y, z] });
 const K = (p, g) => ({ k: 'K', p, g });
 
-// referans sınır kutuları (docs/yerlesim.json, v4.1): [min, max]
+// referans sınır kutuları (docs/yerlesim.json, v4.1; v6: hava hattı, kapak + manifold, yakıt filtresi, YB boruları, genleşme
+// kabı ve hava giriş kubbesi yeni kutularına güncellendi → bu parçalarda S/P koordinatları doğrudan motor çerçevesidir): [min, max]
 const REF = {
-  havakutusu: [[0.324, 0.119, -0.131], [0.718, 0.41, 0.567]], debimetre: [[0.24, 0.268, -0.132], [0.33, 0.387, -0.048]],
-  turbogiris: [[0.166, 0.153, -0.285], [0.281, 0.345, -0.072]], turbo: [[-0.036, 0.088, -0.335], [0.178, 0.272, -0.174]],
-  ichortum: [[0.087, -0.304, -0.274], [0.493, 0.484, 0.565]], intercooler: [[0.46, -0.198, 0.495], [0.66, 0.158, 0.585]],
-  dozaj: [[0.199, 0.419, 0.211], [0.313, 0.491, 0.28]], kapak: [[-0.218, 0.401, -0.122], [0.264, 0.506, 0.219]],
+  havakutusu: [[0.354, 0.25, -0.006], [0.529, 0.406, 0.409]], debimetre: [[0.403, 0.328, -0.092], [0.487, 0.454, 0.018]],
+  turbogiris: [[0.165, 0.153, -0.286], [0.486, 0.469, -0.07]], turbo: [[-0.036, 0.088, -0.335], [0.178, 0.272, -0.174]],
+  ichortum: [[0.016, -0.304, -0.274], [0.489, 0.364, 0.555]], intercooler: [[0.46, -0.198, 0.495], [0.66, 0.158, 0.585]],
+  dozaj: [[0.009, 0.359, 0.142], [0.081, 0.431, 0.256]], kapak: [[-0.218, 0.401, -0.122], [0.218, 0.509, 0.215]],
+  havagiris: [[-0.246, 0.229, 0.355], [0.395, 0.333, 0.536]],
   kafa: [[-0.217, 0.237, -0.142], [0.221, 0.401, 0.119]], blok: [[-0.219, -0.107, -0.167], [0.229, 0.235, 0.167]],
   egzozman: [[-0.199, 0.222, -0.228], [0.199, 0.333, -0.051]], oncat: [[-0.124, -0.069, -0.371], [-0.006, 0.229, -0.201]],
   fap: [[-0.117, -0.283, -1.12], [0.057, -0.031, -0.304]], arkaegzoz: [[-0.475, -0.327, -3.696], [0.142, -0.075, -1.112]],
   depo: [[-0.765, -0.326, -3.075], [0.645, 0.464, -2.04]], yakithatti: [[-0.173, -0.316, -2.052], [0.172, 0.197, 0.244]],
-  yakitfiltre: [[-0.221, 0.184, 0.161], [-0.12, 0.37, 0.291]], ybpompa: [[-0.222, 0.112, 0.095], [-0.112, 0.245, 0.217]],
-  ybborular: [[-0.206, 0.21, 0.018], [0.151, 0.481, 0.154]], rail: [[-0.212, 0.325, 0.103], [0.24, 0.362, 0.14]],
+  yakitfiltre: [[-0.221, 0.184, 0.161], [-0.053, 0.37, 0.291]], ybpompa: [[-0.222, 0.112, 0.095], [-0.112, 0.245, 0.217]],
+  ybborular: [[-0.206, 0.21, 0.019], [0.145, 0.471, 0.154]], rail: [[-0.212, 0.325, 0.103], [0.24, 0.362, 0.14]],
   enjektorler: [[-0.153, 0.243, -0.022], [0.153, 0.483, 0.031]], donus: [[-0.273, 0.2, -0.025], [0.148, 0.488, 0.003]],
   supompasi: [[-0.25, 0.042, -0.14], [-0.207, 0.147, -0.037]], sucikis: [[0.215, 0.21, -0.065], [0.31, 0.31, 0.08]],
   hortumlar: [[-0.368, -0.189, 0.066], [0.344, 0.318, 0.528]], radyator: [[-0.373, -0.242, 0.52], [0.28, 0.202, 0.586]],
-  genlesme: [[-0.565, 0.156, 0.195], [-0.343, 0.416, 0.534]], kaloriferhortumlari: [[0.018, 0.193, -0.561], [0.371, 0.282, -0.008]],
+  genlesme: [[-0.64, -0.049, 0.197], [-0.331, 0.371, 0.535]], kaloriferhortumlari: [[0.018, 0.193, -0.561], [0.371, 0.282, -0.008]],
   kaloriferpetegi: [[-0.071, 0.14, -0.792], [0.2, 0.34, -0.563]], yagpompasi: [[-0.213, -0.213, -0.05], [0.098, 0.023, 0.05]],
   yagfiltresi: [[-0.147, -0.025, 0.098], [-0.035, 0.148, 0.203]], turboyag: [[0.057, -0.036, -0.252], [0.127, 0.239, -0.122]],
   karter: [[-0.22, -0.243, -0.135], [0.22, -0.061, 0.135]], hidrolikdeposu: [[0.378, 0.396, -0.355], [0.515, 0.51, -0.225]],
@@ -50,21 +52,36 @@ const silindir = x => K('blok', [x, C.deck - 0.015, 0]);                        
 // ---- akışlar: ana yol + dallar (dal: ilk noktası en yakın yola bağlanır; kat: true → son noktası bağlanır, akış ona doğru) ----
 export const AKISLAR = [
   { id: 'hava', ad: 'Hava', renk: '#5fb4ff', sistem: 'hava', hiz: 0.22,
-    yol: 'Hava filtresi → debimetre → turbo kompresörü → intercooler → hava kelebeği → emme odası → silindirler',
+    yol: 'Hava giriş kubbesi → hava filtresi → debimetre → körüklü hortum → turbo kompresörü → intercooler → hava kelebeği → emme manifoldu → silindirler',
     ana: [
-      S('havakutusu', 0.43, 0.16, 0.56), S('havakutusu', 0.44, 0.18, 0.45), S('havakutusu', 0.46, 0.24, 0.25), S('havakutusu', 0.47, 0.28, 0.12),
-      P('havakutusu', 0.52, 0.31, 0.03), P('havakutusu', 0.50, 0.345, -0.02), P('havakutusu', 0.40, 0.32, -0.08),
-      S('debimetre', 0.33, 0.31, -0.09), S('debimetre', 0.285, 0.31, -0.09),
-      S('turbogiris', 0.24, 0.31, -0.09), S('turbogiris', 0.21, 0.31, -0.14), S('turbogiris', 0.24, 0.28, -0.2), S('turbogiris', 0.24, 0.2, -0.245),
+      // giriş kubbesi (ızgaranın arkası, radyatör örtüsünün altı) → emiş borusu → hava kutusunun ön iç köşesi
+      K('havagiris', [-0.04, 0.25, 0.532]), K('havagiris', [-0.03, 0.272, 0.49]), K('havagiris', [0.05, 0.276, 0.462]),
+      K('havagiris', [0.125, 0.273, 0.454]), K('havagiris', [0.19, 0.28, 0.44]), K('havagiris', [0.26, 0.292, 0.418]), K('havagiris', [0.33, 0.298, 0.397]),
+      K('havagiris', [0.386, 0.285, 0.385]),
+      // hava kutusu: alttaki kirli taraf → filtre elemanından yukarı → üstteki temiz taraf → arka çıkış ağzı
+      P('havakutusu', 0.405, 0.29, 0.356), P('havakutusu', 0.438, 0.296, 0.29), P('havakutusu', 0.445, 0.30, 0.20), P('havakutusu', 0.445, 0.335, 0.135),
+      P('havakutusu', 0.445, 0.36, 0.085), P('havakutusu', 0.445, 0.36, 0.035),
+      // debimetre → körüklü hortum (hava kutusunun arkasından motorun arkasına iner) → kompresör girişi
+      K('debimetre', [0.445, 0.3675, 0.006]), K('debimetre', [0.445, 0.3945, -0.08]),
+      K('turbogiris', [0.445, 0.4035, -0.108]), K('turbogiris', [0.42, 0.43, -0.14]), K('turbogiris', [0.33, 0.415, -0.172]), K('turbogiris', [0.272, 0.34, -0.195]),
+      K('turbogiris', [0.252, 0.28, -0.21]), K('turbogiris', [0.24, 0.2, -0.245]),
       S('turbo', 0.17, TB.y, TB.z), K('turbo', [TB.x + 0.07, TB.y, TB.z]), S('turbo', 0.113, 0.123, -0.189, 0.03),
-      S('ichortum', 0.125, 0.0, -0.22), S('ichortum', 0.2, -0.2, -0.24), S('ichortum', 0.36, -0.27, -0.04), S('ichortum', 0.45, -0.25, 0.3),
-      S('ichortum', 0.46, -0.16, 0.54), P('intercooler', 0.53, -0.16, 0.54), P('intercooler', 0.58, -0.02, 0.54), P('intercooler', 0.53, 0.12, 0.54),
-      S('ichortum', 0.46, 0.12, 0.54), S('ichortum', 0.42, 0.3, 0.45), S('ichortum', 0.3, 0.44, 0.33),
-      S('dozaj', DOSER[0], DOSER[1], DOSER[2] + 0.03), K('dozaj', DOSER),
-      S('kapak', 0.235, 0.455, 0.212), S('kapak', 0.23, 0.448, 0.17), S('kapak', 0.2, 0.44, 0.11), S('kapak', 0.15, 0.433, 0.098),
-      S('kapak', CYL[3], 0.433, 0.098),
+      // intercooler hortumu (motorun altından öne) → intercooler (alt depo → petek → üst depo)
+      K('ichortum', [0.125, 0.0, -0.22]), K('ichortum', [0.2, -0.2, -0.24]), K('ichortum', [0.36, -0.27, -0.04]), K('ichortum', [0.45, -0.25, 0.3]),
+      K('ichortum', [0.46, -0.16, 0.54]), P('intercooler', 0.53, -0.16, 0.54), P('intercooler', 0.58, -0.02, 0.54), P('intercooler', 0.53, 0.12, 0.54),
+      // üst depodan motorun önünden alçaktan ortaya → dik eksenli hava kelebeğine (DOSER) alttan
+      K('ichortum', [0.46, 0.12, 0.54]), K('ichortum', [0.40, 0.14, 0.445]), K('ichortum', [0.22, 0.125, 0.345]), K('ichortum', [0.09, 0.2, 0.25]),
+      K('ichortum', [0.056, 0.30, 0.205]), K('ichortum', [0.047, 0.33, 0.182]),
+      K('dozaj', [DOSER[0], DOSER[1] - 0.025, DOSER[2]]), K('dozaj', DOSER), K('dozaj', [DOSER[0], DOSER[1] + 0.025, DOSER[2]]),
+      // manifold boynu (öne-aşağı kıvrık) → Y gövdesi boyunca (silindir 4 ucuna doğru)
+      K('kapak', [DOSER[0], 0.437, 0.171]), K('kapak', [DOSER[0], 0.455, 0.143]), K('kapak', [DOSER[0], 0.466, 0.116]), K('kapak', [DOSER[0], 0.474, 0.09]),
+      K('kapak', [0.03, 0.486, 0.072]), K('kapak', [-0.05, 0.487, 0.066]), K('kapak', [-0.12, 0.487, 0.06]), K('kapak', [-0.184, 0.487, 0.054]),
     ],
-    dallar: CYL.map(x => ({ pts: [S('kapak', x, 0.433, 0.098), K('kapak', [x, 0.417, 0.085]), K('kafa', [x, 0.33, 0.06]), K('kafa', [x, C.headBot + 0.03, VZ]), silindir(x)] })),
+    // 4 kol: gövdenin arka kenarından enjektörlerin arasından kafa kapağının üstüne → kafadaki emme kanalı → emme supapları → silindir
+    dallar: CYL.map((x, i) => { const xr = x - 0.045, zc = [0.065, 0.075, 0.06, 0.054][i];
+      return { pts: [K('kapak', [xr, 0.487, zc]), K('kapak', [xr, 0.48, 0.056]), K('kapak', [xr, 0.4775, 0.03]), K('kapak', [xr, 0.469, 0.012]),
+        K('kapak', [xr, 0.456, 0.004]), K('kapak', [xr + 0.008, 0.43, 0.007]), K('kafa', [(xr + x) / 2, 0.37, 0.012]),
+        K('kafa', [x, C.headBot + 0.06, VZ]), K('kafa', [x, C.headBot + 0.03, VZ]), silindir(x)] }; }),
   },
   { id: 'egzoz', ad: 'Egzoz', renk: '#ff6a3d', sistem: 'egzoz', hiz: 0.3,
     yol: 'Silindirler → egzoz manifoldu → turbo türbini → ön katalizör → katalizör + partikül filtresi (FAP) → susturucu',
@@ -93,9 +110,12 @@ export const AKISLAR = [
       S('ybborular', -0.2, 0.345, 0.128, 0.012), S('rail', -0.19, 0.345, 0.128, 0.02), S('rail', 0.19, 0.345, 0.128, 0.02),
     ],
     dallar: [
-      ...CYL.map(x => ({ r: 0.0042, pts: [S('ybborular', x, 0.362, 0.128, 0.012), S('ybborular', x, 0.40, 0.145, 0.015), S('ybborular', x, 0.455, 0.142, 0.015),
-        S('ybborular', x + 0.008, 0.478, 0.08, 0.015), S('ybborular', x + 0.004, 0.468, 0.03, 0.012), K('enjektorler', [x, 0.462, 0.012]),
-        K('enjektorler', [x, 0.43, 0]), K('enjektorler', [x, 0.26, 0])] })),
+      // raydan enjektörlere (yakit.js ybborular ile aynı eksen): manifold gövdesinin altından enjektör rakoruna; 2. silindirin
+      // borusu manifold boynunun yanından (x 0,087) dolaşır
+      ...CYL.map(x => { const yan = Math.abs(x - DOSER[0]) < 0.045;
+        const T = yan ? [[x, 0.362, 0.128], [x, 0.385, 0.14], [0.087, 0.41, 0.15], [0.087, 0.452, 0.125], [0.087, 0.4655, 0.095], [0.062, 0.4655, 0.055], [x, 0.464, 0.03], [x, 0.462, 0.02]]
+          : [[x, 0.362, 0.128], [x, 0.392, 0.142], [x, 0.44, 0.138], [x, 0.4655, 0.105], [x, 0.4655, 0.05], [x, 0.464, 0.028], [x, 0.462, 0.02]];
+        return { r: 0.0042, pts: [...T.map(q => K('ybborular', q)), K('enjektorler', [x, 0.455, 0.008]), K('enjektorler', [x, 0.43, 0]), K('enjektorler', [x, 0.26, 0])] }; }),
       { r: 0.0038, pts: [K('donus', [CYL[0], 0.481, -0.006]), K('donus', [CYL[1], 0.481, -0.006]), K('donus', [CYL[2], 0.481, -0.006]),
         K('donus', [CYL[3], 0.481, -0.006]), S('donus', -0.2, 0.47, -0.02, 0.015), S('donus', -0.25, 0.4, -0.02, 0.015), S('donus', -0.27, 0.2, 0.0, 0.015),
         S('yakithatti', -0.15, 0.195, 0.21, 0.012), S('yakithatti', -0.08, 0.05, 0.24, 0.012), S('yakithatti', -0.04, -0.1, 0.2, 0.012),
@@ -126,8 +146,12 @@ export const AKISLAR = [
         S('kaloriferhortumlari', 0.087, 0.245, -0.53, 0.015), S('kaloriferhortumlari', 0.16, 0.262, -0.48, 0.015), S('kaloriferhortumlari', 0.27, 0.268, -0.36, 0.015),
         S('kaloriferhortumlari', 0.355, 0.25, -0.2, 0.015), S('kaloriferhortumlari', 0.36, 0.245, -0.12, 0.015), S('kaloriferhortumlari', 0.345, 0.243, -0.05, 0.015),
         S('kaloriferhortumlari', 0.312, 0.24, -0.02, 0.015), P('sucikis', 0.28, 0.24, -0.02)] },
-      { r: 0.0035, pts: [S('genlesme', -0.349, 0.16, 0.53, 0.015), S('genlesme', -0.37, 0.24, 0.45, 0.015), S('genlesme', -0.40, 0.27, 0.32, 0.015),
-        P('genlesme', -0.40, 0.33, 0.25)] },
+      // genleşme kabı (M3: sağ önde, GEP'in arkasında-üstünde): radyatörün sağ üst köşesinden hava alma hortumu kabın iç ön köşesine;
+      // kabın altındaki çıkıştan inen hortum alt radyatör hortumuna (pompa girişi) bağlanır
+      { r: 0.0035, pts: [K('genlesme', [-0.349, 0.16, 0.53]), K('genlesme', [-0.36, 0.24, 0.46]), K('genlesme', [-0.375, 0.31, 0.40]),
+        K('genlesme', [-0.385, 0.315, 0.372]), K('genlesme', [-0.40, 0.305, 0.33]), K('genlesme', [-0.46, 0.295, 0.295]), K('genlesme', [-0.50, 0.295, 0.28])] },
+      { r: 0.0042, kat: true, pts: [K('genlesme', [-0.50, 0.29, 0.28]), K('genlesme', [-0.45, 0.235, 0.27]), K('genlesme', [-0.42, 0.205, 0.26]),
+        K('genlesme', [-0.42, 0.186, 0.26]), K('genlesme', [-0.41, 0.12, 0.25]), K('genlesme', [-0.375, 0.03, 0.225]), K('genlesme', [-0.338, -0.045, 0.205])] },
     ],
   },
   { id: 'yag', ad: 'Yağ', renk: '#ffb43b', sistem: 'yag', hiz: 0.15,

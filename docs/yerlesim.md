@@ -7,10 +7,10 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Silindir bloğu | `blok` | govde | Y | -0.219 / -0.107 / -0.167 | +0.229 / +0.235 / +0.167 |
 | Ana yatak kepleri (5) | `kepler` | govde | T | -0.198 / -0.046 / -0.061 | +0.198 / +0.001 / +0.061 |
 | Yağ karteri | `karter` | govde | T | -0.220 / -0.243 / -0.135 | +0.220 / -0.061 / +0.135 |
-| Silindir kapağı | `kafa` | govde | D | -0.217 / +0.237 / -0.142 | +0.221 / +0.401 / +0.119 |
+| Silindir kapağı | `kafa` | govde | D | -0.217 / +0.237 / -0.142 | +0.221 / +0.401 / +0.116 |
 | Silindir kapağı contası | `conta` | govde | D | -0.215 / +0.235 / -0.106 | +0.215 / +0.237 / +0.119 |
 | Eksantrik yatak gövdesi | `kamyatagi` | govde | T | -0.219 / +0.359 / -0.102 | +0.216 / +0.405 / +0.102 |
-| Üst kapak (emme odası dahil) | `kapak` | govde | Y | -0.218 / +0.401 / -0.122 | +0.264 / +0.506 / +0.219 |
+| Üst kapak ve emme manifoldu | `kapak` | govde | Y | -0.218 / +0.401 / -0.122 | +0.218 / +0.509 / +0.215 |
 | Motor üst koruma kapağı | `motorkapagi` | govde | T | -0.212 / +0.470 / -0.127 | +0.237 / +0.529 / +0.162 |
 | Krank mili | `krank` | krank | Y | -0.301 / -0.100 / -0.095 | +0.233 / +0.100 / +0.095 |
 | Pistonlar (4) | `pistonlar` | krank | Y | -0.182 / +0.070 / -0.043 | +0.182 / +0.232 / +0.043 |
@@ -36,33 +36,35 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Su pompası | `supompasi` | sogutma | D | -0.250 / +0.042 / -0.140 | -0.207 / +0.147 / -0.037 |
 | Turbo (Garrett GT1749V, değişken geometrili) | `turbo` | hava | T | -0.036 / +0.088 / -0.335 | +0.178 / +0.272 / -0.174 |
 | Turbo yağ besleme ve dönüş boruları | `turboyag` | hava | T | +0.057 / -0.036 / -0.252 | +0.127 / +0.239 / -0.122 |
-| Hava filtresi kutusu | `havakutusu` | hava | Y | +0.324 / +0.119 / -0.131 | +0.718 / +0.410 / +0.567 |
-| Hava debimetresi (MAF) | `debimetre` | hava | D | +0.240 / +0.268 / -0.132 | +0.330 / +0.387 / -0.048 |
-| Turbo emiş hortumu | `turbogiris` | hava | Y | +0.166 / +0.153 / -0.285 | +0.281 / +0.345 / -0.072 |
+| Hava filtresi kutusu | `havakutusu` | hava | Y | +0.354 / +0.250 / -0.006 | +0.529 / +0.406 / +0.409 |
+| Hava debimetresi (MAF) | `debimetre` | hava | D | +0.403 / +0.328 / -0.092 | +0.487 / +0.454 / +0.018 |
+| Turbo emiş hortumu | `turbogiris` | hava | Y | +0.165 / +0.153 / -0.286 | +0.486 / +0.469 / -0.070 |
+| Hava giriş kanalı ve emiş borusu | `havagiris` | hava | Y | -0.246 / +0.229 / +0.355 | +0.395 / +0.333 / +0.536 |
 | Intercooler (hava-hava soğutucu) | `intercooler` | hava | Y | +0.460 / -0.198 / +0.495 | +0.660 / +0.158 / +0.585 |
-| Turbo basınç hortumları | `ichortum` | hava | T | +0.087 / -0.304 / -0.274 | +0.493 / +0.484 / +0.565 |
-| Hava kelebeği (dozaj valfi) | `dozaj` | hava | T | +0.199 / +0.419 / +0.211 | +0.313 / +0.491 / +0.280 |
+| Turbo basınç hortumları | `ichortum` | hava | T | +0.016 / -0.304 / -0.274 | +0.489 / +0.364 / +0.555 |
+| Hava kelebeği (dozaj valfi) | `dozaj` | hava | T | +0.009 / +0.359 / +0.142 | +0.081 / +0.431 / +0.256 |
 | Egzoz manifoldu | `egzozman` | egzoz | D | -0.199 / +0.222 / -0.228 | +0.199 / +0.333 / -0.051 |
 | Manifold ısı kalkanı | `isikalkani` | egzoz | T | -0.200 / +0.237 / -0.230 | +0.200 / +0.351 / -0.122 |
 | Ön katalizör (turbo çıkışı) | `oncat` | egzoz | T | -0.124 / -0.069 / -0.371 | -0.006 / +0.229 / -0.201 |
 | Katalizör + partikül filtresi (FAP) | `fap` | egzoz | Y | -0.117 / -0.283 / -1.120 | +0.057 / -0.031 / -0.304 |
 | FAP fark basınç sensörü ve boruları | `fapsensor` | egzoz | T | -0.054 / -0.155 / -1.081 | +0.195 / +0.360 / -0.155 |
 | Ara boru ve arka susturucu | `arkaegzoz` | egzoz | T | -0.475 / -0.327 / -3.696 | +0.142 / -0.075 / -1.112 |
-| EGR valfi | `egrvalf` | egr | T | +0.233 / +0.340 / +0.098 | +0.306 / +0.454 / +0.241 |
+| EGR valfi | `egrvalf` | egr | T | +0.051 / +0.340 / +0.098 | +0.306 / +0.435 / +0.225 |
 | EGR soğutucusu ve boruları | `egrsogutucu` | egr | T | +0.180 / +0.294 / -0.151 | +0.303 / +0.395 / +0.122 |
 | Vakum elektrovalfleri ve vakum deposu | `egrvakum` | egr | T | -0.045 / -0.080 / -0.297 | +0.307 / +0.411 / +0.203 |
 | Yüksek basınç pompası (Siemens) | `ybpompa` | yakit | T | -0.222 / +0.112 / +0.095 | -0.112 / +0.245 / +0.217 |
 | Common rail (yakıt rampası) | `rail` | yakit | T | -0.212 / +0.325 / +0.103 | +0.240 / +0.362 / +0.140 |
 | Enjektörler (4) | `enjektorler` | yakit | Y | -0.153 / +0.243 / -0.022 | +0.153 / +0.483 / +0.031 |
-| Yüksek basınç boruları | `ybborular` | yakit | T | -0.206 / +0.210 / +0.018 | +0.151 / +0.481 / +0.154 |
+| Yüksek basınç boruları | `ybborular` | yakit | Y | -0.206 / +0.210 / +0.019 | +0.145 / +0.471 / +0.154 |
 | Enjektör dönüş hattı | `donus` | yakit | T | -0.273 / +0.200 / -0.025 | +0.148 / +0.488 / +0.003 |
 | Yakıt filtresi (su sensörlü) | `yakitfiltre` | yakit | Y | -0.221 / +0.184 / +0.161 | -0.053 / +0.370 / +0.291 |
 | Yakıt gidiş-dönüş hatları ve yakıt soğutucu | `yakithatti` | yakit | T | -0.173 / -0.316 / -2.052 | +0.172 / +0.197 / +0.244 |
 | Yakıt deposu ve FAP katkı deposu | `depo` | yakit | T | -0.765 / -0.326 / -3.075 | +0.645 / +0.464 / -2.040 |
-| Motor beyni (enjeksiyon kontrol ünitesi) | `beyin` | yakit | T | +0.408 / +0.380 / +0.205 | +0.632 / +0.509 / +0.467 |
+| Motor beyni (enjeksiyon kontrol ünitesi) | `beyin` | yakit | T | +0.571 / +0.270 / -0.075 | +0.660 / +0.443 / +0.082 |
+| Beyin kutusu ve kapağı | `beyinkutusu` | yakit | Y | +0.549 / +0.264 / -0.098 | +0.858 / +0.483 / +0.133 |
 | Radyatör | `radyator` | sogutma | Y | -0.373 / -0.242 / +0.520 | +0.280 / +0.202 / +0.586 |
 | Elektrikli soğutma fanı | `fan` | sogutma | T | -0.320 / -0.257 / +0.441 | +0.220 / +0.217 / +0.542 |
-| Genleşme (su) kabı | `genlesme` | sogutma | Y | -0.565 / +0.156 / +0.195 | -0.343 / +0.416 / +0.534 |
+| Genleşme (su) kabı | `genlesme` | sogutma | Y | -0.640 / -0.049 / +0.197 | -0.331 / +0.371 / +0.535 |
 | Su çıkış gövdesi ve termostat | `sucikis` | sogutma | T | +0.215 / +0.210 / -0.065 | +0.310 / +0.310 / +0.080 |
 | Radyatör hortumları | `hortumlar` | sogutma | T | -0.368 / -0.189 / +0.066 | +0.344 / +0.318 / +0.528 |
 | Yağ pompası ve zinciri | `yagpompasi` | yag | T | -0.213 / -0.213 / -0.050 | +0.098 / +0.023 / +0.050 |
@@ -74,7 +76,8 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Aksesuar (V) kayışı | `akskayis` | aksesuar | D | -0.293 / -0.208 / -0.075 | -0.271 / +0.168 / +0.301 |
 | Aksesuar kayışı gergi makarası | `akgergi` | aksesuar | D | -0.298 / +0.028 / +0.051 | -0.268 / +0.179 / +0.156 |
 | Marş motoru | `mars` | elektrik | T | +0.225 / -0.016 / -0.240 | +0.418 / +0.134 / -0.140 |
-| Akü | `aku` | elektrik | Y | +0.560 / +0.153 / +0.125 | +0.769 / +0.410 / +0.435 |
+| Akü | `aku` | elektrik | Y | +0.560 / +0.138 / +0.130 | +0.767 / +0.388 / +0.435 |
+| Akü kutusu ve kapağı | `akukutusu` | elektrik | Y | +0.555 / +0.172 / +0.134 | +0.784 / +0.441 / +0.450 |
 | Kızdırma bujileri (4) ve kontrol kutusu | `kizdirma` | elektrik | D | -0.330 / +0.243 / -0.117 | +0.150 / +0.409 / +0.095 |
 | Otomatik şanzıman (ZF 4HP20) | `sanziman` | aktarma | T | +0.227 / -0.222 / -0.264 | +0.600 / +0.210 / +0.203 |
 | Şanzıman beyni (TCU) | `sanzimanbeyni` | aktarma | T | +0.351 / +0.167 / +0.025 | +0.523 / +0.207 / +0.127 |
@@ -104,8 +107,8 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Ön viraj demiri ve bağlantı çubukları | `virajdemiri` | ontakim | T | -0.545 / -0.180 / -0.403 | +0.705 / +0.159 / -0.204 |
 | Direksiyon kutusu (kremayer) | `direksiyonkutusu` | direksiyon | T | -0.220 / -0.225 / -0.395 | +0.380 / -0.012 / -0.264 |
 | Rot kolları, rot başları ve körükler | `rotkollari` | direksiyon | T | -0.654 / -0.169 / -0.344 | +0.814 / -0.073 / -0.267 |
-| Elektro-hidrolik direksiyon pompası (GEP) | `gep` | direksiyon | T | +0.555 / -0.185 / +0.175 | +0.792 / +0.136 / +0.404 |
-| Direksiyon boruları ve yağ soğutucusu | `direksiyonboru` | direksiyon | T | +0.268 / -0.236 / -0.367 | +0.733 / +0.066 / +0.481 |
+| Elektro-hidrolik direksiyon pompası (GEP) | `gep` | direksiyon | Y | -0.632 / -0.131 / +0.365 | -0.391 / +0.190 / +0.534 |
+| Direksiyon boruları ve yağ soğutucusu | `direksiyonboru` | direksiyon | T | -0.642 / -0.211 / -0.367 | +0.733 / +0.081 / +0.506 |
 | Direksiyon ara mili ve kardan | `direksiyonmili` | direksiyon | T | +0.270 / -0.050 / -0.752 | +0.491 / +0.342 / -0.356 |
 | Fren servosu (Ø250) | `frenservosu` | fren | Y | +0.321 / +0.231 / -0.570 | +0.579 / +0.489 / -0.352 |
 | Fren ana merkezi | `anamerkez` | fren | T | +0.391 / +0.322 / -0.372 | +0.509 / +0.396 / -0.190 |
@@ -141,9 +144,9 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Gösterge kümesi | `gostergekumesi` | kabin | T | +0.290 / +0.526 / -0.943 | +0.610 / +0.685 / -0.823 |
 | Orta konsol iskeleti | `ortakonsol` | kabin | T | -0.060 / -0.161 / -1.568 | +0.220 / +0.440 / -0.910 |
 | Akü kabloları (+ ve şase) | `akukablolari` | tesisat | T | +0.394 / +0.117 / -0.209 | +0.886 / +0.369 / +0.428 |
-| Motor bölmesi sigorta kutusu (BSM) | `bsm` | tesisat | Y | +0.727 / +0.233 / -0.048 | +0.834 / +0.453 / +0.136 |
-| Motor kablo demeti | `motordemeti` | tesisat | T | -0.290 / +0.161 / -0.104 | +0.760 / +0.538 / +0.486 |
-| Ön demet (motor bölmesi ana demeti) | `ondemet` | tesisat | T | -0.596 / +0.018 / -0.840 | +0.855 / +0.533 / +0.693 |
+| Motor bölmesi sigorta kutusu (BSM) | `bsm` | tesisat | Y | +0.727 / +0.218 / -0.048 | +0.834 / +0.438 / +0.136 |
+| Motor kablo demeti | `motordemeti` | tesisat | T | -0.290 / +0.161 / -0.104 | +0.750 / +0.538 / +0.327 |
+| Ön demet (motor bölmesi ana demeti) | `ondemet` | tesisat | T | -0.652 / +0.018 / -0.840 | +0.855 / +0.533 / +0.693 |
 | BSI (kabin sigorta kutusu ve akıllı ara birim) | `bsi` | tesisat | T | +0.585 / +0.235 / -0.925 | +0.741 / +0.383 / -0.810 |
 | Kabin demeti (gösterge paneli) | `kabindemeti` | tesisat | T | +0.143 / -0.140 / -1.048 | +0.627 / +0.592 / -0.689 |
 | Arka demet (taban, depo, bagaj) | `arkademet` | tesisat | T | -0.637 / -0.188 / -3.561 | +0.787 / +0.572 / -0.876 |
@@ -169,5 +172,5 @@ Motor çerçevesi, metre: orijin krank ekseni ortası; +X şanzıman tarafı, +Y
 | Silindir kapağı cıvataları (10) | `kafacivata` | civata | D | -0.198 / +0.192 / -0.087 | +0.198 / +0.327 / +0.087 |
 | Ana yatak cıvataları (10) | `kepcivata` | civata | D | -0.198 / -0.051 / -0.057 | +0.198 / +0.039 / +0.057 |
 | Biyel cıvataları (8) | `biyelcivata` | civata | D | -0.149 / -0.081 / -0.061 | +0.149 / +0.068 / +0.061 |
-| Radyatör üst örtüsü | `radyatorortu` | sogutma | T | -0.620 / +0.243 / +0.605 | +0.720 / +0.303 / +0.700 |
-| Cam suyu deposu | `camsuyu` | elektrik | T | -0.630 / -0.120 / +0.350 | -0.524 / +0.241 / +0.546 |
+| Radyatör üst örtüsü | `radyatorortu` | sogutma | Y | -0.620 / +0.251 / +0.540 | +0.720 / +0.306 / +0.710 |
+| Cam suyu deposu | `camsuyu` | elektrik | Y | -0.595 / -0.205 / +0.474 | -0.383 / +0.216 / +0.640 |

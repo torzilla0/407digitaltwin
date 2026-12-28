@@ -234,6 +234,34 @@ Kare ve yükleme süreleri bulut makinesinde yazılım GPU'suyla ölçüldü, g�
 - [ ] **Ön fren numarası:** bu araç için katalog sayfası boş; aday numaralar (Ø283 × 26, 4246 P7 …) `docs/sasi_numaralar.md`'de,
   disk ölçülünce seçilecek.
 
+### v6.0 · Fotoğraf farkları ve arayüz yenilemesi (28–29 Ara 2026)
+Kullanıcı 6 yeni fotoğraf gönderdi (kaput önü, üstten yakın, sol, sağ, sağ ön 3/4, kaputun iç yüzü); model aynı açılardan
+çekilip karşılaştırıldı. Kullanıcının arayüz yorumları ve kabul edilen öneriler uygulandı. 3 dalga, 6 ajan; ara kayıtlar
+`ara-kayit` dalında, sonra main'e.
+- [x] **Motorun üstü:** önde yatay "emme odası" borusu yerine fotoğraftaki kabarık, kaburgalı **Y emme manifoldu**; boyun
+  önde ortada aşağı iner. **Hava kelebeği (DOSER) önde ortaya** alındı (0,045; 0,39; 0,178). YB boruları manifoldun altından
+  geçer. (Yakıt rayı yerinde kaldı: katalog D2F114N87K ve üstten fotoğraf rayın önde-altta olduğunu gösterdi.)
+- [x] **Sol taraf:** akü kapalı siyah kutunun içinde (`akukutusu`, kapakta + −); arkasında BSM ve motor beynini örten
+  basamaklı büyük kapak (`beyinkutusu`, diyot simgesi, "E", uyarı etiketi). Beyin kutunun içine taşındı (kapalı kaput
+  taşması +9,7 → −1,8 cm). Hava kutusu dar ve uzun, debimetre arka üstte, körüklü hortum turboya iner.
+- [x] **Ön taraf:** farlar arası geniş radyatör üst örtüsü (kaput kilidi, servis etiketi yeri); kubbe biçimli **hava giriş
+  kanalı** (`havagiris`, D2F114G75A).
+- [x] **Sağ taraf:** **GEP sağ önde**, genleşme kabının altında (fotoğraf + D2F440H51A boru düzeni); boruları kremayere,
+  dönüş soğutucudan. İlişkileri işlendi: 70 A maxi sigorta (MF3, kaynaklı), BSM 7 numaralı 10 A, araç hızı sinyali,
+  "Direksiyon ağır" belirtisi; haritaya GEP ve direksiyon kutusu kutuları + "Direksiyon yağı" akış türü.
+  Genleşme kabı koyu yeşilimsi, iki kapaklı; cam suyu kapağı lila.
+- [x] **Sol menü** (☰): kategori → sistem → parça ağacı, arama, her satırda **göz** (gizle/göster); bilgi panelinde
+  "Sadece bunu göster", "Gizle", "Tümünü göster"; kaporta Gövde'nin gözüyle. Dikey tablette menü üstte kayar ve seçimden
+  sonra kapanır, bilgi paneli alttan açılır (sürüklenebilir).
+- [x] **Giriş ekranı** (5 kart, yükleme ilerlemesi), **sade üst çubuk** (Menü, Harita, Rehber, Görünüm, Sıfırla, ?),
+  **Görünüm** menüsü (X-ray, sistem renkleri, kaporta), **katlanır alt çubuk**.
+- [x] **Kaldırılanlar:** Kaput önü (yerine "Görünümü sıfırla"), Fotoğraf (`?foto=1`), Ölç (`?olc=1`), Direksiyon kaydırıcısı.
+- [x] **Bağlama göre kontroller:** Vites yalnız şanzıman/aktarma parçalarında, Devir yalnız Çalıştır açıkken.
+  **Akışlar 0,4× hızda** (yavaş, izlenebilir).
+- [x] Akış yolları, dersler, işlemler, harita ve rehber yeni yerleşime göre düzeltildi; kontrol kapısı beyaz listesi güncellendi.
+- Kalan: manifold fotoğraftakinden hâlâ biraz basık; kaputun iç yüzü fotoğrafındaki yalıtım keçesi modelde yok;
+  sağ motor takozu kapalı kaputta +6,8 cm (eski sorun).
+
 ### İkinci geceden kalanlar
 - [ ] **YB pompası ve triger kayışı:** işlem rehberinin kaynakları (replace-timing-belt, Planète Citroën, katalog D2F008A72A)
   DW10BTED4'te kayışın YB pompasını çevirmediğini, pompa pimi olmadığını söylüyor; modelde pompa dişlisi kayış yolunda

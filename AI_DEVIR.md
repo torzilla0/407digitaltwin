@@ -173,7 +173,11 @@ closeInfo, flyTo, startFly, esc, $, SYS, motor, canvas, pickables`) · modüller
 bakimModu, durdur, geriAc, durum, sekmeEkle, ciz, kucult`) · ikinci gece: `vitesSec(v)`, `renderVites()`, `vites` (`ic(on), sec(v),
 otomatik(on), durum, kin()`), `dersler` (`ac(id), git(n), oynat(on), kapat(), ilerle(dt), zaman(t), D, KESIT, durum`), `devir`
 (`ayarla(rpm), egriler(on), deger(rpm) → {tork, guc, basinc, yakit, vgt}, durum, D, N`), `islemler` (`ac(id), git(n), oynat(on),
-kapat(), ilerle(dt), bitirGecis(), yukle(veri), D, durum`).
+kapat(), ilerle(dt), bitirGecis(), yukle(veri), D, durum`). · v6.0 (arayüz yenilemesi): `nav` (sol menü: `ac, kapat, sistem(id), parca(id), gizle(id), goster(id),
+izole(id), tumu(), gizliler(), acik, dar, durum, KAT`; önekler `sistem:`, `parca:`, `kat:`), `api.odakla(sid)` (eski çip
+davranışı), `S.gizlenen` (Set) ve `S.izole`, `giris` (`ac, kapat, sec, acik, hazir`; adres `?giris=0` atlar), `alt`
+(`katla, ac, katli`), `arayuz` (`guncelle, gorunum, durum`), `akis.carpan` (varsayılan 0,4). Fotoğraf ve Ölç yalnız
+`?foto=1` / `?olc=1` ile yüklenir; Kaput önü ve Direksiyon kaydırıcısı kaldırıldı (`S.steer` 0).
 
 ## 5. Nasıl yapılır
 

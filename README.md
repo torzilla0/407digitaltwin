@@ -15,8 +15,8 @@ Açınca kaputun önünde duruyormuş gibi motora bakarsın. Parmağınla etraf�
 öne çıkar, gerisi X-ray gibi saydamlaşır. Panelde orijinal PSA parça numarası, ölçüsü, güven etiketi ve parçanın katalog
 çizimi görünür; çizimde parçanın yeri halkayla işaretlidir.
 
-**v5.1 · 167 parça · 22 sistem.** Bütün parçalar kodla üretildi; parça numaraları PSA kataloğundan, uydurma numara yok.
-v5.1'de yeni: şanzımanın içi ve vites geçişleri, "Nasıl çalışır" dersleri, devir kaydırıcısı ve motor eğrileri, adım adım işlem rehberleri.
+**v6.0 · 170 parça · 22 sistem.** Bütün parçalar kodla üretildi; parça numaraları PSA kataloğundan, uydurma numara yok.
+v6.0'da yeni: aracın gerçek fotoğraflarına göre düzeltilen motor bölmesi (Y emme manifoldu, akü ve beyin kutuları, hava giriş kanalı, sağ öndeki direksiyon pompası), giriş ekranı, sol menü ve sade arayüz. v5.1: şanzımanın içi, dersler, devir ve motor eğrileri, işlem rehberleri.
 
 Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol haritası](ROADMAP.md) ·
 [AI'a devir (mimari, kurallar)](AI_DEVIR.md) · Gece raporları: [1](docs/gece_raporu.md) · [2](docs/gece_raporu_2.md)
@@ -44,7 +44,8 @@ Belgeler: [Yapılanlar ve yapılacaklar](YAPILANLAR_VE_YAPILACAKLAR.md) · [Yol 
 
 - **Giriş ekranı** — ilk açılışta, model arkada kurulurken (ilerleme çubuğuyla) beş başlangıç: Motoru keşfet, Nasıl çalışır,
   Sistem haritası, Arıza ve bakım rehberi, Adım adım işlemler. "Bir daha gösterme" hatırlanır; başlığa dokununca yeniden açılır.
-- **X-ray odak** — dokunduğun parça opak kalır, gerisi saydamlaşır. Bir sistem çipine dokununca o sistem öne çıkar.
+- **Sol menü (☰)** — kategori → sistem → parça ağacı, arama; her satırda göz simgesiyle gizle/göster. Bilgi panelinde "Sadece bunu göster", "Gizle", "Tümünü göster".
+- **X-ray odak** — dokunduğun parça opak kalır, gerisi saydamlaşır. Menüde bir sisteme dokununca o sistem öne çıkar.
 - **Dokun-bilgi** — PSA parça numaraları (Türkçe ad + katalogdaki özgün ad), ölçü, not, kaynak ve katalog çizimi.
   Çizimde parçanın **çağrı numarası halkayla** işaretlenir (OCR + elle düzeltme).
 - **Güven etiketleri** — her parçada **Doğrulanmış / Yaklaşık / Temsili**; aracın kendisinde görülenlerde "Araçta" notu.
