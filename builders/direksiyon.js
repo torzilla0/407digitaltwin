@@ -7,11 +7,12 @@ import { BUILD, PI, SIDES, TAU, WY, WZ, box, canBetween, cylX, cylY, latheX, lat
 // Elektro-hidrolik direksiyon (sol direksiyon, OPR 10597 öncesi): kremayer kutusu D2F440A65A, bileşenler D2F440D01A,
 // elektrikli pompa (GEP) D2F440G05A, yüksek/alçak basınç boruları + direksiyon yağı soğutucusu D2F440H51A,
 // ara mil ve kardan D2F441C01A. Konumlar temsili: kremayer ön aksın arkasında, aks şasisi yüksekliğinde;
-// pinyon sürücü (sol, +X) tarafında; GEP sol önde, akünün altında.
+// pinyon sürücü (sol, +X) tarafında. GEP SAĞ ÖNDE (M3, araç fotoğrafı + D2F440H51A boru düzeni): sağ farın iç-arkasında,
+// alçakta, genleşme kabının önünde-altında; boruları önden motor önüyle radyatör arası geçip sol yandan kremayer valfine gider.
 const D_RK = { y: -0.14, z: -0.296, x0: -0.22, x1: 0.38 };         // kremayer ekseni: önde şanzıman/intercooler hortumu, arkada viraj demiri yatakları arasında
 const D_IN = { L: 0.47, R: -0.31 };                                 // iç rotiller (körük uçları)
 const D_PIN = { x: 0.29, dir: new THREE.Vector3(0, 0.75, -0.66).normalize() };   // pinyon ekseni: yukarı-arkaya
-const D_GEP = [0.66, -0.05, 0.33];                                  // pompa motoru merkezi
+const D_GEP = [-0.53, 0.01, 0.43];                                  // M3: pompa motoru merkezi (sağ ön; motor dışta, elektronik içte)
 const d_eye = (xc, s) => [xc - s * 0.065, WY - 0.03, WZ - 0.165];   // poryadaki rot kolu gözü (BUILD.porya ile aynı)
 function d_bellowX(x0, x1, rS, rL, n, y, z) {                       // X ekseninde katlantılı körük
   const L = x1 - x0, pts = [[rS, 0], [rS, 0.008]];
@@ -115,62 +116,77 @@ BUILD.rotkollari = ({ mat }) => {
 };
 
 BUILD.gep = ({ mat }) => {
-  const g = new THREE.Group(), mt = mat('#8f959b', { roughness: 0.45, metalness: 0.6 }), dk = mat('#26292d', { roughness: 0.7, metalness: 0.2 }),
-    pl = mat('#d9dccf', { roughness: 0.6, metalness: 0.0 }), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), bk = mat('#3a3f45', { roughness: 0.6, metalness: 0.5 });
-  const [cx, cy, cz] = D_GEP;
-  // elektrik motoru (gövde, ön kapak, birleşim bandı, cıvatalar)
-  mesh(latheX([[0.0, 0], [0.048, 0], [0.054, 0.006], [0.054, 0.11], [0.057, 0.112], [0.057, 0.118], [0.05, 0.12], [0.0, 0.12]], 44).translate(cx - 0.10, cy, cz), mt, g);
-  for (let i = 0; i < 4; i++) { const a = i * TAU / 4 + 0.6; mesh(cylX(0.004, cx - 0.105, cx + 0.025, 6).translate(0, cy + 0.058 * Math.cos(a), cz + 0.058 * Math.sin(a)), st, g); }
-  // pompa / dağıtım bloğu
-  mesh(rbox(0.05, 0.11, 0.105, 0.01, cx + 0.045, cy, cz), mt, g);
-  for (let i = 0; i < 4; i++) mesh(box(0.042, 0.004, 0.098, cx + 0.045, cy - 0.04 + i * 0.026, cz), mt, g);   // döküm kaburgaları
-  // elektronik kutu + kanatlı kapak + konnektör
-  mesh(rbox(0.05, 0.09, 0.09, 0.012, cx + 0.095, cy - 0.005, cz), dk, g);
-  mesh(box(0.004, 0.08, 0.07, cx + 0.122, cy - 0.005, cz), dk, g);                                       // kapak tabanı
-  for (let i = 0; i < 6; i++) mesh(box(0.012, 0.006, 0.07, cx + 0.126, cy - 0.04 + i * 0.014, cz), dk, g);
-  mesh(rbox(0.03, 0.025, 0.035, 0.005, cx + 0.095, cy + 0.055, cz - 0.03), dk, g);
-  mesh(tube([[cx + 0.095, cy + 0.068, cz - 0.03], [cx + 0.09, cy + 0.09, cz - 0.07], [cx + 0.05, cy + 0.1, cz - 0.12], [cx - 0.02, cy + 0.11, cz - 0.15]], 0.006, 8), dk, g);
-  // depo (plastik, şeffaf beyaz) + kapak (02) + seviye çubuğu
-  const rx = cx + 0.025, rz = cz + 0.035;
-  mesh(latheY([[0.0, 0], [0.026, 0], [0.028, 0.01], [0.028, 0.085], [0.034, 0.092], [0.034, 0.12], [0.0, 0.12]], 32).translate(rx, cy + 0.04, rz), pl, g);
-  mesh(latheY([[0.0, 0], [0.037, 0], [0.037, 0.022], [0.033, 0.026], [0.0, 0.026]], 32).translate(rx, cy + 0.16, rz), dk, g);
-  for (let i = 0; i < 16; i++) { const a = i * TAU / 16; mesh(box(0.004, 0.02, 0.004, rx + 0.037 * Math.cos(a), cy + 0.171, rz + 0.037 * Math.sin(a)), dk, g); }
-  mesh(cylY(0.0055, cy + 0.06, cy + 0.075, 10).rotateZ(PI / 2).translate(rx - 0.03, 0, rz), pl, g);        // dönüş memesi
-  // çıkış rakoru (yüksek basınç)
-  mesh(d_hex(0.009, 0.012, 0, 0, 0).rotateX(PI / 2).translate(cx + 0.04, cy - 0.005, cz - 0.06), st, g);
-  // braket (05) + kauçuk takozlar + somunlar (70)
-  mesh(tube([[cx - 0.07, cy - 0.055, cz - 0.03], [cx - 0.07, cy - 0.10, cz - 0.03], [cx - 0.02, cy - 0.12, cz + 0.0], [cx + 0.06, cy - 0.12, cz + 0.02]], 0.006, 6), bk, g);
-  mesh(rbox(0.16, 0.006, 0.06, 0.003, cx, cy - 0.063, cz), bk, g);
-  mesh(rbox(0.02, 0.07, 0.05, 0.004, cx + 0.07, cy - 0.10, cz + 0.02), bk, g);
-  for (const x of [cx - 0.06, cx + 0.05]) { mesh(cylY(0.012, cy - 0.06, cy - 0.052, 16).translate(x, 0, cz - 0.02), dk, g); mesh(d_hex(0.007, 0.006, x, cy - 0.069, cz - 0.02), st, g); }
+  const g = new THREE.Group(), mt = mat('#80868c', { roughness: 0.5, metalness: 0.55 }), dk = mat('#26292d', { roughness: 0.7, metalness: 0.2 }),
+    al = mat('#b9bdc0', { roughness: 0.42, metalness: 0.6 }), rk = mat('#17191c', { roughness: 0.3, metalness: 0.05 }),
+    st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), bk = mat('#3a3f45', { roughness: 0.6, metalness: 0.5 });
+  const [cx, cy, cz] = D_GEP, my = cy - 0.01, mz = cz - 0.01;                 // motor ekseni X boyunca; +X = içe (motora doğru)
+  // elektrik motoru (dışta): gövde, uç kapak, birleşim bandı, gergi cıvataları
+  mesh(latheX([[0.0, 0], [0.046, 0], [0.052, 0.006], [0.052, 0.112], [0.055, 0.114], [0.055, 0.12], [0.05, 0.122], [0.0, 0.122]], 44).translate(cx - 0.097, my, mz), mt, g);
+  for (let i = 0; i < 4; i++) { const a = i * TAU / 4 + 0.6; mesh(cylX(0.004, cx - 0.102, cx + 0.03, 6).translate(0, my + 0.054 * Math.cos(a), mz + 0.054 * Math.sin(a)), st, g); }
+  // pompa / dağıtım bloğu (döküm kaburgalı)
+  mesh(rbox(0.05, 0.11, 0.105, 0.01, cx + 0.05, my, mz), mt, g);
+  for (let i = 0; i < 4; i++) mesh(box(0.042, 0.004, 0.098, cx + 0.05, my - 0.04 + i * 0.026, mz), mt, g);
+  // elektronik kutusu (içte, gümüş alüminyum): ön yüzde beyaz etiket, üstte siyah konnektör + kırmızı kilit dili
+  mesh(rbox(0.06, 0.135, 0.105, 0.01, cx + 0.105, cy + 0.015, mz), al, g);
+  for (let i = 0; i < 4; i++) mesh(box(0.005, 0.11, 0.006, cx + 0.137, cy + 0.01, mz - 0.036 + i * 0.024), al, g);   // iç yüz soğutma kaburgaları
+  mesh(box(0.046, 0.072, 0.0016, cx + 0.105, cy + 0.03, mz + 0.0528), mat('#e9e7df', { roughness: 0.8 }), g);       // etiket
+  for (let i = 0; i < 3; i++) mesh(box(0.032 - i * 0.006, 0.004, 0.0006, cx + 0.1, cy + 0.052 - i * 0.012, mz + 0.0538), dk, g);
+  mesh(rbox(0.034, 0.026, 0.042, 0.004, cx + 0.098, cy + 0.095, mz), dk, g);                                // konnektör
+  mesh(box(0.014, 0.006, 0.016, cx + 0.098, cy + 0.111, mz + 0.01), mat('#c22a2a', { roughness: 0.5 }), g);   // kırmızı kilit dili
+  // depo (siyah plastik, dışta-önde) + parlak kabartmalı kapak + dönüş memesi (dış yüz) + emiş hortumu (pompaya)
+  const rx = cx - 0.04, rz = cz + 0.065, ry = cy + 0.03;
+  mesh(latheY([[0.0, 0], [0.028, 0], [0.032, 0.008], [0.033, 0.02], [0.033, 0.098], [0.036, 0.104], [0.036, 0.122], [0.0, 0.122]], 32).translate(rx, ry, rz), rk, g);
+  mesh(latheY([[0.0, 0], [0.038, 0], [0.038, 0.02], [0.034, 0.025], [0.0, 0.025]], 32).translate(rx, ry + 0.122, rz), rk, g);
+  for (let i = 0; i < 18; i++) { const a = i * TAU / 18; mesh(box(0.004, 0.016, 0.004, rx + 0.038 * Math.cos(a), ry + 0.131, rz + 0.038 * Math.sin(a)), rk, g); }
+  for (const a of [0, PI / 2]) mesh(box(0.05, 0.004, 0.007, 0, 0, 0).rotateY(a).translate(rx, ry + 0.148, rz), rk, g);   // kapak kabartması (kanat)
+  mesh(cylX(0.0055, rx - 0.05, rx - 0.032, 10).translate(0, ry + 0.03, rz), rk, g);                         // dönüş memesi
+  mesh(tube([[rx + 0.02, ry + 0.01, rz - 0.005], [rx + 0.05, ry + 0.005, rz - 0.01], [cx + 0.035, my + 0.035, mz + 0.055]], 0.008, 8), dk, g);   // emiş hortumu
+  mesh(rbox(0.045, 0.006, 0.03, 0.002, rx + 0.05, my + 0.058, rz - 0.025), bk, g);                            // depo braketi (pompa bloğu üstüne)
+  // çıkış rakoru (yüksek basınç, blok altında, aşağı bakar)
+  mesh(d_hex(0.009, 0.012, cx + 0.05, my - 0.062, mz + 0.045), st, g);
+  // braket (05) + kauçuk takozlar + somunlar (70): şasi önündeki sac ayağa
+  mesh(rbox(0.16, 0.006, 0.06, 0.003, cx + 0.005, my - 0.066, mz - 0.005), bk, g);
+  mesh(tube([[cx - 0.07, my - 0.069, mz - 0.03], [cx - 0.08, my - 0.11, mz - 0.03], [cx - 0.04, my - 0.125, mz]], 0.006, 6), bk, g);
+  for (const x of [cx - 0.05, cx + 0.06]) { mesh(cylY(0.012, my - 0.063, my - 0.055, 16).translate(x, 0, mz - 0.025), dk, g); mesh(d_hex(0.007, 0.006, x, my - 0.082, mz - 0.025), st, g); }
   return g;
 };
 
+// M3: borular sağ öndeki pompadan içe doğru (motor önüyle fan arasından, alt radyatör hortumunun üstünden) sola geçer;
+//     yüksek basınç borusu klima sıvı hattının (x ≈ −0,42, öne doğru alçalır) üstünden aşar;
+//     sol yandan arkaya kremayer valfine iner; dönüş aynı yoldan geri gelip pompanın altındaki soğutucudan depoya girer.
+export const M3_DBORU = {
+  hp: [[D_GEP[0] + 0.05, D_GEP[1] - 0.087, D_GEP[2] + 0.035], [D_GEP[0] + 0.062, D_GEP[1] - 0.098, D_GEP[2] + 0.032], [-0.43, -0.095, 0.455],
+    [-0.40, -0.10, 0.44], [-0.36, -0.103, 0.415], [-0.30, -0.105, 0.40],
+    [0.0, -0.105, 0.40], [0.30, -0.105, 0.40], [0.45, -0.10, 0.395], [0.60, -0.075, 0.37], [0.675, -0.03, 0.29], [0.69, 0.0, 0.16]],
+  lp: [[0.715, -0.03, 0.16], [0.70, -0.05, 0.29], [0.62, -0.075, 0.35], [0.45, -0.08, 0.375], [0.30, -0.08, 0.375], [0.0, -0.08, 0.375], [-0.30, -0.08, 0.375],
+    [-0.36, -0.095, 0.377], [-0.385, -0.15, 0.385], [-0.40, -0.195, 0.395], [-0.41, -0.20, 0.40]],
+  sog: { x0: -0.41, x1: -0.59, y: -0.20, z0: 0.40 },
+};
 BUILD.direksiyonboru = ({ mat }) => {
   const g = new THREE.Group(), st = mat('#9aa0a6', { roughness: 0.35, metalness: 0.85 }), rb = mat('#202326', { roughness: 0.85 }),
     al = mat('#b3b8bd', { roughness: 0.45, metalness: 0.6 });
-  const { y, z } = D_RK, vb = [D_PIN.x, y + 0.035, z - 0.012], [cx, cy, cz] = D_GEP;
-  // yüksek basınç borusu (01): pompa çıkışından sol yandan arkaya, kremayer valfine
-  const hp = [[cx + 0.04, cy - 0.005, cz - 0.068], [cx + 0.03, cy + 0.005, cz - 0.11], [0.69, 0.0, 0.16], [0.69, 0.0, -0.08], [0.69, -0.01, -0.28],
-    [0.6, -0.04, -0.34], [0.48, -0.06, -0.345], [vb[0] - 0.022, vb[1] + 0.05, vb[2] - 0.02]];
+  const { y, z } = D_RK, vb = [D_PIN.x, y + 0.035, z - 0.012], [cx, cy, cz] = D_GEP, B = M3_DBORU;
+  // yüksek basınç borusu (01): pompa çıkışından içe, motor önünden sola, sol yandan arkaya kremayer valfine
+  const hp = [...B.hp, [0.69, 0.0, -0.08], [0.69, -0.01, -0.28], [0.6, -0.04, -0.34], [0.48, -0.06, -0.345], [vb[0] - 0.022, vb[1] + 0.05, vb[2] - 0.02]];
   mesh(tube(hp, 0.0045, 8), st, g);
+  mesh(d_hex(0.008, 0.012, hp[0][0], hp[0][1] + 0.002, hp[0][2]), st, g);                                   // pompa tarafı rakor somunu
   mesh(canBetween([0.69, 0.0, 0.10], [0.69, 0.0, -0.02], 0.009, 0.0045), rb, g);                            // titreşim söndürücü hortum kısmı
-  // alçak basınç dönüşü (02): valften soğutucuya, oradan depoya
-  const lp = [[vb[0] + 0.004, vb[1] + 0.05, vb[2] - 0.02], [0.5, -0.05, -0.36], [0.62, -0.03, -0.35], [0.715, -0.02, -0.29], [0.715, -0.02, -0.06],
-    [0.715, -0.04, 0.17], [0.70, -0.16, 0.30], [0.70, -0.225, 0.40]];
+  // alçak basınç dönüşü (02): valften sol yandan öne, motor önünden sağa, pompanın altındaki soğutucuya
+  const lp = [[vb[0] + 0.004, vb[1] + 0.05, vb[2] - 0.02], [0.5, -0.05, -0.36], [0.62, -0.03, -0.35], [0.715, -0.02, -0.29], [0.715, -0.02, -0.06], ...B.lp];
   mesh(tube(lp, 0.0065, 8), rb, g);
-  // direksiyon yağı soğutucusu (04): ön altta kıvrımlı boru
-  const pts = [], x0 = 0.70, x1 = 0.50;
-  for (let i = 0; i <= 4; i++) { const zz = 0.40 + i * 0.015; pts.push([i % 2 ? x1 : x0, -0.225, zz]); pts.push([i % 2 ? x0 : x1, -0.225, zz + 0.0075]); }
-  const coil = []; for (let i = 0; i < pts.length; i++) coil.push(pts[i]);
-  mesh(tube(coil, 0.0055, 8), al, g);
-  for (const x of [0.54, 0.66]) mesh(rbox(0.012, 0.016, 0.085, 0.003, x, -0.225, 0.43), al, g);           // kanat bağlantıları
-  // soğutucudan depoya dönüş hortumu + kelepçe (80)
-  const back = [[0.50, -0.225, 0.47], [0.53, -0.15, 0.45], [0.60, -0.03, 0.40], [D_GEP[0] + 0.025 - 0.035, D_GEP[1] + 0.105, D_GEP[2] + 0.035]];
+  // direksiyon yağı soğutucusu (04): pompanın altında kıvrımlı alüminyum boru (içten girer, dıştan çıkar)
+  const { x0, x1, y: sy, z0 } = B.sog, pts = [];
+  for (let i = 0; i <= 4; i++) { const zz = z0 + i * 0.015; pts.push([i % 2 ? x1 : x0, sy, zz]); pts.push([i % 2 ? x0 : x1, sy, zz + 0.0075]); }
+  mesh(tube(pts, 0.0055, 8), al, g);
+  for (const x of [x0 - 0.04, x1 + 0.04]) mesh(rbox(0.012, 0.016, 0.085, 0.003, x, sy, z0 + 0.03), al, g);   // kanat bağlantıları
+  // soğutucudan depoya dönüş hortumu + kelepçe (80): dış yandan yukarı, deponun dış memesine
+  const e = pts[pts.length - 1], rx = cx - 0.04, rz = cz + 0.065, ry = cy + 0.03;
+  const back = [e, [x1 - 0.022, sy + 0.05, e[2] + 0.012], [x1 - 0.04, -0.03, rz], [rx - 0.06, ry + 0.03, rz], [rx - 0.048, ry + 0.03, rz]];
   mesh(tube(back, 0.0075, 8), rb, g);
-  for (const p of [back[0], back[3]]) mesh(new THREE.TorusGeometry(0.009, 0.0022, 6, 18).rotateY(PI / 2).translate(...p), st, g);
-  // boru kelepçeleri (07) ve plastik tutucular (10)
+  for (const p of [back[0], back[4]]) mesh(new THREE.TorusGeometry(0.009, 0.0022, 6, 18).rotateY(PI / 2).translate(...p), st, g);
+  // boru kelepçeleri (07) ve plastik tutucular (10): sol yanda ve motor önündeki geçişte
   for (const zz of [0.08, -0.12]) mesh(rbox(0.04, 0.018, 0.014, 0.004, 0.702, -0.01, zz), rb, g);
+  for (const x of [-0.15, 0.2]) mesh(rbox(0.014, 0.05, 0.05, 0.004, x, -0.0925, 0.3875), rb, g);
   return g;
 };
 

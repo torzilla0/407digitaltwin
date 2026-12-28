@@ -3535,7 +3535,7 @@
    ],
    "olcu": "Kapak 1,4 bar",
    "guven": "Y",
-   "not": "Soğutma suyu buradan eklenir; seviye sensörü var. Yeri temsili.",
+   "not": "Soğutma suyu buradan eklenir; seviye sensörü var. Büyük kapak basınçlı (sıcakken açılmaz), yanındaki küçük kapak hava alma içindir.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F113G72A",
    "patlat": [
     -0.08,
@@ -3543,7 +3543,7 @@
     0.05
    ],
    "adet": "",
-   "arac": "Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu. Fotoğrafla düzeltildi (Faz F): aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş kap, siyah kapak dış tarafta."
+   "arac": "Videoda sağ önde silindirik bir kap görülüyor; muhtemelen bu. Fotoğraflarla düzeltildi (28 Ara 2026): aracın sağ ön köşesinde, amortisör kulesinin önünde; koyu yeşilimsi yarı saydam, uzun ve yassı; uyarı işaretli siyah basınç kapağı ve küçük hava alma kapağı."
   },
   {
    "id": "sucikis",
@@ -6447,15 +6447,16 @@
     }
    ],
    "olcu": "Elektrik motoru + pompa + elektronik + yağ deposu tek ünite",
-   "guven": "T",
-   "not": "Direksiyon yağı basıncını elektrik motoru üretir; araç hızına ve direksiyon hareketine göre devir ayarlanır. Yeri temsili: sol önde, akünün altında, tampon arkasında varsayıldı. Depo kapağı (02) seviye çubukludur.",
+   "guven": "Y",
+   "not": "Direksiyon yağı basıncını elektrik motoru üretir; araç hızına ve direksiyon hareketine göre devir ayarlanır. Yeri: sağ önde, far arkasında alçakta, genleşme kabının altında (araç fotoğrafı + D2F440H51A boru düzeni). Bağlantıları: yüksek basınç ve dönüş boruları motorun önünden sola, kremayer valfine gider; dönüş yolu üzerinde ön alttaki soğutucu var. Elektrik: kalın güç kablosu 70 A maxi sigortadan (MF3, 407 sigorta listesine göre) ve BSM 7 numaralı 10 A sigortadan beslenir; araç hızı bilgisini hattan alır, hız arttıkça destek azalır. Arızasında direksiyon ağırlaşır (Rehber > Belirtiler > Direksiyon ağır). Depo kapağı (02) seviye çubukludur.",
    "kaynak": "PSA parça kataloğu (catcar.info), çizim D2F440G05A",
    "patlat": [
-    0.1,
+    -0.1,
     -0.04,
     0.1
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Fotoğraflarda görüldü (28 Ara 2026): sağ ön alt köşede, genleşme kabının altında siyah kapaklı hazne ve yanında etiketli alüminyum ünite."
   },
   {
    "id": "direksiyonboru",
@@ -10598,15 +10599,16 @@
    "cagri": [],
    "satirlar": [],
    "olcu": "Gövde ≈ 90 × 200 × 160 mm (temsili)",
-   "guven": "T",
-   "not": "Ön cam yıkama suyu buradan eklenir (sarı kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.",
+   "guven": "Y",
+   "not": "Ön cam yıkama suyu buradan eklenir (lila/mor kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.",
    "kaynak": "Kullanıcının araç fotoğrafı (Faz F)",
    "patlat": [
     -0.1,
     0.1,
     0.1
    ],
-   "adet": ""
+   "adet": "",
+   "arac": "Fotoğraflarda görüldü (28 Ara 2026): lila/mor dolum kapağı ön sağda, radyatör örtüsünün yanında."
   }
  ],
  "cizimler": {

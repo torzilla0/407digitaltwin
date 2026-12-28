@@ -61,6 +61,11 @@
    "id": "fren",
    "ad": "Fren hidroliği",
    "renk": "#ff4f9a"
+  },
+  {
+   "id": "direksiyon",
+   "ad": "Direksiyon yağı",
+   "renk": "#c58cff"
   }
  ],
  "kutular": [
@@ -988,6 +993,29 @@
     "aku",
     "akukablolari"
    ]
+  },
+  {
+   "id": "gep",
+   "baslik": "Direksiyon pompası (GEP)",
+   "aciklama": "Elektrik motoru direksiyon yağını basınçlandırır; araç hızı arttıkça destek azalır. Güç: 70 A maxi sigorta.",
+   "x": 11,
+   "y": 6,
+   "parca": [
+    "gep",
+    "direksiyonboru"
+   ]
+  },
+  {
+   "id": "kremayer",
+   "baslik": "Direksiyon kutusu",
+   "aciklama": "Basınçlı yağ, direksiyonu çevirdiğin yöne yardım eder; dönüş yağı soğutucudan pompaya döner.",
+   "x": 12,
+   "y": 7,
+   "parca": [
+    "direksiyonkutusu",
+    "rotkollari",
+    "direksiyonmili"
+   ]
   }
  ],
  "oklar": [
@@ -1771,6 +1799,21 @@
    "k": "bsi",
    "h": "gosterge",
    "tur": "sinyal"
+  },
+  {
+   "k": "bsm",
+   "h": "gep",
+   "tur": "elektrik"
+  },
+  {
+   "k": "bsi",
+   "h": "gep",
+   "tur": "sinyal"
+  },
+  {
+   "k": "gep",
+   "h": "kremayer",
+   "tur": "direksiyon"
   }
  ]
 }

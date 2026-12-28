@@ -310,7 +310,9 @@ export function volute(r0, r1, bore, w, L, mirror) {
   return extX(s, -w / 2, w, 0.006);
 }
 export const TB = { x: 0.06, y: 0.185, z: -0.245 };     // turbo yatak gövdesi ortası x≈0.07 (temsili)
-export const DOSER = [0.235, C.carTop + 0.05, 0.24];
+// M3 (araç fotoğrafı, üstten): dozaj kelebeği emme manifoldu boynunun altında, önde ortada; dik eksenli (hava aşağıdan girer,
+//     yukarı boyna çıkar). Nokta = kelebek gövdesinin merkezi. İçe aktaranlar: akis.js, govde.js (boyun), egr.js (EGR borusu), hava.js.
+export const DOSER = [0.045, 0.39, 0.178];
 export const FLOOR = -0.22;                              // araç tabanı (motor çerçevesinde, temsili)
 
 // Salyangoz: (z, y) düzleminde büyüyen spiral boyunca dairesel kesit + teğet ağız. dir: +1 saat yönü tersi, -1 saat yönü.

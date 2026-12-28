@@ -4,7 +4,8 @@
   "ag": { "ad": "autogenius.info — Peugeot 407 (2005) sigorta şeması", "url": "https://www.autogenius.info/peugeot-407-2005-fuse-box-diagram/", "not": "Üçüncü taraf site; el kitabı tablolarıyla aynı yapı, kaynak belirtmiyor." },
   "fb": { "ad": "fuse-box.info — Peugeot 407 (2004–2010) sigortalar", "url": "https://fuse-box.info/?p=8029", "not": "Üçüncü taraf; yıllara göre (2004, 2005, 2007–2008, 2009–2010) ayrı tablolar." },
   "fr": { "ad": "fuseandrelay.com — Peugeot 407 (Type 1, 2007 öncesi)", "url": "https://fuseandrelay.com/peugeot/407.html", "not": "Üçüncü taraf; kutu yerlerini de veriyor (motor: akünün yanında; kabin: sürücü tarafı, alt panel)." },
-  "kat": { "ad": "PSA parça kataloğu (catcar.info)", "url": "https://www.catcar.info/peugeot/", "not": "Kutuların ve sigorta takımının numaraları: D2F665H01A (BSM), D2F665G01A (BSI), D2F886A80A (bagaj), D2F665H70A (röleler)." }
+  "kat": { "ad": "PSA parça kataloğu (catcar.info)", "url": "https://www.catcar.info/peugeot/", "not": "Kutuların ve sigorta takımının numaraları: D2F665H01A (BSM), D2F665G01A (BSI), D2F886A80A (bagaj), D2F665H70A (röleler)." },
+  "mf": { "ad": "Peugeot 407 sigorta listesi (maxi sigortalar, Scribd belgesi)", "url": "https://fr.scribd.com/document/842181527/13", "not": "MF3 70 A: direksiyon elektropompası (GEP). Üçüncü taraf belge; donanıma göre değişebilir." }
  },
  "renk": { "5": "#c8a165", "10": "#d63b3b", "15": "#3a7bd5", "20": "#f2d23c", "25": "#e6e6e6", "30": "#3faa55", "40": "#f08c2a" },
  "kutular": {
@@ -89,7 +90,7 @@
   "mars":          { "beyin": "Kontak → BSI → BSM marş rölesi → solenoid.", "konnektor": "Solenoidde kalın + kablo ve ince kumanda kablosu", "dal": ["aku_arti", "mars"] },
   "aku":           { "beyin": "Akü artısı BSM'ye, eksisi gövde ve şanzımana bağlı.", "konnektor": "Kutup başı pabuçları", "dal": ["aku_arti", "mars", "aku_eksi", "sase"] },
   "sanzimanbeyni": { "beyin": "Kendisi şanzıman beyni; motor beyni ve BSI ile CAN hattıyla konuşur.", "konnektor": "Tek büyük konnektör", "dal": ["tcu"] },
-  "gep":           { "beyin": "Pompanın kendi elektroniği var; araç hızı bilgisini hattan alır. Güç beslemesi kalın kabloyla (maxi sigorta, el kitabı listesinde yok).", "konnektor": "Elektronik kutusunda güç + sinyal konnektörü", "dal": ["on1", "gep"] },
+  "gep":           { "beyin": "Pompanın kendi elektroniği var; araç hızı bilgisini hattan alır (hız arttıkça destek azalır). Güç: kalın kabloyla 70 A maxi sigorta (MF3, kaynak: mf) + BSM 7 numaralı 10 A sigorta.", "konnektor": "Elektronik kutusunda güç + sinyal konnektörü", "dal": ["on1", "gep"] },
   "fan":           { "beyin": "Fanı motor beyni BSM'deki röleler üzerinden çalıştırır (su sıcaklığı ve klimaya göre).", "konnektor": "Fan davlumbazında konnektör", "role": "Katalogda fanla birlikte 45 A gri röle (6555 VL, D2F112C75A); yeri temsili", "dal": ["on1", "on2", "on3", "on4", "fan"] },
   "genlesme":      { "konnektor": "Seviye sensörü kabın altında", "dal": ["on1", "on2", "on3", "on4", "on5", "genlesme"] },
   "farlar":        { "beyin": "Farları BSI ve BSM yönetir (multipleks); far ayar motorları BSM 9.", "konnektor": "Her farın arkasında konnektör; stoplar arka demette", "dal": ["on1", "on2", "far_sol", "on3", "on4", "on5", "on6", "arka1", "arka2", "stop_sol", "arka3", "stop_sag"] },

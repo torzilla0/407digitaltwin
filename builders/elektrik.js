@@ -130,15 +130,18 @@ BUILD.kizdirma = ({ mat }) => {
   return g;
 };
 
-// ---- Cam suyu deposu (Faz F, araç fotoğrafı): aracın sağ ön köşesinde, alçakta; yalnız sarı kapaklı dolum boynu yukarıda görünür.
-//      Depo gövdesi çamurluk içinde, far arkasında (temsili). Katalog satırı indirilmedi → T. Pompası ve hortumları yok. ----
+// ---- Cam suyu deposu (Faz F, araç fotoğrafı; M3 fotoğraf turu): aracın sağ ön köşesinde, alçakta, far arkasında; yalnız lila/mor
+//      kapaklı dolum boynu yukarıda, radyatör örtüsünün sağ arka kenarının arkasında, GEP'in iç-önünde görünür. Depo gövdesi
+//      çamurluk içinde (temsili). Katalog satırı indirilmedi → T. Pompası ve hortumları yok. ----
 BUILD.camsuyu = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#d8d6cf', { roughness: 0.65, metalness: 0.0, kabuk: 0.6 }), y = mat('#f0d21a', { roughness: 0.5 }),
+  const g = new THREE.Group(), m = mat('#d8d6cf', { roughness: 0.65, metalness: 0.0, kabuk: 0.6 }), y = mat('#7a70cf', { roughness: 0.45 }),
     k = mat('#2b2e33', { roughness: 0.7 });
-  const X = -0.585, Z = 0.43;                                                                                // depo merkezi (motor çerçevesi)
-  mesh(rbox(0.09, 0.20, 0.16, 0.02, X, -0.02, Z), m, g);                                                      // depo gövdesi
-  mesh(tube([[X + 0.01, 0.08, Z + 0.04], [X + 0.025, 0.16, Z + 0.07], [X + 0.035, 0.215, Z + 0.09]], 0.016, 12), m, g);   // dolum boynu
-  mesh(latheY([[0, 0], [0.024, 0], [0.026, 0.004], [0.026, 0.02], [0.02, 0.026], [0, 0.026]], 24).translate(X + 0.035, 0.215, Z + 0.09), y, g);   // sarı kapak
-  mesh(rbox(0.026, 0.03, 0.02, 0.004, X + 0.03, -0.09, Z - 0.05), k, g);                                     // pompa yuvası (temsili)
+  const X = -0.53, Y = -0.12, Z = 0.57;                                                                      // depo gövdesi merkezi (motor çerçevesi)
+  const KP = [-0.418, 0.19, 0.50];                                                                           // M3: kapak (boynun üst ucu)
+  mesh(rbox(0.13, 0.15, 0.13, 0.02, X, Y, Z), m, g);                                                          // depo gövdesi
+  mesh(tube([[X + 0.05, Y + 0.08, Z - 0.04], [-0.455, 0.06, 0.53], [-0.43, 0.15, 0.51], [KP[0], KP[1], KP[2]]], 0.016, 12), m, g);   // dolum boynu
+  mesh(latheY([[0, 0], [0.024, 0], [0.026, 0.004], [0.026, 0.02], [0.02, 0.026], [0, 0.026]], 24).translate(...KP), y, g);   // lila kapak
+  mesh(box(0.014, 0.004, 0.02, KP[0] + 0.028, KP[1] + 0.008, KP[2]), y, g);                                   // kapak tırnağı
+  mesh(rbox(0.026, 0.03, 0.02, 0.004, X + 0.04, Y - 0.07, Z + 0.06), k, g);                                  // pompa yuvası (temsili)
   return g;
 };

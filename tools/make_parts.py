@@ -246,7 +246,7 @@ part('fan', 'Elektrikli soğutma fanı', 'sogutma', 'D2F112C75A', ['01', '04'],
      'Ø ≈ 380 mm (temsili) · 150 W', 'T',
      'Radyatörün arkasında. Katalogda 150 W ve 160 W iki sürüm var; hangisi olduğu donanıma bağlı (160 W: D2F112C76A, 1253 N8).', '', (0, 0, 0.15))
 part('genlesme', 'Genleşme (su) kabı', 'sogutma', 'D2F113G72A', ['01', '02', '03'],
-     'Kapak 1,4 bar', 'T', 'Soğutma suyu buradan eklenir; seviye sensörü var. Yeri temsili.', '', (-0.08, 0.10, 0.05))
+     'Kapak 1,4 bar', 'Y', 'Soğutma suyu buradan eklenir; seviye sensörü var. Büyük kapak basınçlı (sıcakken açılmaz), yanındaki küçük kapak hava alma içindir.', '', (-0.08, 0.10, 0.05))
 part('sucikis', 'Su çıkış gövdesi ve termostat', 'sogutma', 'D2F113E95B', ['01', '02', '03', '06'],
      'Termostat contası Ø19,6 × 26,9', 'T',
      'Silindir kapağından çıkan sıcak su buradan radyatöre gider; termostat ve su sıcaklık sensörü (yeşil) burada.', '', (0.10, 0.05, 0))
@@ -404,7 +404,11 @@ part('rotkollari', 'Rot kolları, rot başları ve körükler', 'direksiyon', 'D
 part('gep', 'Elektro-hidrolik direksiyon pompası (GEP)', 'direksiyon', 'D2F440G05A', ['01', '02', '05', '70', '71'],
      'Elektrik motoru + pompa + elektronik + yağ deposu tek ünite', 'T',
      'Direksiyon yağı basıncını elektrik motoru üretir; araç hızına ve direksiyon hareketine göre devir ayarlanır. '
-     'Yeri temsili: sol önde, akünün altında, tampon arkasında varsayıldı. Depo kapağı (02) seviye çubukludur.', '', (0.10, -0.04, 0.10))
+     'Yeri: sağ önde, far arkasında alçakta, genleşme kabının altında (araç fotoğrafı + D2F440H51A boru düzeni). '
+     'Bağlantıları: yüksek basınç ve dönüş boruları motorun önünden sola, kremayer valfine gider; dönüş yolu üzerinde ön alttaki soğutucu var. '
+     'Elektrik: kalın güç kablosu 70 A maxi sigortadan (MF3, 407 sigorta listesine göre) ve BSM 7 numaralı 10 A sigortadan beslenir; '
+     'araç hızı bilgisini hattan alır, hız arttıkça destek azalır. Arızasında direksiyon ağırlaşır (Rehber > Belirtiler > Direksiyon ağır). '
+     'Depo kapağı (02) seviye çubukludur.', '', (-0.10, -0.04, 0.10))
 part('direksiyonboru', 'Direksiyon boruları ve yağ soğutucusu', 'direksiyon', 'D2F440H51A', ['01', '02', '04', '07', '10', '80'],
      '—', 'T',
      'Yüksek basınç borusu (01) pompadan valfe, alçak basınç dönüşü (02) valften ön alttaki soğutucuya (04) ve oradan depoya gider. '
@@ -741,10 +745,12 @@ part('radyatorortu', 'Radyatör üst örtüsü', 'sogutma', '', [],
      'Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (0, 0.12, 0.10))
 part('camsuyu', 'Cam suyu deposu', 'elektrik', '', [],
      'Gövde ≈ 90 × 200 × 160 mm (temsili)', 'T',
-     'Ön cam yıkama suyu buradan eklenir (sarı kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. '
+     'Ön cam yıkama suyu buradan eklenir (lila/mor kapak). Depo gövdesi çamurluk içinde, far arkasında; yalnız dolum boynu yukarıda görünür. '
      'Yıkama pompası depoya takılıdır. Katalog satırı henüz indirilmedi; şekil ve ölçü temsili.', 'Kullanıcının araç fotoğrafı (Faz F)', (-0.10, 0.10, 0.10))
 FOTO = {   # fotoğrafla örtüşen parçalar: arac notuna eklenir; T → Y
-    'genlesme': 'Fotoğrafla düzeltildi (Faz F): aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş kap, siyah kapak dış tarafta.',
+    'genlesme': 'Fotoğraflarla düzeltildi (28 Ara 2026): aracın sağ ön köşesinde, amortisör kulesinin önünde; koyu yeşilimsi yarı saydam, uzun ve yassı; uyarı işaretli siyah basınç kapağı ve küçük hava alma kapağı.',
+    'gep': 'Fotoğraflarda görüldü (28 Ara 2026): sağ ön alt köşede, genleşme kabının altında siyah kapaklı hazne ve yanında etiketli alüminyum ünite.',
+    'camsuyu': 'Fotoğraflarda görüldü (28 Ara 2026): lila/mor dolum kapağı ön sağda, radyatör örtüsünün yanında.',
     'enjektorler': 'Fotoğrafta doğrulandı: 4 enjektör emme manifoldunun torpido tarafında, kolların arasında; yüksek basınç boruları önlerinden yükselir, dönüş hattı üstlerinde.',
     'kapak': 'Fotoğrafla düzeltildi (28 Ara 2026, 4 fotoğraf): motorun üstünde Y biçimli, kaburgalı siyah emme manifoldu; boyun önde ortada, 4 kol enjektörlerin arasında. Plastik motor üst kapağı yok.',
     'yakitfiltre': 'Fotoğrafta doğrulandı: yuvarlak bej gövde, siyah kapak ve el pompası motorun önünde, triger tarafına yakın.',

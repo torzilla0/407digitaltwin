@@ -239,24 +239,27 @@ BUILD.intercooler = ({ mat }) => {
 BUILD.ichortum = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#25282c', { roughness: 0.85, metalness: 0.05 }), st = mat('#9aa0a6', { roughness: 0.4, metalness: 0.8 });
   const A = [COMP_OUT, [0.125, 0.0, -0.22], [0.2, -0.2, -0.24], [0.36, -0.27, -0.04], [0.45, -0.25, 0.3], [ICP.x - 0.12, ICP.y - 0.14, ICP.z]];
-  const B = [[ICP.x - 0.12, ICP.y + 0.14, ICP.z], [0.42, 0.3, 0.45], [0.3, 0.44, 0.33], [DOSER[0], DOSER[1], DOSER[2] + 0.03]];
+  // M3: intercooler çıkışı motorun önünden alçaktan ortaya gelir, dozaj kelebeğine alttan girer (yan kanal yok)
+  const B = [[ICP.x - 0.12, ICP.y + 0.14, ICP.z], [0.40, 0.14, 0.445], [0.22, 0.125, 0.345], [0.09, 0.2, 0.25], [0.056, 0.30, 0.205],
+    [DOSER[0] + 0.002, DOSER[1] - 0.06, DOSER[2] + 0.004], [DOSER[0], DOSER[1] - 0.03, DOSER[2]]];
   mesh(tube(A, 0.025), m, g); mesh(tube(B, 0.028), m, g);
   mesh(b_ringsOn(A, [0.42, 0.62], 0.0265, 0.004), mat('#3c4046', { roughness: 0.5, metalness: 0.5 }), g); // sert boru birleşim halkaları
   mesh(b_clampsOn(A, [0.015, 0.4, 0.64, 0.985], 0.0255, 0.01), st, g);
   mesh(b_clampsOn(B, [0.02, 0.975], 0.0285, 0.011), st, g);
   return g;
 };
-// Hava kelebeği / dozaj gövdesi (D2F003L64A, 7): gövde ve flanş, elektrik motoru yuvası, konnektör, cıvatalar
+// Hava kelebeği / dozaj gövdesi (D2F003L64A, 7): M3 — dik eksenli gövde (altta giriş flanşı, üstte manifold boynuna kare çıkış
+// flanşı), önde elektrik motoru yuvası + konnektör, flanş cıvataları. Konum: DOSER (manifold boynunun altı, önde ortada).
 BUILD.dozaj = ({ mat }) => {
   const g = new THREE.Group(), m = mat('#9da3a9', { roughness: 0.45, metalness: 0.6 }), k = mat('#2a2d31', { roughness: 0.7 });
   const [x, y, z] = DOSER;
-  const body = new THREE.CylinderGeometry(0.032, 0.032, 0.05, 28); body.rotateX(PI / 2); body.translate(x, y, z); mesh(body, m, g);
-  mesh(new THREE.CylinderGeometry(0.036, 0.036, 0.006, 28).rotateX(PI / 2).translate(x, y, z - 0.026), m, g);  // giriş flanşı
-  mesh(new THREE.CylinderGeometry(0.041, 0.041, 0.008, 4).rotateX(PI / 2).rotateZ(PI / 4).translate(x, y, z + 0.027), m, g); // çıkış flanşı (kare)
-  mesh(rbox(0.04, 0.05, 0.045, 0.008, x + 0.04, y + 0.005, z), k, g);                                       // motor yuvası
-  mesh(new THREE.CylinderGeometry(0.017, 0.017, 0.04, 20).translate(x + 0.04, y - 0.012, z), k, g);       // motor gövdesi
-  mesh(rbox(0.02, 0.016, 0.022, 0.003, x + 0.068, y + 0.02, z), k, g);                                      // konnektör
+  mesh(new THREE.CylinderGeometry(0.032, 0.032, 0.05, 28).translate(x, y, z), m, g);                          // gövde (y ±0,025)
+  mesh(new THREE.CylinderGeometry(0.036, 0.036, 0.006, 28).translate(x, y - 0.028, z), m, g);                // giriş flanşı (alt)
+  mesh(new THREE.CylinderGeometry(0.041, 0.041, 0.008, 4).rotateY(PI / 4).translate(x, y + 0.029, z), m, g); // çıkış flanşı (kare, üst)
+  mesh(rbox(0.046, 0.042, 0.04, 0.008, x, y + 0.002, z + 0.045), k, g);                                     // motor yuvası (önde)
+  mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.04, 20).rotateX(PI / 2).translate(x - 0.012, y - 0.014, z + 0.048), k, g);   // motor gövdesi
+  mesh(rbox(0.022, 0.016, 0.014, 0.003, x + 0.012, y + 0.012, z + 0.071), k, g);                             // konnektör (ön yüzde)
   for (const [a, b] of [[0.026, 0.026], [-0.026, 0.026], [0.026, -0.026], [-0.026, -0.026]])
-    mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.012, 6).rotateX(PI / 2).translate(x + a, y + b, z + 0.034), mat('#8f959b', { metalness: 0.8, roughness: 0.4 }), g);
+    mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.012, 6).translate(x + a, y + 0.035, z + b), mat('#8f959b', { metalness: 0.8, roughness: 0.4 }), g);
   return g;
 };

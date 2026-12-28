@@ -72,20 +72,37 @@ BUILD.fan = ({ mat }) => {
 // Genleşme kabı (D2F113G72A, 1): iki kademeli gövde, alt kısımda dikey kaburgalar, MIN/MAX işaretleri, tırtıllı kapak (2), çıkış memesi, seviye sensörü (3)
 // Faz F (araç fotoğrafı): kap aracın sağ ön köşesinde, amortisör kulesinin önünde; sarımsı yarı saydam, geniş, üstü kule hizasında.
 // Eski merkez (−0.40, 0.33, 0.25) → (−0.46, 0.328, 0.26), üst kısım 17 → 21 cm geniş.
+// M3 (araç fotoğrafı): sağ önde, amortisör kulesinin önünde, GEP'in arkasında-üstünde; enine uzun, basık, koyu yeşilimsi yarı
+//     saydam gövde; dış uçta siyah basınç kapağı (uyarı üçgenli), iç tarafta küçük siyah hava alma kapağı; iç ön köşede
+//     radyatörden gelen hava alma hortumu, altta pompa girişine inen çıkış hortumu (alt radyatör hortumuna bağlanır).
+export const M3_GENLESME = { C: [-0.50, 0.295, 0.28], kapak: [-0.59, 0.339, 0.28], hava: [-0.47, 0.334, 0.305], giris: [-0.385, 0.315, 0.368], cikis: [-0.42, 0.192, 0.26] };
 BUILD.genlesme = ({ mat }) => {
-  const g = new THREE.Group(), m = mat('#e2d6a8', { roughness: 0.6, metalness: 0.0, kabuk: 0.7 }), k = mat('#2b2e33'), C0 = [-0.46, 0.328, 0.26];
-  const KX = C0[0] - 0.045;                                                                                  // kapak x (dış tarafta)
-  mesh(rbox(0.21, 0.075, 0.13, 0.02, C0[0], C0[1] + 0.025, C0[2]), m, g);                                  // üst geniş kısım
-  mesh(rbox(0.15, 0.07, 0.1, 0.018, C0[0] + 0.02, C0[1] - 0.03, C0[2]), m, g);                              // alt dar kısım
-  const r = []; for (let i = 0; i < 5; i++) for (const s of [-1, 1]) r.push(box(0.008, 0.06, 0.006, C0[0] - 0.04 + i * 0.03, C0[1] - 0.03, C0[2] + s * 0.051));
+  const g = new THREE.Group(), m = mat('#5d6a48', { roughness: 0.4, metalness: 0.0, kabuk: 0.6 }), k = mat('#1d1f22', { roughness: 0.45 }),
+    hs = mat('#1f2226', { roughness: 0.8 }), E = M3_GENLESME, [cx, cy, cz] = E.C;
+  mesh(rbox(0.28, 0.07, 0.16, 0.022, cx, cy, cz), m, g);                                                     // üst geniş gövde (x −0,62…−0,34)
+  mesh(rbox(0.11, 0.012, 0.12, 0.005, E.kapak[0] + 0.01, cy + 0.037, cz), m, g);                              // kapak tarafı yükseltisi
+  mesh(rbox(0.22, 0.07, 0.12, 0.018, cx + 0.01, cy - 0.06, cz), m, g);                                       // alt dar kısım
+  const r = []; for (let i = 0; i < 6; i++) for (const s of [-1, 1]) r.push(box(0.006, 0.055, 0.006, cx - 0.08 + i * 0.035, cy - 0.06, cz + s * 0.061));
   mesh(b_merge(r), m, g);                                                                                    // kaburgalar
-  for (const dy of [-0.05, -0.012]) mesh(box(0.03, 0.002, 0.0015, C0[0] + 0.05, C0[1] + dy, C0[2] + 0.0505), mat('#6b6a63'), g);   // MIN / MAX
-  mesh(latheY([[0, 0], [0.03, 0], [0.032, 0.004], [0.032, 0.022], [0.026, 0.028], [0, 0.028]], 24).translate(KX, C0[1] + 0.06, C0[2]), k, g);  // kapak
-  const kn = []; for (let i = 0; i < 14; i++) { const a = i * TAU / 14; kn.push(box(0.004, 0.016, 0.004, KX + 0.033 * Math.cos(a), C0[1] + 0.072, C0[2] + 0.033 * Math.sin(a))); }
+  for (const dy of [-0.02, 0.015]) mesh(box(0.03, 0.002, 0.0015, cx + 0.08, cy + dy, cz + 0.0805), mat('#3c3f38'), g);   // MIN / MAX
+  // basınç kapağı (siyah, tırtıllı) + üstte uyarı üçgeni
+  const [kx, ky, kz] = E.kapak;
+  mesh(latheY([[0, 0], [0.032, 0], [0.034, 0.004], [0.034, 0.024], [0.028, 0.03], [0, 0.03]], 28).translate(kx, ky, kz), k, g);
+  const kn = []; for (let i = 0; i < 16; i++) { const a = i * TAU / 16; kn.push(box(0.004, 0.018, 0.004, kx + 0.035 * Math.cos(a), ky + 0.013, kz + 0.035 * Math.sin(a))); }
   mesh(b_merge(kn), k, g);
-  mesh(b_at(new THREE.CylinderGeometry(0.007, 0.007, 0.028, 12), [C0[0] + 0.07, C0[1] - 0.075, C0[2]], [0.4, -1, 0]), m, g);   // alt çıkış memesi
-  mesh(rbox(0.02, 0.016, 0.018, 0.003, C0[0] + 0.09, C0[1] + 0.07, C0[2] - 0.03), k, g);                    // seviye sensörü
-  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.37, 0.24, 0.45], [C0[0] + 0.06, 0.285, 0.33]], 0.006, 8), mat('#1f2226', { roughness: 0.8 }), g);
+  mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.0015, 3).translate(kx, ky + 0.031, kz), mat('#e6e2d4', { roughness: 0.6 }), g);
+  mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.0017, 3).translate(kx, ky + 0.0313, kz + 0.001), k, g);
+  // küçük hava alma kapağı (sekizgen başlı)
+  const [hx, hy, hz] = E.hava;
+  mesh(cylY(0.016, hy - 0.004, hy + 0.004, 20).translate(hx, 0, hz), k, g);
+  mesh(new THREE.CylinderGeometry(0.012, 0.013, 0.016, 8).translate(hx, hy + 0.012, hz), k, g);
+  // giriş memesi + radyatörden hava alma hortumu (uçlar korunur: radyatör sağ üst köşesi → kabın iç ön köşesi)
+  mesh(b_at(new THREE.CylinderGeometry(0.0065, 0.0065, 0.022, 12), E.giris, [0, 0, 1]), m, g);
+  mesh(tube([[-0.349, 0.16, RAD.z - 0.03], [-0.36, 0.24, 0.46], [-0.375, 0.31, 0.40], [E.giris[0], E.giris[1], E.giris[2] + 0.008]], 0.006, 8), hs, g);
+  // alt çıkış memesi + pompa girişine inen hortum (alt radyatör hortumuna)
+  mesh(b_at(new THREE.CylinderGeometry(0.008, 0.008, 0.02, 12), E.cikis, [0, -1, 0]), m, g);
+  mesh(tube([[E.cikis[0], E.cikis[1] - 0.006, E.cikis[2]], [-0.41, 0.12, 0.25], [-0.375, 0.03, 0.225], [-0.338, -0.045, 0.205]], 0.008, 8), hs, g);
+  mesh(rbox(0.02, 0.02, 0.018, 0.003, cx + 0.128, cy - 0.078, cz + 0.052), k, g);                            // seviye sensörü (alt iç köşe)
   return g;
 };
 
